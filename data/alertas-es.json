@@ -2,20 +2,18 @@
  "meta": {
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-  "elaborado": "20261128102714",
-  "actualizado": "2026-11-28T13:10:42+01:00",
+  "elaborado": "",
+  "actualizado": "2026-11-28T16:10:54+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
-  "ficheros": [
-   "r_D+0_20261128102714_can_20261128WET_1795867200.geojson"
-  ]
+  "ficheros": []
  },
  "resumen": {
   "rojo": 0,
   "naranja": 0,
   "amarillo": 0,
   "sin_aviso": 59,
-  "zonas_en_aviso": 1,
+  "zonas_en_aviso": 0,
   "provincias": 59
  },
  "provincias": [
@@ -435,144 +433,6 @@
  ],
  "zonas": {
   "type": "FeatureCollection",
-  "features": [
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Este de La Palma",
-     "provincia": "",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": []
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -17.8351,
-        28.5598
-       ],
-       [
-        -17.8354,
-        28.6054
-       ],
-       [
-        -17.823,
-        28.6402
-       ],
-       [
-        -17.8281,
-        28.6811
-       ],
-       [
-        -17.8445,
-        28.7032
-       ],
-       [
-        -17.8361,
-        28.7172
-       ],
-       [
-        -17.8341,
-        28.7407
-       ],
-       [
-        -17.8619,
-        28.7598
-       ],
-       [
-        -17.86,
-        28.7849
-       ],
-       [
-        -17.8481,
-        28.8088
-       ],
-       [
-        -17.8464,
-        28.8341
-       ],
-       [
-        -17.8056,
-        28.8423
-       ],
-       [
-        -17.7756,
-        28.8394
-       ],
-       [
-        -17.7734,
-        28.8253
-       ],
-       [
-        -17.7576,
-        28.8029
-       ],
-       [
-        -17.7566,
-        28.787
-       ],
-       [
-        -17.7335,
-        28.7575
-       ],
-       [
-        -17.7241,
-        28.7333
-       ],
-       [
-        -17.7308,
-        28.7199
-       ],
-       [
-        -17.7575,
-        28.6959
-       ],
-       [
-        -17.7685,
-        28.675
-       ],
-       [
-        -17.7484,
-        28.6249
-       ],
-       [
-        -17.7547,
-        28.6102
-       ],
-       [
-        -17.7533,
-        28.5856
-       ],
-       [
-        -17.7641,
-        28.5649
-       ],
-       [
-        -17.7861,
-        28.5407
-       ],
-       [
-        -17.795,
-        28.5171
-       ],
-       [
-        -17.8035,
-        28.5248
-       ],
-       [
-        -17.8387,
-        28.5357
-       ],
-       [
-        -17.8351,
-        28.5598
-       ]
-      ]
-     ]
-    }
-   }
-  ]
+  "features": []
  }
 }

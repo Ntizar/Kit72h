@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-28T13:10:32+01:00",
+  "actualizado": "2026-11-28T16:10:44+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -26,6 +26,14 @@
      "resumen": "Cada vez más gobiernos europeos piden a sus ciudadanos que se preparen para desastres y otras contingencias. Tras varios incidentes inesperados, muchos están haciendo caso.",
      "fecha": "2026-11-26T17:00:00+01:00",
      "fecha_txt": "26 nov"
+    },
+    {
+     "titulo": "EE UU analiza los posibles daños tras la detonación de todas sus reservas de un compuesto explosivo en Iowa",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS09sQnhwVTVadDBjU0hQZzctWW1VMk9LV3l3b0xpYW1ERldBQ09NRVZZQTdZZW5XMmIwVEFvbFJvdk92Mmk0eS1xOUkyZy1xS3ZvSEJiaHRaeVFOb28zMUcwcDJPOVhKcnpSanhBRWp2N0hmcGtncEE0Ui1hQThJX2xEdEFWWFhJMXgwb3JxbkVrSzA4eWktamZ5TWlvSmRIWGV6VXZpVzRrcUtOcUxONXFSb3REYkY4WVNySTJETllyUnJ1YnFaV3lvdnZiOTVmY3NkZNIB6AFBVV95cUxQMXdnaS16TUZQdXNyb2Z4OS1GZlFNWng1LW9lYWt1TklQbUtLWWN3d0JmeFoyZjBHZGVaSG1MaDA1TW45QkFGZGw5Z0d5WkE1TDVWcTNHbGJSdEQzeExVS0U2dzdUaThSVVJzYS10eVgzMWUxeHR5THJCSnptcFZsMVAyY3VKX1ZjT09WbDRCbDhTbTVxLTRUY1JwT3V0RnhpRy01a2JLSDhzTXdBNlF4a2hUYm96emF2aHEzRnJ3cUc2NHRrNE9ZQ1ByRXBsaEd1eVREWlpwVVFHNFk2TXNGTG1uNHdtNk5V?oc=5",
+     "fuente": "EL PAÍS",
+     "resumen": "",
+     "fecha": "2026-11-25T21:20:53+01:00",
+     "fecha_txt": "25 nov"
     },
     {
      "titulo": "Kit para 72 horas sin luz: lo básico que recomienda la Comisión Europea y cuánto aguanta cada aparato",
@@ -66,14 +74,6 @@
      "resumen": "El especialista detalla en 'Poniendo las Calles' los elementos imprescindibles para afrontar imprevistos y recuerda la importancia de ...",
      "fecha": "2026-11-20T12:06:00+01:00",
      "fecha_txt": "20 nov"
-    },
-    {
-     "titulo": "“Preocupaciones apocalípticas”: la cadena de fallas tecnológicas desata la compra de provisiones en Estados Unidos",
-     "url": "https://elpais.com/us/2026-11-20/preocupaciones-apocalipticas-la-cadena-de-fallas-tecnologicas-desata-la-compra-de-provisiones-en-estados-unidos.html",
-     "fuente": "EL PAÍS",
-     "resumen": "Grandes cadenas minoristas como Costco y Walmart registran un aumento en la venta de generadores eléctricos y comida en conserva ...",
-     "fecha": "2026-11-20T02:30:00+01:00",
-     "fecha_txt": "20 nov"
     }
    ]
   },
@@ -83,11 +83,11 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Piloto español que presta servicios a CMPC suma 14 temporadas combatiendo incendios forestales en Chile",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcFdIMXBJc0ZPSGhiRE5DbUV2SmRrb0EyUVh3QS1Ba2g5WlFpM1RrTnNiUk9vQW1OdGI5YXFQaG83OFEyaGlPOTY4WWYzYV9ydGt4czlEcWI0b1U5LVpUWFVKRDBSZkZFR291eHdYaU04R21sZS1OU1JySG5DZmdsZjZ6ZnZ1MGNra0ZJbUhJUmJXUkhJbkNhdmRkUFMwX3hoZzk3TzBtTlJRSnZha2lwV3VzU24tRGpuQWRtcU1qX0U4WHduelNIdjBsbjJuZEtkU2Rkc21reG5pSkx5cFE?oc=5",
-     "fuente": "El Contraste",
-     "resumen": "",
-     "fecha": "2026-11-27T19:06:04+01:00",
+     "titulo": "Un incendio de madrugada en una empresa de Navarra obliga a evacuar a 15 trabajadores",
+     "url": "https://navarra.okdiario.com/navarra/sucesos/incendio-madrugada-empresa-navarra-obliga-evacuar-15-trabajadores/20261127090347669125.html",
+     "fuente": "Navarra.com",
+     "resumen": "El fuego se ha declarado poco antes de las dos de la madrugada y ha movilizado a efectivos de Bomberos y Guardia Civil, que han intervenido sin registrar ...",
+     "fecha": "2026-11-27T02:04:00+01:00",
      "fecha_txt": "27 nov"
     },
     {
@@ -99,12 +99,12 @@
      "fecha_txt": "26 nov"
     },
     {
-     "titulo": "Dos investigados por un incendio forestal originado durante unos trabajos de reparación en Bembibre (León)",
-     "url": "https://www.abc.es/espana/castilla-leon/dos-investigados-incendio-forestal-originado-trabajos-reparacion-20261126134128-nt.html",
-     "fuente": "ABC",
-     "resumen": "El fuego se habría iniciado por las chispas generadas durante el uso de una radial en unos trabajos de mantenimiento de un puente situado en la N-VI ...",
-     "fecha": "2026-11-26T05:40:00+01:00",
-     "fecha_txt": "26 nov"
+     "titulo": "Los incendios forestales disparan a 10 millones de euros el coste de las catástrofes naturales en Galicia en 2025",
+     "url": "https://www.msn.com/es-es/noticias/otras/los-incendios-forestales-disparan-a-10-millones-de-euros-el-coste-de-las-cat%C3%A1strofes-naturales-en-galicia-en-2025/ar-AA2idzba",
+     "fuente": "Moncloa on MSN",
+     "resumen": "Galicia registró en 2025 unos diez millones de euros en daños materiales por catástrofes naturales, con Lugo como la provincia más castigada. La entrada Los incendios forestales disparan a 10 millones ...",
+     "fecha": "2026-11-25T09:17:34+01:00",
+     "fecha_txt": "25 nov"
     },
     {
      "titulo": "La campaña contra incendios finaliza sin el kit apagafuegos del A400M que Sánchez anunció como medida estrella",
@@ -154,68 +154,60 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "Sistema Satelital acelera la respuesta ante inundaciones",
-     "url": "https://www.cambio16.com/nuevo-sistema-satelital-espanol-acelera-la-respuesta-ante-inundaciones/",
-     "fuente": "Cambio16",
-     "resumen": "Hoy España trabaja en una respuesta distinta. El sistema satelital RESEMS, impulsado por Telespazio Ibérica con el respaldo de la Agencia Espacial Europea y la Agencia Espacial Española, aspira a ...",
-     "fecha": "2026-11-17T02:15:00+01:00",
-     "fecha_txt": "17 nov"
+     "titulo": "Mireya Esther Bueno cubana sobreviviente a la Dana en España: «El miedo va a estar siempre»",
+     "url": "https://www.cubanoticias360.com/mireya-esther-bueno-cubana-sobreviviente-a-la-dana-en-espana-el-miedo-va-a-estar-siempre/",
+     "fuente": "Cuba Noticias 360",
+     "resumen": "Mireya Esther Bueno llegó a España el 9 de abril de 2022 desde Cuba y en 2024 sobrevivió a la Dana en su piso en Valencia.",
+     "fecha": "2026-11-22T10:23:00+01:00",
+     "fecha_txt": "22 nov"
     },
     {
-     "titulo": "La Agencia Espacial Europea y la española (ESA) trabajan en un sistema para elaborar mapas de inundaciones en 2 horas",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHB1czVmVlN6aktucHN2NHF3dmM2ZmtKYXRQYnloenRYWmQ1T1VQOHdpZDdTQktmS3g2NUFyLUZDTlNEV2xhZnJaWmZpRHJxVi1vMmpuck90XzNVcTRIWExGbjB2eGNLZ2ZKcjA3MDRabk52NW9IOFpXdG5tbTFKWXlaOE9ycDhhTW5rbHFfcVVoNDJWQ19aUzdMVGhQWFQ0OEt4M0NwTWhjMWRDNWpJanE0UGd5WnhRY1J0MkZqY3Nmb09NVVAwaTF0S1NxMzY0NHdZaGZtWmJHMUxCckFZTlJ5Vkx3dUpmZlpWdlA0dlhZdUZGY0E?oc=5",
-     "fuente": "Meteored España",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
+     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
+     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
+     "fuente": "laSexta",
+     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
+     "fecha": "2026-11-10T09:55:00+01:00",
+     "fecha_txt": "10 nov"
     },
     {
-     "titulo": "Qué distintos somos: Ante las inundaciones, España destina 85 millones de euros para sus caminos rurales, 15 veces el presupuesto de Milei para atender las emergencias agropecuarias en todo 2027",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONlZxV2ttTVJBeE5ySEE5QlRXblZjZ1ZvY2hKZ2xaZ2tJUlRhUHdoMnRPUGNjNWNSVF9FMXUwNTNlSXVsMlo0S25JampmRHRtLXlJV25laXkxNmpJQ2NvbXFJS1A2ZWowQzFDRGxqNlJzZHJReWp4SkJUY1JIY2RBc0ZYeTl4Wi1pT1dpUFhrcFo2MURSbmlqUWNzYmNjYmpIOEw1X29lU25sQnExbkNYdmRzaWRFWk90RzVCUWVMejdhT1p6U1lxa0V5dGhOYmV3bVYyTGIwWFNsamRkNkZ6Zy0yQndaR1N1UHlObElFVTJEdk9rMldGMElQN0RLMHBWbUdUa011c01TS1psVC14UkNnVkVxNUNuR3UySURkbUpPUTFIQnYwZlUwazNLUmdPMmxFNGtpYkJGZW5MN0Rz?oc=5",
-     "fuente": "Bichos de Campo",
+     "titulo": "Aviso especial de la AEMET para varias comunidades de España: peligro de inundaciones del martes 10 al juev...",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWF9SSDlSd2dyMDkyRS1ib3ktMlNWNmw5RExFZU96bjNpSlF2MnU3SGZXcU9qOWNKTlI4Qy1xaEd4V1NiUlRxLTNiazZsWERNZ2NjTXBaaVRja1JXNm9naUN0UGRIN0EyVzd6YXhqYkMyTl9hV1dKMTFGcDl6cjZGRzJ4SmZ2anowRnVLOWYyU2Y4TXoxcVBpQWVLbmNfbDJqZUJQQ2VIUlA3eERGY2VBUjNwVnBDeEdiM04wUEh4MFJFV19MaGotbXR30gHPAUFVX3lxTFAxa3BITEpxNW45MXVYdDJmZ0lsLU43Y2NGNzFmZFBOQTBjZ3VSUHRTUWVJT1dZcG9qc053eGwtMlhmTzMta04tM0kwVkRQYkoyWkdVdXpmdUEtTkNCSm1sckZqUnloM012VkhhY1pvMW9NRHd5U09YNjNGME1aamZ5ejdDZTFtU2cydEtYbHRkNTBNTmNSNVdlaTVfckVTVlY0SDdHMnNkSExVMEEtc1VmWXVPLS1kcjdfczk1UWRyRzJIUXJGY1NBYmc3QkNkbw?oc=5",
+     "fuente": "OkDiario",
      "resumen": "",
-     "fecha": "2026-11-14T09:00:00+01:00",
-     "fecha_txt": "14 nov"
+     "fecha": "2026-11-10T09:00:00+01:00",
+     "fecha_txt": "10 nov"
     },
     {
-     "titulo": "La Aemet avisa a España de fuertes lluvias y tormentas por la llegada de la borrasca Charles: estas son las zonas más afectadas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUhyWkVjazdQSDlZUlNMMnd3dlhmVUJaek5WQW5aY3REQlFqWTdvcjJfMWczejR3V3pUaVNPS2NQMmJxMUtBWFpPSHVBa2JsYVdCQjdJNGhhX1c3MDQ3ZlVBRUNBUDdTV1Jub2U1NjVQWEJBQTI3bFg2Si1ZMFhRMnpzUkEyNDhuOUlIbFlpbU56UWVDQXNUTGRfSm45Z2RWU1RGbEo1UWlQWXBUUXprNXBKVkV0TmJ1Mm13V9IBwgFBVV95cUxPajNQQXF6bUszNGo1X1htOVBSR19nTjhvd0tUMVlZcFpIUXRaYWYwYnJ1RUNicXpnR1loMXNyVXBjX29pTXBKeHoxVGFmSE1jUHdlV3dJR0NNMzhTbDc4YlYyeHl6XzFWb3dZWjJZWmQ4a293YkJxcFBTakhBczdfOVVIaGU0Q2c5dkdoTlV4OVhfaG91enZjUVdkMktrWi1sVUpocThZT2RzT3hjTVpQY2RNUklaTTBnbFdNbF94YmRtUQ?oc=5",
-     "fuente": "ABC",
+     "titulo": "España prepara un sistema espacial para crear mapas de inundaciones en menos de 2 horas ante emergencias como la dana",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWZ4N3dkYmQxeTRvNThZR1pUZmJIMWpmR0t2X0RZemotaHJWTGpGVmRUclZ5cjRkOUNDT05RZTBFT2hhX3lvT3FPSmxZRzREeWZvTEdna0VyM2h6bnlndkxYVG5Xa1oxNkc1dm5UN0Y3djV1S2tlMk9KbVRHVDZrUjhMcjVOaERXN3lSVGx4dXM4eFZwVWNIYUpqZXl4Rk5tbEo5aHA2YVFlZlRkSjN4YWtCaW45SWxpYUdQaDB2SmxGZw?oc=5",
+     "fuente": "20 Minutos",
      "resumen": "",
-     "fecha": "2026-11-12T09:00:00+01:00",
-     "fecha_txt": "12 nov"
+     "fecha": "2026-11-06T09:00:00+01:00",
+     "fecha_txt": "6 nov"
     },
     {
-     "titulo": "La borrasca Charles azota España con lluvias intensas y vientos huracanados: ES-Alert en Andalucía, carreteras cortadas y clases suspendidas",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPemFQYkFfOVlQSi14SU5OSzExd0ZSREZGTG5tV2tFU08xV1FVOWltTjJwdnhHYVQ0anZZeko3TTJoT04tdmZ2bU40eUdRU29EYnRVN1pKd2R4Qm16Qmh4elRSNHA1akhfYlJTMmZ6MnJydFJxT3A5N2NpLWJtc2d3dm5pSnNucjBLY0N2X19NZTdkUmhUTTlIaE85SXdjcFl1ekp4QjdnTFJmd0U1M3FLZFNTTHFlSjl1RGlkTWMwREQ2cmU1bW5LcHdUNV9UR1ZLQlQ1UEJGeUFIVU9XZDNacDVoYlptVGV1RkEyMG50a2ZObmxNU1FJU2VKNWx4SVN2dldOV3U5RjlLdmFOV19ZUEpKeHpxUdIBlgJBVV95cUxNelZZSmE2Z0VsOG9TMkZjalJRajdGc1lBVmNxa0VUY2FhcWlkNEdXT2tfc2JBWFR1WHFZYk5yQzd3ZFB4cGgybjJjaU5leXNqdGFHdnI3Zl9wT1RweVNlajdKLVVzUkk4dXN3VHE4ZjFtazhWVDVzcUd5a2VjNko2Z0hSRVFrVktxbEpqempBMkdfQzhjT3FkdVNhRGNNR3lLLWdVTVlicTRiX05pcUk3aWZXeUpUeUtyOUJucjdXR3F3ZUtaUW15MklXWWlDUjRDS3h3RE1hd2h6cWR5UUkwY0EzbDJXRDhNeUVBdVZlNjk5Z21NWUZrX0pTZnBRcHJlQjdiU3ZQYTliaHNRc3RUSEZoSUdQZw?oc=5",
-     "fuente": "LaSexta",
-     "resumen": "",
-     "fecha": "2026-11-11T09:00:00+01:00",
-     "fecha_txt": "11 nov"
+     "titulo": "Los meteorólogos avisan: desde 2040 las lluvias torrenciales aumentarán el riesgo de inundaciones en España",
+     "url": "https://www.elespanol.com/ciencia/20261106/meteorologos-avisan-lluvias-torrenciales-aumentaran-riesgo-inundaciones-espana/1003744435488_0.html",
+     "fuente": "ESPAÑOL",
+     "resumen": "España puede recibir menos lluvia a lo largo del año y, al mismo tiempo, sufrir episodios mucho más violentos cuando finalmente llueva. Puede parecer contradictorio, pero es precisamente uno de los ...",
+     "fecha": "2026-11-05T22:29:00+01:00",
+     "fecha_txt": "5 nov"
     },
     {
-     "titulo": "Las borrascas Charles y Bruna azotan España con lluvias y vientos",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcVRiNEE4X1hjbk0tbmtBWUlBcUUtbnVRSEpFUFI0U0lrX3ZyMTNuNERyRlFBYklBMkcwd0kybVdlTlhEWkwwWFUxTlVmSFFyZXNiWWhFd0lIa0tHRHVhUnZQTmVCb2JhcXZUZjRhWE9NVU5IcllCRHRiQUVyTzkzRllZa0ZzY0ly?oc=5",
-     "fuente": "Euronews.com",
+     "titulo": "¿Y si la Dana de 2024 hubiera desbordado el Carraixet? Así afectaría la inundación a l'Horta Nord",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXBOTkM0VnoyQUdSeGtNazFDbkRaX2gwVmxjcGIxN0N5SDRIV2pybE9wUTlsOGcyNFZncTJiSmg4dDNsM1pFMlNEcUhTeVZjazFGb2JyU19tRTVvMExOMlVzLUVtYkxiR1RyU2p4MDdkb2tRdk0tTjljZmtmWHktOFFhdHN6N3RvRFNZWkctTW5lellxXzNOYmswY1hQeWpzbjVsdWkyZFc0OXc4b3IzaFVHanhIblU5amFPSmpyRnNSWThYZlZNcU1tWGZKUE90VlVjWWlvYU12VnpvaW5DVVNKSTZRQ1E?oc=5",
+     "fuente": "Valencia Plaza",
      "resumen": "",
-     "fecha": "2026-11-11T09:00:00+01:00",
-     "fecha_txt": "11 nov"
+     "fecha": "2026-11-03T09:00:00+01:00",
+     "fecha_txt": "3 nov"
     },
     {
-     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España en plena huelga general: la AEMET activa avisos rojos por lluvias y viento",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNc3F2dDhtMzdfTXluNUdTR2NGM280UVplNk11QW9ZNEhFd1hneUFocmtZZnR1WnBPVU9SUDZqdExOREhOMGl0VUd3a0xsdHlLMGp1ODdnZWc5LWkxUUYxLW0xbEZKUEJvU3M4RWkzczhtLVk4dEE4UVZYNzkxQzF2QlVjQ05yT19JOUl0RlR3R09XTHNBY3RubGNOODh6UXlqWVIwS01QNWp5ampXVW9GV3VJMEFubHZGM3BfUGQtbHktY3Bsd1Z3UUwtV1liZEt0b3ZPV3FNRTM5cl93Q3hqeDhYWi1sVUk3X0YyVzU3YldMU0x4SFczNENWTTZkRllqU2RRMUFEY9IBmwJBVV95cUxOQ1A3UW4tYUs2VmtCbndzSmhVTE81Nm1kMjRWdFRlTFdlSjNiWVVyeHR1WjMxcHNHVGVGbEJOeVRLclJBSlZnZy1LMHJ5NWdiV1NNVDZTbnpTdEhPOE5XbVJ4d3pyRTYtcThFR2MySHU4OFIwS1BQSlM2TlpXTDRKS09iaXJxR01SS2MtN09XdlNxYkpleFJ3ZDFMVTB2b0x0bFJpQWtxM1JVMWI4blFyWFF3MmhGcjc1UF9IRUtDd0kzcllyUTJJLXBPbjN4b3J1RmEzNVBlUDdGeUkzYnUwMkpDMkNqcGJzYkJ0Z2xKazJ6QXgtNTFyMG56eXRVWHU5Sm8xUndYN2xsSWdMWVhUUVE3Zm01YVdmanJn?oc=5",
-     "fuente": "La Razón",
+     "titulo": "El paso de la DANA Adam deja víctimas mortales y graves inundaciones en el este de España",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tbGJjNXFLWHNzNUZERUFRRVRXNG9OUzVaV05fSlNoRGlScHNyV1VIUVNfTEJ4T0VhV1Y0MFVFYnMwcFNoU29aS1FVLWtpXzNZRDJRN1VXQmU4MkpRUkMyVnlnRWJYb0E?oc=5",
+     "fuente": "CGTN",
      "resumen": "",
-     "fecha": "2026-11-11T09:00:00+01:00",
-     "fecha_txt": "11 nov"
-    },
-    {
-     "titulo": "La borrasca Charles golpea España con lluvias torrenciales y vientos de hasta 120 km/h",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNlBYSzE1UkNxT2RIX01xdERYMVZacllvWWx4dEo5X0pSekZQWDNMVVR4aUNaVXdMNUNzcVIxeVFLWnNtVjdIbzBDUF90QWNDTWQzcWpiS0JOM205dEtBLVd1SzZ6b09NaV9ON2xQZ2ZyX0p6YzlOeGJSNXdXMFJiTGw5WFBVZm1waE1nYjhnU1RfeFdSSndtaGZMMU1sXy1vSTNHcUl1YkRkMzNwN29pc3VFODR1NzQ4aXpTWV9fWHZRTExjR2xtMjFqMHFvdGRfSm1lRHY1VmRURV9qbFV4U2VFejJlZjA0V3VCbWp3?oc=5",
-     "fuente": "diariodelaltoaragon.es",
-     "resumen": "",
-     "fecha": "2026-11-11T09:00:00+01:00",
-     "fecha_txt": "11 nov"
+     "fecha": "2026-10-31T04:01:00+01:00",
+     "fecha_txt": "31 oct"
     }
    ]
   },
@@ -225,11 +217,11 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "El apagón vuelve a la Audiencia Nacional con tres recursos contra el reparto de sus costes",
-     "url": "https://www.esdiario.com/nacional/261127/204124/apagon-vuelve-audiencia-nacional-tres-recursos-reparto-costes.html",
-     "fuente": "ESdiario",
-     "resumen": "Repsol y Regsiti impugnan los criterios económicos establecidos por la CNMC para liquidar los gastos derivados del restablecimiento del suministro eléctrico.",
-     "fecha": "2026-11-27T03:50:00+01:00",
+     "titulo": "Apagón mundial por un ciberataque: qué tan posible es este escenario y qué dicen los expertos",
+     "url": "https://www.semana.com/tecnologia/articulo/apagon-mundial-por-un-ciberataque-que-tan-posible-es-este-escenario-y-que-dicen-los-expertos/202641/",
+     "fuente": "Semana",
+     "resumen": "Los ataques contra empresas han aumentado la preocupación sobre la seguridad de infraestructuras esenciales, como las redes eléctricas.",
+     "fecha": "2026-11-27T11:19:00+01:00",
      "fecha_txt": "27 nov"
     },
     {
