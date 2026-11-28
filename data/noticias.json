@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-28T16:10:44+01:00",
+  "actualizado": "2026-11-28T19:10:41+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Hackeos a supermercados y escuelas: el plan de emergencia europeo para resistir 72 horas",
+     "url": "https://ciudadano.news/internacionales/hackeos-supermercados-escuelas-plan-emergencia-europeo-resistir-72-horas-n124427",
+     "fuente": "Ciudadano News",
+     "resumen": "Una ola de ciberataques golpeó comercios y escuelas en varios países. Mirá los suministros básicos que Bruselas recomienda guardar en los hogares.",
+     "fecha": "2026-11-28T05:27:00+01:00",
+     "fecha_txt": "28 nov"
+    },
     {
      "titulo": "Ante desastres socionaturales: ¿Qué debería tener nuestro kit de emergencia?",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1REbnNXS0dISnZRcy1vb0JHdE1xQzBSTTVjM1BBZkxwNHVLTmNhWkF4WWRtSmFCUnNyQnNuS2NfSW5kRWw2eG1SWm5kUXlZaXhPM1NsNkx4S0tTVExPNGxqTFU3S2ZYdHhKZmxNbEFqaVNEQkpsaldXQTFteEJYOG50TzhVRGZYUU5mT1AyU1oxVTNNbGhXODF0T3lGRk5aU3VPSQ?oc=5",
@@ -26,14 +34,6 @@
      "resumen": "Cada vez más gobiernos europeos piden a sus ciudadanos que se preparen para desastres y otras contingencias. Tras varios incidentes inesperados, muchos están haciendo caso.",
      "fecha": "2026-11-26T17:00:00+01:00",
      "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "EE UU analiza los posibles daños tras la detonación de todas sus reservas de un compuesto explosivo en Iowa",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS09sQnhwVTVadDBjU0hQZzctWW1VMk9LV3l3b0xpYW1ERldBQ09NRVZZQTdZZW5XMmIwVEFvbFJvdk92Mmk0eS1xOUkyZy1xS3ZvSEJiaHRaeVFOb28zMUcwcDJPOVhKcnpSanhBRWp2N0hmcGtncEE0Ui1hQThJX2xEdEFWWFhJMXgwb3JxbkVrSzA4eWktamZ5TWlvSmRIWGV6VXZpVzRrcUtOcUxONXFSb3REYkY4WVNySTJETllyUnJ1YnFaV3lvdnZiOTVmY3NkZNIB6AFBVV95cUxQMXdnaS16TUZQdXNyb2Z4OS1GZlFNWng1LW9lYWt1TklQbUtLWWN3d0JmeFoyZjBHZGVaSG1MaDA1TW45QkFGZGw5Z0d5WkE1TDVWcTNHbGJSdEQzeExVS0U2dzdUaThSVVJzYS10eVgzMWUxeHR5THJCSnptcFZsMVAyY3VKX1ZjT09WbDRCbDhTbTVxLTRUY1JwT3V0RnhpRy01a2JLSDhzTXdBNlF4a2hUYm96emF2aHEzRnJ3cUc2NHRrNE9ZQ1ByRXBsaEd1eVREWlpwVVFHNFk2TXNGTG1uNHdtNk5V?oc=5",
-     "fuente": "EL PAÍS",
-     "resumen": "",
-     "fecha": "2026-11-25T21:20:53+01:00",
-     "fecha_txt": "25 nov"
     },
     {
      "titulo": "Kit para 72 horas sin luz: lo básico que recomienda la Comisión Europea y cuánto aguanta cada aparato",
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Piloto español que presta servicios a CMPC suma 14 temporadas combatiendo incendios forestales en Chile",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcFdIMXBJc0ZPSGhiRE5DbUV2SmRrb0EyUVh3QS1Ba2g5WlFpM1RrTnNiUk9vQW1OdGI5YXFQaG83OFEyaGlPOTY4WWYzYV9ydGt4czlEcWI0b1U5LVpUWFVKRDBSZkZFR291eHdYaU04R21sZS1OU1JySG5DZmdsZjZ6ZnZ1MGNra0ZJbUhJUmJXUkhJbkNhdmRkUFMwX3hoZzk3TzBtTlJRSnZha2lwV3VzU24tRGpuQWRtcU1qX0U4WHduelNIdjBsbjJuZEtkU2Rkc21reG5pSkx5cFE?oc=5",
+     "fuente": "El Contraste",
+     "resumen": "",
+     "fecha": "2026-11-27T19:06:04+01:00",
+     "fecha_txt": "27 nov"
+    },
     {
      "titulo": "Un incendio de madrugada en una empresa de Navarra obliga a evacuar a 15 trabajadores",
      "url": "https://navarra.okdiario.com/navarra/sucesos/incendio-madrugada-empresa-navarra-obliga-evacuar-15-trabajadores/20261127090347669125.html",
@@ -137,14 +145,6 @@
      "resumen": "Entre las primeras actuaciones de la temporada destacaron las realizadas en Los Garres, en la Región de Murcia, y en los municipios onubenses de Alosno y Villanueva de los Castillejos.Interv ...",
      "fecha": "2026-11-25T06:25:00+01:00",
      "fecha_txt": "25 nov"
-    },
-    {
-     "titulo": "El 84% de las poblaciones de España linda con zonas forestales y los expertos piden frenar construcciones en zonas de riesgo extremo",
-     "url": "https://www.elperiodico.com/es/sociedad/20261125/poblaciones-espana-linda-masas-forestales-riesgo-incendios-136825252",
-     "fuente": "El Periódico",
-     "resumen": "Los seguros privados asumen 83,43 millones en daños en 2025, pero en municipios como Burgohondo (Ávila) el 52,5% de viviendas carecía de póliza ...",
-     "fecha": "2026-11-25T06:03:00+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -154,6 +154,30 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "El coste de las catástrofes: cada murciano pierde 109 euros al año por culpa de las inundaciones y el granizo",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQkNndC0tdXY0VzlLbC1mQTd4NjJiY3lNZUg4NnJiZm1SazllQzUwYU9nd2szd2xnU3ZLdGhMbldJeUdOOXVhUW9lZFlseEpCYnRMU0dhYTlqVEp3UWxVNDZvUmVzTjNFTjdFZ0FZMWNMQ0I4eXNkOENCOFZ3Q2txbVRCT1EtOW94bUhnbUEtT3oxdXNWRW5yREp3SHQwN3NLa1FDNThXcUxxT05WemtqTENEUjBLY09NSHpDcTNxRnFFQUVhUDFLb0xIRmhKWjFGSDBxV0hHMno5SllfeDRDaURqakJlVFdhNjUwNEdhQXFXZw?oc=5",
+     "fuente": "Murcia Plaza",
+     "resumen": "",
+     "fecha": "2026-11-28T06:03:51+01:00",
+     "fecha_txt": "28 nov"
+    },
+    {
+     "titulo": "Así serán las viviendas preparadas para fenómenos extremos",
+     "url": "https://www.msn.com/es-es/noticias/otras/as%C3%AD-ser%C3%A1n-las-viviendas-preparadas-para-fen%C3%B3menos-extremos/ar-AA2il4Sn",
+     "fuente": "Arquitectura y Diseño on MSN",
+     "resumen": "Los veranos con noches tropicales, las DANAS que convierten las calles en ríos y los incendios que alcanzan urbanizaciones enteras han dejado de ser, desgraciadamente, excepciones en España. Y la vivi ...",
+     "fecha": "2026-11-27T00:30:00+01:00",
+     "fecha_txt": "27 nov"
+    },
+    {
+     "titulo": "Adjudicada por 196.208 euros la nueva pista del Palacio de los Deportes, que sustituirá a la dañada por la inundación",
+     "url": "https://www.lne.es/oviedo/2026/11/25/adjudicada-196-208-euros-nueva-136850140.html",
+     "fuente": "La Nueva España",
+     "resumen": "En la instalación de Ventanielles se colocó hace más de dos meses parqué provisional para recuperar la actividad deportiva ...",
+     "fecha": "2026-11-25T13:30:00+01:00",
+     "fecha_txt": "25 nov"
+    },
+    {
      "titulo": "Mireya Esther Bueno cubana sobreviviente a la Dana en España: «El miedo va a estar siempre»",
      "url": "https://www.cubanoticias360.com/mireya-esther-bueno-cubana-sobreviviente-a-la-dana-en-espana-el-miedo-va-a-estar-siempre/",
      "fuente": "Cuba Noticias 360",
@@ -162,52 +186,36 @@
      "fecha_txt": "22 nov"
     },
     {
-     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
-     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
-     "fuente": "laSexta",
-     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
-     "fecha": "2026-11-10T09:55:00+01:00",
-     "fecha_txt": "10 nov"
+     "titulo": "Sistema Satelital acelera la respuesta ante inundaciones",
+     "url": "https://www.cambio16.com/nuevo-sistema-satelital-espanol-acelera-la-respuesta-ante-inundaciones/",
+     "fuente": "Cambio16",
+     "resumen": "Hoy España trabaja en una respuesta distinta. El sistema satelital RESEMS, impulsado por Telespazio Ibérica con el respaldo de la Agencia Espacial Europea y la Agencia Espacial Española, aspira a ...",
+     "fecha": "2026-11-17T02:15:00+01:00",
+     "fecha_txt": "17 nov"
     },
     {
-     "titulo": "Aviso especial de la AEMET para varias comunidades de España: peligro de inundaciones del martes 10 al juev...",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWF9SSDlSd2dyMDkyRS1ib3ktMlNWNmw5RExFZU96bjNpSlF2MnU3SGZXcU9qOWNKTlI4Qy1xaEd4V1NiUlRxLTNiazZsWERNZ2NjTXBaaVRja1JXNm9naUN0UGRIN0EyVzd6YXhqYkMyTl9hV1dKMTFGcDl6cjZGRzJ4SmZ2anowRnVLOWYyU2Y4TXoxcVBpQWVLbmNfbDJqZUJQQ2VIUlA3eERGY2VBUjNwVnBDeEdiM04wUEh4MFJFV19MaGotbXR30gHPAUFVX3lxTFAxa3BITEpxNW45MXVYdDJmZ0lsLU43Y2NGNzFmZFBOQTBjZ3VSUHRTUWVJT1dZcG9qc053eGwtMlhmTzMta04tM0kwVkRQYkoyWkdVdXpmdUEtTkNCSm1sckZqUnloM012VkhhY1pvMW9NRHd5U09YNjNGME1aamZ5ejdDZTFtU2cydEtYbHRkNTBNTmNSNVdlaTVfckVTVlY0SDdHMnNkSExVMEEtc1VmWXVPLS1kcjdfczk1UWRyRzJIUXJGY1NBYmc3QkNkbw?oc=5",
-     "fuente": "OkDiario",
+     "titulo": "La Agencia Espacial Europea y la española (ESA) trabajan en un sistema para elaborar mapas de inundaciones en 2 horas",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHB1czVmVlN6aktucHN2NHF3dmM2ZmtKYXRQYnloenRYWmQ1T1VQOHdpZDdTQktmS3g2NUFyLUZDTlNEV2xhZnJaWmZpRHJxVi1vMmpuck90XzNVcTRIWExGbjB2eGNLZ2ZKcjA3MDRabk52NW9IOFpXdG5tbTFKWXlaOE9ycDhhTW5rbHFfcVVoNDJWQ19aUzdMVGhQWFQ0OEt4M0NwTWhjMWRDNWpJanE0UGd5WnhRY1J0MkZqY3Nmb09NVVAwaTF0S1NxMzY0NHdZaGZtWmJHMUxCckFZTlJ5Vkx3dUpmZlpWdlA0dlhZdUZGY0E?oc=5",
+     "fuente": "Meteored España",
      "resumen": "",
-     "fecha": "2026-11-10T09:00:00+01:00",
-     "fecha_txt": "10 nov"
+     "fecha": "2026-11-15T09:00:00+01:00",
+     "fecha_txt": "15 nov"
     },
     {
-     "titulo": "España prepara un sistema espacial para crear mapas de inundaciones en menos de 2 horas ante emergencias como la dana",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWZ4N3dkYmQxeTRvNThZR1pUZmJIMWpmR0t2X0RZemotaHJWTGpGVmRUclZ5cjRkOUNDT05RZTBFT2hhX3lvT3FPSmxZRzREeWZvTEdna0VyM2h6bnlndkxYVG5Xa1oxNkc1dm5UN0Y3djV1S2tlMk9KbVRHVDZrUjhMcjVOaERXN3lSVGx4dXM4eFZwVWNIYUpqZXl4Rk5tbEo5aHA2YVFlZlRkSjN4YWtCaW45SWxpYUdQaDB2SmxGZw?oc=5",
-     "fuente": "20 Minutos",
+     "titulo": "Qué distintos somos: Ante las inundaciones, España destina 85 millones de euros para sus caminos rurales, 15 veces el presupuesto de Milei para atender las emergencias agropecuarias en todo 2027",
+     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONlZxV2ttTVJBeE5ySEE5QlRXblZjZ1ZvY2hKZ2xaZ2tJUlRhUHdoMnRPUGNjNWNSVF9FMXUwNTNlSXVsMlo0S25JampmRHRtLXlJV25laXkxNmpJQ2NvbXFJS1A2ZWowQzFDRGxqNlJzZHJReWp4SkJUY1JIY2RBc0ZYeTl4Wi1pT1dpUFhrcFo2MURSbmlqUWNzYmNjYmpIOEw1X29lU25sQnExbkNYdmRzaWRFWk90RzVCUWVMejdhT1p6U1lxa0V5dGhOYmV3bVYyTGIwWFNsamRkNkZ6Zy0yQndaR1N1UHlObElFVTJEdk9rMldGMElQN0RLMHBWbUdUa011c01TS1psVC14UkNnVkVxNUNuR3UySURkbUpPUTFIQnYwZlUwazNLUmdPMmxFNGtpYkJGZW5MN0Rz?oc=5",
+     "fuente": "Bichos de Campo",
      "resumen": "",
-     "fecha": "2026-11-06T09:00:00+01:00",
-     "fecha_txt": "6 nov"
+     "fecha": "2026-11-14T09:00:00+01:00",
+     "fecha_txt": "14 nov"
     },
     {
-     "titulo": "Los meteorólogos avisan: desde 2040 las lluvias torrenciales aumentarán el riesgo de inundaciones en España",
-     "url": "https://www.elespanol.com/ciencia/20261106/meteorologos-avisan-lluvias-torrenciales-aumentaran-riesgo-inundaciones-espana/1003744435488_0.html",
-     "fuente": "ESPAÑOL",
-     "resumen": "España puede recibir menos lluvia a lo largo del año y, al mismo tiempo, sufrir episodios mucho más violentos cuando finalmente llueva. Puede parecer contradictorio, pero es precisamente uno de los ...",
-     "fecha": "2026-11-05T22:29:00+01:00",
-     "fecha_txt": "5 nov"
-    },
-    {
-     "titulo": "¿Y si la Dana de 2024 hubiera desbordado el Carraixet? Así afectaría la inundación a l'Horta Nord",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXBOTkM0VnoyQUdSeGtNazFDbkRaX2gwVmxjcGIxN0N5SDRIV2pybE9wUTlsOGcyNFZncTJiSmg4dDNsM1pFMlNEcUhTeVZjazFGb2JyU19tRTVvMExOMlVzLUVtYkxiR1RyU2p4MDdkb2tRdk0tTjljZmtmWHktOFFhdHN6N3RvRFNZWkctTW5lellxXzNOYmswY1hQeWpzbjVsdWkyZFc0OXc4b3IzaFVHanhIblU5amFPSmpyRnNSWThYZlZNcU1tWGZKUE90VlVjWWlvYU12VnpvaW5DVVNKSTZRQ1E?oc=5",
-     "fuente": "Valencia Plaza",
+     "titulo": "La Aemet avisa a España de fuertes lluvias y tormentas por la llegada de la borrasca Charles: estas son las zonas más afectadas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUhyWkVjazdQSDlZUlNMMnd3dlhmVUJaek5WQW5aY3REQlFqWTdvcjJfMWczejR3V3pUaVNPS2NQMmJxMUtBWFpPSHVBa2JsYVdCQjdJNGhhX1c3MDQ3ZlVBRUNBUDdTV1Jub2U1NjVQWEJBQTI3bFg2Si1ZMFhRMnpzUkEyNDhuOUlIbFlpbU56UWVDQXNUTGRfSm45Z2RWU1RGbEo1UWlQWXBUUXprNXBKVkV0TmJ1Mm13V9IBwgFBVV95cUxPajNQQXF6bUszNGo1X1htOVBSR19nTjhvd0tUMVlZcFpIUXRaYWYwYnJ1RUNicXpnR1loMXNyVXBjX29pTXBKeHoxVGFmSE1jUHdlV3dJR0NNMzhTbDc4YlYyeHl6XzFWb3dZWjJZWmQ4a293YkJxcFBTakhBczdfOVVIaGU0Q2c5dkdoTlV4OVhfaG91enZjUVdkMktrWi1sVUpocThZT2RzT3hjTVpQY2RNUklaTTBnbFdNbF94YmRtUQ?oc=5",
+     "fuente": "ABC",
      "resumen": "",
-     "fecha": "2026-11-03T09:00:00+01:00",
-     "fecha_txt": "3 nov"
-    },
-    {
-     "titulo": "El paso de la DANA Adam deja víctimas mortales y graves inundaciones en el este de España",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tbGJjNXFLWHNzNUZERUFRRVRXNG9OUzVaV05fSlNoRGlScHNyV1VIUVNfTEJ4T0VhV1Y0MFVFYnMwcFNoU29aS1FVLWtpXzNZRDJRN1VXQmU4MkpRUkMyVnlnRWJYb0E?oc=5",
-     "fuente": "CGTN",
-     "resumen": "",
-     "fecha": "2026-10-31T04:01:00+01:00",
-     "fecha_txt": "31 oct"
+     "fecha": "2026-11-12T09:00:00+01:00",
+     "fecha_txt": "12 nov"
     }
    ]
   },
@@ -216,14 +224,6 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
-    {
-     "titulo": "Apagón mundial por un ciberataque: qué tan posible es este escenario y qué dicen los expertos",
-     "url": "https://www.semana.com/tecnologia/articulo/apagon-mundial-por-un-ciberataque-que-tan-posible-es-este-escenario-y-que-dicen-los-expertos/202641/",
-     "fuente": "Semana",
-     "resumen": "Los ataques contra empresas han aumentado la preocupación sobre la seguridad de infraestructuras esenciales, como las redes eléctricas.",
-     "fecha": "2026-11-27T11:19:00+01:00",
-     "fecha_txt": "27 nov"
-    },
     {
      "titulo": "Un pueblo de Cuenca, clave tras el gran apagón: una infraestructura de más de 100 millones reforzará la red eléctrica de España",
      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRFlhdU1yYWl3YURvWmVEd2MwZ3FPYUUtT01CMzlTUEkyOG8tbGJ0ZkFNd1VaUzF4VWdSOGFYckNoMlhBYmtidEdKa3hHUmFWQWNJUkRKZkN1ZkxWWEFINkVYQWNzdUpNRWFZYUpqWUg4dlZXYnZEdVJMNEhLM3QtV0hMbWdLY2RyOWlaQ2prMU5VSEZXcE5HWkQ5ZG16YkNrVjd5RDRKSzJQQXJQVkJhdUFfV2Uzd1Y2V0xPM3Q5WHZ4WXFQcHVlNmFnQnpRV0VvRkJpbnJJVFBUOHlCM3psdDA5bEFSazMxZzlzZVFtQjFjOVBFU2N2RkxEcw?oc=5",
@@ -279,6 +279,14 @@
      "resumen": "¿Se puede saber qué probabilidades hay de quedarse sin luz durante las próximas 24 horas? Esa es una de las preguntas a las que intenta dar respuesta ...",
      "fecha": "2026-11-20T12:55:00+01:00",
      "fecha_txt": "20 nov"
+    },
+    {
+     "titulo": "¿Se irá la luz hoy en España? La verdad sobre el supuesto apagón mundial",
+     "url": "https://www.elpespunte.es/entretenimiento/ira-luz-hoy-espana-verdad-supuesto-apagon-mundial/20261117200530162932.html",
+     "fuente": "El Pespunte",
+     "resumen": "¿Habrá apagón en España hoy 17 de noviembre? Descubre qué ocurrirá a las 20:20, el origen del rumor de las 72 horas y qué dicen las fuentes oficiales.",
+     "fecha": "2026-11-17T13:05:00+01:00",
+     "fecha_txt": "17 nov"
     }
    ]
   }
