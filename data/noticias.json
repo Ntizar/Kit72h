@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-29T04:10:39+01:00",
+  "actualizado": "2026-11-29T07:10:42+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -44,19 +44,19 @@
      "fecha_txt": "25 nov"
     },
     {
-     "titulo": "Kit para 72 horas sin luz: lo básico que recomienda la Comisión Europea y cuánto aguanta cada aparato",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQclBVZnJrSS1RWkJPckJxR1JiNDQwTWttbFA1X0c2YUdfXzFwVDRwT1VEVlpGdTZqYjZHaFNES19sbG41a0JUTHZCbWJfT3JGc2M0M05MSzBad215XzVvTng3c19HQmJTT085bFNyaHJpdUxrRUNHNUxuTmNtRUxzLUxwREZYLTBl?oc=5",
-     "fuente": "TarifaLuzHora",
-     "resumen": "",
-     "fecha": "2026-11-25T14:29:11+01:00",
-     "fecha_txt": "25 nov"
-    },
-    {
      "titulo": "Así es como debes preparar tu kit de supervivencia ante una posible crisis como aconseja la UE",
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NY09Wb1VtQkpFMWxDeDlfdFlVdm1WNVFFQnV3bzFnSkJNeFhxQU1PVDZXdkl6czlPYU5qX0duaWhMcjg5X2lOQWQwWXRSNFdSYnBMaDduV3huRWthajZ6ZmFJRVR0TUhQWTJRcHRURll6THN1S3Q0Ti1n0gGOAUFVX3lxTE1vSTVVUHF3NVp6T21sWkxoUU1xb0hJekZsWEpZd1MwUU5Qc3VTVGtVYXFhU0IyZ04zRXgzNU4tc3VLR0RWZVZNX0U1elRGNFFwMjVwbUNMS2NkYUNKVXI1RmdCdUJ5d1g1Um5qTlhoMWVrQzF6M0JRaGEwS0lrTjNHaVVrQW1HMXhjajJpcGc?oc=5",
      "fuente": "EL PAÍS",
      "resumen": "",
      "fecha": "2026-11-25T09:11:07+01:00",
+     "fecha_txt": "25 nov"
+    },
+    {
+     "titulo": "Kit para 72 horas sin luz: lo básico que recomienda la Comisión Europea y cuánto aguanta cada aparato",
+     "url": "https://tarifaluzhora.es/noticias/kit-apagon-2026-72-horas-comision-europea-coste",
+     "fuente": "tarifaluzhora",
+     "resumen": "Las directrices europeas, las listas de Protección Civil y cuántas cargas de móvil y horas de luz da una batería externa de 10.000 mAh.",
+     "fecha": "2026-11-25T06:29:00+01:00",
      "fecha_txt": "25 nov"
     },
     {
@@ -68,12 +68,12 @@
      "fecha_txt": "24 nov"
     },
     {
-     "titulo": "La Unión Europea insta a los países a ayudar a la población a prepararse para las primeras 72 horas de una crisis",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNU2x5YmlGMkF3SXliMFFCTDNQbDlLdmZOZGR6TFRCdWsxMlNVanB1OFZja2JVMldoeldETThaM2F5dldRZXloRjhPMU95UmV0ZlEzMDdsOThJdDN4aXNmdk5oNmdlSWd6MXdPVFJmVFZ0Z2lKbktpU0docVhPYVFnZTAtWGgyWTBmSmw2d2ZDeEE2Y01YSHV4WWdrd0xCSWhMd0trd2xrUldFdmNxM1JDRjJjMEdGXzRCTG1BQU1yR0ZFRkJhWkxvMmYwY2pZZGl3bnBoUkFLTXB0NVVtSGUwSzdRUmhYZERYTGZocFJ6V3B2YWMtb3ZLNDFERVN2TWFaMGZydEE3UQ?oc=5",
-     "fuente": "The Portugal News",
-     "resumen": "",
-     "fecha": "2026-11-23T00:48:45+01:00",
-     "fecha_txt": "23 nov"
+     "titulo": "Kit de emergencia para 72 horas: guía para sobrevivir a una urgencia",
+     "url": "https://www.msn.com/es-mx/noticias/other/kit-de-emergencia-para-72-horas-gu%C3%ADa-para-sobrevivir-a-una-urgencia/ar-AA2hZlLg",
+     "fuente": "Debate on MSN",
+     "resumen": "Contar con un kit de emergencia para 72 horas puede marcar la diferencia ante desastres naturales o situaciones de riesgo. Saber qué incluir y cómo organizarlo es clave para proteger a tu familia.",
+     "fecha": "2026-11-22T17:23:00+01:00",
+     "fecha_txt": "22 nov"
     }
    ]
   },
@@ -83,11 +83,19 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Piloto español que presta servicios a CMPC suma 14 temporadas combatiendo incendios forestales en Chile",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcFdIMXBJc0ZPSGhiRE5DbUV2SmRrb0EyUVh3QS1Ba2g5WlFpM1RrTnNiUk9vQW1OdGI5YXFQaG83OFEyaGlPOTY4WWYzYV9ydGt4czlEcWI0b1U5LVpUWFVKRDBSZkZFR291eHdYaU04R21sZS1OU1JySG5DZmdsZjZ6ZnZ1MGNra0ZJbUhJUmJXUkhJbkNhdmRkUFMwX3hoZzk3TzBtTlJRSnZha2lwV3VzU24tRGpuQWRtcU1qX0U4WHduelNIdjBsbjJuZEtkU2Rkc21reG5pSkx5cFE?oc=5",
-     "fuente": "El Contraste",
+     "titulo": "Incendios: dramática situación en España y Francia",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
+     "fuente": "DW.com",
      "resumen": "",
-     "fecha": "2026-11-27T19:06:04+01:00",
+     "fecha": "2026-11-28T00:02:23+01:00",
+     "fecha_txt": "28 nov"
+    },
+    {
+     "titulo": "Un incendio de madrugada en una empresa de Navarra obliga a evacuar a 15 trabajadores",
+     "url": "https://navarra.okdiario.com/navarra/sucesos/incendio-madrugada-empresa-navarra-obliga-evacuar-15-trabajadores/20261127090347669125.html",
+     "fuente": "Navarra.com",
+     "resumen": "El fuego se ha declarado poco antes de las dos de la madrugada y ha movilizado a efectivos de Bomberos y Guardia Civil, que han intervenido sin registrar ...",
+     "fecha": "2026-11-27T02:04:00+01:00",
      "fecha_txt": "27 nov"
     },
     {
@@ -137,14 +145,6 @@
      "resumen": "Aseguró en mayo que el diseño de Airbus sería usado contra las llamadas pese a que España no lo adquirido ni está aún certificado ...",
      "fecha": "2026-11-25T08:27:00+01:00",
      "fecha_txt": "25 nov"
-    },
-    {
-     "titulo": "Más del 80 % de núcleos de población en España están expuestos a incendios forestales",
-     "url": "https://efeverde.com/nucleos-poblacion-espana-expuestos-a-incendios-forestales/",
-     "fuente": "EFEverde",
-     "resumen": "El 84,5 % de los núcleos de población en España linda con zonas boscosas, algo que incrementa la exposición de viviendas, negocios y personas frente a fuegos ...",
-     "fecha": "2026-11-25T06:30:00+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -154,20 +154,20 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Gloria, Filomena y la Dana concentran el 63% de la factura de las grandes catástrofes en España",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQOUJWVk41V2R1WjRlNTRiUDBZVGYzZkRhSVNFMEsxMFlJSzd1aDRHakR1ODlEVUdkX3Q2b0FvQ0J2UTBkNWNDRi1tdU1TdUswcldKSUl3dDBDY09oTi1JUzlvZURUNElqV1JIal80bTItVHJnR1RlMHpvSU5GcFdycGluR1pKZmRJdFJ0a1Y3bXpGVWttN0dnMURZMkxjTjQ4dUhiUUpWYzF1MmQwSzAxRlNwQTE5REttaWtSVk80Qy1SbVZnUXZqY0NCUGhKYUhWdEVESm5iYmJIclNrVFluUXh1Qm9WZw?oc=5",
+     "fuente": "Valencia Plaza",
+     "resumen": "",
+     "fecha": "2026-11-29T06:02:56+01:00",
+     "fecha_txt": "29 nov"
+    },
+    {
      "titulo": "El coste de las catástrofes: cada murciano pierde 109 euros al año por culpa de las inundaciones y el granizo",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQkNndC0tdXY0VzlLbC1mQTd4NjJiY3lNZUg4NnJiZm1SazllQzUwYU9nd2szd2xnU3ZLdGhMbldJeUdOOXVhUW9lZFlseEpCYnRMU0dhYTlqVEp3UWxVNDZvUmVzTjNFTjdFZ0FZMWNMQ0I4eXNkOENCOFZ3Q2txbVRCT1EtOW94bUhnbUEtT3oxdXNWRW5yREp3SHQwN3NLa1FDNThXcUxxT05WemtqTENEUjBLY09NSHpDcTNxRnFFQUVhUDFLb0xIRmhKWjFGSDBxV0hHMno5SllfeDRDaURqakJlVFdhNjUwNEdhQXFXZw?oc=5",
      "fuente": "Murcia Plaza",
      "resumen": "",
      "fecha": "2026-11-28T06:03:51+01:00",
      "fecha_txt": "28 nov"
-    },
-    {
-     "titulo": "Estos fenómenos extremos costaron 22.000 empleos y golpean especialmente al sector agrícola de nuestro país",
-     "url": "https://www.ecoticias.com/medio-ambiente/catastrofes-naturales-espana-2025-muertos-perdidas",
-     "fuente": "Ecoticias",
-     "resumen": "Las catástrofes naturales causaron 64 muertos y 4.015 millones de euros de gasto en España en 2025 El calor extremo fue la primera causa de muerte (27), seguido de las inundaciones (12) El pedrisco co ...",
-     "fecha": "2026-11-25T17:00:00+01:00",
-     "fecha_txt": "25 nov"
     },
     {
      "titulo": "Mireya Esther Bueno cubana sobreviviente a la Dana en España: «El miedo va a estar siempre»",
@@ -178,44 +178,44 @@
      "fecha_txt": "22 nov"
     },
     {
-     "titulo": "Sistema Satelital acelera la respuesta ante inundaciones",
-     "url": "https://www.cambio16.com/nuevo-sistema-satelital-espanol-acelera-la-respuesta-ante-inundaciones/",
-     "fuente": "Cambio16",
-     "resumen": "Hoy España trabaja en una respuesta distinta. El sistema satelital RESEMS, impulsado por Telespazio Ibérica con el respaldo de la Agencia Espacial Europea y la Agencia Espacial Española, aspira a ...",
-     "fecha": "2026-11-17T02:15:00+01:00",
-     "fecha_txt": "17 nov"
+     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
+     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
+     "fuente": "laSexta",
+     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
+     "fecha": "2026-11-10T09:55:00+01:00",
+     "fecha_txt": "10 nov"
     },
     {
-     "titulo": "La Agencia Espacial Europea y la española (ESA) trabajan en un sistema para elaborar mapas de inundaciones en 2 horas",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHB1czVmVlN6aktucHN2NHF3dmM2ZmtKYXRQYnloenRYWmQ1T1VQOHdpZDdTQktmS3g2NUFyLUZDTlNEV2xhZnJaWmZpRHJxVi1vMmpuck90XzNVcTRIWExGbjB2eGNLZ2ZKcjA3MDRabk52NW9IOFpXdG5tbTFKWXlaOE9ycDhhTW5rbHFfcVVoNDJWQ19aUzdMVGhQWFQ0OEt4M0NwTWhjMWRDNWpJanE0UGd5WnhRY1J0MkZqY3Nmb09NVVAwaTF0S1NxMzY0NHdZaGZtWmJHMUxCckFZTlJ5Vkx3dUpmZlpWdlA0dlhZdUZGY0E?oc=5",
-     "fuente": "Meteored España",
+     "titulo": "Aviso especial de la AEMET para varias comunidades de España: peligro de inundaciones del martes 10 al juev...",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWF9SSDlSd2dyMDkyRS1ib3ktMlNWNmw5RExFZU96bjNpSlF2MnU3SGZXcU9qOWNKTlI4Qy1xaEd4V1NiUlRxLTNiazZsWERNZ2NjTXBaaVRja1JXNm9naUN0UGRIN0EyVzd6YXhqYkMyTl9hV1dKMTFGcDl6cjZGRzJ4SmZ2anowRnVLOWYyU2Y4TXoxcVBpQWVLbmNfbDJqZUJQQ2VIUlA3eERGY2VBUjNwVnBDeEdiM04wUEh4MFJFV19MaGotbXR30gHPAUFVX3lxTFAxa3BITEpxNW45MXVYdDJmZ0lsLU43Y2NGNzFmZFBOQTBjZ3VSUHRTUWVJT1dZcG9qc053eGwtMlhmTzMta04tM0kwVkRQYkoyWkdVdXpmdUEtTkNCSm1sckZqUnloM012VkhhY1pvMW9NRHd5U09YNjNGME1aamZ5ejdDZTFtU2cydEtYbHRkNTBNTmNSNVdlaTVfckVTVlY0SDdHMnNkSExVMEEtc1VmWXVPLS1kcjdfczk1UWRyRzJIUXJGY1NBYmc3QkNkbw?oc=5",
+     "fuente": "OkDiario",
      "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
+     "fecha": "2026-11-10T09:00:00+01:00",
+     "fecha_txt": "10 nov"
     },
     {
-     "titulo": "Qué distintos somos: Ante las inundaciones, España destina 85 millones de euros para sus caminos rurales, 15 veces el presupuesto de Milei para atender las emergencias agropecuarias en todo 2027",
-     "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONlZxV2ttTVJBeE5ySEE5QlRXblZjZ1ZvY2hKZ2xaZ2tJUlRhUHdoMnRPUGNjNWNSVF9FMXUwNTNlSXVsMlo0S25JampmRHRtLXlJV25laXkxNmpJQ2NvbXFJS1A2ZWowQzFDRGxqNlJzZHJReWp4SkJUY1JIY2RBc0ZYeTl4Wi1pT1dpUFhrcFo2MURSbmlqUWNzYmNjYmpIOEw1X29lU25sQnExbkNYdmRzaWRFWk90RzVCUWVMejdhT1p6U1lxa0V5dGhOYmV3bVYyTGIwWFNsamRkNkZ6Zy0yQndaR1N1UHlObElFVTJEdk9rMldGMElQN0RLMHBWbUdUa011c01TS1psVC14UkNnVkVxNUNuR3UySURkbUpPUTFIQnYwZlUwazNLUmdPMmxFNGtpYkJGZW5MN0Rz?oc=5",
-     "fuente": "Bichos de Campo",
+     "titulo": "España prepara un sistema espacial para crear mapas de inundaciones en menos de 2 horas ante emergencias como la dana",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWZ4N3dkYmQxeTRvNThZR1pUZmJIMWpmR0t2X0RZemotaHJWTGpGVmRUclZ5cjRkOUNDT05RZTBFT2hhX3lvT3FPSmxZRzREeWZvTEdna0VyM2h6bnlndkxYVG5Xa1oxNkc1dm5UN0Y3djV1S2tlMk9KbVRHVDZrUjhMcjVOaERXN3lSVGx4dXM4eFZwVWNIYUpqZXl4Rk5tbEo5aHA2YVFlZlRkSjN4YWtCaW45SWxpYUdQaDB2SmxGZw?oc=5",
+     "fuente": "20 Minutos",
      "resumen": "",
-     "fecha": "2026-11-14T09:00:00+01:00",
-     "fecha_txt": "14 nov"
+     "fecha": "2026-11-06T09:00:00+01:00",
+     "fecha_txt": "6 nov"
     },
     {
-     "titulo": "La Aemet avisa a España de fuertes lluvias y tormentas por la llegada de la borrasca Charles: estas son las zonas más afectadas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUhyWkVjazdQSDlZUlNMMnd3dlhmVUJaek5WQW5aY3REQlFqWTdvcjJfMWczejR3V3pUaVNPS2NQMmJxMUtBWFpPSHVBa2JsYVdCQjdJNGhhX1c3MDQ3ZlVBRUNBUDdTV1Jub2U1NjVQWEJBQTI3bFg2Si1ZMFhRMnpzUkEyNDhuOUlIbFlpbU56UWVDQXNUTGRfSm45Z2RWU1RGbEo1UWlQWXBUUXprNXBKVkV0TmJ1Mm13V9IBwgFBVV95cUxPajNQQXF6bUszNGo1X1htOVBSR19nTjhvd0tUMVlZcFpIUXRaYWYwYnJ1RUNicXpnR1loMXNyVXBjX29pTXBKeHoxVGFmSE1jUHdlV3dJR0NNMzhTbDc4YlYyeHl6XzFWb3dZWjJZWmQ4a293YkJxcFBTakhBczdfOVVIaGU0Q2c5dkdoTlV4OVhfaG91enZjUVdkMktrWi1sVUpocThZT2RzT3hjTVpQY2RNUklaTTBnbFdNbF94YmRtUQ?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-11-12T09:00:00+01:00",
-     "fecha_txt": "12 nov"
+     "titulo": "Los meteorólogos avisan: desde 2040 las lluvias torrenciales aumentarán el riesgo de inundaciones en España",
+     "url": "https://www.elespanol.com/ciencia/20261106/meteorologos-avisan-lluvias-torrenciales-aumentaran-riesgo-inundaciones-espana/1003744435488_0.html",
+     "fuente": "ESPAÑOL",
+     "resumen": "España puede recibir menos lluvia a lo largo del año y, al mismo tiempo, sufrir episodios mucho más violentos cuando finalmente llueva. Puede parecer contradictorio, pero es precisamente uno de los ...",
+     "fecha": "2026-11-05T22:29:00+01:00",
+     "fecha_txt": "5 nov"
     },
     {
-     "titulo": "La borrasca Charles azota España con lluvias intensas y vientos huracanados: ES-Alert en Andalucía, carreteras cortadas y clases suspendidas",
-     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPemFQYkFfOVlQSi14SU5OSzExd0ZSREZGTG5tV2tFU08xV1FVOWltTjJwdnhHYVQ0anZZeko3TTJoT04tdmZ2bU40eUdRU29EYnRVN1pKd2R4Qm16Qmh4elRSNHA1akhfYlJTMmZ6MnJydFJxT3A5N2NpLWJtc2d3dm5pSnNucjBLY0N2X19NZTdkUmhUTTlIaE85SXdjcFl1ekp4QjdnTFJmd0U1M3FLZFNTTHFlSjl1RGlkTWMwREQ2cmU1bW5LcHdUNV9UR1ZLQlQ1UEJGeUFIVU9XZDNacDVoYlptVGV1RkEyMG50a2ZObmxNU1FJU2VKNWx4SVN2dldOV3U5RjlLdmFOV19ZUEpKeHpxUdIBlgJBVV95cUxNelZZSmE2Z0VsOG9TMkZjalJRajdGc1lBVmNxa0VUY2FhcWlkNEdXT2tfc2JBWFR1WHFZYk5yQzd3ZFB4cGgybjJjaU5leXNqdGFHdnI3Zl9wT1RweVNlajdKLVVzUkk4dXN3VHE4ZjFtazhWVDVzcUd5a2VjNko2Z0hSRVFrVktxbEpqempBMkdfQzhjT3FkdVNhRGNNR3lLLWdVTVlicTRiX05pcUk3aWZXeUpUeUtyOUJucjdXR3F3ZUtaUW15MklXWWlDUjRDS3h3RE1hd2h6cWR5UUkwY0EzbDJXRDhNeUVBdVZlNjk5Z21NWUZrX0pTZnBRcHJlQjdiU3ZQYTliaHNRc3RUSEZoSUdQZw?oc=5",
-     "fuente": "LaSexta",
+     "titulo": "¿Y si la Dana de 2024 hubiera desbordado el Carraixet? Así afectaría la inundación a l'Horta Nord",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXBOTkM0VnoyQUdSeGtNazFDbkRaX2gwVmxjcGIxN0N5SDRIV2pybE9wUTlsOGcyNFZncTJiSmg4dDNsM1pFMlNEcUhTeVZjazFGb2JyU19tRTVvMExOMlVzLUVtYkxiR1RyU2p4MDdkb2tRdk0tTjljZmtmWHktOFFhdHN6N3RvRFNZWkctTW5lellxXzNOYmswY1hQeWpzbjVsdWkyZFc0OXc4b3IzaFVHanhIblU5amFPSmpyRnNSWThYZlZNcU1tWGZKUE90VlVjWWlvYU12VnpvaW5DVVNKSTZRQ1E?oc=5",
+     "fuente": "Valencia Plaza",
      "resumen": "",
-     "fecha": "2026-11-11T09:00:00+01:00",
-     "fecha_txt": "11 nov"
+     "fecha": "2026-11-03T09:00:00+01:00",
+     "fecha_txt": "3 nov"
     }
    ]
   },
