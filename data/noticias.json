@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-29T16:10:40+01:00",
+  "actualizado": "2026-11-29T19:10:43+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,27 +83,11 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Incendios: dramática situación en España y Francia",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
-     "fuente": "DW.com",
-     "resumen": "",
-     "fecha": "2026-11-28T00:02:23+01:00",
-     "fecha_txt": "28 nov"
-    },
-    {
      "titulo": "España acumula 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% de la UE, según Copernicus",
      "url": "https://www.europapress.es/sociedad/noticia-espana-acumula-302074-hectareas-quemadas-25-noviembre-428-ue-copernicus-20261126143816.html",
      "fuente": "Europa Press",
      "resumen": "España ha registrado un total de 302.074 hectáreas (ha) quemadas desde el 1 de enero hasta el 25 de noviembre, según el Sistema de Información de Incendios Forestales de la Comisión Europea (EFFIS) de ...",
      "fecha": "2026-11-26T07:38:00+01:00",
-     "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "Dos investigados por un incendio forestal originado durante unos trabajos de reparación en Bembibre (León)",
-     "url": "https://www.abc.es/espana/castilla-leon/dos-investigados-incendio-forestal-originado-trabajos-reparacion-20261126134128-nt.html",
-     "fuente": "ABC",
-     "resumen": "El fuego se habría iniciado por las chispas generadas durante el uso de una radial en unos trabajos de mantenimiento de un puente situado en la N-VI ...",
-     "fecha": "2026-11-26T05:40:00+01:00",
      "fecha_txt": "26 nov"
     },
     {
@@ -120,6 +104,14 @@
      "fuente": "El Periódico",
      "resumen": "",
      "fecha": "2026-11-25T13:00:34+01:00",
+     "fecha_txt": "25 nov"
+    },
+    {
+     "titulo": "Los incendios forestales disparan a 10 millones de euros el coste de las catástrofes naturales en Galicia en 2025",
+     "url": "https://www.msn.com/es-es/noticias/otras/los-incendios-forestales-disparan-a-10-millones-de-euros-el-coste-de-las-cat%C3%A1strofes-naturales-en-galicia-en-2025/ar-AA2idzba",
+     "fuente": "Moncloa on MSN",
+     "resumen": "Galicia registró en 2025 unos diez millones de euros en daños materiales por catástrofes naturales, con Lugo como la provincia más castigada. La entrada Los incendios forestales disparan a 10 millones ...",
+     "fecha": "2026-11-25T09:17:34+01:00",
      "fecha_txt": "25 nov"
     },
     {
@@ -145,6 +137,14 @@
      "resumen": "Los daños en viviendas concentran tres cuartas partes de la factura del sector asegurador. Las compañías han contabilizado más de 6.400 siniestros, entre ...",
      "fecha": "2026-11-25T06:00:00+01:00",
      "fecha_txt": "25 nov"
+    },
+    {
+     "titulo": "Controlado dos días después el incendio de Formentor (Mallorca) con 273 hectáreas quemadas",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSlNHTE40eTl4YXg2Nk1RODZFbTVfaEwyU3VidWhPTWtEeENrVUtTQmt1bm1qVVlhRmxQdG8ycTdLR3FjZHZZSmpGNERDNnFUQnBMa2lmYlFtTnFfVGZIV2dOa2NHOWVaOFZTX2tZcERpTkQwNGc1MG14OUotMXhFNnhmZ0RHVWhNV1JPSHJuaVBGeWtQYmh5Wm1KOXlPLXJMQzVRc3dpWmlMSGpVTTJBVGJTcWJCazJKVmJVWmlZdFF4WUo0c1pOYlJFTVNweGRFeHZIQlQ2QdIB8gFBVV95cUxORWIwN1NwOWdwMGlXV2Z1TE9LVTZOdXQ3OXBRT3UyRmtSNVhKYUFXb1A1bXU5VUpXYmJIYjdRTkRsV1JmQnhlRWktRG1Zanc1eGFSR2FWWVpId0g3Vm5vRnhxeWFQWDV4b2VaYjVmazZLNFB0RWF1X2ZvdE9UaHJUR2pZVkZjemJmSXpncVdncjY0T2FXazEtR1VnUEdEaUptX18zOEVwNG1MWGNmaHdpcnRfLWZCVmtIaDRfRWJ2SkRkbDREdjFPU21sZFFfdU1iLUw0QmFRY0gwb2lZclg1RnF5YnY0blJpYTVDUmFFcHROQQ?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-11-24T19:32:00+01:00",
+     "fecha_txt": "24 nov"
     }
    ]
   },
@@ -178,14 +178,6 @@
      "fecha_txt": "22 nov"
     },
     {
-     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
-     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
-     "fuente": "laSexta",
-     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
-     "fecha": "2026-11-10T09:55:00+01:00",
-     "fecha_txt": "10 nov"
-    },
-    {
      "titulo": "Aviso especial de la AEMET para varias comunidades de España: peligro de inundaciones del martes 10 al juev...",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWF9SSDlSd2dyMDkyRS1ib3ktMlNWNmw5RExFZU96bjNpSlF2MnU3SGZXcU9qOWNKTlI4Qy1xaEd4V1NiUlRxLTNiazZsWERNZ2NjTXBaaVRja1JXNm9naUN0UGRIN0EyVzd6YXhqYkMyTl9hV1dKMTFGcDl6cjZGRzJ4SmZ2anowRnVLOWYyU2Y4TXoxcVBpQWVLbmNfbDJqZUJQQ2VIUlA3eERGY2VBUjNwVnBDeEdiM04wUEh4MFJFV19MaGotbXR30gHPAUFVX3lxTFAxa3BITEpxNW45MXVYdDJmZ0lsLU43Y2NGNzFmZFBOQTBjZ3VSUHRTUWVJT1dZcG9qc053eGwtMlhmTzMta04tM0kwVkRQYkoyWkdVdXpmdUEtTkNCSm1sckZqUnloM012VkhhY1pvMW9NRHd5U09YNjNGME1aamZ5ejdDZTFtU2cydEtYbHRkNTBNTmNSNVdlaTVfckVTVlY0SDdHMnNkSExVMEEtc1VmWXVPLS1kcjdfczk1UWRyRzJIUXJGY1NBYmc3QkNkbw?oc=5",
      "fuente": "OkDiario",
@@ -194,11 +186,11 @@
      "fecha_txt": "10 nov"
     },
     {
-     "titulo": "España prepara un sistema espacial para crear mapas de inundaciones en menos de 2 horas ante emergencias como la dana",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWZ4N3dkYmQxeTRvNThZR1pUZmJIMWpmR0t2X0RZemotaHJWTGpGVmRUclZ5cjRkOUNDT05RZTBFT2hhX3lvT3FPSmxZRzREeWZvTEdna0VyM2h6bnlndkxYVG5Xa1oxNkc1dm5UN0Y3djV1S2tlMk9KbVRHVDZrUjhMcjVOaERXN3lSVGx4dXM4eFZwVWNIYUpqZXl4Rk5tbEo5aHA2YVFlZlRkSjN4YWtCaW45SWxpYUdQaDB2SmxGZw?oc=5",
-     "fuente": "20 Minutos",
-     "resumen": "",
-     "fecha": "2026-11-06T09:00:00+01:00",
+     "titulo": "Aviso especial de la AEMET por la borrasca Bruna: cinco días de lluvias muy fuertes, tormentas y riesgo de inundaciones en España",
+     "url": "https://www.msn.com/es-es/noticias/otras/aviso-especial-de-la-aemet-por-la-borrasca-bruna-cinco-d%C3%ADas-de-lluvias-muy-fuertes-tormentas-y-riesgo-de-inundaciones-en-espa%C3%B1a/ar-AA2gS740",
+     "fuente": "La Razón on MSN",
+     "resumen": "La AEMET advierte de un episodio de precipitaciones intensas y persistentes, con rachas de viento muy fuertes hasta el martes. Galicia y Andalucía occidental también sufrirán un importante temporal ma ...",
+     "fecha": "2026-11-06T01:31:00+01:00",
      "fecha_txt": "6 nov"
     },
     {
@@ -210,12 +202,20 @@
      "fecha_txt": "5 nov"
     },
     {
-     "titulo": "¿Y si la Dana de 2024 hubiera desbordado el Carraixet? Así afectaría la inundación a l'Horta Nord",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXBOTkM0VnoyQUdSeGtNazFDbkRaX2gwVmxjcGIxN0N5SDRIV2pybE9wUTlsOGcyNFZncTJiSmg4dDNsM1pFMlNEcUhTeVZjazFGb2JyU19tRTVvMExOMlVzLUVtYkxiR1RyU2p4MDdkb2tRdk0tTjljZmtmWHktOFFhdHN6N3RvRFNZWkctTW5lellxXzNOYmswY1hQeWpzbjVsdWkyZFc0OXc4b3IzaFVHanhIblU5amFPSmpyRnNSWThYZlZNcU1tWGZKUE90VlVjWWlvYU12VnpvaW5DVVNKSTZRQ1E?oc=5",
-     "fuente": "Valencia Plaza",
-     "resumen": "",
-     "fecha": "2026-11-03T09:00:00+01:00",
-     "fecha_txt": "3 nov"
+     "titulo": "Confirman 32 colombianos desaparecidos y un fallecido en la tragedia de Dana, en Valencia, España",
+     "url": "https://www.noticiasrcn.com/internacional/32-colombianos-desaparecidos-y-un-muerto-en-la-tragedia-de-dana-en-valencia-espana-768208",
+     "fuente": "Noticias RCN",
+     "resumen": "El último reporte entregado por las autoridades españolas reseña, hasta ahora, un total de 32 colombianos desaparecidos tras más de 72 horas de haberse producido este fenómeno natural que arrasó con ...",
+     "fecha": "2026-10-31T18:00:00+01:00",
+     "fecha_txt": "31 oct"
+    },
+    {
+     "titulo": "Los meteorólogos avisan: el 88% de los españoles vive en zonas urbanas amenazadas por calor extremo e inundaciones",
+     "url": "https://www.elespanol.com/ciencia/20261031/meteorologos-avisan-espanoles-vive-zonas-urbanas-amenazadas-calor-extremo-inundaciones/1003744430592_0.html",
+     "fuente": "El Español",
+     "resumen": "Ni solo calor ni sequía: el 88% de los españoles vive en zonas urbanas que afrontan dos grandes riesgos climáticos. Más información: La psicología dice que los adultos nacidos entre 1972 y 2004 con ca ...",
+     "fecha": "2026-10-31T12:56:00+01:00",
+     "fecha_txt": "31 oct"
     }
    ]
   },
@@ -224,14 +224,6 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
-    {
-     "titulo": "Red eléctrica española opera al límite: el boom renovable no abarata el recibo de la luz",
-     "url": "https://www.msn.com/es-es/noticias/otras/red-el%C3%A9ctrica-espa%C3%B1ola-opera-al-l%C3%ADmite-el-boom-renovable-no-abarata-el-recibo-de-la-luz/ar-AA2isTBr",
-     "fuente": "Merca2 on MSN",
-     "resumen": "La red eléctrica española opera al límite: el recibo sigue un 75% por encima de 2018 y los servicios de ajuste se multiplican por diez. La entrada Red eléctrica española opera al límite: el boom renov ...",
-     "fecha": "2026-11-29T04:13:00+01:00",
-     "fecha_txt": "29 nov"
-    },
     {
      "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
@@ -246,6 +238,14 @@
      "fuente": "Híbridos y Eléctricos",
      "resumen": "",
      "fecha": "2026-11-28T22:00:00+01:00",
+     "fecha_txt": "28 nov"
+    },
+    {
+     "titulo": "Critican un nuevo apagón en el distrito Norte de Granada que ha alcanzado a un barrio con un colegio electoral",
+     "url": "https://www.europapress.es/andalucia/noticia-critican-nuevo-apagon-distrito-norte-granada-alcanzado-barrio-colegio-electoral-20261129185149.html",
+     "fuente": "Europa Press",
+     "resumen": "Un corte de luz en el distrito Norte de la ciudad de Granada ha alcanzado este domingo por la tarde al colegio Miguel Hernández en la zona de Casería de Montijo. El centro, una de las sedes ...",
+     "fecha": "2026-11-28T21:50:00+01:00",
      "fecha_txt": "28 nov"
     },
     {
