@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-11-30T19:10:43+01:00",
+  "actualizado": "2026-11-30T22:11:36+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas | El Colombiano",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEN0VlpIMnFvUExIdnkzOE9tOGpjMWNXWkVkSjR6UmNSVkpZM0dxTHhMM3lXcElPemx5X1R1b0lJYURReVI4bFRia1JNbzQtZ1gxa2FPRHRobUx4UkF0QVNRVHNiYVROc1d6QUtaUnZVQ1A3UnktUXVjVThKR1hHRi1wcHY5MTNTcXI1RzNVdWtIb3JTQVYyWERyODBCZ3NXQThpSjRfU1VJTVJYWXEwQdIBtgFBVV95cUxNVVpVelhvNEVpcXlrdHB1dE1teWg1VGd5ZEJ6SzR2SVd4UDFJQXNzVW9ueHdoNy1ZUFBjY0xnU3BtbmYzLTBUSUhyeVowd3NXVlQ4Z0JwYnJKb0dBZXFVMk1rT3d3QjRmRGstUkwyNVdsdTV6UkUyMHNBeVVzQkd6S0EyaWxFTS1hM1BTV1V6MWEzbE9IUWR4UC1JWEFXVk9YOE1wU0pONWdLYS1FaEV1SzVJOVlEQQ?oc=5",
+     "fuente": "El Colombiano",
+     "resumen": "",
+     "fecha": "2026-11-30T20:45:04+01:00",
+     "fecha_txt": "30 nov"
+    },
     {
      "titulo": "Gobiernos de varios países recomiendan preparar mochilas de emergencia para sobrevivir al menos 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX1NDclhMODUyd0phYTRVNXFocm5LRTh5aG5sbzBjajRDM2FmR1lQdG5mZUc3cnRnLXNiYmxRMThzSlFWQlo3Ti1WeGc0UjJzc1ktVkZkYy1LS1BYdmp1VjlvTUxZVmptbjVVOVBKcFloVkxmT2NFcE5zT2sxRW1zYmZjeUNzcFhISnN4WUJLdnM3UW5GS3p4cHlFbEFnY05VdVJySVViRlRoS2o0amk0cURrNWlXdjBmUXF4VTBNblQ5b1Z1cDExbE9uSXh2eXNnRkN5OXgtd2tjNlBzOUlaOWxlczFYN2Y4NTYw?oc=5",
@@ -66,14 +74,6 @@
      "resumen": "Las directrices europeas, las listas de Protección Civil y cuántas cargas de móvil y horas de luz da una batería externa de 10.000 mAh.",
      "fecha": "2026-11-25T06:29:00+01:00",
      "fecha_txt": "25 nov"
-    },
-    {
-     "titulo": "Kit de emergencia para 72 horas: por qué la Unión Europea recomienda tener uno en casa",
-     "url": "https://www.donostitik.com/kit-de-emergencia-para-72-horas-por-que-la-union-europea-recomienda-tener-uno-en-casa/",
-     "fuente": "Donostitik",
-     "resumen": "Descubre por qué la UE recomienda tener un kit de emergencia para 72 horas, qué debe incluir y cómo preparar tu hogar ante apagones y otras emergencias ...",
-     "fecha": "2026-11-24T04:28:00+01:00",
-     "fecha_txt": "24 nov"
     }
    ]
   },
@@ -88,6 +88,14 @@
      "fuente": "La Tribuna",
      "resumen": "",
      "fecha": "2026-11-30T17:32:46+01:00",
+     "fecha_txt": "30 nov"
+    },
+    {
+     "titulo": "La Junta abre la licitación de 47 lotes de madera afectada por el incendio de La Mierla",
+     "url": "https://www.abc.es/espana/castilla-la-mancha/junta-abre-licitacion-lotes-madera-afectada-incendio-20261130192212-nt.html",
+     "fuente": "ABC",
+     "resumen": "Esta actuación complementa el Plan de Recuperación de la zona y cumple con los compromisos adquiridos en la VIII Mesa de la Madera de Castilla-La Mancha celebrada este mes ...",
+     "fecha": "2026-11-30T11:21:00+01:00",
      "fecha_txt": "30 nov"
     },
     {
@@ -115,14 +123,6 @@
      "fecha_txt": "29 nov"
     },
     {
-     "titulo": "Una mujer y su hija mueren en el incendio de su vivienda en Torrent (Valencia)",
-     "url": "https://www.heraldo.es/noticias/sociedad/2026/11/29/muertos-incendio-atico-torrent-valencia-2073116.html",
-     "fuente": "Heraldo de Aragón",
-     "resumen": "Una mujer y su hija han fallecido este domingo en el incendio declarado en una azotea de una vivienda en Torrent (Valencia), según han confirmado fuentes municipales, un suceso en el que el Consorcio ...",
-     "fecha": "2026-11-29T15:57:00+01:00",
-     "fecha_txt": "29 nov"
-    },
-    {
      "titulo": "El incendio de una vivienda en Torrent (Valencia) deja dos víctimas mortales",
      "url": "https://efe.com/comunidad-valenciana/2026-11-29/el-incendio-de-una-vivienda-en-torrent-valencia-deja-dos-victimas-mortales/",
      "fuente": "Agencia EFE",
@@ -131,19 +131,19 @@
      "fecha_txt": "29 nov"
     },
     {
-     "titulo": "España registra 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% en la UE según Copernicus",
-     "url": "https://www.diarioenpositivo.com/espana/incendios-espana-acumula-302074-hectareas-quemadas-25-noviembre-428-ue-copernicus/20261126150058098774.html",
-     "fuente": "diarioenpositivo",
-     "resumen": "España ha registrado un total de 302.074 hectáreas quemadas entre el 1 de enero y el 25 de noviembre, según datos del Sistema de Información de ...",
-     "fecha": "2026-11-26T08:00:00+01:00",
-     "fecha_txt": "26 nov"
+     "titulo": "Un incendio de madrugada en una empresa de Navarra obliga a evacuar a 15 trabajadores",
+     "url": "https://navarra.okdiario.com/navarra/sucesos/incendio-madrugada-empresa-navarra-obliga-evacuar-15-trabajadores/20261127090347669125.html",
+     "fuente": "Navarra.com",
+     "resumen": "El fuego se ha declarado poco antes de las dos de la madrugada y ha movilizado a efectivos de Bomberos y Guardia Civil, que han intervenido sin registrar ...",
+     "fecha": "2026-11-27T02:04:00+01:00",
+     "fecha_txt": "27 nov"
     },
     {
-     "titulo": "España acumula 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% de la UE, según Copernicus",
-     "url": "https://www.msn.com/es-es/noticias/other/espa%C3%B1a-acumula-302-074-hect%C3%A1reas-quemadas-hasta-el-25-de-noviembre-el-42-8-de-la-ue-seg%C3%BAn-copernicus/ar-AA2ii8QU",
-     "fuente": "Europa Press on MSN",
-     "resumen": "MADRID, 26 (EUROPA PRESS) España ha registrado un total de 302.074 hectáreas (ha) quemadas desde el 1 de enero hasta el 25 de noviembre, según el Sistema de Información de Incendios Forestales de la C ...",
-     "fecha": "2026-11-26T07:38:16+01:00",
+     "titulo": "España registra 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% en la UE según Copernicus",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd1hFaEJWRE9YR0ZKc0ZYV0dZcWlxRXVBeTNGTjBxVzJEdU1md0dDZmlkZlBEZEJWR1NpbDJRRWF3NmhybERfaWswTVJjU285MVVZWkxHTzZtTnk5QTI4TVA3WDdIa2tKR3ROdmlvYnFERENBZlVaRElFcEU4aE1SOHE0NzBDQWJkQWZYQ09KRlhicW0tTC0yQmpmYnN4ckpCT2tBQ2IxWWNkc1BFeTlZNEgybHpKTU1CNHczLXFaQjZzVldBTzNPQ2ZWRDkzelFwLTQzYlpHYzktaUtDYzZqcdIB5gFBVV95cUxQTFNlcTE1WFlzMjY3ZWliVjRUajZBU21sSm9mRk40SkZDNmFhRzE2TElGREZ6b0picjU2SnFQNFhTNHp6UzFoMWdCVFhMcDBWU3oxX2pJZV9rQ1JDNUlGVm9VbDNxd0VBN3JxTFBGdlhaTW1JLW9JZjFraXVFdFVKNDBFekFtUEphVjhneXpleTh5UjZjd25LWGFIOFNjU0pXZlJCRklidlROZExURHJGZUJZaHpoM0txZTVwWDlBa1pHMDB2eFBNQ3c5NEhwdW9XOW1KSE1abXpQODM2dWZFMDlUYXJpUQ?oc=5",
+     "fuente": "Diario en Positivo",
+     "resumen": "",
+     "fecha": "2026-11-26T15:00:58+01:00",
      "fecha_txt": "26 nov"
     }
    ]
@@ -265,6 +265,14 @@
      "fecha_txt": "29 nov"
     },
     {
+     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
+     "fuente": "Economía 3",
+     "resumen": "",
+     "fecha": "2026-11-29T01:54:41+01:00",
+     "fecha_txt": "29 nov"
+    },
+    {
      "titulo": "Una de cal y otra de arena: la CNMC niega a Red Eléctrica que cargue al sistema la defensa del apagón, pero incrementa los ingresos de la compañía",
      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZ2h2TTJYUVByc1pxVno4cUJ1WHZUby1DQllKZlJDaXZIMDRaa1RwQlZKODE4d19IWEFJWlN4OUhjaV9Ea3RIVEhqUlRhWG9wMldPY2NmRkpIOTdxdzRfdkZjeG5xV25aU0ZBRUdqTlRJaFFMS3czWlJfOEVSWE9ycG0zb1ppa2xiVGdaYXUtTzdHNnNrd0hWbTFSWE9jZFU3WUFLSWUxOFF2MllOVFJrcDRyb2xoNzhXeUs1dE93eGhmWThoOW9ZZWF6VFluemdIRnF2amd3SVNfSmo1WXlyR2VSVHlBTzZETU9KdjdDcUpGY3oyXzJQcERRWGM0R19TNUM3VUplRmlfS1RQN1hiV2I5YUM0d1RVLUtUUHhaWVVIWWl5TXZWV0Ftaw?oc=5",
      "fuente": "Híbridos y Eléctricos",
@@ -279,14 +287,6 @@
      "resumen": "",
      "fecha": "2026-11-26T09:31:06+01:00",
      "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "Red Eléctrica avisa de posibles episodios de escasez este invierno: qué supone para el riesgo de apagón",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWpPVHA2S2J6dmtSaFRtal9vbHJrUVV2X050cmJ2THdYQ0dvNEUtTXh1X3lGWFllVmQ2bUxJYTVma1VMYjBCcW1CMU5ENDlvSVRpOVJ5ZUwxeDhxNmU2WHMwODVIaFJHMVV0OE9UQVA0eERLVFE3RV90SEZoZTlzSQ?oc=5",
-     "fuente": "TarifaLuzHora",
-     "resumen": "",
-     "fecha": "2026-11-25T13:00:40+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   }
