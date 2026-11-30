@@ -81,3 +81,5 @@
 | 2026-11-28 | mejor linterna emergencia 72h | revamp | encolado | Revamp 700->1543 palabras: 2 tablas, 7 ASIN catalogo, 3 blog + 3 kit, 3 fuentes oficiales; score 50,4 <55 pero unico ejecutable no duplicado |
 | 2026-11-29 | que-llevar-en-el-coche-si-neva | guia | encolado | Guia 1126 palabras, 3 fuentes AEMET/DGT/DGECHO, 6 internos, 0 ASIN inventados; publicador 08:30/12:30 |
 | 2026-11-29 | mejor manta termica de emergencia | comparativa | propuesto | Top ejecutable no-duplicado; faltan fichas reales de manta (peso/medidas) para redactar comparativa |
+| 2026-11-30 | cómo calentar la casa sin electricidad | guia | propuesto | Score 101,2 (top) pero duplicado del post 16-nov (1470 pal); post 2 tambien duplicado; ningun revamp viable (min 809 pal > 800) |
+| 2026-11-30 | atrapado-por-la-nieve-en-el-coche | guia | encolado | Guia 1102 palabras nieve/coche, DGT+AEMET+DGECHO, 7 internos, 0 ASIN; sustituye el pendiente de ayer que no publico en 24h |
