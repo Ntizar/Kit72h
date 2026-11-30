@@ -1,0 +1,6 @@
+{
+ "datos": ["data"],
+ "excluir": ["data/i18n", "data/snapshots"],
+ "universo": "git",
+ "nota": "data/ es el dato de negocio (catalogo, precios, mapa). i18n son textos propios, no dato de terceros; snapshots se calculan de data/ y su procedencia es el snapshot, no una fuente externa."
+}

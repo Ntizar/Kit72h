@@ -382,6 +382,11 @@ def main():
                         '', html)
                     html = html.replace("</body>",
                                         "<!-- GENERADO por scripts/prerender.py — no editar a mano -->\n</body>", 1)
+                    # Playwright devuelve el DOM sin el salto entre doctype y <html> ni el
+                    # final de línea; normalizarlo evita que cada horneado toque 650 ficheros.
+                    html = html.replace("<!DOCTYPE html><html", "<!DOCTYPE html>\n<html", 1)
+                    if not html.endswith("\n"):
+                        html += "\n"
                     dest.write_text(html, encoding="utf-8", newline="\n")
                     ok += 1
                     print(f"  ok  {ruta}", flush=True)
@@ -412,8 +417,14 @@ def _reexec_playwright_si_procede():
         return
     print("prerender: el CLI cuelga en este VM → delegando en %s (Playwright)"
           % alt.name, flush=True)
-    os.execve(str(venv), [str(venv), str(alt), *sys.argv[1:]],
-              dict(os.environ, KIT72H_NO_REEXEC="1"))
+    # Ubuntu 24.04 sin root: el driver node de Playwright necesita libatomic.so.1, que no
+    # viene en la imagen. Se extrajo a ~/.mastermind/lib; si está, se pasa al hijo.
+    env = dict(os.environ, KIT72H_NO_REEXEC="1")
+    lib = Path.home() / ".mastermind" / "lib"
+    if (lib / "libatomic.so.1").exists():
+        env["LD_LIBRARY_PATH"] = str(lib) + (
+            ":" + env["LD_LIBRARY_PATH"] if env.get("LD_LIBRARY_PATH") else "")
+    os.execve(str(venv), [str(venv), str(alt), *sys.argv[1:]], env)
 
 
 if __name__ == "__main__":
