@@ -83,3 +83,5 @@
 | 2026-11-29 | mejor manta termica de emergencia | comparativa | propuesto | Top ejecutable no-duplicado; faltan fichas reales de manta (peso/medidas) para redactar comparativa |
 | 2026-11-30 | cómo calentar la casa sin electricidad | guia | propuesto | Score 101,2 (top) pero duplicado del post 16-nov (1470 pal); post 2 tambien duplicado; ningun revamp viable (min 809 pal > 800) |
 | 2026-11-30 | atrapado-por-la-nieve-en-el-coche | guia | encolado | Guia 1102 palabras nieve/coche, DGT+AEMET+DGECHO, 7 internos, 0 ASIN; sustituye el pendiente de ayer que no publico en 24h |
+| 2026-12-01 | cómo cocinar sin electricidad ni gas | guia | propuesto | Top score 75 pero duplicado de cocinar-sin-electricidad-gas (1694 pal, 19-nov), no cabe revamp; play real = enlazado interno de cluster |
+| 2026-12-01 | mejor manta termica de emergencia | comparativa | encolado | Comparativa 1238 pal, 5 tipos de manta, 3 busquedas Amazon tag kit72h-21, 3 fuentes oficiales; elegida por ser la unica ejecutable no duplicada (score 23,6 <55) |
