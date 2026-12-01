@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-01T04:10:26+01:00",
+  "actualizado": "2026-12-01T07:10:29+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "Por qué tantos países están advirtiendo repentinamente a sus ciudadanos que se preparen para una emergencia y almacenen suministros esenciales de supervivencia",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOVEzbnhleEpmMHkyY0Vtal9JUkhPQVU2cUhwM0NsWEc5Ni1vTWp0SnY3M2s5VmVUVnJObTFmc3FHOHFhNjV2U3lQWU5WZTdmTWVsMTRMTlN2TDdrbU5sMGxJR3Vvczg0RnFGUS1wcC04VnVUdUxqcWRNRmdFTlFLdDJUR25qQQ?oc=5",
-     "fuente": "Bitfinanzas",
-     "resumen": "",
-     "fecha": "2026-12-01T00:43:54+01:00",
-     "fecha_txt": "1 dic"
-    },
     {
      "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
@@ -37,10 +29,10 @@
     },
     {
      "titulo": "Gobiernos de varios países recomiendan preparar mochilas de emergencia para sobrevivir al menos 72 horas",
-     "url": "https://www.msn.com/es-mx/noticias/other/gobiernos-de-varios-pa%C3%ADses-recomiendan-preparar-mochilas-de-emergencia-para-sobrevivir-al-menos-72-horas/ar-AA2iyPD6",
-     "fuente": "Debate on MSN",
-     "resumen": "Países de Europa, Asia y América recomiendan a sus ciudadanos preparar suministros de emergencia ante posibles desastres, apagones y otras situaciones de crisis ...",
-     "fecha": "2026-11-30T08:50:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX1NDclhMODUyd0phYTRVNXFocm5LRTh5aG5sbzBjajRDM2FmR1lQdG5mZUc3cnRnLXNiYmxRMThzSlFWQlo3Ti1WeGc0UjJzc1ktVkZkYy1LS1BYdmp1VjlvTUxZVmptbjVVOVBKcFloVkxmT2NFcE5zT2sxRW1zYmZjeUNzcFhISnN4WUJLdnM3UW5GS3p4cHlFbEFnY05VdVJySVViRlRoS2o0amk0cURrNWlXdjBmUXF4VTBNblQ5b1Z1cDExbE9uSXh2eXNnRkN5OXgtd2tjNlBzOUlaOWxlczFYN2Y4NTYw?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-11-30T16:50:41+01:00",
      "fecha_txt": "30 nov"
     },
     {
@@ -74,6 +66,14 @@
      "resumen": "Cada vez más gobiernos europeos piden a sus ciudadanos que se preparen para desastres y otras contingencias. Tras varios incidentes inesperados, muchos están haciendo caso.",
      "fecha": "2026-11-26T17:00:00+01:00",
      "fecha_txt": "26 nov"
+    },
+    {
+     "titulo": "EE UU analiza los posibles daños tras la detonación de todas sus reservas de un compuesto explosivo en Iowa",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS09sQnhwVTVadDBjU0hQZzctWW1VMk9LV3l3b0xpYW1ERldBQ09NRVZZQTdZZW5XMmIwVEFvbFJvdk92Mmk0eS1xOUkyZy1xS3ZvSEJiaHRaeVFOb28zMUcwcDJPOVhKcnpSanhBRWp2N0hmcGtncEE0Ui1hQThJX2xEdEFWWFhJMXgwb3JxbkVrSzA4eWktamZ5TWlvSmRIWGV6VXZpVzRrcUtOcUxONXFSb3REYkY4WVNySTJETllyUnJ1YnFaV3lvdnZiOTVmY3NkZNIB6AFBVV95cUxQMXdnaS16TUZQdXNyb2Z4OS1GZlFNWng1LW9lYWt1TklQbUtLWWN3d0JmeFoyZjBHZGVaSG1MaDA1TW45QkFGZGw5Z0d5WkE1TDVWcTNHbGJSdEQzeExVS0U2dzdUaThSVVJzYS10eVgzMWUxeHR5THJCSnptcFZsMVAyY3VKX1ZjT09WbDRCbDhTbTVxLTRUY1JwT3V0RnhpRy01a2JLSDhzTXdBNlF4a2hUYm96emF2aHEzRnJ3cUc2NHRrNE9ZQ1ByRXBsaEd1eVREWlpwVVFHNFk2TXNGTG1uNHdtNk5V?oc=5",
+     "fuente": "EL PAÍS",
+     "resumen": "",
+     "fecha": "2026-11-25T21:20:53+01:00",
+     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -131,20 +131,20 @@
      "fecha_txt": "26 nov"
     },
     {
-     "titulo": "España registra 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% en la UE según Copernicus",
-     "url": "https://www.diarioenpositivo.com/espana/incendios-espana-acumula-302074-hectareas-quemadas-25-noviembre-428-ue-copernicus/20261126150058098774.html",
-     "fuente": "diarioenpositivo",
-     "resumen": "España ha registrado un total de 302.074 hectáreas quemadas entre el 1 de enero y el 25 de noviembre, según datos del Sistema de Información de ...",
-     "fecha": "2026-11-26T08:00:00+01:00",
+     "titulo": "España acumula 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% de la UE, según Copernicus",
+     "url": "https://www.europapress.es/sociedad/noticia-espana-acumula-302074-hectareas-quemadas-25-noviembre-428-ue-copernicus-20261126143816.html",
+     "fuente": "Europa Press",
+     "resumen": "España ha registrado un total de 302.074 hectáreas (ha) quemadas desde el 1 de enero hasta el 25 de noviembre, según el Sistema de Información de Incendios Forestales de la Comisión Europea (EFFIS) de ...",
+     "fecha": "2026-11-26T07:38:00+01:00",
      "fecha_txt": "26 nov"
     },
     {
-     "titulo": "España acumula 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% de la UE, según Copernicus",
-     "url": "https://www.msn.com/es-es/noticias/other/espa%C3%B1a-acumula-302-074-hect%C3%A1reas-quemadas-hasta-el-25-de-noviembre-el-42-8-de-la-ue-seg%C3%BAn-copernicus/ar-AA2ii8QU",
-     "fuente": "Europa Press on MSN",
-     "resumen": "MADRID, 26 (EUROPA PRESS) España ha registrado un total de 302.074 hectáreas (ha) quemadas desde el 1 de enero hasta el 25 de noviembre, según el Sistema de Información de Incendios Forestales de la C ...",
-     "fecha": "2026-11-26T07:38:16+01:00",
-     "fecha_txt": "26 nov"
+     "titulo": "Los incendios forestales disparan a 10 millones de euros el coste de las catástrofes naturales en Galicia en 2025",
+     "url": "https://www.msn.com/es-es/noticias/otras/los-incendios-forestales-disparan-a-10-millones-de-euros-el-coste-de-las-cat%C3%A1strofes-naturales-en-galicia-en-2025/ar-AA2idzba",
+     "fuente": "Moncloa on MSN",
+     "resumen": "Galicia registró en 2025 unos diez millones de euros en daños materiales por catástrofes naturales, con Lugo como la provincia más castigada. La entrada Los incendios forestales disparan a 10 millones ...",
+     "fecha": "2026-11-25T09:17:34+01:00",
+     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -162,14 +162,6 @@
      "fecha_txt": "30 nov"
     },
     {
-     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
-     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
-     "fuente": "laSexta",
-     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
-     "fecha": "2026-11-10T09:55:00+01:00",
-     "fecha_txt": "10 nov"
-    },
-    {
      "titulo": "Aviso especial de la AEMET para varias comunidades de España: peligro de inundaciones del martes 10 al juev...",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWF9SSDlSd2dyMDkyRS1ib3ktMlNWNmw5RExFZU96bjNpSlF2MnU3SGZXcU9qOWNKTlI4Qy1xaEd4V1NiUlRxLTNiazZsWERNZ2NjTXBaaVRja1JXNm9naUN0UGRIN0EyVzd6YXhqYkMyTl9hV1dKMTFGcDl6cjZGRzJ4SmZ2anowRnVLOWYyU2Y4TXoxcVBpQWVLbmNfbDJqZUJQQ2VIUlA3eERGY2VBUjNwVnBDeEdiM04wUEh4MFJFV19MaGotbXR30gHPAUFVX3lxTFAxa3BITEpxNW45MXVYdDJmZ0lsLU43Y2NGNzFmZFBOQTBjZ3VSUHRTUWVJT1dZcG9qc053eGwtMlhmTzMta04tM0kwVkRQYkoyWkdVdXpmdUEtTkNCSm1sckZqUnloM012VkhhY1pvMW9NRHd5U09YNjNGME1aamZ5ejdDZTFtU2cydEtYbHRkNTBNTmNSNVdlaTVfckVTVlY0SDdHMnNkSExVMEEtc1VmWXVPLS1kcjdfczk1UWRyRzJIUXJGY1NBYmc3QkNkbw?oc=5",
      "fuente": "OkDiario",
@@ -183,6 +175,14 @@
      "fuente": "20 Minutos",
      "resumen": "",
      "fecha": "2026-11-06T09:00:00+01:00",
+     "fecha_txt": "6 nov"
+    },
+    {
+     "titulo": "Aviso especial de la AEMET por la borrasca Bruna: cinco días de lluvias muy fuertes, tormentas y riesgo de inundaciones en España",
+     "url": "https://www.msn.com/es-es/noticias/otras/aviso-especial-de-la-aemet-por-la-borrasca-bruna-cinco-d%C3%ADas-de-lluvias-muy-fuertes-tormentas-y-riesgo-de-inundaciones-en-espa%C3%B1a/ar-AA2gS740",
+     "fuente": "La Razón on MSN",
+     "resumen": "La AEMET advierte de un episodio de precipitaciones intensas y persistentes, con rachas de viento muy fuertes hasta el martes. Galicia y Andalucía occidental también sufrirán un importante temporal ma ...",
+     "fecha": "2026-11-06T01:31:00+01:00",
      "fecha_txt": "6 nov"
     },
     {
@@ -217,19 +217,19 @@
      "fecha_txt": "30 nov"
     },
     {
+     "titulo": "Red Eléctrica no pasará a tu recibo el gasto de sus abogados por el apagón si la CNMC lo aprueba",
+     "url": "https://tarifaluzhora.es/noticias/apagon-2026-red-electrica-defensa-legal-cnmc",
+     "fuente": "tarifaluzhora",
+     "resumen": "La CNMC propone excluir los gastos legales del apagón de lo que cobra Red Eléctrica, pero también subir su retribución. Así llega cada coste a tu recibo.",
+     "fecha": "2026-11-30T08:07:00+01:00",
+     "fecha_txt": "30 nov"
+    },
+    {
      "titulo": "Un apagón obliga a votar con linternas del móvil en un colegio de Granada durante las elecciones del 29-N: qué ha pasado",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRnJweVlGWVdOdVBvZXRXOTQwNE9DUDhLYVhsQmg2dEFqOTJoSFJCdW42bFFBOWEtSm53bHBZcGFDc3F4X0xRUFczZC1MQXZwUXg0Tl9YZkxrcW83Ym5YUldqVENFRFp1eHgxSzU0VTBud0lCblJvVTcwRVhOX244eGNReHE3T3JrSUxxel81emdzZlptQTlGVUJTQTBQa0hHc1VxUVJ6SUoyeUpKemJmUUJaMA?oc=5",
      "fuente": "El Confidencial",
      "resumen": "",
      "fecha": "2026-11-29T20:15:00+01:00",
-     "fecha_txt": "29 nov"
-    },
-    {
-     "titulo": "29N.- Critican un nuevo apagón en el distrito Norte que ha alcanzado a un barrio con un colegio electoral",
-     "url": "https://www.msn.com/es-es/noticias/otras/29n-critican-un-nuevo-apag%C3%B3n-en-el-distrito-norte-que-ha-alcanzado-a-un-barrio-con-un-colegio-electoral/ar-AA2iubDm",
-     "fuente": "Europa Press on MSN",
-     "resumen": "GRANADA, 29 (EUROPA PRESS) Un corte de luz en el distrito Norte de la ciudad de Granada ha alcanzado este domingo por la tarde al colegio Miguel Hernández en la zona de Casería de Montijo. El centro, ...",
-     "fecha": "2026-11-29T11:54:00+01:00",
      "fecha_txt": "29 nov"
     },
     {
@@ -249,14 +249,6 @@
      "fecha_txt": "28 nov"
     },
     {
-     "titulo": "Apagón mundial por un ciberataque: qué tan posible es este escenario y qué dicen los expertos",
-     "url": "https://www.semana.com/tecnologia/articulo/apagon-mundial-por-un-ciberataque-que-tan-posible-es-este-escenario-y-que-dicen-los-expertos/202641/",
-     "fuente": "Semana",
-     "resumen": "Los ataques contra empresas han aumentado la preocupación sobre la seguridad de infraestructuras esenciales, como las redes eléctricas.",
-     "fecha": "2026-11-27T11:19:00+01:00",
-     "fecha_txt": "27 nov"
-    },
-    {
      "titulo": "Los españoles pagarán hasta 12 euros más de luz al mes con el apagón nuclear que el PSOE mantiene en el programa para las elecciones",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcl9NNm9wLTdkSm9pMHFCaV8xYzNOdk9ITi05Wkp3QWgzQWlwa2NEemJLSmQ5Z2RWaTJjNWt6WllZYlRHcERXSi05RFRMLVNPVFhhT0VJRE5KU0hqMWhIRHg4aF9RUTdRNXlvVHZENWpISVZYMEktX25tRUtCNFE5blU0U19UR0ZVVHQyWXZOazRMSkFwU21hNVJBRTE5aHItUlh0RDhOTDFJV19jRWNtWHpHTXZRWVdOS08tU2ptaWpoUXlBTWZtcndKR2I2b2xmYWNoSTBKS1JZVk9GN3JPSzkycEhKem0xRDdLUXJR0gGCAkFVX3lxTE1QTGNwbzNtYkhVMmFyUlE3dDAybFVHQWpaVVNPTk9hTk9QZTh6dVlDa3pyb3lrX1lXZ00tVm5WWWpodk1XWEdOdVA3a2QycE5xdldEWW43cUZOUWNzQW12eF9uam94VjE4WlpaanBmQ1EyQW5Oc3g1OGNLa0VqbzJMcXllMjVZSWh3eDZURUhFM19EQWpRLTBhanFRRUNreEtwZlV2TkUxOHJzVkJTb3RLU1BlcjJMbEU4X0wyMG83ams3dUhpX0hhWklUTHJULXYtbmphdzFhUHRZZEt6My04Vy1hQ0U2QUJtV2ZBNkYyamg3cUNJTXdua3RkeVdlb2h0UQ?oc=5",
      "fuente": "La Razón",
@@ -271,6 +263,14 @@
      "resumen": "",
      "fecha": "2026-11-25T13:00:40+01:00",
      "fecha_txt": "25 nov"
+    },
+    {
+     "titulo": "El bulo del apagón mundial a las 20:20: qué ocurrió en España mientras se cortaba la tele en EEUU",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRkxsUDhVbHBFZzhtNGxtcjZfM2JaYm9RTTVsN2NsUFlwVzlGMUhJMlFiZ1ZUdDNRcHJXNXhSRDJqT1RnLTAxNlZDZ3pxT0ttQjJqaC1uYkh0dHctTlY4aDkyUnBVbktNTWJyNGh5VWwyUk5HNkxqZGRrXzMxRl9FaTlEY0lxTTVxSV9v?oc=5",
+     "fuente": "TarifaLuzHora",
+     "resumen": "",
+     "fecha": "2026-11-18T09:00:00+01:00",
+     "fecha_txt": "18 nov"
     }
    ]
   }
