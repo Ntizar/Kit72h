@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-01T10:10:27+01:00",
+  "actualizado": "2026-12-01T13:10:26+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,12 +83,36 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "La Junta abre la licitación de 47 lotes de madera afectada por el incendio de La Mierla",
-     "url": "https://www.abc.es/espana/castilla-la-mancha/junta-abre-licitacion-lotes-madera-afectada-incendio-20261130192212-nt.html",
-     "fuente": "ABC",
-     "resumen": "Esta actuación complementa el Plan de Recuperación de la zona y cumple con los compromisos adquiridos en la VIII Mesa de la Madera de Castilla-La Mancha celebrada este mes ...",
-     "fecha": "2026-11-30T11:21:00+01:00",
-     "fecha_txt": "30 nov"
+     "titulo": "Bruselas aprueba un anticipo de 22,2 millones a España por los incendios",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdTBjWmhFRFZOZzZnc3NITXRIWGlXcmR5NG1wRUpBZEs3aUJ0dmRod1diS2U2VjE2UG8xV29TSVY4NGxPdEJDWkNBdDVPSFhvTDlJbmdvNUE1aXJEX3d2OGZYWFpsUTZmUVNzUS12dmxWYkNEcUItR2lYX25pUEMtSkN3emRlVmI5bk9CWF9sZy1VV1hIUkJLYTNqYVdXOW_SAaQBQVVfeXFMUFFKWlVpSFdMRDFnWHJSU2RIeHFVQTJHZFBNOFZ6NkxuQ3JsMzc1MEVjZzB6dFA4SjZCenVPdzdfLTFkT3liaFdDV3VjUlVEdHNjVnBHam1PcFNtVVJLVmpYbGZFUXpvZml1Z3NzTXBUbjljRG1qQ2xodVpXU0o5emFOdXBrWXpDU0VfRm5tcXBGZEdMaS1qcG9xMnU3WXNQTDZUb1g?oc=5",
+     "fuente": "el boletin",
+     "resumen": "",
+     "fecha": "2026-12-01T12:48:04+01:00",
+     "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "Bruselas adelanta 22,2 millones de euros a España en ayudas por los incendios forestales del verano",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdDBmV2hXd0I1bzlELWlDZEp4TGg3U1Rja1ZlaWdaX3lYZjNxaURpS0htNWJkdlFyQldwTnl3MmViRjhVNVVmMm8zZ0k2Q3NkYm9MVEwybUpUV1Nkb1BVZjE4b1ZQQW03UGU5QUM4cXFqU0VTSHRaZ01HLTk2T0EydGtoQXRTdXdiTFVOUEEzYXI5WkllbnlJSjZxYkd2bWlIa2lLTlE4UHVIcm5UUlZVMFhqa3BqTXJyUG5GNGk1cC1QNVpOVmkyaUtMeXhEbml3WjZiNmMzanY2NjY5d0JyWkx6czBkek5IWjAzNnYzTjdHOVZL?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-01T12:38:45+01:00",
+     "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
+     "fuente": "Atresmedia",
+     "resumen": "",
+     "fecha": "2026-12-01T12:19:24+01:00",
+     "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "La CE adelanta 22 millones a España para afrontar los daños de los incendios forestales",
+     "url": "https://www.msn.com/es-es/noticias/otras/la-ce-adelanta-22-millones-a-espa%C3%B1a-para-afrontar-los-da%C3%B1os-de-los-incendios-forestales/ar-AA2iCuGF",
+     "fuente": "Agencia EFE on MSN",
+     "resumen": "UE ESPAÑA ...",
+     "fecha": "2026-12-01T04:38:00+01:00",
+     "fecha_txt": "1 dic"
     },
     {
      "titulo": "Mueren una mujer y su hija en el incendio de una vivienda en la localidad valenciana de Torrent",
@@ -107,27 +131,11 @@
      "fecha_txt": "29 nov"
     },
     {
-     "titulo": "El incendio de una vivienda en Torrent (Valencia) deja dos víctimas mortales",
-     "url": "https://efe.com/comunidad-valenciana/2026-11-29/el-incendio-de-una-vivienda-en-torrent-valencia-deja-dos-victimas-mortales/",
-     "fuente": "Agencia EFE",
-     "resumen": "València, (EFE).- Una mujer de 59 años y su hija -cuya edad no ha trascendido- han fallecido este domingo en el incendio declarado en un ático de Torrent (Valencia), según han confirmado fuentes munic ...",
-     "fecha": "2026-11-29T14:36:00+01:00",
-     "fecha_txt": "29 nov"
-    },
-    {
      "titulo": "España acumula 302.074 hectáreas quemadas hasta el 25 de noviembre, el 42,8% de la UE, según Copernicus",
      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd1Z0ck1pWXpIRmV6eDFhclJaekRGVG1YV1BzUExBVThhMmJxYzFJRHZxSGZWZ2NOMWdiWU9KWHUtTFNubXRuRHZ2VFc2ZHJSWjlSaHBMbUctMzBDZTk5WlNEQ1N0SmRSTnVVTGluUnlXWDNKZm1KTTBnZUJhOXBJMUtXSDhwemo2UW1WanBBQkFQdlVRbnEzNDI0RG5NajMzYnAzaDJRd0JHenF6S25IZHY0SXF0Y3h5ZXJWUUF2R1MtWjZCZ19NZTRCX1VIcDdO?oc=5",
      "fuente": "Europa Press",
      "resumen": "",
      "fecha": "2026-11-26T14:38:16+01:00",
-     "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "Dos investigados por un incendio forestal originado durante unos trabajos de reparación en Bembibre (León)",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU0NfLWIxTXlucXFjWXNJUGZfNjNkeEYzSlNwbTc4OVVrNjNQMXBDaENnbUhNYXJkV3hjeXFrMTVnUW43T0RHdzdZaTJ6akF4SDFDYlB3UXlDbE1lLVdrTC1FVlotTHlTZjczaXVWWEIxYVdwV0ZsQ1Npc245UHVkTWhqWm5wWjZFd0h2aE5ISUZYT0xJQUllRFhmVjdFVlZ2TFNsY01xTy1idjhCMkN4WWp6Rl9BZEZuaV9zSnVfU2dWRFM0d3fSAcsBQVVfeXFMT25MY0FLME13TmVIVmlJczgweDRBbGRfel8tUkNDYlB4ckFmNFA0eFE5WVBsejJIVHZXU0JCaXFvZ3M5cExuTmZpaTJLMWRzNmo3UGFZa3NRZjljeEJWblJjWEZYdnZwZjdWcGFSRWRCWWliUlg2dTVoZWdNYVBra3dhTFVfVUtBYnBxWUNBUTRGWks5blRBMTRPLWl0VUpPVDhWMGo4bjZMUUVidFRZRjh6Tkd0c2ZQb1VReUtEUnhRMzlBN2VHSWlhWUU?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-11-26T13:41:28+01:00",
      "fecha_txt": "26 nov"
     },
     {
@@ -137,14 +145,6 @@
      "resumen": "España ha registrado un total de 302.074 hectáreas quemadas entre el 1 de enero y el 25 de noviembre, según datos del Sistema de Información de ...",
      "fecha": "2026-11-26T08:00:00+01:00",
      "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "El 84,5% de los núcleos de población de España está expuesto a los incendios forestales",
-     "url": "https://www.msn.com/es-es/noticias/otras/el-845-de-los-n%C3%BAcleos-de-poblaci%C3%B3n-de-espa%C3%B1a-est%C3%A1-expuesto-a-los-incendios-forestales/ar-AA2icvdr",
-     "fuente": "La Razón on MSN",
-     "resumen": "Los seguros privados han asumido 83 millones de euros en daños por incendios en 2026 ...",
-     "fecha": "2026-11-25T07:55:00+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -194,12 +194,28 @@
      "fecha_txt": "10 nov"
     },
     {
+     "titulo": "España prepara un sistema espacial para crear mapas de inundaciones en menos de 2 horas ante emergencias como la dana",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWZ4N3dkYmQxeTRvNThZR1pUZmJIMWpmR0t2X0RZemotaHJWTGpGVmRUclZ5cjRkOUNDT05RZTBFT2hhX3lvT3FPSmxZRzREeWZvTEdna0VyM2h6bnlndkxYVG5Xa1oxNkc1dm5UN0Y3djV1S2tlMk9KbVRHVDZrUjhMcjVOaERXN3lSVGx4dXM4eFZwVWNIYUpqZXl4Rk5tbEo5aHA2YVFlZlRkSjN4YWtCaW45SWxpYUdQaDB2SmxGZw?oc=5",
+     "fuente": "20 Minutos",
+     "resumen": "",
+     "fecha": "2026-11-06T09:00:00+01:00",
+     "fecha_txt": "6 nov"
+    },
+    {
      "titulo": "Los meteorólogos avisan: desde 2040 las lluvias torrenciales aumentarán el riesgo de inundaciones en España",
      "url": "https://www.elespanol.com/ciencia/20261106/meteorologos-avisan-lluvias-torrenciales-aumentaran-riesgo-inundaciones-espana/1003744435488_0.html",
      "fuente": "ESPAÑOL",
      "resumen": "España puede recibir menos lluvia a lo largo del año y, al mismo tiempo, sufrir episodios mucho más violentos cuando finalmente llueva. Puede parecer contradictorio, pero es precisamente uno de los ...",
      "fecha": "2026-11-05T22:29:00+01:00",
      "fecha_txt": "5 nov"
+    },
+    {
+     "titulo": "¿Y si la Dana de 2024 hubiera desbordado el Carraixet? Así afectaría la inundación a l'Horta Nord",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcXBOTkM0VnoyQUdSeGtNazFDbkRaX2gwVmxjcGIxN0N5SDRIV2pybE9wUTlsOGcyNFZncTJiSmg4dDNsM1pFMlNEcUhTeVZjazFGb2JyU19tRTVvMExOMlVzLUVtYkxiR1RyU2p4MDdkb2tRdk0tTjljZmtmWHktOFFhdHN6N3RvRFNZWkctTW5lellxXzNOYmswY1hQeWpzbjVsdWkyZFc0OXc4b3IzaFVHanhIblU5amFPSmpyRnNSWThYZlZNcU1tWGZKUE90VlVjWWlvYU12VnpvaW5DVVNKSTZRQ1E?oc=5",
+     "fuente": "Valencia Plaza",
+     "resumen": "",
+     "fecha": "2026-11-03T09:00:00+01:00",
+     "fecha_txt": "3 nov"
     }
    ]
   },
@@ -233,6 +249,14 @@
      "fecha_txt": "29 nov"
     },
     {
+     "titulo": "Votan sin luz en un colegio electoral de Granada",
+     "url": "https://www.lne.es/espana/2026/11/29/votan-luz-colegio-electoral-granada-136994524.html",
+     "fuente": "La Nueva España",
+     "resumen": "Un corte de luz ha dejado una de las anécdotas del día en un colegio de Granada. A última hora el colegio CEIP Miguel Hernández se ha quedado a oscuras y los votantes han tenido que ejercer su derecho ...",
+     "fecha": "2026-11-29T14:19:00+01:00",
+     "fecha_txt": "29 nov"
+    },
+    {
      "titulo": "29N.- Critican un nuevo apagón en el distrito Norte que ha alcanzado a un barrio con un colegio electoral",
      "url": "https://www.msn.com/es-es/noticias/otras/29n-critican-un-nuevo-apag%C3%B3n-en-el-distrito-norte-que-ha-alcanzado-a-un-barrio-con-un-colegio-electoral/ar-AA2iubDm",
      "fuente": "Europa Press on MSN",
@@ -263,14 +287,6 @@
      "resumen": "",
      "fecha": "2026-11-26T09:31:06+01:00",
      "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "Red Eléctrica avisa de posibles episodios de escasez este invierno: qué supone para el riesgo de apagón",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWpPVHA2S2J6dmtSaFRtal9vbHJrUVV2X050cmJ2THdYQ0dvNEUtTXh1X3lGWFllVmQ2bUxJYTVma1VMYjBCcW1CMU5ENDlvSVRpOVJ5ZUwxeDhxNmU2WHMwODVIaFJHMVV0OE9UQVA0eERLVFE3RV90SEZoZTlzSQ?oc=5",
-     "fuente": "TarifaLuzHora",
-     "resumen": "",
-     "fecha": "2026-11-25T13:00:40+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   }
