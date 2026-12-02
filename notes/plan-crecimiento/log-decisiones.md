@@ -85,3 +85,5 @@
 | 2026-11-30 | atrapado-por-la-nieve-en-el-coche | guia | encolado | Guia 1102 palabras nieve/coche, DGT+AEMET+DGECHO, 7 internos, 0 ASIN; sustituye el pendiente de ayer que no publico en 24h |
 | 2026-12-01 | cómo cocinar sin electricidad ni gas | guia | propuesto | Top score 75 pero duplicado de cocinar-sin-electricidad-gas (1694 pal, 19-nov), no cabe revamp; play real = enlazado interno de cluster |
 | 2026-12-01 | mejor manta termica de emergencia | comparativa | encolado | Comparativa 1238 pal, 5 tipos de manta, 3 busquedas Amazon tag kit72h-21, 3 fuentes oficiales; elegida por ser la unica ejecutable no duplicada (score 23,6 <55) |
+| 2026-12-02 | como calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); propuesto, no redactado |
+| 2026-12-02 | evitar-tuberias-congeladas-sin-calefaccion | guia | encolado | Angulo nuevo frío/heladas: otra vez el ranking duplicado; guía de tuberías, hilo de agua y vaciado, 3 fuentes oficiales |
