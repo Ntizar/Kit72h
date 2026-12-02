@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-02T13:10:29+01:00",
+  "actualizado": "2026-12-02T16:10:33+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,6 +83,22 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Tragedia en España: cuatro jóvenes murieron en un incendio cerca de Barcelona",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMlNZbmg5d0p1T0MxQ00yMjhOQjdLNU5QWWxtRzd0REJpNDZKcktGa3g5UEpZSV9McDJEalI3R1FadDJVMFczYUY0by1wakM4YndHalkxY2w2YTF6eFVpVHNlOGlmQV90T3NqSDhVZGppbzh5NTFIWWc4WWJhN1Zua0E5R29vbkJKLTRtbm03Ynk2R05fbG5fSFRuVEZXRHBsbXZYUjhHQQ?oc=5",
+     "fuente": "HolaSalta Noticias",
+     "resumen": "",
+     "fecha": "2026-12-02T13:41:23+01:00",
+     "fecha_txt": "2 dic"
+    },
+    {
+     "titulo": "La CE concede 22,2 millones de euros del Fondo de Solidaridad para ayudar a España tras los incendios forestales y la sequía",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb3FlNG14VF84dGs2RWtHWUFoSTJIaGJJMXdpNjBPU0p0ZDUteTBOUnJkNGxIOWtoZUVFUGJBc2ZyVXBhNEtOai1jUDVxRWVMY3dGU25pb054T2RTY2FNU3lUM0ZWOXhIWmFpWGpVTHo3dWJMVFF1ZHA3dDlfc0thaU1uTnI1cjk1Q0huenAxTmYtV0ZiSVVDc3V2UFZLeE05anhSdlMwaUptekJXMS1TekhnSXlRRjN3MUFxd0VKZnFWaWJWYWdJRnA5aXJveXJjUUZXVkJ0RmpPSnV3aGFSYkNNdDRlcVVSVmJhNG9NVE9EVHhVSDNyd3lHUF9scGJJWW1HMHNxalE3Yk0?oc=5",
+     "fuente": "Mercacei",
+     "resumen": "",
+     "fecha": "2026-12-02T13:40:06+01:00",
+     "fecha_txt": "2 dic"
+    },
+    {
      "titulo": "Bruselas adelanta 22,2 millones por los incendios forestales en España y la ayuda definitiva sigue pendiente",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR29tWFU5V1FwdDdVb0ltQUk3ZWNTU0Nwc1VnQlprcHdjR05yZlU4VEtLLURGSGRyTUFqclFqdkhocHpkY0t3RUxad2RScUMwNXVNOWdjWFEyVjhYbE12NHJYQThiNGxwVDhnZFBBWlMxZlREUHk1VVNPMjY3R1dKNDRDa01IZllObnU3b1BOcnJlQUhEZktpWXlocXk2N0k?oc=5",
      "fuente": "ECOticias.com",
@@ -91,7 +107,7 @@
      "fecha_txt": "2 dic"
     },
     {
-     "titulo": "Metatítulo: Bruselas aprueba 22,2 M€ para España por los incendios",
+     "titulo": "Bruselas aprueba 22,2 M€ para España por los incendios del verano",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1RMV1Fza3RheWxWNnFDWDlDbkRkM3BHTEpjTWpCWGRqV2lLelpXeVF5OGN6aC11eXNsblNmZ1FaME12aURWZ1BqaWFQTUhwdVowbEJzYkN6Wm9nWVUydFF1OFgyZDVwbkdJOVlFanduTXJjaVFLYml2czVjRzNWSVpxOGlPbUt0M2F1WA?oc=5",
      "fuente": "Agrodigital",
      "resumen": "",
@@ -129,22 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-01T12:19:24+01:00",
      "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "La CE adelanta 22 millones a España para afrontar los daños de los incendios forestales",
-     "url": "https://www.msn.com/es-es/noticias/otras/la-ce-adelanta-22-millones-a-espa%C3%B1a-para-afrontar-los-da%C3%B1os-de-los-incendios-forestales/ar-AA2iCuGF",
-     "fuente": "Agencia EFE on MSN",
-     "resumen": "UE ESPAÑA ...",
-     "fecha": "2026-12-01T05:19:00+01:00",
-     "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Mueren una mujer y su hija en el incendio de una vivienda en la localidad valenciana de Torrent",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMDZuaWZZbi1EX2hSR2s2MjFidDJ0WnVOa2F2QUY0R1dCemUxRTVja0lvUVJudVplZXprdU5acmU0aUpUUnN5TGcxVTZFMllyV1ZJZVZmZ20xSmxPdkI1WEl6WXJEWHp1QjkySTk1MGloYmFhaERJUDVCNzMwZEZ2RUFES1o5d05teHJMSkJraEE0VHQ5ZFJXSzVvdzdZZzBwMm5MUEVYQU5KU0gwQ1NsNVh2MXVFTVdSQXBNaQ?oc=5",
-     "fuente": "RTVE.es",
-     "resumen": "",
-     "fecha": "2026-11-29T23:01:00+01:00",
-     "fecha_txt": "29 nov"
     }
    ]
   },
@@ -162,14 +162,6 @@
      "fecha_txt": "1 dic"
     },
     {
-     "titulo": "De los incendios de Australia a las inundaciones de Valencia: las catástrofes que reconstruye Disney+ en este estreno",
-     "url": "https://www.elconfidencial.com/television/programas-tv/2026-11-30/disney-estreno-dana-valencia-fenomenos-extremos_4475955/",
-     "fuente": "El Confidencial",
-     "resumen": "Disney+ estrena el 9 de diciembre Fenómenos extremos, una nueva producción original de National Geographic que se adentra en algunas de las catástrofes meteorológicas más devastadoras de los últimos a ...",
-     "fecha": "2026-11-30T10:33:00+01:00",
-     "fecha_txt": "30 nov"
-    },
-    {
      "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
      "fuente": "Telecinco",
@@ -178,19 +170,27 @@
      "fecha_txt": "15 nov"
     },
     {
+     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-11-15T09:00:00+01:00",
+     "fecha_txt": "15 nov"
+    },
+    {
+     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
+     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
+     "fuente": "laSexta",
+     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
+     "fecha": "2026-11-10T09:55:00+01:00",
+     "fecha_txt": "10 nov"
+    },
+    {
      "titulo": "España prepara un sistema espacial para crear mapas de inundaciones en menos de 2 horas ante emergencias como la dana",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWZ4N3dkYmQxeTRvNThZR1pUZmJIMWpmR0t2X0RZemotaHJWTGpGVmRUclZ5cjRkOUNDT05RZTBFT2hhX3lvT3FPSmxZRzREeWZvTEdna0VyM2h6bnlndkxYVG5Xa1oxNkc1dm5UN0Y3djV1S2tlMk9KbVRHVDZrUjhMcjVOaERXN3lSVGx4dXM4eFZwVWNIYUpqZXl4Rk5tbEo5aHA2YVFlZlRkSjN4YWtCaW45SWxpYUdQaDB2SmxGZw?oc=5",
      "fuente": "20 Minutos",
      "resumen": "",
      "fecha": "2026-11-06T09:00:00+01:00",
-     "fecha_txt": "6 nov"
-    },
-    {
-     "titulo": "Aviso especial de la AEMET por la borrasca Bruna: cinco días de lluvias muy fuertes, tormentas y riesgo de inundaciones en España",
-     "url": "https://www.msn.com/es-es/noticias/otras/aviso-especial-de-la-aemet-por-la-borrasca-bruna-cinco-d%C3%ADas-de-lluvias-muy-fuertes-tormentas-y-riesgo-de-inundaciones-en-espa%C3%B1a/ar-AA2gS740",
-     "fuente": "La Razón on MSN",
-     "resumen": "La AEMET advierte de un episodio de precipitaciones intensas y persistentes, con rachas de viento muy fuertes hasta el martes. Galicia y Andalucía occidental también sufrirán un importante temporal ma ...",
-     "fecha": "2026-11-06T01:31:00+01:00",
      "fecha_txt": "6 nov"
     },
     {
@@ -233,6 +233,30 @@
      "fecha_txt": "29 nov"
     },
     {
+     "titulo": "Votan sin luz en un colegio electoral de Granada",
+     "url": "https://www.lne.es/espana/2026/11/29/votan-luz-colegio-electoral-granada-136994524.html",
+     "fuente": "La Nueva España",
+     "resumen": "Un corte de luz ha dejado una de las anécdotas del día en un colegio de Granada. A última hora el colegio CEIP Miguel Hernández se ha quedado a oscuras y los votantes han tenido que ejercer su derecho ...",
+     "fecha": "2026-11-29T14:19:00+01:00",
+     "fecha_txt": "29 nov"
+    },
+    {
+     "titulo": "Un apagón deja sin luz un distrito de Granada: los ciudadanos se ven obligados a votar con las linternas de sus móviles",
+     "url": "https://www.msn.com/es-es/noticias/other/un-apag%C3%B3n-deja-sin-luz-un-distrito-de-granada-los-ciudadanos-se-ven-obligados-a-votar-con-las-linternas-de-sus-m%C3%B3viles/ar-AA2iuhx9",
+     "fuente": "20 minutos on MSN",
+     "resumen": "Un corte de luz en el distrito Norte de la ciudad de Granada ha alcanzado este domingo por la tarde al colegio Miguel Hernández en la zona de Casería de Montijo. El centro, una de las sedes electorale ...",
+     "fecha": "2026-11-29T12:45:50+01:00",
+     "fecha_txt": "29 nov"
+    },
+    {
+     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
+     "fuente": "Economía 3",
+     "resumen": "",
+     "fecha": "2026-11-29T01:54:41+01:00",
+     "fecha_txt": "29 nov"
+    },
+    {
      "titulo": "Una de cal y otra de arena: la CNMC niega a Red Eléctrica que cargue al sistema la defensa del apagón, pero incrementa los ingresos de la compañía",
      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZ2h2TTJYUVByc1pxVno4cUJ1WHZUby1DQllKZlJDaXZIMDRaa1RwQlZKODE4d19IWEFJWlN4OUhjaV9Ea3RIVEhqUlRhWG9wMldPY2NmRkpIOTdxdzRfdkZjeG5xV25aU0ZBRUdqTlRJaFFMS3czWlJfOEVSWE9ycG0zb1ppa2xiVGdaYXUtTzdHNnNrd0hWbTFSWE9jZFU3WUFLSWUxOFF2MllOVFJrcDRyb2xoNzhXeUs1dE93eGhmWThoOW9ZZWF6VFluemdIRnF2amd3SVNfSmo1WXlyR2VSVHlBTzZETU9KdjdDcUpGY3oyXzJQcERRWGM0R19TNUM3VUplRmlfS1RQN1hiV2I5YUM0d1RVLUtUUHhaWVVIWWl5TXZWV0Ftaw?oc=5",
      "fuente": "Híbridos y Eléctricos",
@@ -247,30 +271,6 @@
      "resumen": "",
      "fecha": "2026-11-25T13:00:40+01:00",
      "fecha_txt": "25 nov"
-    },
-    {
-     "titulo": "¿Ha habido finalmente un apagón en España? Qué ha pasado con la luz tras la hora anunciada del 17 de noviembre",
-     "url": "https://www.elpespunte.es/entretenimiento/ha-habido-finalmente-apagon-espana-que-ha-pasado-luz-hora-anunciada-17-noviembre/20261117204206162945.html",
-     "fuente": "El Pespunte",
-     "resumen": "La hora de las 20:20 ha llegado rodeada de rumores sobre un supuesto apagón mundial de 72 horas. Miles de personas se preguntan si finalmente se ha cortado ...",
-     "fecha": "2026-11-17T13:42:00+01:00",
-     "fecha_txt": "17 nov"
-    },
-    {
-     "titulo": "¿Habrá un apagón eléctrico hoy, 17 de noviembre, en España? La verdad sobre el supuesto corte de luz mundial de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRkNWUm5uTzhJUXlqUEJPYlU1djJhZUNJTkJKYWRrUnlHczc1NFFkcmxvUmNvQ1d5NkRiNmtIVS1ZWlZIZ0xXcjJVSEs1UFllaWRUSlJCSWdyeUJvcnNFaVVjNmFyR0JsWnlLcDZrNnZVQTFNaUdvS0V4OXpCTzJLNnh6V2lFSTZfeHlmYl82Y3IxRnAyMXBHNWhOcFF3Vm1xVGtFS1BkcWc1N1V0bmJFOUZLSUVaQzhvZ3dkU1p2dC1UOGpoaFVnSjljZGo5WTd3SWthSGNObEkwQ3kwMzN5Qw?oc=5",
-     "fuente": "El Pespunte",
-     "resumen": "",
-     "fecha": "2026-11-17T09:00:00+01:00",
-     "fecha_txt": "17 nov"
-    },
-    {
-     "titulo": "¿Está España preparada para otro apagón? Los protocolos y planes de emergencia que exige Bruselas",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzZxS1RPcy1wMDA4bXRiZmNLdmlrem9mWXE3eGJxbHdmaWNGUzliS3B0Q0YzNW5oMV9hVWoyRDNzVzlhSUNTMHlGU2k4bVZhS2N4aXZuM2haWDRHbUFxZEUweVF3Q0pUVHFQTlFodTJhZ3N6Q3pNdm41a3E5aUc0T2pVNU5GdVV3WEE4WjdRb0tOUmRESGkwTE8tX2owd25lUlRLWC1OZFZVdWJqMHRDU21obmNiNUZQVDRLZEg3b9IBvwFBVV95cUxOM25jYWMwcTdUaVV0LThISXJuQWhOY24wRWIwbDBuaGlfX05ReEI3NWlRbzZjY0diS0dxLWdBcWRJTGtWQy1GVlR4dU45V0NvakpoTFVKNkNRQ0lTUUl0VlllSlRURmJwRGdwOFVCakJ1b1dNZnFEbFpKYXpQWGhuOHBUem1abmVYd1VmOUlVY1A5QzFvOFJrZERhbW1MR0ZMV2hjbV92OTM0cFZjUk1sRzhaT1FLcXZ2bmdNRFA1aw?oc=5",
-     "fuente": "El Periódico",
-     "resumen": "",
-     "fecha": "2026-11-17T09:00:00+01:00",
-     "fecha_txt": "17 nov"
     }
    ]
   }
