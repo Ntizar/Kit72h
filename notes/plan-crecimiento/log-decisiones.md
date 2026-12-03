@@ -87,3 +87,5 @@
 | 2026-12-01 | mejor manta termica de emergencia | comparativa | encolado | Comparativa 1238 pal, 5 tipos de manta, 3 busquedas Amazon tag kit72h-21, 3 fuentes oficiales; elegida por ser la unica ejecutable no duplicada (score 23,6 <55) |
 | 2026-12-02 | como calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); propuesto, no redactado |
 | 2026-12-02 | evitar-tuberias-congeladas-sin-calefaccion | guia | encolado | Angulo nuevo frío/heladas: otra vez el ranking duplicado; guía de tuberías, hilo de agua y vaciado, 3 fuentes oficiales |
+| 2026-12-03 | que-llevar-en-el-coche-si-nieva-2026 | guia | propuesto | Play del dia: lista de coche para nevada, hueco real (no hay pieza de equipamiento coche/invierno); top 45,6 descartado por duplicar calentar-casa 1470 pal |
+| 2026-12-03 | que-llevar-en-el-coche-si-nieva-2026 | guia | encolado | Guia 1388 palabras, 6 internos verificados, 2 busquedas Amazon tag kit72h-21, 3 fuentes con URL 200 (AEMET/DGT/DGECHO) |
