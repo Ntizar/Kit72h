@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-04T04:10:45+01:00",
+  "actualizado": "2026-12-04T07:10:44+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/inundaciones España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -33,14 +33,6 @@
      "fuente": "El Colombiano",
      "resumen": "",
      "fecha": "2026-11-30T21:40:58+01:00",
-     "fecha_txt": "30 nov"
-    },
-    {
-     "titulo": "Gobiernos de varios países recomiendan preparar mochilas de emergencia para sobrevivir al menos 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX1NDclhMODUyd0phYTRVNXFocm5LRTh5aG5sbzBjajRDM2FmR1lQdG5mZUc3cnRnLXNiYmxRMThzSlFWQlo3Ti1WeGc0UjJzc1ktVkZkYy1LS1BYdmp1VjlvTUxZVmptbjVVOVBKcFloVkxmT2NFcE5zT2sxRW1zYmZjeUNzcFhISnN4WUJLdnM3UW5GS3p4cHlFbEFnY05VdVJySVViRlRoS2o0amk0cURrNWlXdjBmUXF4VTBNblQ5b1Z1cDExbE9uSXh2eXNnRkN5OXgtd2tjNlBzOUlaOWxlczFYN2Y4NTYw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-11-30T16:50:41+01:00",
      "fecha_txt": "30 nov"
     },
     {
@@ -74,6 +66,14 @@
      "resumen": "",
      "fecha": "2026-11-25T09:00:00+01:00",
      "fecha_txt": "25 nov"
+    },
+    {
+     "titulo": "Kit para 72 horas sin luz: lo básico que recomienda la Comisión Europea y cuánto aguanta cada aparato",
+     "url": "https://tarifaluzhora.es/noticias/kit-apagon-2026-72-horas-comision-europea-coste",
+     "fuente": "tarifaluzhora",
+     "resumen": "Las directrices europeas, las listas de Protección Civil y cuántas cargas de móvil y horas de luz da una batería externa de 10.000 mAh.",
+     "fecha": "2026-11-25T06:29:00+01:00",
+     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Incendios: dramática situación en España y Francia",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
+     "fuente": "DW.com",
+     "resumen": "",
+     "fecha": "2026-12-03T23:14:23+01:00",
+     "fecha_txt": "3 dic"
+    },
     {
      "titulo": "España acumula 302.096 hectáreas quemadas en lo que va de año, el 42,8% del total de la UE",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkZWWlBxelNFcDUxazVoZnFSbTlWQWdrRkhrRDh1RUVEU3J1ekFKVm9nYkQwUFBTU2hCUkthTTdOdXZnalExenB5aGxkSEdiRFRTYngwSHVsNXdrMHJGU2ViNGJBZUlTQXhUS19ObXZZRnBYaHQ4eXI2bWs3M19USElTcjhEcVh6bUI1eGxkTWE3OWxFam9vVUEwVC1oQjNxQ09VZ3RjdU9wMWV1eU5CbXRibXVjb1ZPZW5rMU42dHlNWktjdHZv0gHbAUFVX3lxTE5taV8teWphc084QXF0cTIyNHBuYnFsemZFZEIyVzc3Uk14YkpaNEVkbTdrMjhRSnB3UUNDLWJKTFc2bmNnRTJ2Vk9PZ0RRRWVhWWozbFh2aFVFUjRpcnFSRGotOHBaeGhFVmN3VjU2dFF0V1d5bmx4NG5tYXJ4R3dPTTRfdEphY0JNdHJkTHMzLTFWS0xJQk5PYkhEWXlXZ2hZak9vZEpHMTVwbktoZTBhWF92WU81U3hPcTlmNkVnS1NQeDU0N01saXJQVVZWSG0tTXAyZXBETGJzNA?oc=5",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-02T18:06:42+01:00",
      "fecha_txt": "2 dic"
-    },
-    {
-     "titulo": "La CE concede 22,2 millones de euros del Fondo de Solidaridad para ayudar a España tras los incendios forestales y la sequía",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOb3FlNG14VF84dGs2RWtHWUFoSTJIaGJJMXdpNjBPU0p0ZDUteTBOUnJkNGxIOWtoZUVFUGJBc2ZyVXBhNEtOai1jUDVxRWVMY3dGU25pb054T2RTY2FNU3lUM0ZWOXhIWmFpWGpVTHo3dWJMVFF1ZHA3dDlfc0thaU1uTnI1cjk1Q0huenAxTmYtV0ZiSVVDc3V2UFZLeE05anhSdlMwaUptekJXMS1TekhnSXlRRjN3MUFxd0VKZnFWaWJWYWdJRnA5aXJveXJjUUZXVkJ0RmpPSnV3aGFSYkNNdDRlcVVSVmJhNG9NVE9EVHhVSDNyd3lHUF9scGJJWW1HMHNxalE3Yk0?oc=5",
-     "fuente": "Mercacei",
-     "resumen": "",
-     "fecha": "2026-12-02T13:53:50+01:00",
-     "fecha_txt": "2 dic"
     }
    ]
   },
@@ -153,6 +153,30 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
+     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
+     "fuente": "ABC",
+     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
+     "fecha": "2026-12-03T17:00:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-03T09:05:17+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "España regula compensación fiscal por daños de inundaciones de octubre de 2026",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDh6SzFyUTJGMXhaUnBJaFR4UGhLQmk2d3JUU2U1SVhMbHh5SWJqNVQ3Qng0R29DSkxLVk5jVXR2bnF0TklKcXpPSHlBTDRkMWFxay1PcmFCeklpOERFbnphTHV1cFctdmJuZTRzaTZZeEtiVk4yZ1RwbGVSdEcxdFhkUWVySzFYNC16al9GU29jLVBrcDNsUQ?oc=5",
+     "fuente": "Columna Digital",
+     "resumen": "",
+     "fecha": "2026-12-03T07:48:44+01:00",
+     "fecha_txt": "3 dic"
+    },
     {
      "titulo": "Los incendios e inundaciones de 2026 afectaron a 250.606 hectáreas, 24.846 fincas y 4.589 edificaciones",
      "url": "https://www.larazon.es/sociedad/incendios-inundaciones-2026-afectaron-250606-hectareas-24846-fincas-4589-edificaciones_202612036b1134953ff32874f90a9289.html",
@@ -170,20 +194,20 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "El abogado que instó una campaña contra la jueza de la dana ya no ejerce de letrado",
-     "url": "https://elpais.com/noticias/gota-fria/",
-     "fuente": "EL PAÍS",
-     "resumen": "Esta dana está dejando “precipitaciones extraordinarias e históricas” de más de 700 litros en Alicante y de casi 600 en Valencia ...",
-     "fecha": "2026-12-02T08:18:00+01:00",
+     "titulo": "Incendios y crecidas en 2026 dañan 250.606 hectáreas y 24.846 fincas en España según registradores",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWkpOLXpjV3JNVElpb0drVEVzTDdsLTFQVENGbkY1c3JPSFVpU3F6bUlsRUF0bW1vNGs1bVJ0aldGWlhobnRFaG9kWWxycmIwVXY5UTJtLUpnUXRrZnAyVGRYY2NlRENHeVR6UGd4UWhRX2VON2VkRzEwZEdsdExMbzBJUm1LUGxiREhPeXUza3N6SGoxeWhOeURibVlfaGVRVkhGaUxNYW1KZDZ4djJYM1JHdUdRQTYtemNWQVlSZnlHYVRFc0RtQlBWSWdIX08xazFOLUtKNEF4bVpFTjBSOE5B0gHnAUFVX3lxTFAtLUt5cUFmMU9OWEFveWJmQ0QzcjFDZWNxU2dVZVRTc0dtS3BSQlRYbUtjeVhxTm1MSXN4MUtYZ2NMaUFITEYwQmZILUFJczJjWVBpSmxtM1NCcktjcW9lcWNndmF5eGZ5UUtHR1hPUkVacm1xNTdrdldSU0xxTlF5c3MwSXQ2WjVWRE5oRmNrOUNqWDRBZ0MxS2w5SF9FbE1fWnpXSlh5LWRZVnl0SE9yazhBenpWNk52SUR4cTExN3ZPeENReU9ZSHdBbEk4LWZwWHhDUllBdFlfSTFFcVpBWVJhZTZuYw?oc=5",
+     "fuente": "Diario en Positivo",
+     "resumen": "",
+     "fecha": "2026-12-02T18:09:28+01:00",
      "fecha_txt": "2 dic"
     },
     {
-     "titulo": "Mireya Esther Bueno cubana sobreviviente a la Dana en España: «El miedo va a estar siempre»",
-     "url": "https://www.cubanoticias360.com/mireya-esther-bueno-cubana-sobreviviente-a-la-dana-en-espana-el-miedo-va-a-estar-siempre/",
-     "fuente": "Cuba Noticias 360",
-     "resumen": "Mireya Esther Bueno llegó a España el 9 de abril de 2022 desde Cuba y en 2024 sobrevivió a la Dana en su piso en Valencia.",
-     "fecha": "2026-11-22T10:23:00+01:00",
-     "fecha_txt": "22 nov"
+     "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVRwcHRHSFhDUVpIeUtLcXlKSGRocEQ4cEY1aHN6NG9yOTdCWG1RbjNsdUtGWldhczFxR1JTT19rT0hNZFU2MkMzQnNkMl9RelBaa3kzTllHdmcycURINlBmc0JZZl9TTkw3VzZ4TkxfcUpqdFh1YjhaaW8zNTNRUDB4UmxNOEdtV2ExbzJ3Y19pSDUxR0FUcU5NQXZyYTlPWUt6OHAyLXltR0dRUnktZ0otTmN0akd2MlpQdVQxSEg0NUY1Yk1feWpRVThOWVZreklSV1VpWkFHU0dLbVdZ?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-02T18:06:42+01:00",
+     "fecha_txt": "2 dic"
     },
     {
      "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
@@ -192,30 +216,6 @@
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
-    },
-    {
-     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
-     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
-     "fuente": "laSexta",
-     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
-     "fecha": "2026-11-10T09:55:00+01:00",
-     "fecha_txt": "10 nov"
-    },
-    {
-     "titulo": "España prepara un sistema espacial para crear mapas de inundaciones en menos de 2 horas ante emergencias como la dana",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZWZ4N3dkYmQxeTRvNThZR1pUZmJIMWpmR0t2X0RZemotaHJWTGpGVmRUclZ5cjRkOUNDT05RZTBFT2hhX3lvT3FPSmxZRzREeWZvTEdna0VyM2h6bnlndkxYVG5Xa1oxNkc1dm5UN0Y3djV1S2tlMk9KbVRHVDZrUjhMcjVOaERXN3lSVGx4dXM4eFZwVWNIYUpqZXl4Rk5tbEo5aHA2YVFlZlRkSjN4YWtCaW45SWxpYUdQaDB2SmxGZw?oc=5",
-     "fuente": "20 Minutos",
-     "resumen": "",
-     "fecha": "2026-11-06T09:00:00+01:00",
-     "fecha_txt": "6 nov"
-    },
-    {
-     "titulo": "Los meteorólogos avisan: desde 2040 las lluvias torrenciales aumentarán el riesgo de inundaciones en España",
-     "url": "https://www.elespanol.com/ciencia/20261106/meteorologos-avisan-lluvias-torrenciales-aumentaran-riesgo-inundaciones-espana/1003744435488_0.html",
-     "fuente": "ESPAÑOL",
-     "resumen": "España puede recibir menos lluvia a lo largo del año y, al mismo tiempo, sufrir episodios mucho más violentos cuando finalmente llueva. Puede parecer contradictorio, pero es precisamente uno de los ...",
-     "fecha": "2026-11-05T22:29:00+01:00",
-     "fecha_txt": "5 nov"
     }
    ]
   },
@@ -225,7 +225,15 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el registro de la propiedad",
+     "titulo": "El legado de Corredor en Redeia: se va dejando el primer apagón total de la historia de España y enfrentada con las eléctricas",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRGNMLUlCV2JiVHpNN3dUTDhjUjNlQUV0cU02VlRZTjM3ZE1LbGlmd1BGWmpSc1J1VUtsUW96OXR1bGZzNW1uT1Q2WTFkMnNIRFh3QUN6S216VW5Va2Etd0tCR1VJOTNVLWpoYU81OC1HSVN5Rlh1R0RISGlhTnBiSkNjekg1S0tBVlhGd2JlWENmdkFHMG1LMGR6V2drdUY0OUdMZzN6ZlBEZVdocG5qeS1JbGY0U005eS1KV0JJeG9ycEhzNi1RNVBTRXF5bk1Wd1R4WWRVOXVkT2k4TWMxRDAzbVNYdUEwTmtQMWxUSHU5NVdfZ0pEZkljNzk0MUV2Wmg00gGIAkFVX3lxTFAzZm1qR1dabUZFQTljMjhpNzdLY1oxSHpiRzc5R202TElmSmFzRGdOWW1LS2ZkVlFjZkxKSHVzZFZJSFBoUzlodkh3UTZkbFRGVk9WTGhSdkVJeEpfWURZdFllNTh0LTRLRlBtTzV4bTFkZDVaT216UV9BYmI0SUFhZDRmR19ZOWliUi1DRldtdHVzdjdLNG9WcXFsQ19obENFMENldUVMRU9ZTUVGVHJWTXJZXzlGUjI4Q0hobW10MGFKdmhjUHhocHE1em5uOEVPSE5NNGJZZWxtcjBVT19uMzB0SVVySDlPbGdKRzBMaG55UDU1OFNnSlFkMm9sV2I1QUw2eFdreQ?oc=5",
+     "fuente": "El Español",
+     "resumen": "",
+     "fecha": "2026-12-04T05:00:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTd0NmtSQkx2MkJiTl9ibzRiSWlldXh5TVU3NHZURWZBY1ppQ09id3N4MDU4VHpSek4yR0hTcmF1eEd0NlQ3ZDMydEZEYjZaTE4wOWlSSGFRbTVJVncxN0tfNmNUNWtFY0x1M2pyZVVIY3phTU1CdlE3LWJhTC1EYTJaN0R3ZnNnb3dqVi1tQVhwYUJjLWV0NER0XzA0eHI5TzEwWEhhWUxxNjBsUlE?oc=5",
      "fuente": "RTVE.es",
      "resumen": "",
@@ -249,14 +257,6 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Nueva dimisión en la era post-Sánchez: Beatriz Corredor abandona Red Eléctrica",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM09jWFZQNTF0bUE1RkJYSDhrbWgxTWVoMnBuWER5NlNLeHMtc1VPWWY5V04wUm9OemNxbUpKSnItMTBvSUhxS1NXTW9xR1U4a1A2WVc0SEhoQU0wY2pQMkxTeFJpR1BOZEh2T19KQklVY0UxRGc5MDhqNXNkS21VZDhJOWdEVnZjVDhxTTRoRThDTnJpa1g0MHlCUDdEeTdvOUl3amtHOGxKMjZ2dlcwN2tmeXpYR3M?oc=5",
-     "fuente": "Hoy Aragón",
-     "resumen": "",
-     "fecha": "2026-12-03T10:46:42+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "Beatriz Corredor abandonará Red Eléctrica y solicita volver a su plaza en el Registro de la Propiedad de Madrid",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdTFPaXhxOXVVN2tUcWR5eVY4Q0VoTlNyQ1VBUzRuOTBpMXpvVzF2VzlGMzZvX3YtYTlIQW5VX3NIVVpkZF8wTDE1a0UyTFB1dHRRTnRzVUk4SGVqdjlDV0Fjc3RrRExZWlhFNmY3YzVXanF2MDBaSDJCNFJWMmZoQnAwdjRNSlhCaWJzaU13X3l0VDJTUk54Y0o3UFFsWDhXemtkS3l0SFg2Zk1YMjNrbmVweGh1MktUMC1aZTJtSmhhNjRTS1JqWklkdEVIc0ZhYXFOdWtIT3F2WW8ycGhLZTJPVnhMRUJhek5BTmIzMjNDSmd2VXRuaNIB-AFBVV95cUxOU05XX2JWOHJBZ3VtRUZlZHBWT21HdjE4NmxZZXdMbzc2RGhjcWJETU54WWhDVHkwdDJ4cVFrZ0lOTGp6T3RRcHZycEtkYkg0UDZsQUpudnRrZGQwOThlYWlNOE1Qclh3Zm5RWVFqMGJLdU5HWF9CTE5PQ1BZa3ZXREZRY1BUWGRONXBkREt6T3lZbWR4ODZXa2l1NnRXNTNSMWhGUGVDTHFJVzNuWTV2UlZfRmF4d3pqR2JvUlFibm9JLUdRLWw1aFcwd3lETHJXenVxd3R3WGVxclJteUJoTGtxTldpWGpmQXN6UDBTdm9SSXkxWmc5eg?oc=5",
      "fuente": "Onda Cero",
@@ -265,27 +265,27 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Beatriz Corredor dimite de Red Eléctrica dejando un apagón, el 86,5% de las subestaciones saturadas y un aumento de los costes",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbG5CbUVlR2ZHYXd5QnVHX3gwT2Y4a3YtWWd1MVJFd3BrTFhHbmtnQXdDalRtdUh3cWhEOHNlU1BrN3dwZ2dQMWRIVXpDaV92UHRab1VQOEZFcW9VWDdXOTFrZ1hwc0s3MGh1a1RmWjRUckxfdDQyUnV2dkpOUnlSc0JNV1g1anN4T2xDczR6T3ZOU2dTVmQza2RpbDN1V0NERUJCSEQ3MF9ReE01NHQ3VGk2RkFGSzF5NkYybU56R2RJZUI4cndsbXRkYzhRQXdMb0RLazdvbWhoMk1Md3c?oc=5",
-     "fuente": "La Bandera",
-     "resumen": "",
-     "fecha": "2026-12-03T10:32:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "¡Huyen como ratas! Beatriz Corredor, la del apagón, deja Red Eléctrica",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLVNuc1o1aG9lVkNnd3VvMUtzTEhYV3MzQkh5Q29CZi1CX3gyNl9tMTVTMVduUGdJa2hyN3JUWTdYLXJZLVBEQlRMdnN1OTZlSUJLMFBzV0cxb215QnUtdzhlcklldHpncmlMZWU4S0Nsd01zcjFUenBiXzlpdUhmdnBKRlFGYmhfVDRodEQzRTFQRHFCUUdzVTg1UjVyeGVCNEZUZHhYQW0wRW1DcUdmQnhXRW03QzdUTl9SX1haeEw0cHFORFBZ0gHLAUFVX3lxTE1icnN5SThpblJGRnlkSnQ3M0RyakQ4Vm8zeXczQnkzQkFLVXI5dDUzTHJqMEQwcHNCV1lhcENlWVYwQzUtdEs5Sjh3Y1J2Vm9oazFpMGhzVGtEQWpPc2pkMzZFZlp2ZEpPaU9pS2JOTjBTTjBIUkthbmx6UlAySEh5RWlEOXpENEk0enFDR0RHYWh3c283RVh0UVh1QTRBaGcwek1lYmo0V0NfaXdGYlprUEtQMUIyQ2U0Y3NRR0lTYjMyTFhmUDVRcDFR?oc=5",
-     "fuente": "Periodista Digital",
-     "resumen": "",
-     "fecha": "2026-12-03T10:31:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "Beatriz Corredor, la cara visible del apagón en 2025, deja la presidencia de Red Eléctrica para volver a su puesto como registradora",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONlF4T293Mm56MWhnSzZhaDU0ZWtQdGlEMlgxbGk3R0ptYXl4UnQxVU9TSHBSdUEwVzluVE44X1Q3U1dWMTNpN1hsQzVRQkhnd3Aza29WdXdEU2lqQ2d1blRXOWFIWDRyaHFIajhoVEJFbDZfdFlUSXZjNHZ2aS1Ib3BIRXE3LWxzcEsxSjB1cW40TDZ0dVEtWlFBWmJaQ0huRmlGQTg3WGlfU2NFU0hrSk9xaVdoOTNEc09GYXh0eUpvOEdFMU1NUDcwUEhKN0FKLWpGVFBVRURZWG0xN19ZeVdaQ2czc2g4ZmFuZXJhcnQ?oc=5",
      "fuente": "101TV",
      "resumen": "",
      "fecha": "2026-12-03T10:20:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "El consejero delegado de la Red Eléctrica británica dimite entre temores de un apagón como el español",
+     "url": "https://www.eldebate.com/economia/20261203/consejero-delegado-red-electrica-britanica-dimite-entre-temores-apagon-como-espanol_488332.html",
+     "fuente": "El Debate",
+     "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
+     "fecha": "2026-12-03T09:16:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor abandona Redeia tras el apagón y la derrota electoral de Sánchez",
+     "url": "https://www.esdiario.com/nacional/261203/204657/beatriz-corredor-abandona-redeia-apagon-derrota-electoral-sanchez.html",
+     "fuente": "ESdiario",
+     "resumen": "La presidenta de Red Eléctrica ha solicitado reincorporarse como registradora de la propiedad en Madrid a partir de enero. Su marcha anticipada llega tras el apagón nacional y el cambio político del 2 ...",
+     "fecha": "2026-12-03T04:11:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
