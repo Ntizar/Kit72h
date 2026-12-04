@@ -89,3 +89,5 @@
 | 2026-12-02 | evitar-tuberias-congeladas-sin-calefaccion | guia | encolado | Angulo nuevo frío/heladas: otra vez el ranking duplicado; guía de tuberías, hilo de agua y vaciado, 3 fuentes oficiales |
 | 2026-12-03 | que-llevar-en-el-coche-si-nieva-2026 | guia | propuesto | Play del dia: lista de coche para nevada, hueco real (no hay pieza de equipamiento coche/invierno); top 45,6 descartado por duplicar calentar-casa 1470 pal |
 | 2026-12-03 | que-llevar-en-el-coche-si-nieva-2026 | guia | encolado | Guia 1388 palabras, 6 internos verificados, 2 busquedas Amazon tag kit72h-21, 3 fuentes con URL 200 (AEMET/DGT/DGECHO) |
+| 2026-12-04 | cómo calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplicado de calentar-casa-sin-electricidad-invierno (1470 pal, 16-nov); propuesta real = revamp manual de esa URL con la seccion de fugas d |
+| 2026-12-04 | tapar-filtraciones-frio-ventanas-sin-obras | guia | encolado | Angulo nuevo frio: conservar calor tapando fugas (1184 pal), 5 blog + 3 kit verificados en 200, 3 fuentes IDAE/AEMET/ProteccionCivil 200, Amazon solo s/?k con t |
