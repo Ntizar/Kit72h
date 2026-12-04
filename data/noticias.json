@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-04T10:10:46+01:00",
+  "actualizado": "2026-12-04T13:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -178,6 +178,14 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "España regula compensación fiscal por daños de inundaciones de octubre de 2026",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUDh6SzFyUTJGMXhaUnBJaFR4UGhLQmk2d3JUU2U1SVhMbHh5SWJqNVQ3Qng0R29DSkxLVk5jVXR2bnF0TklKcXpPSHlBTDRkMWFxay1PcmFCeklpOERFbnphTHV1cFctdmJuZTRzaTZZeEtiVk4yZ1RwbGVSdEcxdFhkUWVySzFYNC16al9GU29jLVBrcDNsUQ?oc=5",
+     "fuente": "Columna Digital",
+     "resumen": "",
+     "fecha": "2026-12-03T07:48:44+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "Los incendios e inundaciones de 2026 afectaron a 250.606 hectáreas, 24.846 fincas y 4.589 edificaciones",
      "url": "https://www.larazon.es/sociedad/incendios-inundaciones-2026-afectaron-250606-hectareas-24846-fincas-4589-edificaciones_202612036b1134953ff32874f90a9289.html",
      "fuente": "La Razón",
@@ -194,14 +202,6 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Inundaciones y cortes de carretera en Galicia por las lluvias, sin daños personales",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3ZrWUEwVEFsN2xDRGNRU21kTnZiNURIU0Y2bVcybWFTaVY5dy05VjZxdGpZUnM5Tk52WHpOOEJGejRNQzlMN1d6WDA0aDRQc1RDOHAzdzlpcFlSWEU2R2RoNFdDY3U2ZmxzSlBxTGpWWllOUl90LXQyZWhsb3ZfZ1hnRG9DVG1XSV9tTVVkeXl1SjFyZmp0MmFnR0V0S0xPRXA4ZXhOeTdiQVpjUEdYakJBNGpjNmZRZVNxNnp1UEd3UDNVNnlMX1NVenp5dU3SAeoBQVVfeXFMTUdtTkVjeUN3dzR1VzNxQ3laY3hPN0NHMHdiOW5tYWlfVk4xNEJPd25wRWNMX0dsWVVkRmpkRUxTd200a1ZPZzZXZG9iLXdpTldQS2ZJbjJWWjFzd3NWZUNZMTl5NUxieFhaZU96VEZ2b2JiT0Nqa1QwckpIMFM0b3VHRC13RWtQVWdCdWlkckJRVHN5WjdrSmhidVJERWlwSUNHM2E5Qmw1bThKVkdUSGFyZmVNenBWOVFyRTVoZWZ3ZEFuMl9KZVZoODQxd3B1eEZnXzNNem1HX2poSkZ2WU1sZjBWM0xIVlRR?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
-    },
-    {
      "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
      "fuente": "Telecinco",
@@ -210,12 +210,12 @@
      "fecha_txt": "15 nov"
     },
     {
-     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
+     "titulo": "Las borrascas Bruna y Charles ponen en alerta a España: lluvias torrenciales, fuertes vientos y riesgo de inundaciones",
+     "url": "https://www.lasexta.com/tecnologia-tecnoxplora/ciencia/borrascas-bruna-charles-ponen-alerta-espana-lluvias-torrenciales-fuertes-vientos-riesgo-inundaciones_202611106af34c8e9a31a65adcd747a4.html",
+     "fuente": "laSexta",
+     "resumen": "Este miércoles día 11 será uno de los días más complicados, pero la situación podría empezar a mejorar a partir del jueves.",
+     "fecha": "2026-11-10T09:55:00+01:00",
+     "fecha_txt": "10 nov"
     }
    ]
   },
@@ -249,14 +249,6 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Nueva dimisión en la era post-Sánchez: Beatriz Corredor abandona Red Eléctrica",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM09jWFZQNTF0bUE1RkJYSDhrbWgxTWVoMnBuWER5NlNLeHMtc1VPWWY5V04wUm9OemNxbUpKSnItMTBvSUhxS1NXTW9xR1U4a1A2WVc0SEhoQU0wY2pQMkxTeFJpR1BOZEh2T19KQklVY0UxRGc5MDhqNXNkS21VZDhJOWdEVnZjVDhxTTRoRThDTnJpa1g0MHlCUDdEeTdvOUl3amtHOGxKMjZ2dlcwN2tmeXpYR3M?oc=5",
-     "fuente": "Hoy Aragón",
-     "resumen": "",
-     "fecha": "2026-12-03T10:46:42+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "Beatriz Corredor abandonará Red Eléctrica y solicita volver a su plaza en el Registro de la Propiedad de Madrid",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdTFPaXhxOXVVN2tUcWR5eVY4Q0VoTlNyQ1VBUzRuOTBpMXpvVzF2VzlGMzZvX3YtYTlIQW5VX3NIVVpkZF8wTDE1a0UyTFB1dHRRTnRzVUk4SGVqdjlDV0Fjc3RrRExZWlhFNmY3YzVXanF2MDBaSDJCNFJWMmZoQnAwdjRNSlhCaWJzaU13X3l0VDJTUk54Y0o3UFFsWDhXemtkS3l0SFg2Zk1YMjNrbmVweGh1MktUMC1aZTJtSmhhNjRTS1JqWklkdEVIc0ZhYXFOdWtIT3F2WW8ycGhLZTJPVnhMRUJhek5BTmIzMjNDSmd2VXRuaNIB-AFBVV95cUxOU05XX2JWOHJBZ3VtRUZlZHBWT21HdjE4NmxZZXdMbzc2RGhjcWJETU54WWhDVHkwdDJ4cVFrZ0lOTGp6T3RRcHZycEtkYkg0UDZsQUpudnRrZGQwOThlYWlNOE1Qclh3Zm5RWVFqMGJLdU5HWF9CTE5PQ1BZa3ZXREZRY1BUWGRONXBkREt6T3lZbWR4ODZXa2l1NnRXNTNSMWhGUGVDTHFJVzNuWTV2UlZfRmF4d3pqR2JvUlFibm9JLUdRLWw1aFcwd3lETHJXenVxd3R3WGVxclJteUJoTGtxTldpWGpmQXN6UDBTdm9SSXkxWmc5eg?oc=5",
      "fuente": "Onda Cero",
@@ -265,27 +257,35 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Beatriz Corredor dimite de Red Eléctrica dejando un apagón, el 86,5% de las subestaciones saturadas y un aumento de los costes",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbG5CbUVlR2ZHYXd5QnVHX3gwT2Y4a3YtWWd1MVJFd3BrTFhHbmtnQXdDalRtdUh3cWhEOHNlU1BrN3dwZ2dQMWRIVXpDaV92UHRab1VQOEZFcW9VWDdXOTFrZ1hwc0s3MGh1a1RmWjRUckxfdDQyUnV2dkpOUnlSc0JNV1g1anN4T2xDczR6T3ZOU2dTVmQza2RpbDN1V0NERUJCSEQ3MF9ReE01NHQ3VGk2RkFGSzF5NkYybU56R2RJZUI4cndsbXRkYzhRQXdMb0RLazdvbWhoMk1Md3c?oc=5",
-     "fuente": "La Bandera",
-     "resumen": "",
-     "fecha": "2026-12-03T10:32:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "¡Huyen como ratas! Beatriz Corredor, la del apagón, deja Red Eléctrica",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLVNuc1o1aG9lVkNnd3VvMUtzTEhYV3MzQkh5Q29CZi1CX3gyNl9tMTVTMVduUGdJa2hyN3JUWTdYLXJZLVBEQlRMdnN1OTZlSUJLMFBzV0cxb215QnUtdzhlcklldHpncmlMZWU4S0Nsd01zcjFUenBiXzlpdUhmdnBKRlFGYmhfVDRodEQzRTFQRHFCUUdzVTg1UjVyeGVCNEZUZHhYQW0wRW1DcUdmQnhXRW03QzdUTl9SX1haeEw0cHFORFBZ0gHLAUFVX3lxTE1icnN5SThpblJGRnlkSnQ3M0RyakQ4Vm8zeXczQnkzQkFLVXI5dDUzTHJqMEQwcHNCV1lhcENlWVYwQzUtdEs5Sjh3Y1J2Vm9oazFpMGhzVGtEQWpPc2pkMzZFZlp2ZEpPaU9pS2JOTjBTTjBIUkthbmx6UlAySEh5RWlEOXpENEk0enFDR0RHYWh3c283RVh0UVh1QTRBaGcwek1lYmo0V0NfaXdGYlprUEtQMUIyQ2U0Y3NRR0lTYjMyTFhmUDVRcDFR?oc=5",
-     "fuente": "Periodista Digital",
-     "resumen": "",
-     "fecha": "2026-12-03T10:31:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "Beatriz Corredor, la cara visible del apagón en 2025, deja la presidencia de Red Eléctrica para volver a su puesto como registradora",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONlF4T293Mm56MWhnSzZhaDU0ZWtQdGlEMlgxbGk3R0ptYXl4UnQxVU9TSHBSdUEwVzluVE44X1Q3U1dWMTNpN1hsQzVRQkhnd3Aza29WdXdEU2lqQ2d1blRXOWFIWDRyaHFIajhoVEJFbDZfdFlUSXZjNHZ2aS1Ib3BIRXE3LWxzcEsxSjB1cW40TDZ0dVEtWlFBWmJaQ0huRmlGQTg3WGlfU2NFU0hrSk9xaVdoOTNEc09GYXh0eUpvOEdFMU1NUDcwUEhKN0FKLWpGVFBVRURZWG0xN19ZeVdaQ2czc2g4ZmFuZXJhcnQ?oc=5",
      "fuente": "101TV",
      "resumen": "",
      "fecha": "2026-12-03T10:20:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "El consejero delegado de la Red Eléctrica británica dimite entre temores de un apagón como el español",
+     "url": "https://www.eldebate.com/economia/20261203/consejero-delegado-red-electrica-britanica-dimite-entre-temores-apagon-como-espanol_488332.html",
+     "fuente": "El Debate",
+     "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
+     "fecha": "2026-12-03T09:16:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor abandona Redeia tras el apagón y la derrota electoral de Sánchez",
+     "url": "https://www.esdiario.com/nacional/261203/204657/beatriz-corredor-abandona-redeia-apagon-derrota-electoral-sanchez.html",
+     "fuente": "ESdiario",
+     "resumen": "La presidenta de Red Eléctrica ha solicitado reincorporarse como registradora de la propiedad en Madrid a partir de enero. Su marcha anticipada llega tras el apagón nacional y el cambio político del 2 ...",
+     "fecha": "2026-12-03T04:11:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
