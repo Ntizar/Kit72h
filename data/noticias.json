@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-04T22:10:45+01:00",
+  "actualizado": "2026-12-05T01:11:00+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError"
  },
  "temas": [
   {
@@ -83,6 +83,22 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Soltaron 9 bisontes europeos en un parque natural de España para combatir el cambio climático y reducir el riesgo de incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHU4aW5PMTA4RGttVDVpWUUyREJ2dElDWkk0MndobjZfTUNaNEFycTU3WUpENmhYQlQ5QTR4VzlyaWYwZ0JsTnFoOTNSbUltLVJOSVdMNkI1c3ZJUTM0a1FLRlpSY2tsMjhhOGZxbGIzakZ0N0xTd3V2YUU5MklhUnZjSWdiUFMzWER2aTdZUHBXOG1BVGZrWmQ0RlpjM3M4MWRxaDBEQkM3RmdIX3FRRHlESTZUanhockdmcFpZVVNkdk5JQXZCbjlYSjdCbk9FdU9lOHpJRUF5THdtc3ktQmVQZFR6TGJfUFJjQWxzNWtCZmt1SWdCRdIBjAJBVV95cUxOVFBaTTJHWjRjZ2IwS1JlQlBzLTNja0tFcnVGcUZJaEFZVzVqckpJQW5GUjhqRWs4VmRRWUlTc2hhcWllSWdfM2p2S1RPbDN0dzlmR3VwSXpnUGhXZXJHeXBPSUtDalZQMm10Ujk3NVM2VGM5VEhUYzRkc0J6cXFjbnM0OVA1ejJwNUVtVDVlZmVRdG8xVWhNbEh2RndWNFZ1QVd1MDJNZUFZRUdESExPbFF2ZURiWE9tWGlaWUhHYmd5OER4UXhLelFDWlNWVGFXRXlXOFdNRGhBdzdkRGZ2Q1d6c0dGZ2dxZWtlczJ1V3NQazVnaWNoZFY5eUplSXZZSGZWdGxUSkhnZXp3?oc=5",
+     "fuente": "TN",
+     "resumen": "",
+     "fecha": "2026-12-04T23:10:38+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Liberan 9 bisontes en un parque natural de España para controlar la vegetación, reducir el riesgo de incendios forestales y recuperar la biodiversidad",
+     "url": "https://larepublica.pe/mundo/2026/12/04/liberan-9-bisontes-en-un-parque-natural-de-espana-para-controlar-la-vegetacion-reducir-el-riesgo-de-incendios-forestales-y-recuperar-la-biodiversidad-45652",
+     "fuente": "La República",
+     "resumen": "Los investigadores seguirán de cerca el comportamiento y adaptación de los bisontes al clima mediterráneo, con el fin de evaluar su impacto en la biodiversidad y la economía local.",
+     "fecha": "2026-12-04T14:51:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "La Comisión Islámica condena un \"incendio intencionado\" en una mezquita de Zaragoza que la Policía investiga como robo con fuerza",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmhwZDVpb2J0N00wQUVWQ1hoaC1oaS0tejFxLUctTlBLNGVOZVlIaVB1VzhTdmNlc0ROVVF5ZEtRS2djX1pzRkJ3V3M2SUpENUx2TWhfYTZRSm5aYmFmRDlualk3aVJyd2Z0eUFfbFFrNFZZRTZINnhMRWJLSmVHWHlqTW40T25TTTlxT2szOHo1ejBqRUJmaHEwTFJXZ1NwNG5UNm84ajNYWjI1Sy1RWjk1TXNQWjZmS2FGc2V2d1hfNVI2NXMySDFQR0fSAdIBQVVfeXFMTzAxM2QxRmNqNksyamFPcllvSmwxcDNPaGRBa0hUS1k0d1RrR0ZZZjNIV2FCYmFNclZDVHFyUTZUX1A4anpWcndHRnliNHpILVpKY3plOTNYX1h6LTk1TkFBdmVfeFVobXRoOGZWb25FNGg4cXJQTTFjRE9PUjFZVG9fWGQwVzZlNUF6SjU2N1c5cjVtSG50M3VNUWdHVDRPZ09SakFhdjZLa2FLc0dkY0g2LU1KaTFDRHZ3cVJHeFB5QTF4ZjJFMkFCcVJIN1NhMGxn?oc=5",
      "fuente": "El Periódico de Aragón",
@@ -129,22 +145,6 @@
      "resumen": "En 2025, los incendios afectaron en España a 354.746,67 hectáreas de superficie forestal. «El peor balance de los últimos treinta años», lo llama el BOE de este jueves. La frase está en el preámbulo d ...",
      "fecha": "2026-12-03T08:31:00+01:00",
      "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
-     "url": "https://www.europapress.es/sociedad/noticia-incendios-crecidas-2026-afectan-250606-hectareas-24846-fincas-espana-registradores-20261202180642.html",
-     "fuente": "Europa Press",
-     "resumen": "Los principales incendios forestales e inundaciones analizados en España durante 2026 han afectado a 250.606 hectáreas, 24.846 fincas registrales y 4.589 edificaciones, según los datos del Portal ...",
-     "fecha": "2026-12-02T11:06:00+01:00",
-     "fecha_txt": "2 dic"
-    },
-    {
-     "titulo": "Bruselas adelanta 22,2 millones de euros a España en ayudas por los incendios forestales del verano",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdDBmV2hXd0I1bzlELWlDZEp4TGg3U1Rja1ZlaWdaX3lYZjNxaURpS0htNWJkdlFyQldwTnl3MmViRjhVNVVmMm8zZ0k2Q3NkYm9MVEwybUpUV1Nkb1BVZjE4b1ZQQW03UGU5QUM4cXFqU0VTSHRaZ01HLTk2T0EydGtoQXRTdXdiTFVOUEEzYXI5WkllbnlJSjZxYkd2bWlIa2lLTlE4UHVIcm5UUlZVMFhqa3BqTXJyUG5GNGk1cC1QNVpOVmkyaUtMeXhEbml3WjZiNmMzanY2NjY5d0JyWkx6czBkek5IWjAzNnYzTjdHOVZL?oc=5",
-     "fuente": "Europa Press",
-     "resumen": "",
-     "fecha": "2026-12-01T12:38:45+01:00",
-     "fecha_txt": "1 dic"
     }
    ]
   },
