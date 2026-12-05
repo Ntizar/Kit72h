@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-05T04:10:46+01:00",
+  "actualizado": "2026-12-05T07:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFdRemxtbkt3QVRmM1pkVmZ5RXNTQWtVZ0F3TV9lWi0za3FCLWpjVzRGQU8zTEtCS0dzWDJ6RUdYUU5wVEkwMHFzRXJXT19ycVRfemY0Q3E4RGVjOHJ2alV3ZUdPS1Y1bzN3NF9wOWFvRjZwM1dNUW5JRGdfVXE2OWFnUTZuOWRiNE5WaUVwWmZCLWpPYV9aY0JvSkVsenYtbzBOc3MtaEw1LWNDdEtPY2VuUzFFcnlaVXBkMGdPUWRDOGtlRnN0dzY1Rl9uLTjSAdQBQVVfeXFMTUNrNHc2NTlkTjVGU2F0WlpIRi0wSnFMRW1yQ3NvUTg2ZHlRQmJGaXRFb0o0bUYwOEd6UXJOTHRwc0E5T1g5c1ZUanVoMWFRdllyUDRPanNreVJrd3ZSQkdhWkhNNFEtc2tvb3oxOUU4TXZCSjBCVmVoLXdaUHdVeWRibVZ2aU03TGYtcGZsWWV1RURUTWF2ME1XTzZtdkJWNldBOUUxdzdlNS1JMEhidmhXeTRHdnliQXNMWWxhNkFGZklFNkh5MnNrZHRuTUhRVjhyVnA?oc=5",
+     "fuente": "SI SAN JUAN",
+     "resumen": "",
+     "fecha": "2026-12-05T05:44:00+01:00",
+     "fecha_txt": "5 dic"
+    },
     {
      "titulo": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días",
      "url": "https://itongadol.com/internacionales/la-orden-secreta-a-los-ciudadanos-les-dijeron-que-es-por-72-horas-pero-a-los-empleados-del-gobierno-britanico-por-siete-dias",
@@ -66,14 +74,6 @@
      "resumen": "Cada vez más gobiernos europeos piden a sus ciudadanos que se preparen para desastres y otras contingencias. Tras varios incidentes inesperados, muchos están haciendo caso.",
      "fecha": "2026-11-26T17:00:00+01:00",
      "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "Así es como debes preparar tu kit de supervivencia ante una posible crisis como aconseja la UE",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NY09Wb1VtQkpFMWxDeDlfdFlVdm1WNVFFQnV3bzFnSkJNeFhxQU1PVDZXdkl6czlPYU5qX0duaWhMcjg5X2lOQWQwWXRSNFdSYnBMaDduV3huRWthajZ6ZmFJRVR0TUhQWTJRcHRURll6THN1S3Q0Ti1n0gGOAUFVX3lxTE1vSTVVUHF3NVp6T21sWkxoUU1xb0hJekZsWEpZd1MwUU5Qc3VTVGtVYXFhU0IyZ04zRXgzNU4tc3VLR0RWZVZNX0U1elRGNFFwMjVwbUNMS2NkYUNKVXI1RmdCdUJ5d1g1Um5qTlhoMWVrQzF6M0JRaGEwS0lrTjNHaVVrQW1HMXhjajJpcGc?oc=5",
-     "fuente": "EL PAÍS",
-     "resumen": "",
-     "fecha": "2026-11-25T09:00:00+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -115,14 +115,6 @@
      "fecha_txt": "4 dic"
     },
     {
-     "titulo": "Incendios: dramática situación en España y Francia",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
-     "fuente": "DW.com",
-     "resumen": "",
-     "fecha": "2026-12-03T23:14:23+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "España acumula 302.096 hectáreas quemadas en lo que va de año, el 42,8% del total de la UE",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkZWWlBxelNFcDUxazVoZnFSbTlWQWdrRkhrRDh1RUVEU3J1ekFKVm9nYkQwUFBTU2hCUkthTTdOdXZnalExenB5aGxkSEdiRFRTYngwSHVsNXdrMHJGU2ViNGJBZUlTQXhUS19ObXZZRnBYaHQ4eXI2bWs3M19USElTcjhEcVh6bUI1eGxkTWE3OWxFam9vVUEwVC1oQjNxQ09VZ3RjdU9wMWV1eU5CbXRibXVjb1ZPZW5rMU42dHlNWktjdHZv0gHbAUFVX3lxTE5taV8teWphc084QXF0cTIyNHBuYnFsemZFZEIyVzc3Uk14YkpaNEVkbTdrMjhRSnB3UUNDLWJKTFc2bmNnRTJ2Vk9PZ0RRRWVhWWozbFh2aFVFUjRpcnFSRGotOHBaeGhFVmN3VjU2dFF0V1d5bmx4NG5tYXJ4R3dPTTRfdEphY0JNdHJkTHMzLTFWS0xJQk5PYkhEWXlXZ2hZak9vZEpHMTVwbktoZTBhWF92WU81U3hPcTlmNkVnS1NQeDU0N01saXJQVVZWSG0tTXAyZXBETGJzNA?oc=5",
      "fuente": "La Razón",
@@ -145,6 +137,14 @@
      "resumen": "En 2025, los incendios afectaron en España a 354.746,67 hectáreas de superficie forestal. «El peor balance de los últimos treinta años», lo llama el BOE de este jueves. La frase está en el preámbulo d ...",
      "fecha": "2026-12-03T08:31:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "España acumula 302.096 ha quemadas hasta el 2 de diciembre, el 42,8% del total de la UE, según Copernicus",
+     "url": "https://www.msn.com/es-es/noticias/otras/espa%C3%B1a-acumula-302096-ha-quemadas-hasta-el-2-de-diciembre-el-428-del-total-de-la-ue-seg%C3%BAn-copernicus/ar-AA2iMqbU",
+     "fuente": "Europa Press on MSN",
+     "resumen": "MADRID, 3 (EUROPA PRESS) España ha registrado un total de 302.096 hectáreas quemadas desde el 1 de enero hasta el 2 de diciembre de 2026, según el Sistema de Información de Incendios Forestales de la ...",
+     "fecha": "2026-12-03T03:50:18+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -159,14 +159,6 @@
      "fuente": "Meteored España",
      "resumen": "",
      "fecha": "2026-12-04T14:01:21+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Calor extremo, sequía e inundaciones: el verano de 2026 podría costar a España más de 38.500 millones de euros hasta 2030",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXZfN19sZWZBbE9WN2lBRk5BMFNDUnRaWWhWclNxR2pTRkNjSXM4SWxsTXBKcnVPZ3pBUVFvNWxSMWVFMF8xZzB2emtVelg5VDIyeEY2Vm1MeUNoMUtVRHZIeGdteUtQWVlZX2I2WEdvTm5DVU5WMTdIQ3JYdHlKSDRNR0tPY19VTm5pbWN3UVFMMU5CNHF5VFA4U1Z1V1NsV2J6cA?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-04T09:06:43+01:00",
      "fecha_txt": "4 dic"
     },
     {
@@ -202,17 +194,25 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
-     "fuente": "EWTN News",
-     "resumen": "",
-     "fecha": "2026-11-17T09:00:00+01:00",
-     "fecha_txt": "17 nov"
-    },
-    {
      "titulo": "Inundaciones y cortes de carretera en Galicia por las lluvias, sin daños personales",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3ZrWUEwVEFsN2xDRGNRU21kTnZiNURIU0Y2bVcybWFTaVY5dy05VjZxdGpZUnM5Tk52WHpOOEJGejRNQzlMN1d6WDA0aDRQc1RDOHAzdzlpcFlSWEU2R2RoNFdDY3U2ZmxzSlBxTGpWWllOUl90LXQyZWhsb3ZfZ1hnRG9DVG1XSV9tTVVkeXl1SjFyZmp0MmFnR0V0S0xPRXA4ZXhOeTdiQVpjUEdYakJBNGpjNmZRZVNxNnp1UEd3UDNVNnlMX1NVenp5dU3SAeoBQVVfeXFMTUdtTkVjeUN3dzR1VzNxQ3laY3hPN0NHMHdiOW5tYWlfVk4xNEJPd25wRWNMX0dsWVVkRmpkRUxTd200a1ZPZzZXZG9iLXdpTldQS2ZJbjJWWjFzd3NWZUNZMTl5NUxieFhaZU96VEZ2b2JiT0Nqa1QwckpIMFM0b3VHRC13RWtQVWdCdWlkckJRVHN5WjdrSmhidVJERWlwSUNHM2E5Qmw1bThKVkdUSGFyZmVNenBWOVFyRTVoZWZ3ZEFuMl9KZVZoODQxd3B1eEZnXzNNem1HX2poSkZ2WU1sZjBWM0xIVlRR?oc=5",
      "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-11-15T09:00:00+01:00",
+     "fecha_txt": "15 nov"
+    },
+    {
+     "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
+     "fuente": "Telecinco",
+     "resumen": "",
+     "fecha": "2026-11-15T09:00:00+01:00",
+     "fecha_txt": "15 nov"
+    },
+    {
+     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
+     "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
