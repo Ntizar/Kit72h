@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-05T07:10:45+01:00",
+  "actualizado": "2026-12-05T10:10:44+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/corte de luz España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -13,11 +13,11 @@
    "items": [
     {
      "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFdRemxtbkt3QVRmM1pkVmZ5RXNTQWtVZ0F3TV9lWi0za3FCLWpjVzRGQU8zTEtCS0dzWDJ6RUdYUU5wVEkwMHFzRXJXT19ycVRfemY0Q3E4RGVjOHJ2alV3ZUdPS1Y1bzN3NF9wOWFvRjZwM1dNUW5JRGdfVXE2OWFnUTZuOWRiNE5WaUVwWmZCLWpPYV9aY0JvSkVsenYtbzBOc3MtaEw1LWNDdEtPY2VuUzFFcnlaVXBkMGdPUWRDOGtlRnN0dzY1Rl9uLTjSAdQBQVVfeXFMTUNrNHc2NTlkTjVGU2F0WlpIRi0wSnFMRW1yQ3NvUTg2ZHlRQmJGaXRFb0o0bUYwOEd6UXJOTHRwc0E5T1g5c1ZUanVoMWFRdllyUDRPanNreVJrd3ZSQkdhWkhNNFEtc2tvb3oxOUU4TXZCSjBCVmVoLXdaUHdVeWRibVZ2aU03TGYtcGZsWWV1RURUTWF2ME1XTzZtdkJWNldBOUUxdzdlNS1JMEhidmhXeTRHdnliQXNMWWxhNkFGZklFNkh5MnNrZHRuTUhRVjhyVnA?oc=5",
-     "fuente": "SI SAN JUAN",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ2s0dzY1OWRONUZTYXRaWkhGLTBKcUxFbXJDc29RODZkeVFCYkZpdEVvSjRtRjA4R3pRck5MdHBzQTlPWDlzVlRqdWgxYVF2WXJQNE9qc2t5Umt3dlJCR2FaSE00US1za29vejE5RThNdkJKMEJWZWgtd1pQd1V5ZGJtVnZpTTdMZi1wZmxZZXVFRFRNYXYwTVdPNm12QlY2V0E5RTF3N2U1LUkwSGJ2aFd5NEd2eWJBc0xZbGE2QUZmSUU2SHkyc2tkdG5NSFFWOHJWcNIB1AFBVV95cUxNQ2s0dzY1OWRONUZTYXRaWkhGLTBKcUxFbXJDc29RODZkeVFCYkZpdEVvSjRtRjA4R3pRck5MdHBzQTlPWDlzVlRqdWgxYVF2WXJQNE9qc2t5Umt3dlJCR2FaSE00US1za29vejE5RThNdkJKMEJWZWgtd1pQd1V5ZGJtVnZpTTdMZi1wZmxZZXVFRFRNYXYwTVdPNm12QlY2V0E5RTF3N2U1LUkwSGJ2aFd5NEd2eWJBc0xZbGE2QUZmSUU2SHkyc2tkdG5NSFFWOHJWcA?oc=5",
+     "fuente": "Si San Juan",
      "resumen": "",
-     "fecha": "2026-12-05T05:44:00+01:00",
-     "fecha_txt": "5 dic"
+     "fecha": "2026-12-04T17:57:00+01:00",
+     "fecha_txt": "4 dic"
     },
     {
      "titulo": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días",
@@ -52,6 +52,14 @@
      "fecha_txt": "30 nov"
     },
     {
+     "titulo": "Gobiernos de varios países recomiendan preparar mochilas de emergencia para sobrevivir al menos 72 horas",
+     "url": "https://www.msn.com/es-mx/noticias/other/gobiernos-de-varios-pa%C3%ADses-recomiendan-preparar-mochilas-de-emergencia-para-sobrevivir-al-menos-72-horas/ar-AA2iyPD6",
+     "fuente": "Debate on MSN",
+     "resumen": "Países de Europa, Asia y América recomiendan a sus ciudadanos preparar suministros de emergencia ante posibles desastres, apagones y otras situaciones de crisis ...",
+     "fecha": "2026-11-30T08:50:00+01:00",
+     "fecha_txt": "30 nov"
+    },
+    {
      "titulo": "Kit de emergencia: qué debe incluir para enfrentar un desastre",
      "url": "https://portalmetropolitano.cl/kit-de-emergencia-que-debe-incluir-para-enfrentar-un-desastre/",
      "fuente": "Portal Metropolitano",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-11-27T16:24:50+01:00",
      "fecha_txt": "27 nov"
-    },
-    {
-     "titulo": "La última tendencia en Europa: un kit de emergencia",
-     "url": "https://www.nytimes.com/es/2026/11/27/espanol/mundo/preparacionismo-europa-kit-emergencia.html",
-     "fuente": "The New York Times",
-     "resumen": "Cada vez más gobiernos europeos piden a sus ciudadanos que se preparen para desastres y otras contingencias. Tras varios incidentes inesperados, muchos están haciendo caso.",
-     "fecha": "2026-11-26T17:00:00+01:00",
-     "fecha_txt": "26 nov"
     }
    ]
   },
@@ -123,14 +123,6 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Investigado el presunto autor de un incendio forestal dentro del Parque Nacional de Picos de Europa",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR3hBSDJPeTduaWFQOWZxWTNJb09lMWZJXzBGcWFGR0k1WTZqc2l2b0htT0dlU2UzWnZzaVhLNFp1SlpYaXU3UXVVa0RGamdfamtSWDRlS2FpZldmRERsLWU3QXJtWDNvLXJ2NHZNRUpBeEMyMVduaVhxcGRXQzFZZmZ6aDJtX1hHNG4ya2h5R2ZqM1ZCajVNcUVtUms1Q05COC16VW9hd3ZIV011TTkyWWg5NjVYX1JHVEFNUGc5TkhWRi0zdzRvVjc3c0FKS18wZWJaNHZVdklHVWFXM3VpYWJIVmRWVXRieGJ5dGxzWEJXcXJ4b0RTQy15cnE2ejTSAf8BQVVfeXFMTk12T0lBOEh5M0RLaDI0MkU4bGZJNkgxQWs3UGEyMDN3TEdhcC1yTEJ5NnQ3aHZLVlRNSjhrcVJtMnhOd3ZtdUU1X2Q5WjNhR094ZWFMeHk2REI3cWZvS2xzUkxCNUNmZzlCcU5hQ2VDdnR2RU9TQ3pVandKcUFVdm5fZzY5cG5oQ2p2NlItRU1ETG1XbGU3R0NJOTc0dldmcll4T2VtNUkxVDlBRWhrTDhxRXBHNFkyd3pSS0M2VXJ3UVk0UlpoZnJSTTd0TDNLVTNDMWhGa2o0V2s0akpIVVhldmhQVUZkejVZamo5TjlvU2o0VGhKRzdfRkNTMUlN?oc=5",
-     "fuente": "Onda Cero",
-     "resumen": "",
-     "fecha": "2026-12-03T10:52:45+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "España — El BOE publica las bases de las ayudas de hasta 20.000 euros para los planes contra incendios de los pueblos pequeños",
      "url": "https://prensamercosur.org/2026/12/03/espana-el-boe-publica-las-bases-de-las-ayudas-de-hasta-20-000-euros-para-los-planes-contra-incendios-de-los-pueblos-pequenos/",
      "fuente": "prensamercosur",
@@ -145,6 +137,14 @@
      "resumen": "MADRID, 3 (EUROPA PRESS) España ha registrado un total de 302.096 hectáreas quemadas desde el 1 de enero hasta el 2 de diciembre de 2026, según el Sistema de Información de Incendios Forestales de la ...",
      "fecha": "2026-12-03T03:50:18+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Al menos 4 muertos y 11 heridos por un incendio cerca de Barcelona",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNVQ5ejVkNGY5ZTBtSE50YkdlelE0bjBxUl9tZnVqTG81dW1UdHR1SG9keC00ckpPZkY4emN0SXZYRUt5Qm5ROUpVTzl6OURFRDVkSVhXaEpFMWhhUldTalJwU1VpSHo0X2JtSzhJcjg3T2xiNXVhbFpBTC1lMXRFRG56NU92T1dPcmFwUWRXTmx5SzNwNkNYdGNXTXYwSk1nUzNGcEZEajdwNXRub0xpYlF6ekVuQkZzZ1E?oc=5",
+     "fuente": "Independent en Español",
+     "resumen": "",
+     "fecha": "2026-12-02T17:03:00+01:00",
+     "fecha_txt": "2 dic"
     }
    ]
   },
