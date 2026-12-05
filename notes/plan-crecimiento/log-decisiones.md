@@ -91,3 +91,6 @@
 | 2026-12-03 | que-llevar-en-el-coche-si-nieva-2026 | guia | encolado | Guia 1388 palabras, 6 internos verificados, 2 busquedas Amazon tag kit72h-21, 3 fuentes con URL 200 (AEMET/DGT/DGECHO) |
 | 2026-12-04 | cómo calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplicado de calentar-casa-sin-electricidad-invierno (1470 pal, 16-nov); propuesta real = revamp manual de esa URL con la seccion de fugas d |
 | 2026-12-04 | tapar-filtraciones-frio-ventanas-sin-obras | guia | encolado | Angulo nuevo frio: conservar calor tapando fugas (1184 pal), 5 blog + 3 kit verificados en 200, 3 fuentes IDAE/AEMET/ProteccionCivil 200, Amazon solo s/?k con t |
+| 2026-12-05 | cómo calentar la casa sin electricidad | guia | propuesto | Top 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); play real = revamp manual, no cabe por _mejora |
+| 2026-12-05 | calentar-solo-una-habitacion-burbuja-frio | guia | encolado | Angulo nuevo frio: burbuja termica por estancias (1180 pal), 6 internos + kit, 3 fuentes AEMET/IDAE/DGPCE; publicador lleva 14 dias sin servir nada |
+| 2026-12-05 | publicador-bloqueado | incidencia | propuesto | blog/ 77 dirs sin pieza nueva desde noviembre; los 5 slugs encolados en 14 dias no existen en blog.json |
