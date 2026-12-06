@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-06T04:10:44+01:00",
+  "actualizado": "2026-12-06T07:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -60,20 +60,20 @@
      "fecha_txt": "29 nov"
     },
     {
-     "titulo": "Ante desastres socionaturales: ¿Qué debería tener nuestro kit de emergencia?",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1REbnNXS0dISnZRcy1vb0JHdE1xQzBSTTVjM1BBZkxwNHVLTmNhWkF4WWRtSmFCUnNyQnNuS2NfSW5kRWw2eG1SWm5kUXlZaXhPM1NsNkx4S0tTVExPNGxqTFU3S2ZYdHhKZmxNbEFqaVNEQkpsaldXQTFteEJYOG50TzhVRGZYUU5mT1AyU1oxVTNNbGhXODF0T3lGRk5aU3VPSQ?oc=5",
-     "fuente": "Universidad de Chile",
-     "resumen": "",
-     "fecha": "2026-11-27T16:24:50+01:00",
-     "fecha_txt": "27 nov"
-    },
-    {
      "titulo": "La última tendencia en Europa: un kit de emergencia",
      "url": "https://www.nytimes.com/es/2026/11/27/espanol/mundo/preparacionismo-europa-kit-emergencia.html",
      "fuente": "The New York Times",
      "resumen": "Cada vez más gobiernos europeos piden a sus ciudadanos que se preparen para desastres y otras contingencias. Tras varios incidentes inesperados, muchos están haciendo caso.",
      "fecha": "2026-11-26T17:00:00+01:00",
      "fecha_txt": "26 nov"
+    },
+    {
+     "titulo": "Así es como debes preparar tu kit de supervivencia ante una posible crisis como aconseja la UE",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NY09Wb1VtQkpFMWxDeDlfdFlVdm1WNVFFQnV3bzFnSkJNeFhxQU1PVDZXdkl6czlPYU5qX0duaWhMcjg5X2lOQWQwWXRSNFdSYnBMaDduV3huRWthajZ6ZmFJRVR0TUhQWTJRcHRURll6THN1S3Q0Ti1n0gGOAUFVX3lxTE1vSTVVUHF3NVp6T21sWkxoUU1xb0hJekZsWEpZd1MwUU5Qc3VTVGtVYXFhU0IyZ04zRXgzNU4tc3VLR0RWZVZNX0U1elRGNFFwMjVwbUNMS2NkYUNKVXI1RmdCdUJ5d1g1Um5qTlhoMWVrQzF6M0JRaGEwS0lrTjNHaVVrQW1HMXhjajJpcGc?oc=5",
+     "fuente": "EL PAÍS",
+     "resumen": "",
+     "fecha": "2026-11-25T09:00:00+01:00",
+     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -131,20 +131,20 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "España acumula 302.096 ha quemadas hasta el 2 de diciembre, el 42,8% del total de la UE, según Copernicus",
-     "url": "https://www.msn.com/es-es/noticias/otras/espa%C3%B1a-acumula-302096-ha-quemadas-hasta-el-2-de-diciembre-el-428-del-total-de-la-ue-seg%C3%BAn-copernicus/ar-AA2iMqbU",
-     "fuente": "Europa Press on MSN",
-     "resumen": "MADRID, 3 (EUROPA PRESS) España ha registrado un total de 302.096 hectáreas quemadas desde el 1 de enero hasta el 2 de diciembre de 2026, según el Sistema de Información de Incendios Forestales de la ...",
-     "fecha": "2026-12-03T03:50:18+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVRwcHRHSFhDUVpIeUtLcXlKSGRocEQ4cEY1aHN6NG9yOTdCWG1RbjNsdUtGWldhczFxR1JTT19rT0hNZFU2MkMzQnNkMl9RelBaa3kzTllHdmcycURINlBmc0JZZl9TTkw3VzZ4TkxfcUpqdFh1YjhaaW8zNTNRUDB4UmxNOEdtV2ExbzJ3Y19pSDUxR0FUcU5NQXZyYTlPWUt6OHAyLXltR0dRUnktZ0otTmN0akd2MlpQdVQxSEg0NUY1Yk1feWpRVThOWVZreklSV1VpWkFHU0dLbVdZ?oc=5",
      "fuente": "Europa Press",
      "resumen": "",
      "fecha": "2026-12-02T18:06:42+01:00",
      "fecha_txt": "2 dic"
+    },
+    {
+     "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
+     "fuente": "Atresmedia",
+     "resumen": "",
+     "fecha": "2026-12-01T12:19:24+01:00",
+     "fecha_txt": "1 dic"
     }
    ]
   },
