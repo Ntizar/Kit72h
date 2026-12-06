@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-06T19:10:45+01:00",
+  "actualizado": "2026-12-06T22:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Cómo armar la mochila de emergencia de 72 horas: los kits que recomienda Salud",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYVlqZjY0eWVzeFRIeThKcHI0czhyem1xTkplOEg5dVRvdHNEaXdRM1hVVkpkWk1jRlR4YkhNS2VNSlpuUDRQb2NFSHE1UW1RQk1mTThKZ1ItUTJtUW96V3hnLUVHOVMyeHRMcEM1dm54SWRVUGJRcV9LaEdtMHIyY1YyMWJtY3E3N3RGU25oV2dKeTU2bTUxYjVHb0F5cm5aLXlOX2RCWEkzVXlxdkdTLVZRVHR3VkZDS2c4WUQwdjVJR2RBSk1xandSMDduWnFMdHdGOTlORlNUcEVV0gHrAUFVX3lxTE9kc3J3TFA4QnlDVm1Lejc1M2ZyOWpvNTZqX1poeUloT1lUaUZBcS1DSGZIQnRSZThCNnBndXhiYVJwdnNVQWx0UDJYLWFIQzlzUG1tdWN4UUtoRVFNeGxVSUl3NHJ2STBiUm5sUzVaQ3kwRGN0OEN1Y1Fzc0d5cjVLdDc4NWZOb1Z6azNWcDNHTnU0U1kwaERDaGl0X0VZaVhoX2FZLVhlSGJMbkduUzBncW5xTmxkaFhvclp4NVZFelZVRjY0M1c5NDQ4aHAybXhEeW9mQjR3eV9rekEtbkUxZjZwUkFEMW5sTXM?oc=5",
+     "fuente": "Diario 13 San Juan",
+     "resumen": "",
+     "fecha": "2026-12-06T21:33:22+01:00",
+     "fecha_txt": "6 dic"
+    },
     {
      "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-11-30T21:40:58+01:00",
      "fecha_txt": "30 nov"
-    },
-    {
-     "titulo": "Kit de emergencia: qué debe incluir para enfrentar un desastre",
-     "url": "https://portalmetropolitano.cl/kit-de-emergencia-que-debe-incluir-para-enfrentar-un-desastre/",
-     "fuente": "Portal Metropolitano",
-     "resumen": "Ante terremotos, incendios y otras emergencias, especialistas de la Universidad de Chile recomiendan preparar provisiones para 48 a 72 horas, ...",
-     "fecha": "2026-11-29T08:00:00+01:00",
-     "fecha_txt": "29 nov"
     }
    ]
   },
@@ -91,12 +91,12 @@
      "fecha_txt": "6 dic"
     },
     {
-     "titulo": "Liberan 9 bisontes en un parque natural de España para controlar la vegetación, reducir el riesgo de incendios forestales y recuperar la biodiversidad",
-     "url": "https://larepublica.pe/mundo/2026/12/04/liberan-9-bisontes-en-un-parque-natural-de-espana-para-controlar-la-vegetacion-reducir-el-riesgo-de-incendios-forestales-y-recuperar-la-biodiversidad-45652",
-     "fuente": "La República",
-     "resumen": "Los investigadores seguirán de cerca el comportamiento y adaptación de los bisontes al clima mediterráneo, con el fin de evaluar su impacto en la biodiversidad y la economía local.",
-     "fecha": "2026-12-04T14:51:00+01:00",
-     "fecha_txt": "4 dic"
+     "titulo": "Para frenar los incendios, un pueblo de 80 vecinos de Guadalajara está probando algo inusual: una manada de nueve bisontes",
+     "url": "https://www.xataka.com/ecologia-y-naturaleza/para-frenar-incendios-pueblo-80-vecinos-guadalajara-esta-probando-algo-inusual-manada-nueve-bisontes",
+     "fuente": "Xataka",
+     "resumen": "El Recuenco es un pequeñísimo pueblo de Guadalajara donde viven unas 80 personas y ahora además tienen unos expats más pastando por sus montes, ...",
+     "fecha": "2026-12-06T11:59:00+01:00",
+     "fecha_txt": "6 dic"
     },
     {
      "titulo": "La Comisión Islámica condena un 'incendio intencionado' en una mezquita de Zaragoza que la Policía investiga como robo con fuerza",
@@ -104,14 +104,6 @@
      "fuente": "El Periódico de Aragón",
      "resumen": "",
      "fecha": "2026-12-04T13:38:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
-     "url": "https://theobjective.com/economia/2026-12-04/airworks-helicopteros-chinook-incendios/",
-     "fuente": "THE OBJECTIVE",
-     "resumen": "La lucha contra los incendios forestales en España se prepara para dar un salto de escala. La compañía salmantina Airworks Helicopters, S.L. ha adquirido ...",
-     "fecha": "2026-12-04T11:21:00+01:00",
      "fecha_txt": "4 dic"
     },
     {
@@ -131,20 +123,28 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
-     "url": "https://www.europapress.es/sociedad/noticia-incendios-crecidas-2026-afectan-250606-hectareas-24846-fincas-espana-registradores-20261202180642.html",
-     "fuente": "Europa Press",
-     "resumen": "Los principales incendios forestales e inundaciones analizados en España durante 2026 han afectado a 250.606 hectáreas, 24.846 fincas registrales y 4.589 edificaciones, según los datos del Portal ...",
-     "fecha": "2026-12-02T11:06:00+01:00",
-     "fecha_txt": "2 dic"
-    },
-    {
      "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
      "fuente": "Atresmedia",
      "resumen": "",
      "fecha": "2026-12-01T12:19:24+01:00",
      "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "Mueren una mujer y su hija en el incendio de un ático de Torrent",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/mueren-una-mujer-su-hija-incendio-un-atico-torrent_7067393_0.html",
+     "fuente": "20 minutos",
+     "resumen": "Los vecinos de ocho viviendas fueron desalojados y evacuados a la sede del PP de esta localidad valenciana, frente al edificio incendiado, este domingo.",
+     "fecha": "2026-11-29T23:51:00+01:00",
+     "fecha_txt": "29 nov"
+    },
+    {
+     "titulo": "Mueren una mujer y su hija en el incendio de una vivienda en la localidad valenciana de Torrent",
+     "url": "https://www.rtve.es/noticias/20261129/mueren-mujer-su-hija-incendio-vivienda-localidad-valenciana-torrent/17336440.shtml",
+     "fuente": "RTVE",
+     "resumen": "Una mujer y su hija han fallecido este domingo en el incendio declarado en una azotea de una vivienda en Torrent (Valencia), según han confirmado fuentes municipales, un suceso en el que el Consorcio ...",
+     "fecha": "2026-11-29T16:01:00+01:00",
+     "fecha_txt": "29 nov"
     }
    ]
   },
@@ -250,10 +250,26 @@
     },
     {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
-     "fuente": "RTVE",
-     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
-     "fecha": "2026-12-03T12:05:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTd0NmtSQkx2MkJiTl9ibzRiSWlldXh5TVU3NHZURWZBY1ppQ09id3N4MDU4VHpSek4yR0hTcmF1eEd0NlQ3ZDMydEZEYjZaTE4wOWlSSGFRbTVJVncxN0tfNmNUNWtFY0x1M2pyZVVIY3phTU1CdlE3LWJhTC1EYTJaN0R3ZnNnb3dqVi1tQVhwYUJjLWV0NER0XzA0eHI5TzEwWEhhWUxxNjBsUlE?oc=5",
+     "fuente": "RTVE.es",
+     "resumen": "",
+     "fecha": "2026-12-03T19:06:13+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor abandonará Red Eléctrica y solicita volver a su plaza en el Registro de la Propiedad de Madrid",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdTFPaXhxOXVVN2tUcWR5eVY4Q0VoTlNyQ1VBUzRuOTBpMXpvVzF2VzlGMzZvX3YtYTlIQW5VX3NIVVpkZF8wTDE1a0UyTFB1dHRRTnRzVUk4SGVqdjlDV0Fjc3RrRExZWlhFNmY3YzVXanF2MDBaSDJCNFJWMmZoQnAwdjRNSlhCaWJzaU13X3l0VDJTUk54Y0o3UFFsWDhXemtkS3l0SFg2Zk1YMjNrbmVweGh1MktUMC1aZTJtSmhhNjRTS1JqWklkdEVIc0ZhYXFOdWtIT3F2WW8ycGhLZTJPVnhMRUJhek5BTmIzMjNDSmd2VXRuaNIB-AFBVV95cUxOU05XX2JWOHJBZ3VtRUZlZHBWT21HdjE4NmxZZXdMbzc2RGhjcWJETU54WWhDVHkwdDJ4cVFrZ0lOTGp6T3RRcHZycEtkYkg0UDZsQUpudnRrZGQwOThlYWlNOE1Qclh3Zm5RWVFqMGJLdU5HWF9CTE5PQ1BZa3ZXREZRY1BUWGRONXBkREt6T3lZbWR4ODZXa2l1NnRXNTNSMWhGUGVDTHFJVzNuWTV2UlZfRmF4d3pqR2JvUlFibm9JLUdRLWw1aFcwd3lETHJXenVxd3R3WGVxclJteUJoTGtxTldpWGpmQXN6UDBTdm9SSXkxWmc5eg?oc=5",
+     "fuente": "Onda Cero",
+     "resumen": "",
+     "fecha": "2026-12-03T10:36:22+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la cara visible del apagón en 2025, deja la presidencia de Red Eléctrica para volver a su puesto como registradora",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONlF4T293Mm56MWhnSzZhaDU0ZWtQdGlEMlgxbGk3R0ptYXl4UnQxVU9TSHBSdUEwVzluVE44X1Q3U1dWMTNpN1hsQzVRQkhnd3Aza29WdXdEU2lqQ2d1blRXOWFIWDRyaHFIajhoVEJFbDZfdFlUSXZjNHZ2aS1Ib3BIRXE3LWxzcEsxSjB1cW40TDZ0dVEtWlFBWmJaQ0huRmlGQTg3WGlfU2NFU0hrSk9xaVdoOTNEc09GYXh0eUpvOEdFMU1NUDcwUEhKN0FKLWpGVFBVRURZWG0xN19ZeVdaQ2czc2g4ZmFuZXJhcnQ?oc=5",
+     "fuente": "101TV",
+     "resumen": "",
+     "fecha": "2026-12-03T10:20:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -271,22 +287,6 @@
      "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
      "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor pide volver a su plaza en el Registro de la propiedad ante su previsible salida de Red Eléctrica",
-     "url": "https://www.abc.es/economia/beatriz-corredor-deja-red-electrica-vuelve-registro-20261203094609-nt.html",
-     "fuente": "ABC",
-     "resumen": "Beatriz Corredor abandona la presidencia de Red Eléctrica para incorporarse a su puesto como registradora de la propiedad. La que fuera ministra de Vivienda pondrá fin a la excedencia de la que disfru ...",
-     "fecha": "2026-12-03T01:47:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Corrupción, apagón, crisis migratoria y choques de trenes: los escándalos que golpearon a Pedro Sánchez y empujaron el ascenso de la derecha en España",
-     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQT3JNZXNMMGIxeFhqb0V2cUxnN215MmFuQ3N4UkhERk1IeUZfSy05dlFuakNKLWtwWV9IRUdhQjJPUkJhWWhKZ2RvVFMwYW4ya0pCWU1GeUkzb2cwdWZJeU1pSXZKc0ZPQnlrUFVKRVkzT1NaR1F3bHRhb01jZFpfRGFmMzhNTGFqalQwR2paOFk1Wkc2S3lpYXhJLWMwOWRKcm9WTUlGSVFnWDV4ZWxIaVBpQnpaSkRrYXcwalZLZUNJUFNXS2UzYmc1NjNRLVhmRExOTUZHNW5RUjBfSHFZQUNVZi1XcThoa2U5ZWpHT0FXalJWeER6NG5BWTJKSUxWbEVnQUhXLVZ4dlRqTFdCYjNBb0hQcmFRZG9OYlRB?oc=5",
-     "fuente": "El Tiempo",
-     "resumen": "",
-     "fecha": "2026-11-30T17:36:49+01:00",
-     "fecha_txt": "30 nov"
     }
    ]
   }
