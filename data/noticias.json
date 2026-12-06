@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-05T22:10:44+01:00",
+  "actualizado": "2026-12-06T01:10:44+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -22,7 +22,7 @@
     {
      "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFdRemxtbkt3QVRmM1pkVmZ5RXNTQWtVZ0F3TV9lWi0za3FCLWpjVzRGQU8zTEtCS0dzWDJ6RUdYUU5wVEkwMHFzRXJXT19ycVRfemY0Q3E4RGVjOHJ2alV3ZUdPS1Y1bzN3NF9wOWFvRjZwM1dNUW5JRGdfVXE2OWFnUTZuOWRiNE5WaUVwWmZCLWpPYV9aY0JvSkVsenYtbzBOc3MtaEw1LWNDdEtPY2VuUzFFcnlaVXBkMGdPUWRDOGtlRnN0dzY1Rl9uLTjSAdQBQVVfeXFMTUNrNHc2NTlkTjVGU2F0WlpIRi0wSnFMRW1yQ3NvUTg2ZHlRQmJGaXRFb0o0bUYwOEd6UXJOTHRwc0E5T1g5c1ZUanVoMWFRdllyUDRPanNreVJrd3ZSQkdhWkhNNFEtc2tvb3oxOUU4TXZCSjBCVmVoLXdaUHdVeWRibVZ2aU03TGYtcGZsWWV1RURUTWF2ME1XTzZtdkJWNldBOUUxdzdlNS1JMEhidmhXeTRHdnliQXNMWWxhNkFGZklFNkh5MnNrZHRuTUhRVjhyVnA?oc=5",
-     "fuente": "SI SAN JUAN",
+     "fuente": "Si San Juan",
      "resumen": "",
      "fecha": "2026-12-05T05:44:00+01:00",
      "fecha_txt": "5 dic"
@@ -115,6 +115,14 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "Investigado el presunto autor de un incendio forestal dentro del Parque Nacional de Picos de Europa",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNR3hBSDJPeTduaWFQOWZxWTNJb09lMWZJXzBGcWFGR0k1WTZqc2l2b0htT0dlU2UzWnZzaVhLNFp1SlpYaXU3UXVVa0RGamdfamtSWDRlS2FpZldmRERsLWU3QXJtWDNvLXJ2NHZNRUpBeEMyMVduaVhxcGRXQzFZZmZ6aDJtX1hHNG4ya2h5R2ZqM1ZCajVNcUVtUms1Q05COC16VW9hd3ZIV011TTkyWWg5NjVYX1JHVEFNUGc5TkhWRi0zdzRvVjc3c0FKS18wZWJaNHZVdklHVWFXM3VpYWJIVmRWVXRieGJ5dGxzWEJXcXJ4b0RTQy15cnE2ejTSAf8BQVVfeXFMTk12T0lBOEh5M0RLaDI0MkU4bGZJNkgxQWs3UGEyMDN3TEdhcC1yTEJ5NnQ3aHZLVlRNSjhrcVJtMnhOd3ZtdUU1X2Q5WjNhR094ZWFMeHk2REI3cWZvS2xzUkxCNUNmZzlCcU5hQ2VDdnR2RU9TQ3pVandKcUFVdm5fZzY5cG5oQ2p2NlItRU1ETG1XbGU3R0NJOTc0dldmcll4T2VtNUkxVDlBRWhrTDhxRXBHNFkyd3pSS0M2VXJ3UVk0UlpoZnJSTTd0TDNLVTNDMWhGa2o0V2s0akpIVVhldmhQVUZkejVZamo5TjlvU2o0VGhKRzdfRkNTMUlN?oc=5",
+     "fuente": "Onda Cero",
+     "resumen": "",
+     "fecha": "2026-12-03T10:52:45+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "España — El BOE publica las bases de las ayudas de hasta 20.000 euros para los planes contra incendios de los pueblos pequeños",
      "url": "https://prensamercosur.org/2026/12/03/espana-el-boe-publica-las-bases-de-las-ayudas-de-hasta-20-000-euros-para-los-planes-contra-incendios-de-los-pueblos-pequenos/",
      "fuente": "prensamercosur",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-02T18:06:42+01:00",
      "fecha_txt": "2 dic"
-    },
-    {
-     "titulo": "La UE adelanta 22,2 millones a España por los incendios forestales del último verano",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOGk4UUV3NTFsb083V3R5Q1VPdkNCYjZyLTcwM2ZYQjhlZUplNTZ6MXZsOEZKSFFGbTVZLU9HS3lHUThpanVyYXI3eVZoREdPSk8xSGp3MEZubXBVOHJZRWdPZjFSUi14Q2p2RXNkU21Ha3pzRVFGb2p4bUFXR3VJT0VWZGVjXzNya0dRdHNzd0tiZXF3cDJqN1NVNnF1aHlzM3dHeUIxN290VEVTaW9RNkpaSDhVVHlBcVdn0gHAAUFVX3lxTFBObEJmdkpzWm9MUUpNYVdFRlNNb3otYjlpbDg0eXQyS1FwQ1RrclJOYWhmcDZ4Y2lNS2FZaXRSZEFjeWlURy00ZUhZRGtFTTRMb3dNVUpuUnNJaUI0ZWNrbXlkWlBBVDd6VnFVZlh5dW1PZndyWVJfQ2ZadXV3cGRpWXJYX1JWRWg5VU5OYm1mbldlNjBqekZxREZVTTd3ZFgwQ3hGRmZYbVdSQXdiaElwb0ZtMUNnd0Y5TllFbmZ2Mg?oc=5",
-     "fuente": "Demócrata",
-     "resumen": "",
-     "fecha": "2026-12-01T12:40:45+01:00",
-     "fecha_txt": "1 dic"
     }
    ]
   },
@@ -194,6 +194,14 @@
      "fecha_txt": "2 dic"
     },
     {
+     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
+     "fuente": "EWTN News",
+     "resumen": "",
+     "fecha": "2026-11-17T09:00:00+01:00",
+     "fecha_txt": "17 nov"
+    },
+    {
      "titulo": "Inundaciones y cortes de carretera en Galicia por las lluvias, sin daños personales",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3ZrWUEwVEFsN2xDRGNRU21kTnZiNURIU0Y2bVcybWFTaVY5dy05VjZxdGpZUnM5Tk52WHpOOEJGejRNQzlMN1d6WDA0aDRQc1RDOHAzdzlpcFlSWEU2R2RoNFdDY3U2ZmxzSlBxTGpWWllOUl90LXQyZWhsb3ZfZ1hnRG9DVG1XSV9tTVVkeXl1SjFyZmp0MmFnR0V0S0xPRXA4ZXhOeTdiQVpjUEdYakJBNGpjNmZRZVNxNnp1UEd3UDNVNnlMX1NVenp5dU3SAeoBQVVfeXFMTUdtTkVjeUN3dzR1VzNxQ3laY3hPN0NHMHdiOW5tYWlfVk4xNEJPd25wRWNMX0dsWVVkRmpkRUxTd200a1ZPZzZXZG9iLXdpTldQS2ZJbjJWWjFzd3NWZUNZMTl5NUxieFhaZU96VEZ2b2JiT0Nqa1QwckpIMFM0b3VHRC13RWtQVWdCdWlkckJRVHN5WjdrSmhidVJERWlwSUNHM2E5Qmw1bThKVkdUSGFyZmVNenBWOVFyRTVoZWZ3ZEFuMl9KZVZoODQxd3B1eEZnXzNNem1HX2poSkZ2WU1sZjBWM0xIVlRR?oc=5",
      "fuente": "Infobae",
@@ -205,14 +213,6 @@
      "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
      "fuente": "Telecinco",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
-    },
-    {
-     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
-     "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
@@ -281,11 +281,11 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Beatriz Corredor abandona Redeia tras el apagón y la derrota electoral de Sánchez",
-     "url": "https://www.esdiario.com/nacional/261203/204657/beatriz-corredor-abandona-redeia-apagon-derrota-electoral-sanchez.html",
-     "fuente": "ESdiario",
-     "resumen": "La presidenta de Red Eléctrica ha solicitado reincorporarse como registradora de la propiedad en Madrid a partir de enero. Su marcha anticipada llega tras el apagón nacional y el cambio político del 2 ...",
-     "fecha": "2026-12-03T04:11:00+01:00",
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
