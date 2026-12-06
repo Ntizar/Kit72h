@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-06T13:10:47+01:00",
+  "actualizado": "2026-12-06T16:10:47+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/apagón España: HTTPError"
+  "aviso": "inundaciones/google/dana inundación España: HTTPError; apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
+     "fuente": "Del Sur Diario",
+     "resumen": "",
+     "fecha": "2026-12-06T13:31:38+01:00",
+     "fecha_txt": "6 dic"
+    },
     {
      "titulo": "Els elementos imprescindibles de un kit de emergencia según Europa",
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFpfLUVGajUteXZfN1dVSE5waHFnZHVpbVlFN0FkSzJWTnZ1dGZFSU9VSndGbnZsYjlSM3pMTlYtLTNScVVZUjFtd2h3cFNTc3ItcVd3RERtV21xb3N6Q1NVcFlRVERKbTl4c1Y3a0M5czVVNXdibUhYek1DckFlZEFwdkw1NnZ6TmduRHhqN1huYk5ldTlKQjJpX0xNQzhJQmh5ZVI5NS1idmd6dG5GZFlR?oc=5",
@@ -26,6 +34,14 @@
      "resumen": "",
      "fecha": "2026-12-05T05:44:00+01:00",
      "fecha_txt": "5 dic"
+    },
+    {
+     "titulo": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días",
+     "url": "https://itongadol.com/internacionales/la-orden-secreta-a-los-ciudadanos-les-dijeron-que-es-por-72-horas-pero-a-los-empleados-del-gobierno-britanico-por-siete-dias",
+     "fuente": "Itón Gadol",
+     "resumen": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días ...",
+     "fecha": "2026-12-03T07:19:00+01:00",
+     "fecha_txt": "3 dic"
     },
     {
      "titulo": "Funcionarios del Reino Unido aconsejaron en privado a los empleados públicos que almacenaran provisiones para 7 días",
@@ -58,22 +74,6 @@
      "resumen": "Ante terremotos, incendios y otras emergencias, especialistas de la Universidad de Chile recomiendan preparar provisiones para 48 a 72 horas, ...",
      "fecha": "2026-11-29T08:00:00+01:00",
      "fecha_txt": "29 nov"
-    },
-    {
-     "titulo": "La última tendencia en Europa: un kit de emergencia",
-     "url": "https://www.nytimes.com/es/2026/11/27/espanol/mundo/preparacionismo-europa-kit-emergencia.html",
-     "fuente": "The New York Times",
-     "resumen": "Cada vez más gobiernos europeos piden a sus ciudadanos que se preparen para desastres y otras contingencias. Tras varios incidentes inesperados, muchos están haciendo caso.",
-     "fecha": "2026-11-26T17:00:00+01:00",
-     "fecha_txt": "26 nov"
-    },
-    {
-     "titulo": "Así es como debes preparar tu kit de supervivencia ante una posible crisis como aconseja la UE",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NY09Wb1VtQkpFMWxDeDlfdFlVdm1WNVFFQnV3bzFnSkJNeFhxQU1PVDZXdkl6czlPYU5qX0duaWhMcjg5X2lOQWQwWXRSNFdSYnBMaDduV3huRWthajZ6ZmFJRVR0TUhQWTJRcHRURll6THN1S3Q0Ti1n0gGOAUFVX3lxTE1vSTVVUHF3NVp6T21sWkxoUU1xb0hJekZsWEpZd1MwUU5Qc3VTVGtVYXFhU0IyZ04zRXgzNU4tc3VLR0RWZVZNX0U1elRGNFFwMjVwbUNMS2NkYUNKVXI1RmdCdUJ5d1g1Um5qTlhoMWVrQzF6M0JRaGEwS0lrTjNHaVVrQW1HMXhjajJpcGc?oc=5",
-     "fuente": "EL PAÍS",
-     "resumen": "",
-     "fecha": "2026-11-25T09:00:00+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Evacuado al hospital un hombre herido tras el incendio de su vivienda en Granada",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWtDQWVOb3ZnSlcxTktkajdIbmd3eTJhSUFmZlQwOUFNc2kzcjJJSmhjM1gxWTZVd1RJdGJHTzM4ZFZkM1c5XzFTdzZjLUpyRVYwdm9ERW9FZkxDQXE4TXVDcXVaM2lOTWtZSllndE1mUlgwcTNnSTNmT3hjc0F6T2hQZFp3aVBMQm13VnVnQXhWVDBETVBZV0lzQ29rYVpXQ0s0Q09CbU90c3lELXE4?oc=5",
+     "fuente": "101TV",
+     "resumen": "",
+     "fecha": "2026-12-06T12:52:00+01:00",
+     "fecha_txt": "6 dic"
+    },
     {
      "titulo": "Liberan 9 bisontes en un parque natural de España para controlar la vegetación, reducir el riesgo de incendios forestales y recuperar la biodiversidad",
      "url": "https://larepublica.pe/mundo/2026/12/04/liberan-9-bisontes-en-un-parque-natural-de-espana-para-controlar-la-vegetacion-reducir-el-riesgo-de-incendios-forestales-y-recuperar-la-biodiversidad-45652",
@@ -137,14 +145,6 @@
      "resumen": "Los principales incendios forestales e inundaciones analizados en España durante 2026 han afectado a 250.606 hectáreas, 24.846 fincas registrales y 4.589 edificaciones, según los datos del Portal ...",
      "fecha": "2026-12-02T11:06:00+01:00",
      "fecha_txt": "2 dic"
-    },
-    {
-     "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
-     "fuente": "Atresmedia",
-     "resumen": "",
-     "fecha": "2026-12-01T12:19:24+01:00",
-     "fecha_txt": "1 dic"
     }
    ]
   },
@@ -225,11 +225,11 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio récord de vivienda",
-     "url": "https://okdiario.com/economia/vivienda/armengol-dice-que-sanchez-deja-espana-mejor-ignorando-apagon-accidentes-tren-o-precio-record-vivienda-21349389",
-     "fuente": "Okdiario",
-     "resumen": "La presidenta del Congreso en la casi extinta legislatura y líder de los socialistas baleares, Francina Armengol, ha defendido este sábado el legado de Pedro Sánchez asegurando que, tras ocho años de ...",
-     "fecha": "2026-12-05T06:49:00+01:00",
+     "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-05T13:49:13+01:00",
      "fecha_txt": "5 dic"
     },
     {
@@ -241,19 +241,19 @@
      "fecha_txt": "4 dic"
     },
     {
+     "titulo": "El legado de Corredor en Redeia: se va dejando el primer apagón total de la historia de España y enfrentada con las eléctricas",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRGNMLUlCV2JiVHpNN3dUTDhjUjNlQUV0cU02VlRZTjM3ZE1LbGlmd1BGWmpSc1J1VUtsUW96OXR1bGZzNW1uT1Q2WTFkMnNIRFh3QUN6S216VW5Va2Etd0tCR1VJOTNVLWpoYU81OC1HSVN5Rlh1R0RISGlhTnBiSkNjekg1S0tBVlhGd2JlWENmdkFHMG1LMGR6V2drdUY0OUdMZzN6ZlBEZVdocG5qeS1JbGY0U005eS1KV0JJeG9ycEhzNi1RNVBTRXF5bk1Wd1R4WWRVOXVkT2k4TWMxRDAzbVNYdUEwTmtQMWxUSHU5NVdfZ0pEZkljNzk0MUV2Wmg00gGIAkFVX3lxTFAzZm1qR1dabUZFQTljMjhpNzdLY1oxSHpiRzc5R202TElmSmFzRGdOWW1LS2ZkVlFjZkxKSHVzZFZJSFBoUzlodkh3UTZkbFRGVk9WTGhSdkVJeEpfWURZdFllNTh0LTRLRlBtTzV4bTFkZDVaT216UV9BYmI0SUFhZDRmR19ZOWliUi1DRldtdHVzdjdLNG9WcXFsQ19obENFMENldUVMRU9ZTUVGVHJWTXJZXzlGUjI4Q0hobW10MGFKdmhjUHhocHE1em5uOEVPSE5NNGJZZWxtcjBVT19uMzB0SVVySDlPbGdKRzBMaG55UDU1OFNnSlFkMm9sV2I1QUw2eFdreQ?oc=5",
+     "fuente": "El Español",
+     "resumen": "",
+     "fecha": "2026-12-04T05:00:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
      "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
      "fuente": "RTVE",
      "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
      "fecha": "2026-12-03T12:05:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-03T11:39:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -281,12 +281,12 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "La CNMC ya tiene cuantificadas las primeras sanciones por el apagón y prepara su envío a las eléctricas con infracciones leves",
-     "url": "https://www.elespanol.com/invertia/empresas/energia/20261203/cnmc-cuantificadas-primeras-sanciones-apagon-prepara-envio-electricas-infracciones-leves/1003744481399_0.html",
-     "fuente": "El Español",
-     "resumen": "Se podría rebajar de grave a leve como el caso de Huenéja SL. Solo hubo tres expedientes muy graves: Redeia, ANAT e Iberdrola. Más información: La CNMC ve a Red Eléctrica como responsable del apagón a ...",
-     "fecha": "2026-12-02T21:00:00+01:00",
-     "fecha_txt": "2 dic"
+     "titulo": "Corrupción, apagón, crisis migratoria y choques de trenes: los escándalos que golpearon a Pedro Sánchez y empujaron el ascenso de la derecha en España",
+     "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQT3JNZXNMMGIxeFhqb0V2cUxnN215MmFuQ3N4UkhERk1IeUZfSy05dlFuakNKLWtwWV9IRUdhQjJPUkJhWWhKZ2RvVFMwYW4ya0pCWU1GeUkzb2cwdWZJeU1pSXZKc0ZPQnlrUFVKRVkzT1NaR1F3bHRhb01jZFpfRGFmMzhNTGFqalQwR2paOFk1Wkc2S3lpYXhJLWMwOWRKcm9WTUlGSVFnWDV4ZWxIaVBpQnpaSkRrYXcwalZLZUNJUFNXS2UzYmc1NjNRLVhmRExOTUZHNW5RUjBfSHFZQUNVZi1XcThoa2U5ZWpHT0FXalJWeER6NG5BWTJKSUxWbEVnQUhXLVZ4dlRqTFdCYjNBb0hQcmFRZG9OYlRB?oc=5",
+     "fuente": "El Tiempo",
+     "resumen": "",
+     "fecha": "2026-11-30T17:36:49+01:00",
+     "fecha_txt": "30 nov"
     }
    ]
   }
