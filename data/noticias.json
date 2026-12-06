@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-06T07:10:45+01:00",
+  "actualizado": "2026-12-06T10:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -154,6 +154,14 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Calor extremo, sequía e inundaciones: el verano de 2026 podría costar a España más de 38.500 millones de euros hasta 2030",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXZfN19sZWZBbE9WN2lBRk5BMFNDUnRaWWhWclNxR2pTRkNjSXM4SWxsTXBKcnVPZ3pBUVFvNWxSMWVFMF8xZzB2emtVelg5VDIyeEY2Vm1MeUNoMUtVRHZIeGdteUtQWVlZX2I2WEdvTm5DVU5WMTdIQ3JYdHlKSDRNR0tPY19VTm5pbWN3UVFMMU5CNHF5VFA4U1Z1V1NsV2J6cA?oc=5",
+     "fuente": "ECOticias.com",
+     "resumen": "",
+     "fecha": "2026-12-04T09:06:43+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
      "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
      "fuente": "ABC",
@@ -186,11 +194,11 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVRwcHRHSFhDUVpIeUtLcXlKSGRocEQ4cEY1aHN6NG9yOTdCWG1RbjNsdUtGWldhczFxR1JTT19rT0hNZFU2MkMzQnNkMl9RelBaa3kzTllHdmcycURINlBmc0JZZl9TTkw3VzZ4TkxfcUpqdFh1YjhaaW8zNTNRUDB4UmxNOEdtV2ExbzJ3Y19pSDUxR0FUcU5NQXZyYTlPWUt6OHAyLXltR0dRUnktZ0otTmN0akd2MlpQdVQxSEg0NUY1Yk1feWpRVThOWVZreklSV1VpWkFHU0dLbVdZ?oc=5",
-     "fuente": "Europa Press",
+     "titulo": "Una dana podría llegar durante el puente a España",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWFWWFBaVzBSUHJxOGhlT2lJMmc3QTB4WTZNUlNueTc4eW9QVHI0NkFhd2VDRVV5OXY3SHY0dVpkX1NTTnJ3MHBrbmhmWHg3UmZ3ckdFZ0ZfX0Q0Z0N1dTY1cW8xbnFNTlctd2FEbXRoSzFnM3NlbE9uaW1VTEVpYUx0RXR1cUtOUl9kTQ?oc=5",
+     "fuente": "Meteored España",
      "resumen": "",
-     "fecha": "2026-12-02T18:06:42+01:00",
+     "fecha": "2026-12-02T09:53:59+01:00",
      "fecha_txt": "2 dic"
     },
     {
@@ -205,14 +213,6 @@
      "titulo": "Inundaciones y cortes de carretera en Galicia por las lluvias, sin daños personales",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3ZrWUEwVEFsN2xDRGNRU21kTnZiNURIU0Y2bVcybWFTaVY5dy05VjZxdGpZUnM5Tk52WHpOOEJGejRNQzlMN1d6WDA0aDRQc1RDOHAzdzlpcFlSWEU2R2RoNFdDY3U2ZmxzSlBxTGpWWllOUl90LXQyZWhsb3ZfZ1hnRG9DVG1XSV9tTVVkeXl1SjFyZmp0MmFnR0V0S0xPRXA4ZXhOeTdiQVpjUEdYakJBNGpjNmZRZVNxNnp1UEd3UDNVNnlMX1NVenp5dU3SAeoBQVVfeXFMTUdtTkVjeUN3dzR1VzNxQ3laY3hPN0NHMHdiOW5tYWlfVk4xNEJPd25wRWNMX0dsWVVkRmpkRUxTd200a1ZPZzZXZG9iLXdpTldQS2ZJbjJWWjFzd3NWZUNZMTl5NUxieFhaZU96VEZ2b2JiT0Nqa1QwckpIMFM0b3VHRC13RWtQVWdCdWlkckJRVHN5WjdrSmhidVJERWlwSUNHM2E5Qmw1bThKVkdUSGFyZmVNenBWOVFyRTVoZWZ3ZEFuMl9KZVZoODQxd3B1eEZnXzNNem1HX2poSkZ2WU1sZjBWM0xIVlRR?oc=5",
      "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
-    },
-    {
-     "titulo": "La Agencia Espacial Europea y la española (ESA) trabajan en un sistema para elaborar mapas de inundaciones en 2 horas",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHB1czVmVlN6aktucHN2NHF3dmM2ZmtKYXRQYnloenRYWmQ1T1VQOHdpZDdTQktmS3g2NUFyLUZDTlNEV2xhZnJaWmZpRHJxVi1vMmpuck90XzNVcTRIWExGbjB2eGNLZ2ZKcjA3MDRabk52NW9IOFpXdG5tbTFKWXlaOE9ycDhhTW5rbHFfcVVoNDJWQ19aUzdMVGhQWFQ0OEt4M0NwTWhjMWRDNWpJanE0UGd5WnhRY1J0MkZqY3Nmb09NVVAwaTF0S1NxMzY0NHdZaGZtWmJHMUxCckFZTlJ5Vkx3dUpmZlpWdlA0dlhZdUZGY0E?oc=5",
-     "fuente": "Meteored España",
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
