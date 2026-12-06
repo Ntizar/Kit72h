@@ -94,3 +94,5 @@
 | 2026-12-05 | cómo calentar la casa sin electricidad | guia | propuesto | Top 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); play real = revamp manual, no cabe por _mejora |
 | 2026-12-05 | calentar-solo-una-habitacion-burbuja-frio | guia | encolado | Angulo nuevo frio: burbuja termica por estancias (1180 pal), 6 internos + kit, 3 fuentes AEMET/IDAE/DGPCE; publicador lleva 14 dias sin servir nada |
 | 2026-12-05 | publicador-bloqueado | incidencia | propuesto | blog/ 77 dirs sin pieza nueva desde noviembre; los 5 slugs encolados en 14 dias no existen en blog.json |
+| 2026-12-06 | cómo calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); play real = revamp, no pieza nueva |
+| 2026-12-06 | prerender-bloqueado | incidencia | propuesto | Publicador cae en prerender.py (Connection closed from driver / timeout 900s); 3 dias de cola sin publicar, blog sin pieza nueva desde noviembre |
