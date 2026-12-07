@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-06T22:10:46+01:00",
+  "actualizado": "2026-12-07T01:10:52+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/corte de luz España: HTTPError"
+  "aviso": "inundaciones/bing/riada desbordamiento río: URLError"
  },
  "temas": [
   {
@@ -99,11 +99,35 @@
      "fecha_txt": "6 dic"
     },
     {
+     "titulo": "Soltaron 9 bisontes europeos en un parque natural de España para combatir el cambio climático y reducir el riesgo de incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHU4aW5PMTA4RGttVDVpWUUyREJ2dElDWkk0MndobjZfTUNaNEFycTU3WUpENmhYQlQ5QTR4VzlyaWYwZ0JsTnFoOTNSbUltLVJOSVdMNkI1c3ZJUTM0a1FLRlpSY2tsMjhhOGZxbGIzakZ0N0xTd3V2YUU5MklhUnZjSWdiUFMzWER2aTdZUHBXOG1BVGZrWmQ0RlpjM3M4MWRxaDBEQkM3RmdIX3FRRHlESTZUanhockdmcFpZVVNkdk5JQXZCbjlYSjdCbk9FdU9lOHpJRUF5THdtc3ktQmVQZFR6TGJfUFJjQWxzNWtCZmt1SWdCRdIBjAJBVV95cUxOVFBaTTJHWjRjZ2IwS1JlQlBzLTNja0tFcnVGcUZJaEFZVzVqckpJQW5GUjhqRWs4VmRRWUlTc2hhcWllSWdfM2p2S1RPbDN0dzlmR3VwSXpnUGhXZXJHeXBPSUtDalZQMm10Ujk3NVM2VGM5VEhUYzRkc0J6cXFjbnM0OVA1ejJwNUVtVDVlZmVRdG8xVWhNbEh2RndWNFZ1QVd1MDJNZUFZRUdESExPbFF2ZURiWE9tWGlaWUhHYmd5OER4UXhLelFDWlNWVGFXRXlXOFdNRGhBdzdkRGZ2Q1d6c0dGZ2dxZWtlczJ1V3NQazVnaWNoZFY5eUplSXZZSGZWdGxUSkhnZXp3?oc=5",
+     "fuente": "TN",
+     "resumen": "",
+     "fecha": "2026-12-04T23:10:38+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Liberan 9 bisontes en un parque natural de España para controlar la vegetación, reducir el riesgo de incendios forestales y recuperar la biodiversidad",
+     "url": "https://larepublica.pe/mundo/2026/12/04/liberan-9-bisontes-en-un-parque-natural-de-espana-para-controlar-la-vegetacion-reducir-el-riesgo-de-incendios-forestales-y-recuperar-la-biodiversidad-45652",
+     "fuente": "La República",
+     "resumen": "Los investigadores seguirán de cerca el comportamiento y adaptación de los bisontes al clima mediterráneo, con el fin de evaluar su impacto en la biodiversidad y la economía local.",
+     "fecha": "2026-12-04T14:51:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "La Comisión Islámica condena un 'incendio intencionado' en una mezquita de Zaragoza que la Policía investiga como robo con fuerza",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORmhwZDVpb2J0N00wQUVWQ1hoaC1oaS0tejFxLUctTlBLNGVOZVlIaVB1VzhTdmNlc0ROVVF5ZEtRS2djX1pzRkJ3V3M2SUpENUx2TWhfYTZRSm5aYmFmRDlualk3aVJyd2Z0eUFfbFFrNFZZRTZINnhMRWJLSmVHWHlqTW40T25TTTlxT2szOHo1ejBqRUJmaHEwTFJXZ1NwNG5UNm84ajNYWjI1Sy1RWjk1TXNQWjZmS2FGc2V2d1hfNVI2NXMySDFQR0c?oc=5",
      "fuente": "El Periódico de Aragón",
      "resumen": "",
      "fecha": "2026-12-04T13:38:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
+     "url": "https://theobjective.com/economia/2026-12-04/airworks-helicopteros-chinook-incendios/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La lucha contra los incendios forestales en España se prepara para dar un salto de escala. La compañía salmantina Airworks Helicopters, S.L. ha adquirido ...",
+     "fecha": "2026-12-04T11:21:00+01:00",
      "fecha_txt": "4 dic"
     },
     {
@@ -121,30 +145,6 @@
      "resumen": "En 2025, los incendios afectaron en España a 354.746,67 hectáreas de superficie forestal. «El peor balance de los últimos treinta años», lo llama el BOE de este jueves. La frase está en el preámbulo d ...",
      "fecha": "2026-12-03T08:31:00+01:00",
      "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
-     "fuente": "Atresmedia",
-     "resumen": "",
-     "fecha": "2026-12-01T12:19:24+01:00",
-     "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Mueren una mujer y su hija en el incendio de un ático de Torrent",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/mueren-una-mujer-su-hija-incendio-un-atico-torrent_7067393_0.html",
-     "fuente": "20 minutos",
-     "resumen": "Los vecinos de ocho viviendas fueron desalojados y evacuados a la sede del PP de esta localidad valenciana, frente al edificio incendiado, este domingo.",
-     "fecha": "2026-11-29T23:51:00+01:00",
-     "fecha_txt": "29 nov"
-    },
-    {
-     "titulo": "Mueren una mujer y su hija en el incendio de una vivienda en la localidad valenciana de Torrent",
-     "url": "https://www.rtve.es/noticias/20261129/mueren-mujer-su-hija-incendio-vivienda-localidad-valenciana-torrent/17336440.shtml",
-     "fuente": "RTVE",
-     "resumen": "Una mujer y su hija han fallecido este domingo en el incendio declarado en una azotea de una vivienda en Torrent (Valencia), según han confirmado fuentes municipales, un suceso en el que el Consorcio ...",
-     "fecha": "2026-11-29T16:01:00+01:00",
-     "fecha_txt": "29 nov"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Nieblas persistentes, heladas y lluvias de una dana marcarán el puente de diciembre en España",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkxGcjdQWDYwSlgtUnBZUWdDRFktanJWa2thUmZtUVhDaGoyWWt4Y3ZRNE0zdnk3QThBMmVPTlFYSVk2YkJRSE4tdTdGN2swclAzbEUwRHNRLXJ0djhDOWNGREFXV3p1NFJRNTdMU1FYX2pBSXhfa3Vpb1k2S2prN0h3cVJMMWZXb19zY1NqTGtWanZ1Mm5uS09vYVJ6Q0t0ZmdRR3dnazVBa2VYaUF3YmdXY3FaNHFZWkxuWFI3UG0wdmFzYlViWmNEUTFkZVVVdkY0TA?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-04T11:15:13+01:00",
+     "fecha_txt": "4 dic"
+    },
     {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
      "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
@@ -208,14 +216,6 @@
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
-    },
-    {
-     "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
-     "fuente": "Telecinco",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
     }
    ]
   },
@@ -224,6 +224,14 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "Advierten de que la transición energética limpia de Europa podría aumentar los riesgos de apagones",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOElUWXpjajdUMEUyOEV6SS1raUVfME5vdHBpeWRLRER2bU91TlZUMXpVY2V6dHFBclRidXNrZVlCcjVVQlNqb2sycWpLV09LT1ZuTUFGVUo2Y3ZJQkFRdUNqUU5KNEt1N2RVeGdVR3ZUc1B0aXhnWW9ELUNFODVZUWtOUjJLWTRsbHdES2lLSEZzdjQ0SG1ZQTl3TjRNanc2dEp6RzI2MmxiZk5DTUZjWkg3dHd0ektu?oc=5",
+     "fuente": "Zamora24horas",
+     "resumen": "",
+     "fecha": "2026-12-06T18:08:33+01:00",
+     "fecha_txt": "6 dic"
+    },
     {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
@@ -234,10 +242,10 @@
     },
     {
      "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZm84TmNyLUs0aTJXbzc0dnBlV1NQUDdlTTRhT0dMWnVuU1FyOXJpQlJ4OVNYSWtybkNKWEQ4Z2p4Z1BCZzN6c0Z2bEhyWDc3SU43dl9TNTdDRE5XMWw4NVNha0NWS1A4LS1fZVNmOWFGdFRBeENxcy0xUUtGTWI1NjM1RHYyTVI5WlQyekFkX21WN1VxVVZaOHlLX2FhR2pHVzFjclNabkNqQVp1WmhRNTh1SXFfMjQyUF9vQ09PdWlERWJtOGVfajFtekNuck9ROUxhTzNuU1VCODBNRkVDQWo0OXdQWWRQRFFJZDlyeE9WMHpI?oc=5",
+     "url": "https://www.europapress.es/ciencia/laboratorio/noticia-transicion-energetica-limpia-europa-podria-aumentar-riesgos-apagones-posible-mitigarlos-20261204170056.html",
      "fuente": "Europa Press",
-     "resumen": "",
-     "fecha": "2026-12-04T17:00:56+01:00",
+     "resumen": "Investigadores del Centro de Investigación Jülich, en Alemania, señalan en un nuevo trabajo que la red eléctrica europea podría volverse más vulnerable a los apagones a medida que se acerca a las cero ...",
+     "fecha": "2026-12-04T10:00:00+01:00",
      "fecha_txt": "4 dic"
     },
     {
@@ -278,14 +286,6 @@
      "fuente": "El Debate",
      "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
      "fecha": "2026-12-03T09:16:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
-     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
-     "fuente": "THE OBJECTIVE",
-     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
-     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
