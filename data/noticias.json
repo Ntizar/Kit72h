@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-07T13:10:50+01:00",
+  "actualizado": "2026-12-07T16:10:53+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendio forestal España: HTTPError; incendios/google/incendios hectáreas quemadas España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -99,14 +99,6 @@
      "fecha_txt": "6 dic"
     },
     {
-     "titulo": "Liberan 9 bisontes en un parque natural de España para controlar la vegetación, reducir el riesgo de incendios forestales y recuperar la biodiversidad",
-     "url": "https://larepublica.pe/mundo/2026/12/04/liberan-9-bisontes-en-un-parque-natural-de-espana-para-controlar-la-vegetacion-reducir-el-riesgo-de-incendios-forestales-y-recuperar-la-biodiversidad-45652",
-     "fuente": "La República",
-     "resumen": "Los investigadores seguirán de cerca el comportamiento y adaptación de los bisontes al clima mediterráneo, con el fin de evaluar su impacto en la biodiversidad y la economía local.",
-     "fecha": "2026-12-04T14:51:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
      "url": "https://theobjective.com/economia/2026-12-04/airworks-helicopteros-chinook-incendios/",
      "fuente": "THE OBJECTIVE",
@@ -116,10 +108,10 @@
     },
     {
      "titulo": "España acumula 302.096 hectáreas quemadas en lo que va de año, el 42,8% del total de la UE",
-     "url": "https://www.larazon.es/sociedad/espana-acumula-302096-hectareas-quemadas-que-ano-428-total_202612036b11a8477de908406e508545.html",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkZWWlBxelNFcDUxazVoZnFSbTlWQWdrRkhrRDh1RUVEU3J1ekFKVm9nYkQwUFBTU2hCUkthTTdOdXZnalExenB5aGxkSEdiRFRTYngwSHVsNXdrMHJGU2ViNGJBZUlTQXhUS19ObXZZRnBYaHQ4eXI2bWs3M19USElTcjhEcVh6bUI1eGxkTWE3OWxFam9vVUEwVC1oQjNxQ09VZ3RjdU9wMWV1eU5CbXRibXVjb1ZPZW5rMU42dHlNWktjdHZv0gHbAUFVX3lxTE5taV8teWphc084QXF0cTIyNHBuYnFsemZFZEIyVzc3Uk14YkpaNEVkbTdrMjhRSnB3UUNDLWJKTFc2bmNnRTJ2Vk9PZ0RRRWVhWWozbFh2aFVFUjRpcnFSRGotOHBaeGhFVmN3VjU2dFF0V1d5bmx4NG5tYXJ4R3dPTTRfdEphY0JNdHJkTHMzLTFWS0xJQk5PYkhEWXlXZ2hZak9vZEpHMTVwbktoZTBhWF92WU81U3hPcTlmNkVnS1NQeDU0N01saXJQVVZWSG0tTXAyZXBETGJzNA?oc=5",
      "fuente": "La Razón",
-     "resumen": "En total, EFFIS contabiliza 477 en España, menos que en Italia -que suma 701 fuegos-, pero más que en Francia, con 390. La oleada de incendios más grave de este verano en España se registró en julio: ...",
-     "fecha": "2026-12-03T11:35:00+01:00",
+     "resumen": "",
+     "fecha": "2026-12-03T18:35:03+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -137,6 +129,14 @@
      "resumen": "Los principales incendios forestales e inundaciones analizados en España durante 2026 han afectado a 250.606 hectáreas, 24.846 fincas registrales y 4.589 edificaciones, según los datos del Portal ...",
      "fecha": "2026-12-02T11:06:00+01:00",
      "fecha_txt": "2 dic"
+    },
+    {
+     "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
+     "fuente": "Atresmedia",
+     "resumen": "",
+     "fecha": "2026-12-01T12:19:24+01:00",
+     "fecha_txt": "1 dic"
     },
     {
      "titulo": "Bruselas adelanta 22,2 millones de euros a España en ayudas por los incendios forestales del verano",
