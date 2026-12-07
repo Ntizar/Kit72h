@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-07T07:10:53+01:00",
+  "actualizado": "2026-12-07T10:10:51+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/reservas de emergencia población: HTTPError"
+  "aviso": "apagones/google/apagón España: HTTPError"
  },
  "temas": [
   {
@@ -99,14 +99,6 @@
      "fecha_txt": "6 dic"
     },
     {
-     "titulo": "Soltaron 9 bisontes europeos en un parque natural de España para combatir el cambio climático y reducir el riesgo de incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHU4aW5PMTA4RGttVDVpWUUyREJ2dElDWkk0MndobjZfTUNaNEFycTU3WUpENmhYQlQ5QTR4VzlyaWYwZ0JsTnFoOTNSbUltLVJOSVdMNkI1c3ZJUTM0a1FLRlpSY2tsMjhhOGZxbGIzakZ0N0xTd3V2YUU5MklhUnZjSWdiUFMzWER2aTdZUHBXOG1BVGZrWmQ0RlpjM3M4MWRxaDBEQkM3RmdIX3FRRHlESTZUanhockdmcFpZVVNkdk5JQXZCbjlYSjdCbk9FdU9lOHpJRUF5THdtc3ktQmVQZFR6TGJfUFJjQWxzNWtCZmt1SWdCRdIBjAJBVV95cUxOVFBaTTJHWjRjZ2IwS1JlQlBzLTNja0tFcnVGcUZJaEFZVzVqckpJQW5GUjhqRWs4VmRRWUlTc2hhcWllSWdfM2p2S1RPbDN0dzlmR3VwSXpnUGhXZXJHeXBPSUtDalZQMm10Ujk3NVM2VGM5VEhUYzRkc0J6cXFjbnM0OVA1ejJwNUVtVDVlZmVRdG8xVWhNbEh2RndWNFZ1QVd1MDJNZUFZRUdESExPbFF2ZURiWE9tWGlaWUhHYmd5OER4UXhLelFDWlNWVGFXRXlXOFdNRGhBdzdkRGZ2Q1d6c0dGZ2dxZWtlczJ1V3NQazVnaWNoZFY5eUplSXZZSGZWdGxUSkhnZXp3?oc=5",
-     "fuente": "TN",
-     "resumen": "",
-     "fecha": "2026-12-04T23:10:38+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Liberan 9 bisontes en un parque natural de España para controlar la vegetación, reducir el riesgo de incendios forestales y recuperar la biodiversidad",
      "url": "https://larepublica.pe/mundo/2026/12/04/liberan-9-bisontes-en-un-parque-natural-de-espana-para-controlar-la-vegetacion-reducir-el-riesgo-de-incendios-forestales-y-recuperar-la-biodiversidad-45652",
      "fuente": "La República",
@@ -145,6 +137,14 @@
      "resumen": "En 2025, los incendios afectaron en España a 354.746,67 hectáreas de superficie forestal. «El peor balance de los últimos treinta años», lo llama el BOE de este jueves. La frase está en el preámbulo d ...",
      "fecha": "2026-12-03T08:31:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
+     "url": "https://www.europapress.es/sociedad/noticia-incendios-crecidas-2026-afectan-250606-hectareas-24846-fincas-espana-registradores-20261202180642.html",
+     "fuente": "Europa Press",
+     "resumen": "Los principales incendios forestales e inundaciones analizados en España durante 2026 han afectado a 250.606 hectáreas, 24.846 fincas registrales y 4.589 edificaciones, según los datos del Portal ...",
+     "fecha": "2026-12-02T11:06:00+01:00",
+     "fecha_txt": "2 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
+     "fuente": "Antena 3 Noticias",
+     "resumen": "",
+     "fecha": "2026-12-07T08:00:52+01:00",
+     "fecha_txt": "7 dic"
+    },
     {
      "titulo": "Nieblas persistentes, heladas y lluvias de una dana marcarán el puente de diciembre en España",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkxGcjdQWDYwSlgtUnBZUWdDRFktanJWa2thUmZtUVhDaGoyWWt4Y3ZRNE0zdnk3QThBMmVPTlFYSVk2YkJRSE4tdTdGN2swclAzbEUwRHNRLXJ0djhDOWNGREFXV3p1NFJRNTdMU1FYX2pBSXhfa3Vpb1k2S2prN0h3cVJMMWZXb19zY1NqTGtWanZ1Mm5uS09vYVJ6Q0t0ZmdRR3dnazVBa2VYaUF3YmdXY3FaNHFZWkxuWFI3UG0wdmFzYlViWmNEUTFkZVVVdkY0TA?oc=5",
@@ -178,22 +186,6 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Los incendios e inundaciones de 2026 afectaron a 250.606 hectáreas, 24.846 fincas y 4.589 edificaciones",
-     "url": "https://www.larazon.es/sociedad/incendios-inundaciones-2026-afectaron-250606-hectareas-24846-fincas-4589-edificaciones_202612036b1134953ff32874f90a9289.html",
-     "fuente": "La Razón",
-     "resumen": "El Colegio de Registradores ha dado a conocer en el Congreso Nacional del Medio Ambiente (CONAMA) los resultados del Portal Registral de Emergencias (PRE), que recoge el impacto territorial de algunos ...",
-     "fecha": "2026-12-03T03:21:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
-     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
-     "fuente": "MARCA",
-     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
-     "fecha": "2026-12-03T00:00:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
      "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
      "fuente": "EWTN News",
@@ -210,9 +202,17 @@
      "fecha_txt": "15 nov"
     },
     {
-     "titulo": "La Agencia Espacial Europea y la española (ESA) trabajan en un sistema para elaborar mapas de inundaciones en 2 horas",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHB1czVmVlN6aktucHN2NHF3dmM2ZmtKYXRQYnloenRYWmQ1T1VQOHdpZDdTQktmS3g2NUFyLUZDTlNEV2xhZnJaWmZpRHJxVi1vMmpuck90XzNVcTRIWExGbjB2eGNLZ2ZKcjA3MDRabk52NW9IOFpXdG5tbTFKWXlaOE9ycDhhTW5rbHFfcVVoNDJWQ19aUzdMVGhQWFQ0OEt4M0NwTWhjMWRDNWpJanE0UGd5WnhRY1J0MkZqY3Nmb09NVVAwaTF0S1NxMzY0NHdZaGZtWmJHMUxCckFZTlJ5Vkx3dUpmZlpWdlA0dlhZdUZGY0E?oc=5",
-     "fuente": "Meteored España",
+     "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
+     "fuente": "Telecinco",
+     "resumen": "",
+     "fecha": "2026-11-15T09:00:00+01:00",
+     "fecha_txt": "15 nov"
+    },
+    {
+     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
+     "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
@@ -225,20 +225,20 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "Medgaz, la conexión submarina de gas con Argelia que no se alteró ni por el apagón",
+     "url": "https://www.abc.es/economia/medgaz-conexion-submarina-gas-argelia-altero-apagon-20261207092141-nt.html",
+     "fuente": "ABC",
+     "resumen": "Almería/Barcelona, 7 dic (EFE).- El gasoducto Medgaz, que transporta el gas argelino hacia España, se ha convertido en los últimos años en una infraestructura estratégica para España, puesto que ...",
+     "fecha": "2026-12-07T01:21:00+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "Advierten de que la transición energética limpia de Europa podría aumentar los riesgos de apagones",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOElUWXpjajdUMEUyOEV6SS1raUVfME5vdHBpeWRLRER2bU91TlZUMXpVY2V6dHFBclRidXNrZVlCcjVVQlNqb2sycWpLV09LT1ZuTUFGVUo2Y3ZJQkFRdUNqUU5KNEt1N2RVeGdVR3ZUc1B0aXhnWW9ELUNFODVZUWtOUjJLWTRsbHdES2lLSEZzdjQ0SG1ZQTl3TjRNanc2dEp6RzI2MmxiZk5DTUZjWkg3dHd0ektu?oc=5",
      "fuente": "Zamora24horas",
      "resumen": "",
      "fecha": "2026-12-06T18:08:33+01:00",
      "fecha_txt": "6 dic"
-    },
-    {
-     "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-05T13:49:13+01:00",
-     "fecha_txt": "5 dic"
     },
     {
      "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
@@ -249,35 +249,19 @@
      "fecha_txt": "4 dic"
     },
     {
-     "titulo": "El legado de Corredor en Redeia: se va dejando el primer apagón total de la historia de España y enfrentada con las eléctricas",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRGNMLUlCV2JiVHpNN3dUTDhjUjNlQUV0cU02VlRZTjM3ZE1LbGlmd1BGWmpSc1J1VUtsUW96OXR1bGZzNW1uT1Q2WTFkMnNIRFh3QUN6S216VW5Va2Etd0tCR1VJOTNVLWpoYU81OC1HSVN5Rlh1R0RISGlhTnBiSkNjekg1S0tBVlhGd2JlWENmdkFHMG1LMGR6V2drdUY0OUdMZzN6ZlBEZVdocG5qeS1JbGY0U005eS1KV0JJeG9ycEhzNi1RNVBTRXF5bk1Wd1R4WWRVOXVkT2k4TWMxRDAzbVNYdUEwTmtQMWxUSHU5NVdfZ0pEZkljNzk0MUV2Wmg00gGIAkFVX3lxTFAzZm1qR1dabUZFQTljMjhpNzdLY1oxSHpiRzc5R202TElmSmFzRGdOWW1LS2ZkVlFjZkxKSHVzZFZJSFBoUzlodkh3UTZkbFRGVk9WTGhSdkVJeEpfWURZdFllNTh0LTRLRlBtTzV4bTFkZDVaT216UV9BYmI0SUFhZDRmR19ZOWliUi1DRldtdHVzdjdLNG9WcXFsQ19obENFMENldUVMRU9ZTUVGVHJWTXJZXzlGUjI4Q0hobW10MGFKdmhjUHhocHE1em5uOEVPSE5NNGJZZWxtcjBVT19uMzB0SVVySDlPbGdKRzBMaG55UDU1OFNnSlFkMm9sV2I1QUw2eFdreQ?oc=5",
-     "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2026-12-04T05:00:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTd0NmtSQkx2MkJiTl9ibzRiSWlldXh5TVU3NHZURWZBY1ppQ09id3N4MDU4VHpSek4yR0hTcmF1eEd0NlQ3ZDMydEZEYjZaTE4wOWlSSGFRbTVJVncxN0tfNmNUNWtFY0x1M2pyZVVIY3phTU1CdlE3LWJhTC1EYTJaN0R3ZnNnb3dqVi1tQVhwYUJjLWV0NER0XzA0eHI5TzEwWEhhWUxxNjBsUlE?oc=5",
-     "fuente": "RTVE.es",
-     "resumen": "",
-     "fecha": "2026-12-03T19:06:13+01:00",
+     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
+     "fuente": "RTVE",
+     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
+     "fecha": "2026-12-03T12:05:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Beatriz Corredor abandonará Red Eléctrica y solicita volver a su plaza en el Registro de la Propiedad de Madrid",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOdTFPaXhxOXVVN2tUcWR5eVY4Q0VoTlNyQ1VBUzRuOTBpMXpvVzF2VzlGMzZvX3YtYTlIQW5VX3NIVVpkZF8wTDE1a0UyTFB1dHRRTnRzVUk4SGVqdjlDV0Fjc3RrRExZWlhFNmY3YzVXanF2MDBaSDJCNFJWMmZoQnAwdjRNSlhCaWJzaU13X3l0VDJTUk54Y0o3UFFsWDhXemtkS3l0SFg2Zk1YMjNrbmVweGh1MktUMC1aZTJtSmhhNjRTS1JqWklkdEVIc0ZhYXFOdWtIT3F2WW8ycGhLZTJPVnhMRUJhek5BTmIzMjNDSmd2VXRuaNIB-AFBVV95cUxOU05XX2JWOHJBZ3VtRUZlZHBWT21HdjE4NmxZZXdMbzc2RGhjcWJETU54WWhDVHkwdDJ4cVFrZ0lOTGp6T3RRcHZycEtkYkg0UDZsQUpudnRrZGQwOThlYWlNOE1Qclh3Zm5RWVFqMGJLdU5HWF9CTE5PQ1BZa3ZXREZRY1BUWGRONXBkREt6T3lZbWR4ODZXa2l1NnRXNTNSMWhGUGVDTHFJVzNuWTV2UlZfRmF4d3pqR2JvUlFibm9JLUdRLWw1aFcwd3lETHJXenVxd3R3WGVxclJteUJoTGtxTldpWGpmQXN6UDBTdm9SSXkxWmc5eg?oc=5",
-     "fuente": "Onda Cero",
-     "resumen": "",
-     "fecha": "2026-12-03T10:36:22+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor, la cara visible del apagón en 2025, deja la presidencia de Red Eléctrica para volver a su puesto como registradora",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONlF4T293Mm56MWhnSzZhaDU0ZWtQdGlEMlgxbGk3R0ptYXl4UnQxVU9TSHBSdUEwVzluVE44X1Q3U1dWMTNpN1hsQzVRQkhnd3Aza29WdXdEU2lqQ2d1blRXOWFIWDRyaHFIajhoVEJFbDZfdFlUSXZjNHZ2aS1Ib3BIRXE3LWxzcEsxSjB1cW40TDZ0dVEtWlFBWmJaQ0huRmlGQTg3WGlfU2NFU0hrSk9xaVdoOTNEc09GYXh0eUpvOEdFMU1NUDcwUEhKN0FKLWpGVFBVRURZWG0xN19ZeVdaQ2czc2g4ZmFuZXJhcnQ?oc=5",
-     "fuente": "101TV",
-     "resumen": "",
-     "fecha": "2026-12-03T10:20:00+01:00",
+     "titulo": "El consejero delegado de la Red Eléctrica británica dimite entre temores de un apagón como el español",
+     "url": "https://www.eldebate.com/economia/20261203/consejero-delegado-red-electrica-britanica-dimite-entre-temores-apagon-como-espanol_488332.html",
+     "fuente": "El Debate",
+     "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
+     "fecha": "2026-12-03T09:16:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -287,6 +271,22 @@
      "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
      "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor pide volver a su plaza en el Registro de la propiedad ante su previsible salida de Red Eléctrica",
+     "url": "https://www.abc.es/economia/beatriz-corredor-deja-red-electrica-vuelve-registro-20261203094609-nt.html",
+     "fuente": "ABC",
+     "resumen": "Beatriz Corredor abandona la presidencia de Red Eléctrica para incorporarse a su puesto como registradora de la propiedad. La que fuera ministra de Vivienda pondrá fin a la excedencia de la que disfru ...",
+     "fecha": "2026-12-03T01:47:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Red Eléctrica avisa de posibles episodios de escasez este invierno: qué supone para el riesgo de apagón",
+     "url": "https://tarifaluzhora.es/noticias/apagon-2026-invierno-riesgo-espana-entsoe",
+     "fuente": "tarifaluzhora",
+     "resumen": "El informe europeo no ve riesgo de cobertura en la Península este invierno. Qué es un episodio de escasez y qué sí puede dejarte sin luz en casa.",
+     "fecha": "2026-11-25T05:00:00+01:00",
+     "fecha_txt": "25 nov"
     }
    ]
   }
