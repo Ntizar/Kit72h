@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-07T01:10:52+01:00",
+  "actualizado": "2026-12-07T04:10:50+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/bing/riada desbordamiento río: URLError"
+  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -225,14 +225,6 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Advierten de que la transición energética limpia de Europa podría aumentar los riesgos de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOElUWXpjajdUMEUyOEV6SS1raUVfME5vdHBpeWRLRER2bU91TlZUMXpVY2V6dHFBclRidXNrZVlCcjVVQlNqb2sycWpLV09LT1ZuTUFGVUo2Y3ZJQkFRdUNqUU5KNEt1N2RVeGdVR3ZUc1B0aXhnWW9ELUNFODVZUWtOUjJLWTRsbHdES2lLSEZzdjQ0SG1ZQTl3TjRNanc2dEp6RzI2MmxiZk5DTUZjWkg3dHd0ektu?oc=5",
-     "fuente": "Zamora24horas",
-     "resumen": "",
-     "fecha": "2026-12-06T18:08:33+01:00",
-     "fecha_txt": "6 dic"
-    },
-    {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
      "fuente": "OkDiario",
@@ -286,6 +278,14 @@
      "fuente": "El Debate",
      "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
      "fecha": "2026-12-03T09:16:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
