@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-07T16:10:53+01:00",
+  "actualizado": "2026-12-07T19:10:54+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "incendios/google/incendios hectáreas quemadas España: HTTPError; apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,22 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:44:18+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://www.debate.com.mx/mundo/union-europea-prepara-nuevas-medidas-para-2027-y-recomienda-tener-suministros-para-72-horas-20261207-0070.html",
+     "fuente": "Debate",
+     "resumen": "La Unión Europea propone reforzar la preparación de sus ciudadanos ante emergencias en 2027, incluyendo la recomendación de almacenar agua y alimentos para 72 horas ...",
+     "fecha": "2026-12-07T09:46:00+01:00",
+     "fecha_txt": "7 dic"
+    },
     {
      "titulo": "Cómo armar la mochila de emergencia de 72 horas: los kits que recomienda Salud",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYVlqZjY0eWVzeFRIeThKcHI0czhyem1xTkplOEg5dVRvdHNEaXdRM1hVVkpkWk1jRlR4YkhNS2VNSlpuUDRQb2NFSHE1UW1RQk1mTThKZ1ItUTJtUW96V3hnLUVHOVMyeHRMcEM1dm54SWRVUGJRcV9LaEdtMHIyY1YyMWJtY3E3N3RGU25oV2dKeTU2bTUxYjVHb0F5cm5aLXlOX2RCWEkzVXlxdkdTLVZRVHR3VkZDS2c4WUQwdjVJR2RBSk1xandSMDduWnFMdHdGOTlORlNUcEVV0gHrAUFVX3lxTE9kc3J3TFA4QnlDVm1Lejc1M2ZyOWpvNTZqX1poeUloT1lUaUZBcS1DSGZIQnRSZThCNnBndXhiYVJwdnNVQWx0UDJYLWFIQzlzUG1tdWN4UUtoRVFNeGxVSUl3NHJ2STBiUm5sUzVaQ3kwRGN0OEN1Y1Fzc0d5cjVLdDc4NWZOb1Z6azNWcDNHTnU0U1kwaERDaGl0X0VZaVhoX2FZLVhlSGJMbkduUzBncW5xTmxkaFhvclp4NVZFelZVRjY0M1c5NDQ4aHAybXhEeW9mQjR3eV9rekEtbkUxZjZwUkFEMW5sTXM?oc=5",
@@ -58,22 +74,6 @@
      "resumen": "Una persona que asistió a una reunión informativa privada del Gobierno dijo a POLITICO que los funcionarios aconsejaron a los empleados públicos guardar alimentos y agua para 7 días, mientras que la c ...",
      "fecha": "2026-12-01T22:09:00+01:00",
      "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
-     "fuente": "Claro Sports",
-     "resumen": "",
-     "fecha": "2026-11-30T23:45:56+01:00",
-     "fecha_txt": "30 nov"
-    },
-    {
-     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas | El Colombiano",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEN0VlpIMnFvUExIdnkzOE9tOGpjMWNXWkVkSjR6UmNSVkpZM0dxTHhMM3lXcElPemx5X1R1b0lJYURReVI4bFRia1JNbzQtZ1gxa2FPRHRobUx4UkF0QVNRVHNiYVROc1d6QUtaUnZVQ1A3UnktUXVjVThKR1hHRi1wcHY5MTNTcXI1RzNVdWtIb3JTQVYyWERyODBCZ3NXQThpSjRfU1VJTVJYWXEwQdIBtgFBVV95cUxNVVpVelhvNEVpcXlrdHB1dE1teWg1VGd5ZEJ6SzR2SVd4UDFJQXNzVW9ueHdoNy1ZUFBjY0xnU3BtbmYzLTBUSUhyeVowd3NXVlQ4Z0JwYnJKb0dBZXFVMk1rT3d3QjRmRGstUkwyNVdsdTV6UkUyMHNBeVVzQkd6S0EyaWxFTS1hM1BTV1V6MWEzbE9IUWR4UC1JWEFXVk9YOE1wU0pONWdLYS1FaEV1SzVJOVlEQQ?oc=5",
-     "fuente": "El Colombiano",
-     "resumen": "",
-     "fecha": "2026-11-30T21:40:58+01:00",
-     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Tordesillas estudia el aprovechamiento energético de sus recursos forestales y agrícolas a través del Proyecto Fénix",
+     "url": "https://www.lavozdemedinadigital.com/2026/12/tordesillas-estudia-el-aprovechamiento-energetico-de-sus-recursos-forestales-y-agricolas-a-traves-del-proyecto-fenix/",
+     "fuente": "La Voz de Medina",
+     "resumen": "La iniciativa de cooperación entre España y Portugal analiza las posibilidades de aprovechamiento de los recursos naturales del municipio, cuyos ...",
+     "fecha": "2026-12-07T06:05:00+01:00",
+     "fecha_txt": "7 dic"
+    },
     {
      "titulo": "Nueve bisontes llegan a un pequeño pueblo de Guadalajara para ayudar a prevenir los incendios forestales",
      "url": "https://www.msn.com/es-es/noticias/otras/nueve-bisontes-llegan-a-un-peque%C3%B1o-pueblo-de-guadalajara-para-ayudar-a-prevenir-los-incendios-forestales/ar-AA2j1y31",
@@ -99,6 +107,14 @@
      "fecha_txt": "6 dic"
     },
     {
+     "titulo": "Liberan 9 bisontes en un parque natural de España para controlar la vegetación, reducir el riesgo de incendios forestales y recuperar la biodiversidad",
+     "url": "https://larepublica.pe/mundo/2026/12/04/liberan-9-bisontes-en-un-parque-natural-de-espana-para-controlar-la-vegetacion-reducir-el-riesgo-de-incendios-forestales-y-recuperar-la-biodiversidad-45652",
+     "fuente": "La República",
+     "resumen": "Los investigadores seguirán de cerca el comportamiento y adaptación de los bisontes al clima mediterráneo, con el fin de evaluar su impacto en la biodiversidad y la economía local.",
+     "fecha": "2026-12-04T14:51:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
      "url": "https://theobjective.com/economia/2026-12-04/airworks-helicopteros-chinook-incendios/",
      "fuente": "THE OBJECTIVE",
@@ -108,10 +124,10 @@
     },
     {
      "titulo": "España acumula 302.096 hectáreas quemadas en lo que va de año, el 42,8% del total de la UE",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYkZWWlBxelNFcDUxazVoZnFSbTlWQWdrRkhrRDh1RUVEU3J1ekFKVm9nYkQwUFBTU2hCUkthTTdOdXZnalExenB5aGxkSEdiRFRTYngwSHVsNXdrMHJGU2ViNGJBZUlTQXhUS19ObXZZRnBYaHQ4eXI2bWs3M19USElTcjhEcVh6bUI1eGxkTWE3OWxFam9vVUEwVC1oQjNxQ09VZ3RjdU9wMWV1eU5CbXRibXVjb1ZPZW5rMU42dHlNWktjdHZv0gHbAUFVX3lxTE5taV8teWphc084QXF0cTIyNHBuYnFsemZFZEIyVzc3Uk14YkpaNEVkbTdrMjhRSnB3UUNDLWJKTFc2bmNnRTJ2Vk9PZ0RRRWVhWWozbFh2aFVFUjRpcnFSRGotOHBaeGhFVmN3VjU2dFF0V1d5bmx4NG5tYXJ4R3dPTTRfdEphY0JNdHJkTHMzLTFWS0xJQk5PYkhEWXlXZ2hZak9vZEpHMTVwbktoZTBhWF92WU81U3hPcTlmNkVnS1NQeDU0N01saXJQVVZWSG0tTXAyZXBETGJzNA?oc=5",
+     "url": "https://www.larazon.es/sociedad/espana-acumula-302096-hectareas-quemadas-que-ano-428-total_202612036b11a8477de908406e508545.html",
      "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-03T18:35:03+01:00",
+     "resumen": "En total, EFFIS contabiliza 477 en España, menos que en Italia -que suma 701 fuegos-, pero más que en Francia, con 390. La oleada de incendios más grave de este verano en España se registró en julio: ...",
+     "fecha": "2026-12-03T11:35:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -129,22 +145,6 @@
      "resumen": "Los principales incendios forestales e inundaciones analizados en España durante 2026 han afectado a 250.606 hectáreas, 24.846 fincas registrales y 4.589 edificaciones, según los datos del Portal ...",
      "fecha": "2026-12-02T11:06:00+01:00",
      "fecha_txt": "2 dic"
-    },
-    {
-     "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
-     "fuente": "Atresmedia",
-     "resumen": "",
-     "fecha": "2026-12-01T12:19:24+01:00",
-     "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Bruselas adelanta 22,2 millones de euros a España en ayudas por los incendios forestales del verano",
-     "url": "https://www.msn.com/es-es/noticias/otras/bruselas-adelanta-222-millones-de-euros-a-espa%C3%B1a-en-ayudas-por-los-incendios-forestales-del-verano/ar-AA2iC8qr",
-     "fuente": "Europa Press on MSN",
-     "resumen": "BRUSELAS, 1 (EUROPA PRESS) La Comisión Europea ha aprobado este martes el desembolso de un anticipo de 22,2 millones de euros con cargo al Fondo de Solidaridad de la Unión Europea para ayudar a España ...",
-     "fecha": "2026-12-01T05:38:45+01:00",
-     "fecha_txt": "1 dic"
     }
    ]
   },
@@ -233,14 +233,6 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "60 centímetros, 2 kilómetros bajo el mar y dando energía a 8 millones de hogares españoles: el Medgaz se pone al límite en plena crisis energética",
-     "url": "https://www.elconfidencial.com/tecnologia/2026-12-07/espana-viraje-gas-argelia-medgaz-limite-veto-ruso-feijoo_4479818/",
-     "fuente": "El Confidencial",
-     "resumen": "El gasoducto submarino alcanza su capacidad máxima de 10,9 bcm con el veto al GNL ruso a semanas de entrar en vigor y Catar borrado del suministro. La conexión, única que no paró en el apagón, deja en ...",
-     "fecha": "2026-12-07T02:37:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
      "fuente": "OkDiario",
@@ -286,6 +278,14 @@
      "fuente": "101TV",
      "resumen": "",
      "fecha": "2026-12-03T10:20:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "El consejero delegado de la Red Eléctrica británica dimite entre temores de un apagón como el español",
+     "url": "https://www.eldebate.com/economia/20261203/consejero-delegado-red-electrica-britanica-dimite-entre-temores-apagon-como-espanol_488332.html",
+     "fuente": "El Debate",
+     "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
+     "fecha": "2026-12-03T09:16:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
