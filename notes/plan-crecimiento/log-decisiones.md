@@ -96,3 +96,5 @@
 | 2026-12-05 | publicador-bloqueado | incidencia | propuesto | blog/ 77 dirs sin pieza nueva desde noviembre; los 5 slugs encolados en 14 dias no existen en blog.json |
 | 2026-12-06 | cómo calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); play real = revamp, no pieza nueva |
 | 2026-12-06 | prerender-bloqueado | incidencia | propuesto | Publicador cae en prerender.py (Connection closed from driver / timeout 900s); 3 dias de cola sin publicar, blog sin pieza nueva desde noviembre |
+| 2026-12-07 | fichas-dp-pendientes | asins | propuesto | Play del dia: 12 items de kits sin ficha /dp/, el cuello real es el carrito; no ejecutable por el consejero |
+| 2026-12-07 | mejor-estufa-emergencia-apagon-invierno | comparativa | encolado | Comparativa 1190 pal, tabla 4 tipos, 6 internos verificados, 3 fuentes oficiales HTTP 200, 3 busquedas Amazon tag kit72h-21; candidatos 1,2,4 ya existen en blog |
