@@ -22,7 +22,11 @@ from pathlib import Path
 # libs de Chrome (libatk, etc.) que no están en el sistema: sin esto el
 # chromium de Playwright arranca con exitCode=127 (libatk-1.0.so.0 missing).
 _libs = f"{Path.home()}/.chrome-libs"
-_extra = f"{_libs}/usr/lib/x86_64-linux-gnu:{_libs}/lib/x86_64-linux-gnu"
+# libatomic.so.1 para el DRIVER node de Playwright (sin el: «Connection closed
+# while reading from the driver»). Lo extrae ~/.mastermind/lib; lo necesita
+# cualquier invocacion directa, no solo la que viene del re-exec de prerender.py.
+_mm = f"{Path.home()}/.mastermind/lib"
+_extra = f"{_mm}:{_libs}/usr/lib/x86_64-linux-gnu:{_libs}/lib/x86_64-linux-gnu"
 _actual = os.environ.get("LD_LIBRARY_PATH", "")
 if _extra not in _actual:
     os.environ["LD_LIBRARY_PATH"] = f"{_extra}:{_actual}" if _actual else _extra
