@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-07T22:10:52+01:00",
+  "actualizado": "2026-12-08T01:10:51+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/inundaciones España: HTTPError; apagones/google/apagón España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -12,19 +12,19 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:44:18+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://www.msn.com/es-mx/noticias/other/uni%C3%B3n-europea-prepara-nuevas-medidas-para-2027-y-recomienda-tener-suministros-para-72-horas/ar-AA2j3pLL",
+     "fuente": "Debate on MSN",
+     "resumen": "La Unión Europea propone reforzar la preparación de sus ciudadanos ante emergencias en 2027, incluyendo la recomendación de almacenar agua y alimentos para 72 horas ...",
+     "fecha": "2026-12-07T09:46:00+01:00",
      "fecha_txt": "7 dic"
     },
     {
@@ -91,14 +91,6 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Evacuado al hospital un hombre herido tras el incendio de su vivienda en Granada",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRWtDQWVOb3ZnSlcxTktkajdIbmd3eTJhSUFmZlQwOUFNc2kzcjJJSmhjM1gxWTZVd1RJdGJHTzM4ZFZkM1c5XzFTdzZjLUpyRVYwdm9ERW9FZkxDQXE4TXVDcXVaM2lOTWtZSllndE1mUlgwcTNnSTNmT3hjc0F6T2hQZFp3aVBMQm13VnVnQXhWVDBETVBZV0lzQ29rYVpXQ0s0Q09CbU90c3lELXE4?oc=5",
-     "fuente": "101TV",
-     "resumen": "",
-     "fecha": "2026-12-06T12:52:00+01:00",
-     "fecha_txt": "6 dic"
-    },
-    {
      "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
      "url": "https://theobjective.com/economia/2026-12-04/airworks-helicopteros-chinook-incendios/",
      "fuente": "THE OBJECTIVE",
@@ -145,6 +137,14 @@
      "resumen": "BRUSELAS, 1 (EUROPA PRESS) La Comisión Europea ha aprobado este martes el desembolso de un anticipo de 22,2 millones de euros con cargo al Fondo de Solidaridad de la Unión Europea para ayudar a España ...",
      "fecha": "2026-12-01T05:38:45+01:00",
      "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "Mueren una mujer y su hija en el incendio de un ático de Torrent",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/mueren-una-mujer-su-hija-incendio-un-atico-torrent_7067393_0.html",
+     "fuente": "20 minutos",
+     "resumen": "Los vecinos de ocho viviendas fueron desalojados y evacuados a la sede del PP de esta localidad valenciana, frente al edificio incendiado, este domingo.",
+     "fecha": "2026-11-29T23:51:00+01:00",
+     "fecha_txt": "29 nov"
     }
    ]
   },
@@ -154,12 +154,28 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Andratx refuerza los recursos de Protección Civil para actuar ante posibles inundaciones",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX2FQd1BYcDlURk5JY0lEczdVS1RZbEMzQ2hTNS1BOGhjMjdBaktfLTgzZ3BDR0lXWl9FMmlCeFJXRjVBRUdCaVh0RnFsUXJnQUR0aUNBYXVVRjVRME9ZNU56S051a0VrZHAyVC01enVYanMyb3RkNHE0TF9NdVhIQmpjVVRBQ0dPeDVmcEJWczluSFFiVHlzUC1NcHZSRXFkcVlnMjNxc2FocFJNTnlSSC1Fa0NqenZMbnEzSkVzdE1jZXpUQ1VzVUtpX1JETUtlcHZ4OVNHQklsOFRT?oc=5",
+     "fuente": "Forbes España",
+     "resumen": "",
+     "fecha": "2026-12-07T10:49:42+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
      "fuente": "Antena 3 Noticias",
      "resumen": "",
      "fecha": "2026-12-07T08:00:52+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Nieblas persistentes, heladas y lluvias de una dana marcarán el puente de diciembre en España",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkxGcjdQWDYwSlgtUnBZUWdDRFktanJWa2thUmZtUVhDaGoyWWt4Y3ZRNE0zdnk3QThBMmVPTlFYSVk2YkJRSE4tdTdGN2swclAzbEUwRHNRLXJ0djhDOWNGREFXV3p1NFJRNTdMU1FYX2pBSXhfa3Vpb1k2S2prN0h3cVJMMWZXb19zY1NqTGtWanZ1Mm5uS09vYVJ6Q0t0ZmdRR3dnazVBa2VYaUF3YmdXY3FaNHFZWkxuWFI3UG0wdmFzYlViWmNEUTFkZVVVdkY0TA?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-04T11:15:13+01:00",
+     "fecha_txt": "4 dic"
     },
     {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
@@ -170,6 +186,14 @@
      "fecha_txt": "4 dic"
     },
     {
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-03T09:05:17+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
      "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
      "fuente": "MARCA",
@@ -178,17 +202,17 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
-     "fuente": "Telecinco",
+     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
+     "fuente": "EWTN News",
      "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
+     "fecha": "2026-11-17T09:00:00+01:00",
+     "fecha_txt": "17 nov"
     },
     {
-     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
-     "fuente": "La Región",
+     "titulo": "Inundaciones y cortes de carretera en Galicia por las lluvias, sin daños personales",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOd3ZrWUEwVEFsN2xDRGNRU21kTnZiNURIU0Y2bVcybWFTaVY5dy05VjZxdGpZUnM5Tk52WHpOOEJGejRNQzlMN1d6WDA0aDRQc1RDOHAzdzlpcFlSWEU2R2RoNFdDY3U2ZmxzSlBxTGpWWllOUl90LXQyZWhsb3ZfZ1hnRG9DVG1XSV9tTVVkeXl1SjFyZmp0MmFnR0V0S0xPRXA4ZXhOeTdiQVpjUEdYakJBNGpjNmZRZVNxNnp1UEd3UDNVNnlMX1NVenp5dU3SAeoBQVVfeXFMTUdtTkVjeUN3dzR1VzNxQ3laY3hPN0NHMHdiOW5tYWlfVk4xNEJPd25wRWNMX0dsWVVkRmpkRUxTd200a1ZPZzZXZG9iLXdpTldQS2ZJbjJWWjFzd3NWZUNZMTl5NUxieFhaZU96VEZ2b2JiT0Nqa1QwckpIMFM0b3VHRC13RWtQVWdCdWlkckJRVHN5WjdrSmhidVJERWlwSUNHM2E5Qmw1bThKVkdUSGFyZmVNenBWOVFyRTVoZWZ3ZEFuMl9KZVZoODQxd3B1eEZnXzNNem1HX2poSkZ2WU1sZjBWM0xIVlRR?oc=5",
+     "fuente": "Infobae",
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
@@ -209,11 +233,11 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio récord de vivienda",
-     "url": "https://www.msn.com/es-es/noticias/other/armengol-dice-que-s%C3%A1nchez-deja-una-espa%C3%B1a-mejor-ignorando-el-apag%C3%B3n-los-accidentes-de-tren-o-el-precio-r%C3%A9cord-de-vivienda/ar-AA2iVf02",
-     "fuente": "Okdiario on MSN",
-     "resumen": "La presidenta del Congreso en la casi extinta legislatura y líder de los socialistas baleares, Francina Armengol, ha defendido este sábado el legado de Pedro Sánchez asegurando que, tras ocho años de ...",
-     "fecha": "2026-12-05T05:49:13+01:00",
+     "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-05T13:49:13+01:00",
      "fecha_txt": "5 dic"
     },
     {
@@ -225,11 +249,27 @@
      "fecha_txt": "4 dic"
     },
     {
+     "titulo": "El legado de Corredor en Redeia: se va dejando el primer apagón total de la historia de España y enfrentada con las eléctricas",
+     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRGNMLUlCV2JiVHpNN3dUTDhjUjNlQUV0cU02VlRZTjM3ZE1LbGlmd1BGWmpSc1J1VUtsUW96OXR1bGZzNW1uT1Q2WTFkMnNIRFh3QUN6S216VW5Va2Etd0tCR1VJOTNVLWpoYU81OC1HSVN5Rlh1R0RISGlhTnBiSkNjekg1S0tBVlhGd2JlWENmdkFHMG1LMGR6V2drdUY0OUdMZzN6ZlBEZVdocG5qeS1JbGY0U005eS1KV0JJeG9ycEhzNi1RNVBTRXF5bk1Wd1R4WWRVOXVkT2k4TWMxRDAzbVNYdUEwTmtQMWxUSHU5NVdfZ0pEZkljNzk0MUV2Wmg00gGIAkFVX3lxTFAzZm1qR1dabUZFQTljMjhpNzdLY1oxSHpiRzc5R202TElmSmFzRGdOWW1LS2ZkVlFjZkxKSHVzZFZJSFBoUzlodkh3UTZkbFRGVk9WTGhSdkVJeEpfWURZdFllNTh0LTRLRlBtTzV4bTFkZDVaT216UV9BYmI0SUFhZDRmR19ZOWliUi1DRldtdHVzdjdLNG9WcXFsQ19obENFMENldUVMRU9ZTUVGVHJWTXJZXzlGUjI4Q0hobW10MGFKdmhjUHhocHE1em5uOEVPSE5NNGJZZWxtcjBVT19uMzB0SVVySDlPbGdKRzBMaG55UDU1OFNnSlFkMm9sV2I1QUw2eFdreQ?oc=5",
+     "fuente": "El Español",
+     "resumen": "",
+     "fecha": "2026-12-04T05:00:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
-     "fuente": "RTVE",
-     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
-     "fecha": "2026-12-03T12:05:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTd0NmtSQkx2MkJiTl9ibzRiSWlldXh5TVU3NHZURWZBY1ppQ09id3N4MDU4VHpSek4yR0hTcmF1eEd0NlQ3ZDMydEZEYjZaTE4wOWlSSGFRbTVJVncxN0tfNmNUNWtFY0x1M2pyZVVIY3phTU1CdlE3LWJhTC1EYTJaN0R3ZnNnb3dqVi1tQVhwYUJjLWV0NER0XzA0eHI5TzEwWEhhWUxxNjBsUlE?oc=5",
+     "fuente": "RTVE.es",
+     "resumen": "",
+     "fecha": "2026-12-03T19:06:13+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "El consejero delegado de la Red Eléctrica británica dimite entre temores de un apagón como el español",
+     "url": "https://www.eldebate.com/economia/20261203/consejero-delegado-red-electrica-britanica-dimite-entre-temores-apagon-como-espanol_488332.html",
+     "fuente": "El Debate",
+     "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
+     "fecha": "2026-12-03T09:16:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -247,22 +287,6 @@
      "resumen": "Beatriz Corredor abandona la presidencia de Red Eléctrica para incorporarse a su puesto como registradora de la propiedad. La que fuera ministra de Vivienda pondrá fin a la excedencia de la que disfru ...",
      "fecha": "2026-12-03T01:47:00+01:00",
      "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "La CNMC ya tiene cuantificadas las primeras sanciones por el apagón y prepara su envío a las eléctricas con infracciones leves",
-     "url": "https://www.elespanol.com/invertia/empresas/energia/20261203/cnmc-cuantificadas-primeras-sanciones-apagon-prepara-envio-electricas-infracciones-leves/1003744481399_0.html",
-     "fuente": "El Español",
-     "resumen": "Se podría rebajar de grave a leve como el caso de Huenéja SL. Solo hubo tres expedientes muy graves: Redeia, ANAT e Iberdrola. Más información: La CNMC ve a Red Eléctrica como responsable del apagón a ...",
-     "fecha": "2026-12-02T21:00:00+01:00",
-     "fecha_txt": "2 dic"
-    },
-    {
-     "titulo": "Red Eléctrica avisa de posibles episodios de escasez este invierno: qué supone para el riesgo de apagón",
-     "url": "https://tarifaluzhora.es/noticias/apagon-2026-invierno-riesgo-espana-entsoe",
-     "fuente": "tarifaluzhora",
-     "resumen": "El informe europeo no ve riesgo de cobertura en la Península este invierno. Qué es un episodio de escasez y qué sí puede dejarte sin luz en casa.",
-     "fecha": "2026-11-25T05:00:00+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   }
