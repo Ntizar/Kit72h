@@ -89,7 +89,7 @@ seo = run(PY, "scripts/generar-seo.py")
 if seo.returncode != 0:
     print(f"⚠️ generar-seo.py falló (exit {seo.returncode}): {(seo.stderr or '').strip()[:200]}")
 
-pre = run(PY, "scripts/prerender.py")
+pre = run(PY, "scripts/prerender.py", timeout=2400)  # horneado completo en 2 vCPU: 900s se quedaban cortos (8-dic-2026)
 if pre.returncode != 0:
     cola = [l for l in (pre.stdout or "").splitlines() if l.strip()][-3:]
     # GATE: sin prerender NO se pushea. La REGLA DE ORO de arriba dice que datos y
