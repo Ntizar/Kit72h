@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-08T07:10:52+01:00",
+  "actualizado": "2026-12-08T10:10:54+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/preparación civil 72 horas hogares: HTTPError; provisiones/google/reservas de emergencia población: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:44:18+01:00",
+     "fecha_txt": "7 dic"
+    },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://www.msn.com/es-mx/noticias/other/uni%C3%B3n-europea-prepara-nuevas-medidas-para-2027-y-recomienda-tener-suministros-para-72-horas/ar-AA2j3pLL",
@@ -66,14 +74,6 @@
      "resumen": "Una persona que asistió a una reunión informativa privada del Gobierno dijo a POLITICO que los funcionarios aconsejaron a los empleados públicos guardar alimentos y agua para 7 días, mientras que la c ...",
      "fecha": "2026-12-01T22:09:00+01:00",
      "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
-     "fuente": "Claro Sports",
-     "resumen": "",
-     "fecha": "2026-11-30T23:45:56+01:00",
-     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -115,6 +115,14 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "España acumula 302.096 ha quemadas hasta el 2 de diciembre, el 42,8% del total de la UE, según Copernicus",
+     "url": "https://www.msn.com/es-es/noticias/otras/espa%C3%B1a-acumula-302096-ha-quemadas-hasta-el-2-de-diciembre-el-428-del-total-de-la-ue-seg%C3%BAn-copernicus/ar-AA2iMqbU",
+     "fuente": "Europa Press on MSN",
+     "resumen": "MADRID, 3 (EUROPA PRESS) España ha registrado un total de 302.096 hectáreas quemadas desde el 1 de enero hasta el 2 de diciembre de 2026, según el Sistema de Información de Incendios Forestales de la ...",
+     "fecha": "2026-12-03T03:50:18+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
      "url": "https://www.europapress.es/sociedad/noticia-incendios-crecidas-2026-afectan-250606-hectareas-24846-fincas-espana-registradores-20261202180642.html",
      "fuente": "Europa Press",
@@ -123,27 +131,19 @@
      "fecha_txt": "2 dic"
     },
     {
+     "titulo": "Bruselas adelanta 22,2 millones por los incendios forestales en España y la ayuda definitiva sigue pendiente",
+     "url": "https://www.ecoticias.com/medio-ambiente/bruselas-adelanta-22-millones-incendios-forestales-espana",
+     "fuente": "Ecoticias",
+     "resumen": "Bruselas aprueba un anticipo de 22,2 millones por los incendios forestales en España en 2026. La ayuda definitiva podría desembolsarse en 2027.",
+     "fecha": "2026-12-02T04:36:00+01:00",
+     "fecha_txt": "2 dic"
+    },
+    {
      "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
      "fuente": "Atresmedia",
      "resumen": "",
      "fecha": "2026-12-01T12:19:24+01:00",
-     "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Bruselas adelanta 22,2 millones de euros a España en ayudas por los incendios forestales del verano",
-     "url": "https://www.msn.com/es-es/noticias/otras/bruselas-adelanta-222-millones-de-euros-a-espa%C3%B1a-en-ayudas-por-los-incendios-forestales-del-verano/ar-AA2iC8qr",
-     "fuente": "Europa Press on MSN",
-     "resumen": "BRUSELAS, 1 (EUROPA PRESS) La Comisión Europea ha aprobado este martes el desembolso de un anticipo de 22,2 millones de euros con cargo al Fondo de Solidaridad de la Unión Europea para ayudar a España ...",
-     "fecha": "2026-12-01T05:38:45+01:00",
-     "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "La CE adelanta 22 millones a España para afrontar los daños de los incendios forestales",
-     "url": "https://www.msn.com/es-es/noticias/otras/la-ce-adelanta-22-millones-a-espa%C3%B1a-para-afrontar-los-da%C3%B1os-de-los-incendios-forestales/ar-AA2iCuGF",
-     "fuente": "Agencia EFE on MSN",
-     "resumen": "UE ESPAÑA ...",
-     "fecha": "2026-12-01T05:19:00+01:00",
      "fecha_txt": "1 dic"
     }
    ]
@@ -225,19 +225,11 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCdmtDb1FSaWxJUFV2T3pGSDNIZk9GQTE5ZWVubHRoRmc5WFpGVThLNktia1ZKbzRlajFNMVZhU2RfZVRlUE5QQWI0NkFXUHdyRzhIS1NaOVV2ajFFX0FmVGNrYnNNb3BxWUpCeXZHOG81N1YteEh2RVJqWXRESC1vR1E4WG4yajVBNy1iTkI4ck5YcVRnY1lDWmV5YjdkZzg00gGoAUFVX3lxTFBlWnFsVDNXYkxiZmVGTG5RbDBkWUZ1YlYwMTdfV1d3eEdWQzVKMkN1NWR4SzJLX2Q1Vkw4eUhUZHczYjgzSlNOUlFuTjNEWS1LTmxxdGVsYVV0N2ZhVFNlSGkwNWpkSG1uQkZGT1FBYXJFSjhDOUgtbktkaDNFTzhseGhaZ29OZjlwNEhmSWpqUGZMU1dqY244bUFxSzF2YnVpWnAzUmhqSA?oc=5",
-     "fuente": "NotiPress",
-     "resumen": "",
-     "fecha": "2026-12-07T22:15:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
      "titulo": "Medgaz, la conexión submarina de gas con Argelia que no se alteró ni por el apagón",
-     "url": "https://www.abc.es/economia/medgaz-conexion-submarina-gas-argelia-altero-apagon-20261207092141-nt.html",
-     "fuente": "ABC",
-     "resumen": "Almería/Barcelona, 7 dic (EFE).- El gasoducto Medgaz, que transporta el gas argelino hacia España, se ha convertido en los últimos años en una infraestructura estratégica para España, puesto que ...",
-     "fecha": "2026-12-07T01:21:00+01:00",
+     "url": "https://www.msn.com/es-es/noticias/otras/medgaz-la-conexi%C3%B3n-submarina-de-gas-con-argelia-que-no-se-alter%C3%B3-ni-por-el-apag%C3%B3n/ar-AA2j0OiT",
+     "fuente": "La Razón on MSN",
+     "resumen": "En Almería, el gas se filtra, se regula y se mide antes de incorporarse a la red gasista española a través del gasoducto Almería-Lorca/Albacete ...",
+     "fecha": "2026-12-07T03:31:00+01:00",
      "fecha_txt": "7 dic"
     },
     {
@@ -286,6 +278,14 @@
      "fuente": "El Debate",
      "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
      "fecha": "2026-12-03T09:16:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
