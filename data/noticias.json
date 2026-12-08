@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-08T19:11:10+01:00",
+  "actualizado": "2026-12-08T22:11:16+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -20,6 +20,14 @@
      "fecha_txt": "8 dic"
     },
     {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
      "fuente": "Debate",
@@ -28,12 +36,28 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://www.msn.com/es-mx/noticias/other/uni%C3%B3n-europea-prepara-nuevas-medidas-para-2027-y-recomienda-tener-suministros-para-72-horas/ar-AA2j3pLL",
-     "fuente": "Debate on MSN",
-     "resumen": "La Unión Europea propone reforzar la preparación de sus ciudadanos ante emergencias en 2027, incluyendo la recomendación de almacenar agua y alimentos para 72 horas ...",
-     "fecha": "2026-12-07T09:46:00+01:00",
-     "fecha_txt": "7 dic"
+     "titulo": "Cómo armar la mochila de emergencia de 72 horas: los kits que recomienda Salud",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYVlqZjY0eWVzeFRIeThKcHI0czhyem1xTkplOEg5dVRvdHNEaXdRM1hVVkpkWk1jRlR4YkhNS2VNSlpuUDRQb2NFSHE1UW1RQk1mTThKZ1ItUTJtUW96V3hnLUVHOVMyeHRMcEM1dm54SWRVUGJRcV9LaEdtMHIyY1YyMWJtY3E3N3RGU25oV2dKeTU2bTUxYjVHb0F5cm5aLXlOX2RCWEkzVXlxdkdTLVZRVHR3VkZDS2c4WUQwdjVJR2RBSk1xandSMDduWnFMdHdGOTlORlNUcEVV0gHrAUFVX3lxTE9kc3J3TFA4QnlDVm1Lejc1M2ZyOWpvNTZqX1poeUloT1lUaUZBcS1DSGZIQnRSZThCNnBndXhiYVJwdnNVQWx0UDJYLWFIQzlzUG1tdWN4UUtoRVFNeGxVSUl3NHJ2STBiUm5sUzVaQ3kwRGN0OEN1Y1Fzc0d5cjVLdDc4NWZOb1Z6azNWcDNHTnU0U1kwaERDaGl0X0VZaVhoX2FZLVhlSGJMbkduUzBncW5xTmxkaFhvclp4NVZFelZVRjY0M1c5NDQ4aHAybXhEeW9mQjR3eV9rekEtbkUxZjZwUkFEMW5sTXM?oc=5",
+     "fuente": "Diario 13 San Juan",
+     "resumen": "",
+     "fecha": "2026-12-06T21:33:22+01:00",
+     "fecha_txt": "6 dic"
+    },
+    {
+     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
+     "fuente": "Del Sur Diario",
+     "resumen": "",
+     "fecha": "2026-12-06T13:31:38+01:00",
+     "fecha_txt": "6 dic"
+    },
+    {
+     "titulo": "Els elementos imprescindibles de un kit de emergencia según Europa",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFpfLUVGajUteXZfN1dVSE5waHFnZHVpbVlFN0FkSzJWTnZ1dGZFSU9VSndGbnZsYjlSM3pMTlYtLTNScVVZUjFtd2h3cFNTc3ItcVd3RERtV21xb3N6Q1NVcFlRVERKbTl4c1Y3a0M5czVVNXdibUhYek1DckFlZEFwdkw1NnZ6TmduRHhqN1huYk5ldTlKQjJpX0xNQzhJQmh5ZVI5NS1idmd6dG5GZFlR?oc=5",
+     "fuente": "El Món",
+     "resumen": "",
+     "fecha": "2026-12-05T17:03:00+01:00",
+     "fecha_txt": "5 dic"
     },
     {
      "titulo": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días",
@@ -50,30 +74,6 @@
      "resumen": "Una persona que asistió a una reunión informativa privada del Gobierno dijo a POLITICO que los funcionarios aconsejaron a los empleados públicos guardar alimentos y agua para 7 días, mientras que la c ...",
      "fecha": "2026-12-01T22:09:00+01:00",
      "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas",
-     "url": "https://www.msn.com/es-co/noticias/other/as%C3%AD-se-prepara-un-kit-de-emergencia-para-sobrevivir-las-primeras-72-horas/ar-AA2iytNg",
-     "fuente": "El Colombiano on MSN",
-     "resumen": "Una emergencia puede comenzar en cuestión de segundos. Un movimiento sísmico, una inundación, un deslizamiento o una tormenta que interrumpa el suministro de energía y agua pueden cambiar de un moment ...",
-     "fecha": "2026-11-30T12:44:33+01:00",
-     "fecha_txt": "30 nov"
-    },
-    {
-     "titulo": "Kit de emergencia: qué debe incluir para enfrentar un desastre",
-     "url": "https://portalmetropolitano.cl/kit-de-emergencia-que-debe-incluir-para-enfrentar-un-desastre/",
-     "fuente": "Portal Metropolitano",
-     "resumen": "Ante terremotos, incendios y otras emergencias, especialistas de la Universidad de Chile recomiendan preparar provisiones para 48 a 72 horas, ...",
-     "fecha": "2026-11-29T08:00:00+01:00",
-     "fecha_txt": "29 nov"
-    },
-    {
-     "titulo": "Alista Saltillo reservas de sal, cobijas y colchonetas ante el frío",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNE1xNGVoaHFXOHIwcmhoTmRKMWZMMUg2UnR4RTNjX2pWaC1QakdkYk1zZFpIZ3N3YnRsZ3htTnlsVTJaTlRPRHRCaHd5U09vbFQ1ZHFDbFdDTnZQM1IyT0haMmJGVGxqbU80SkRaRlphdHBmaU8ycnY3NkFRbW1odjYzdkx4TDA1enpNX0t0TzI1cjU4Wm4xZmtIazEySFNuVXMyZW5TN0V6Q3FFcEhBR0xn?oc=5",
-     "fuente": "El Diario de Coahuila",
-     "resumen": "",
-     "fecha": "2026-11-27T01:18:48+01:00",
-     "fecha_txt": "27 nov"
     }
    ]
   },
@@ -91,20 +91,20 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Nueve bisontes llegan a un pequeño pueblo de Guadalajara para ayudar a prevenir los incendios forestales",
-     "url": "https://www.marca.com/tiramillas/sociedad/2026/12/07/nueve-bisontes-llegan-pequeno-pueblo-guadalajara-ayudar-prevenir-incendios-forestales.html",
-     "fuente": "MARCA",
-     "resumen": "U n pequeño pueblo de Guadalajara ha encontrado una forma poco habitual de combatir los incendios forestales: incorporar una manada de bisontes europeos a sus montes. Se trata de El Recuenco, un munic ...",
-     "fecha": "2026-12-07T03:50:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
      "titulo": "España libera nueve bisontes europeos para prevenir incendios forestales, pero los científicos cuestionan su eficacia",
      "url": "https://es.gizmodo.com/espana-libera-nueve-bisontes-europeos-para-prevenir-incendios-forestales-pero-los-cientificos-cuestionan-su-eficacia-2000276330",
      "fuente": "Gizmodo en Español",
      "resumen": "Los animales fueron introducidos en una reserva de 400 hectáreas en Guadalajara con el objetivo de reducir la vegetación inflamable y favorecer la captura de carbono. Sin embargo, su impacto ambiental ...",
      "fecha": "2026-12-05T01:57:00+01:00",
      "fecha_txt": "5 dic"
+    },
+    {
+     "titulo": "Soltaron 9 bisontes europeos en un parque natural de España para combatir el cambio climático y reducir el riesgo de incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHU4aW5PMTA4RGttVDVpWUUyREJ2dElDWkk0MndobjZfTUNaNEFycTU3WUpENmhYQlQ5QTR4VzlyaWYwZ0JsTnFoOTNSbUltLVJOSVdMNkI1c3ZJUTM0a1FLRlpSY2tsMjhhOGZxbGIzakZ0N0xTd3V2YUU5MklhUnZjSWdiUFMzWER2aTdZUHBXOG1BVGZrWmQ0RlpjM3M4MWRxaDBEQkM3RmdIX3FRRHlESTZUanhockdmcFpZVVNkdk5JQXZCbjlYSjdCbk9FdU9lOHpJRUF5THdtc3ktQmVQZFR6TGJfUFJjQWxzNWtCZmt1SWdCRdIBjAJBVV95cUxOVFBaTTJHWjRjZ2IwS1JlQlBzLTNja0tFcnVGcUZJaEFZVzVqckpJQW5GUjhqRWs4VmRRWUlTc2hhcWllSWdfM2p2S1RPbDN0dzlmR3VwSXpnUGhXZXJHeXBPSUtDalZQMm10Ujk3NVM2VGM5VEhUYzRkc0J6cXFjbnM0OVA1ejJwNUVtVDVlZmVRdG8xVWhNbEh2RndWNFZ1QVd1MDJNZUFZRUdESExPbFF2ZURiWE9tWGlaWUhHYmd5OER4UXhLelFDWlNWVGFXRXlXOFdNRGhBdzdkRGZ2Q1d6c0dGZ2dxZWtlczJ1V3NQazVnaWNoZFY5eUplSXZZSGZWdGxUSkhnZXp3?oc=5",
+     "fuente": "TN",
+     "resumen": "",
+     "fecha": "2026-12-04T23:10:38+01:00",
+     "fecha_txt": "4 dic"
     },
     {
      "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
@@ -194,6 +194,14 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
      "fuente": "EWTN News",
@@ -205,14 +213,6 @@
      "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
      "fuente": "Telecinco",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
-    },
-    {
-     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
-     "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
@@ -233,14 +233,6 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Advierten de que la transición energética limpia de Europa podría aumentar los riesgos de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOElUWXpjajdUMEUyOEV6SS1raUVfME5vdHBpeWRLRER2bU91TlZUMXpVY2V6dHFBclRidXNrZVlCcjVVQlNqb2sycWpLV09LT1ZuTUFGVUo2Y3ZJQkFRdUNqUU5KNEt1N2RVeGdVR3ZUc1B0aXhnWW9ELUNFODVZUWtOUjJLWTRsbHdES2lLSEZzdjQ0SG1ZQTl3TjRNanc2dEp6RzI2MmxiZk5DTUZjWkg3dHd0ektu?oc=5",
-     "fuente": "Zamora24horas",
-     "resumen": "",
-     "fecha": "2026-12-06T18:08:33+01:00",
-     "fecha_txt": "6 dic"
-    },
-    {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
      "fuente": "OkDiario",
@@ -255,6 +247,14 @@
      "resumen": "",
      "fecha": "2026-12-05T05:45:00+01:00",
      "fecha_txt": "5 dic"
+    },
+    {
+     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGcyOEJ3Smh2blBpM3B4SXJoUU1XWGEyVkZ4Mkt0Xzc5UlBFcENGakllMEVCbjJuaG43bzVXTUhGYlE1Vko5eGFuRzA2ZjRTQWV1N2lVZ081UjhIRUpjeHN1b01lSDFIM0hXNzhadlpvak96VFNFZ1Qyd1JJT09WWUVjeVJXMnE1SmpDVHJVVTRjSTdWVjd2c0RiLWgtNUdxNFZLWVptR2FMRUZzLVZBS2t0TVh0OXh5Uk9FekE4QTh4YzdOdzFWRk11YnNhbHJIQXd4S3RqdV91TURLTHl1VlVnSzRhRFNwMFZCWlFqTmZwbU9pQkE?oc=5",
+     "fuente": "notiecuador",
+     "resumen": "",
+     "fecha": "2026-12-04T17:01:26+01:00",
+     "fecha_txt": "4 dic"
     },
     {
      "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
@@ -281,11 +281,11 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "El consejero delegado de la Red Eléctrica británica dimite entre temores de un apagón como el español",
-     "url": "https://www.eldebate.com/economia/20261203/consejero-delegado-red-electrica-britanica-dimite-entre-temores-apagon-como-espanol_488332.html",
-     "fuente": "El Debate",
-     "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
-     "fecha": "2026-12-03T09:16:00+01:00",
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
