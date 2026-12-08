@@ -415,6 +415,12 @@ def _reexec_playwright_si_procede():
     alt = Path(__file__).resolve().parent / "prerender_playwright.py"
     if not alt.exists():
         return
+    # Si el chromium de Playwright no está (caché podada), no delegar: el CLI local
+    # (~/.local/bin/google-chrome → chrome-headless-shell) es el plan B. 8-dic-2026.
+    import glob as _glob
+    if not _glob.glob(os.path.expanduser("~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome")):
+        print("prerender: sin chromium de Playwright → uso el CLI de Chrome local", flush=True)
+        return
     print("prerender: el CLI cuelga en este VM → delegando en %s (Playwright)"
           % alt.name, flush=True)
     # Ubuntu 24.04 sin root: el driver node de Playwright necesita libatomic.so.1, que no
