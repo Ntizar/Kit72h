@@ -373,7 +373,10 @@ def _cmd_prerender():
         # prerender.py::_reexec_playwright_si_procede: solo delegar si el paquete
         # está de verdad; si no, CLI de Chrome local (headless-shell).
         if list((venv.parent.parent).glob("lib/python*/site-packages/playwright/__init__.py")):
-            return [str(venv), "scripts/prerender_playwright.py"]
+            # y el chromium tiene que existir de verdad: la caché se poda (8-dic-2026).
+            import glob as _glob
+            if _glob.glob(str(Path.home() / ".cache/ms-playwright/chromium-*/chrome-linux*/chrome")):
+                return [str(venv), "scripts/prerender_playwright.py"]
     return ["python3", "scripts/prerender.py"]
 
 
@@ -471,7 +474,7 @@ def publicar(ruta_json, reemplazo=False):
         ("prerender", _cmd_prerender()),
     ]
     for nombre, cmd in pasos:
-        r = run(*cmd, timeout=900)
+        r = run(*cmd, timeout=2400)  # horneado completo en 2 vCPU: 900s cortaban un prerender sano (8-dic-2026)
         if r.returncode != 0:
             cola = (r.stdout or r.stderr or "").strip().splitlines()[-3:]
             print("FALLIDO en %s (rc=%d): %s" % (nombre, r.returncode, " | ".join(cola)))
