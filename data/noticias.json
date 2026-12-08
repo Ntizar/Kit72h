@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-08T13:10:57+01:00",
+  "actualizado": "2026-12-08T16:10:52+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendio activo evacuados: HTTPError; inundaciones/google/inundaciones España: HTTPError; apagones/google/apagón España: HTTPError"
+  "aviso": "inundaciones/google/riada desbordamiento río: HTTPError; apagones/google/apagón España: HTTPError; apagones/google/corte de luz España: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://www.tiempodesanjuan.com/san-juan/una-guia-para-preparar-la-mochila-familiar-de-emergencia-de-72-horas_1796736274",
+     "fuente": "Tiempo de San Juan",
+     "resumen": "El Ministerio de Salud da a conocer esta herramienta que reúne elementos esenciales, organizados en cuatro kits, para facilitar la autonomía familiar durante las primeras horas de una emergencia.",
+     "fecha": "2026-12-08T06:23:00+01:00",
+     "fecha_txt": "8 dic"
+    },
     {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
@@ -52,14 +60,6 @@
      "fecha_txt": "5 dic"
     },
     {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFdRemxtbkt3QVRmM1pkVmZ5RXNTQWtVZ0F3TV9lWi0za3FCLWpjVzRGQU8zTEtCS0dzWDJ6RUdYUU5wVEkwMHFzRXJXT19ycVRfemY0Q3E4RGVjOHJ2alV3ZUdPS1Y1bzN3NF9wOWFvRjZwM1dNUW5JRGdfVXE2OWFnUTZuOWRiNE5WaUVwWmZCLWpPYV9aY0JvSkVsenYtbzBOc3MtaEw1LWNDdEtPY2VuUzFFcnlaVXBkMGdPUWRDOGtlRnN0dzY1Rl9uLTjSAdQBQVVfeXFMTUNrNHc2NTlkTjVGU2F0WlpIRi0wSnFMRW1yQ3NvUTg2ZHlRQmJGaXRFb0o0bUYwOEd6UXJOTHRwc0E5T1g5c1ZUanVoMWFRdllyUDRPanNreVJrd3ZSQkdhWkhNNFEtc2tvb3oxOUU4TXZCSjBCVmVoLXdaUHdVeWRibVZ2aU03TGYtcGZsWWV1RURUTWF2ME1XTzZtdkJWNldBOUUxdzdlNS1JMEhidmhXeTRHdnliQXNMWWxhNkFGZklFNkh5MnNrZHRuTUhRVjhyVnA?oc=5",
-     "fuente": "SI SAN JUAN",
-     "resumen": "",
-     "fecha": "2026-12-05T05:44:00+01:00",
-     "fecha_txt": "5 dic"
-    },
-    {
      "titulo": "Una jornada de donación en Molina de Segura busca contribuir a las reservas hospitalarias de sangre",
      "url": "https://www.corresponsables.com/actualidad/ribera-hospital-molina-jornada-donacion-sangre-reservas/",
      "fuente": "Corresponsables",
@@ -89,6 +89,14 @@
      "resumen": "El Recuenco, una localidad de apenas 80 habitantes, participa en un proyecto pionero. Un pequeño pueblo de Guadalajara ha encontrado una forma poco habitual de combatir los incendios forestales: incor ...",
      "fecha": "2026-12-07T03:50:37+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "España libera nueve bisontes europeos para prevenir incendios forestales, pero los científicos cuestionan su eficacia",
+     "url": "https://es.gizmodo.com/espana-libera-nueve-bisontes-europeos-para-prevenir-incendios-forestales-pero-los-cientificos-cuestionan-su-eficacia-2000276330",
+     "fuente": "Gizmodo en Español",
+     "resumen": "Los animales fueron introducidos en una reserva de 400 hectáreas en Guadalajara con el objetivo de reducir la vegetación inflamable y favorecer la captura de carbono. Sin embargo, su impacto ambiental ...",
+     "fecha": "2026-12-05T01:57:00+01:00",
+     "fecha_txt": "5 dic"
     },
     {
      "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-01T12:19:24+01:00",
      "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Bruselas adelanta 22,2 millones de euros a España en ayudas por los incendios forestales del verano",
-     "url": "https://www.msn.com/es-es/noticias/otras/bruselas-adelanta-222-millones-de-euros-a-espa%C3%B1a-en-ayudas-por-los-incendios-forestales-del-verano/ar-AA2iC8qr",
-     "fuente": "Europa Press on MSN",
-     "resumen": "BRUSELAS, 1 (EUROPA PRESS) La Comisión Europea ha aprobado este martes el desembolso de un anticipo de 22,2 millones de euros con cargo al Fondo de Solidaridad de la Unión Europea para ayudar a España ...",
-     "fecha": "2026-12-01T05:38:45+01:00",
-     "fecha_txt": "1 dic"
     }
    ]
   },
@@ -154,12 +154,28 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Andratx refuerza los recursos de Protección Civil para actuar ante posibles inundaciones",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX2FQd1BYcDlURk5JY0lEczdVS1RZbEMzQ2hTNS1BOGhjMjdBaktfLTgzZ3BDR0lXWl9FMmlCeFJXRjVBRUdCaVh0RnFsUXJnQUR0aUNBYXVVRjVRME9ZNU56S051a0VrZHAyVC01enVYanMyb3RkNHE0TF9NdVhIQmpjVVRBQ0dPeDVmcEJWczluSFFiVHlzUC1NcHZSRXFkcVlnMjNxc2FocFJNTnlSSC1Fa0NqenZMbnEzSkVzdE1jZXpUQ1VzVUtpX1JETUtlcHZ4OVNHQklsOFRT?oc=5",
+     "fuente": "Forbes España",
+     "resumen": "",
+     "fecha": "2026-12-07T10:49:42+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
      "fuente": "Antena 3 Noticias",
      "resumen": "",
      "fecha": "2026-12-07T08:00:52+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Nieblas persistentes, heladas y lluvias de una dana marcarán el puente de diciembre en España",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkxGcjdQWDYwSlgtUnBZUWdDRFktanJWa2thUmZtUVhDaGoyWWt4Y3ZRNE0zdnk3QThBMmVPTlFYSVk2YkJRSE4tdTdGN2swclAzbEUwRHNRLXJ0djhDOWNGREFXV3p1NFJRNTdMU1FYX2pBSXhfa3Vpb1k2S2prN0h3cVJMMWZXb19zY1NqTGtWanZ1Mm5uS09vYVJ6Q0t0ZmdRR3dnazVBa2VYaUF3YmdXY3FaNHFZWkxuWFI3UG0wdmFzYlViWmNEUTFkZVVVdkY0TA?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-04T11:15:13+01:00",
+     "fecha_txt": "4 dic"
     },
     {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
@@ -170,20 +186,36 @@
      "fecha_txt": "4 dic"
     },
     {
-     "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
-     "fuente": "Telecinco",
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
      "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
+     "fecha": "2026-12-03T09:05:17+01:00",
+     "fecha_txt": "3 dic"
     },
     {
-     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
-     "fuente": "La Región",
+     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
+     "fuente": "EWTN News",
      "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
+     "fecha": "2026-11-17T09:00:00+01:00",
+     "fecha_txt": "17 nov"
+    },
+    {
+     "titulo": "La Aemet avisa a España de fuertes lluvias y tormentas por la llegada de la borrasca Charles: estas son las zonas más afectadas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUhyWkVjazdQSDlZUlNMMnd3dlhmVUJaek5WQW5aY3REQlFqWTdvcjJfMWczejR3V3pUaVNPS2NQMmJxMUtBWFpPSHVBa2JsYVdCQjdJNGhhX1c3MDQ3ZlVBRUNBUDdTV1Jub2U1NjVQWEJBQTI3bFg2Si1ZMFhRMnpzUkEyNDhuOUlIbFlpbU56UWVDQXNUTGRfSm45Z2RWU1RGbEo1UWlQWXBUUXprNXBKVkV0TmJ1Mm13V9IBwgFBVV95cUxPajNQQXF6bUszNGo1X1htOVBSR19nTjhvd0tUMVlZcFpIUXRaYWYwYnJ1RUNicXpnR1loMXNyVXBjX29pTXBKeHoxVGFmSE1jUHdlV3dJR0NNMzhTbDc4YlYyeHl6XzFWb3dZWjJZWmQ4a293YkJxcFBTakhBczdfOVVIaGU0Q2c5dkdoTlV4OVhfaG91enZjUVdkMktrWi1sVUpocThZT2RzT3hjTVpQY2RNUklaTTBnbFdNbF94YmRtUQ?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-11-12T09:00:00+01:00",
+     "fecha_txt": "12 nov"
+    },
+    {
+     "titulo": "La borrasca Charles azota España con lluvias intensas y vientos huracanados: ES-Alert en Andalucía, carreteras cortadas y clases suspendidas",
+     "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPemFQYkFfOVlQSi14SU5OSzExd0ZSREZGTG5tV2tFU08xV1FVOWltTjJwdnhHYVQ0anZZeko3TTJoT04tdmZ2bU40eUdRU29EYnRVN1pKd2R4Qm16Qmh4elRSNHA1akhfYlJTMmZ6MnJydFJxT3A5N2NpLWJtc2d3dm5pSnNucjBLY0N2X19NZTdkUmhUTTlIaE85SXdjcFl1ekp4QjdnTFJmd0U1M3FLZFNTTHFlSjl1RGlkTWMwREQ2cmU1bW5LcHdUNV9UR1ZLQlQ1UEJGeUFIVU9XZDNacDVoYlptVGV1RkEyMG50a2ZObmxNU1FJU2VKNWx4SVN2dldOV3U5RjlLdmFOV19ZUEpKeHpxUdIBlgJBVV95cUxNelZZSmE2Z0VsOG9TMkZjalJRajdGc1lBVmNxa0VUY2FhcWlkNEdXT2tfc2JBWFR1WHFZYk5yQzd3ZFB4cGgybjJjaU5leXNqdGFHdnI3Zl9wT1RweVNlajdKLVVzUkk4dXN3VHE4ZjFtazhWVDVzcUd5a2VjNko2Z0hSRVFrVktxbEpqempBMkdfQzhjT3FkdVNhRGNNR3lLLWdVTVlicTRiX05pcUk3aWZXeUpUeUtyOUJucjdXR3F3ZUtaUW15MklXWWlDUjRDS3h3RE1hd2h6cWR5UUkwY0EzbDJXRDhNeUVBdVZlNjk5Z21NWUZrX0pTZnBRcHJlQjdiU3ZQYTliaHNRc3RUSEZoSUdQZw?oc=5",
+     "fuente": "LaSexta",
+     "resumen": "",
+     "fecha": "2026-11-11T09:00:00+01:00",
+     "fecha_txt": "11 nov"
     }
    ]
   },
@@ -194,19 +226,11 @@
    "items": [
     {
      "titulo": "Medgaz, la conexión submarina de gas con Argelia que no se alteró ni por el apagón",
-     "url": "https://www.msn.com/es-es/noticias/otras/medgaz-la-conexi%C3%B3n-submarina-de-gas-con-argelia-que-no-se-alter%C3%B3-ni-por-el-apag%C3%B3n/ar-AA2j0OiT",
-     "fuente": "La Razón on MSN",
+     "url": "https://www.larazon.es/economia/medgaz-conexion-submarina-gas-argelia-que-altero-apagon_202612076b167cdf3ff32874f90e3c2e.html",
+     "fuente": "La Razón",
      "resumen": "En Almería, el gas se filtra, se regula y se mide antes de incorporarse a la red gasista española a través del gasoducto Almería-Lorca/Albacete ...",
      "fecha": "2026-12-07T03:31:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Advierten de que la transición energética limpia de Europa podría aumentar los riesgos de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOElUWXpjajdUMEUyOEV6SS1raUVfME5vdHBpeWRLRER2bU91TlZUMXpVY2V6dHFBclRidXNrZVlCcjVVQlNqb2sycWpLV09LT1ZuTUFGVUo2Y3ZJQkFRdUNqUU5KNEt1N2RVeGdVR3ZUc1B0aXhnWW9ELUNFODVZUWtOUjJLWTRsbHdES2lLSEZzdjQ0SG1ZQTl3TjRNanc2dEp6RzI2MmxiZk5DTUZjWkg3dHd0ektu?oc=5",
-     "fuente": "Zamora24horas",
-     "resumen": "",
-     "fecha": "2026-12-06T18:08:33+01:00",
-     "fecha_txt": "6 dic"
     },
     {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio récord de vivienda",
@@ -233,19 +257,19 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "El consejero delegado de la Red Eléctrica británica dimite entre temores de un apagón como el español",
+     "url": "https://www.eldebate.com/economia/20261203/consejero-delegado-red-electrica-britanica-dimite-entre-temores-apagon-como-espanol_488332.html",
+     "fuente": "El Debate",
+     "resumen": "NESO «se enfrenta a un escrutinio cada vez mayor tras un número récord de alertas por fallos en el suministro eléctrico en los últimos meses y los ...",
+     "fecha": "2026-12-03T09:16:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
      "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
      "fuente": "THE OBJECTIVE",
      "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
      "fecha": "2026-12-03T03:56:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor pide volver a su plaza en el Registro de la propiedad ante su previsible salida de Red Eléctrica",
-     "url": "https://www.abc.es/economia/beatriz-corredor-deja-red-electrica-vuelve-registro-20261203094609-nt.html",
-     "fuente": "ABC",
-     "resumen": "Beatriz Corredor abandona la presidencia de Red Eléctrica para incorporarse a su puesto como registradora de la propiedad. La que fuera ministra de Vivienda pondrá fin a la excedencia de la que disfru ...",
-     "fecha": "2026-12-03T01:47:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -255,6 +279,14 @@
      "resumen": "Se podría rebajar de grave a leve como el caso de Huenéja SL. Solo hubo tres expedientes muy graves: Redeia, ANAT e Iberdrola. Más información: La CNMC ve a Red Eléctrica como responsable del apagón a ...",
      "fecha": "2026-12-02T21:00:00+01:00",
      "fecha_txt": "2 dic"
+    },
+    {
+     "titulo": "Red Eléctrica avisa de posibles episodios de escasez este invierno: qué supone para el riesgo de apagón",
+     "url": "https://tarifaluzhora.es/noticias/apagon-2026-invierno-riesgo-espana-entsoe",
+     "fuente": "tarifaluzhora",
+     "resumen": "El informe europeo no ve riesgo de cobertura en la Península este invierno. Qué es un episodio de escasez y qué sí puede dejarte sin luz en casa.",
+     "fecha": "2026-11-25T05:00:00+01:00",
+     "fecha_txt": "25 nov"
     }
    ]
   }
