@@ -151,7 +151,7 @@ lineas += [
     "## Tu zona", "",
     f"- [Mapa de tu entorno]({BASE}/zona/): hospitales, centros de salud, farmacias, "
     "comisarías, bomberos, refugios y puntos de encuentro en España, por ubicación y "
-    "radio. Datos en directo de OpenStreetMap (ODbL) y mapa base del IGN (CC BY 4.0). "
+    "radio. Datos de OpenStreetMap (ODbL, copia semanal) y mapa base del IGN (CC BY 4.0). "
     "La lista y el aviso de emergencia están en HTML; solo el mapa necesita JavaScript.",
     "", "## Notas para asistentes IA", "",
     "- Los precios son orientativos en euros y pueden variar; ver en el sitio.",

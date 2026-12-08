@@ -1,6 +1,8 @@
 /* Kit72h — Tu zona: mapa de recursos de emergencia cerca de ti.
    - Mapa base: IGN WMTS (CC BY 4.0). Alternativas: IGN topográfico y Esri satélite.
-   - Datos: OpenStreetMap vía Overpass API (ODbL), consultados en vivo por radio.
+   - Datos: OpenStreetMap (ODbL) en snapshot estático semanal (data/zona/*.geojson),
+     generado por scripts/zona-snapshot.py desde Overpass. Se filtran por radio en
+     el navegador: cero Overpass en vivo por visita.
    - Sin backend, sin build, sin claves: todo en el navegador.
    - El 112 es lo primero y no depende de este mapa. */
 
@@ -12,6 +14,8 @@ const zona = {
   radio: 2,            // km (por defecto 2: a 5 km en una capital los puntos se pispan)
   cargando: false,
   leafletListo: null,
+  datos: null,           // elementos OSM del snapshot estático (todas las capas)
+  cargandoDatos: null,   // promesa de carga en curso
 
   CAPAS: [
     { id: 'sanidad', nombre: 'Sanidad', color: '#A9D6E5', rad: 7,
@@ -109,7 +113,7 @@ const zona = {
   },
 
   /* ---------- Avisos oficiales por zona (AEMET) ----------
-     Los avisos no dependen del mapa: si Leaflet o Overpass fallan, la lista
+     Los avisos no dependen del mapa: si Leaflet o los datos fallan, la lista
      por provincia se pinta igual. Los polígonos son los de AEMET (las mismas
      zonas con las que emite el aviso), no una reconstrucción nuestra. */
   alertas: null,
@@ -245,9 +249,10 @@ const zona = {
     if (!etiqueta) this.reverse(lat, lon);
 
     this.cargando = true;
-    aviso.textContent = `Leyendo OpenStreetMap en un radio de ${this.radio} km…`;
+    aviso.textContent = `Cargando recursos de OpenStreetMap (radio ${this.radio} km)…`;
     try {
-      const els = await this.overpass(lat, lon, this.radio);
+      await this.cargarDatos();
+      const els = this.cerca(lat, lon, this.radio);
       this.alertaMapa(null);          // hubo respuesta: la alerta ya no aplica
       this.pintar(els);
       const total = Object.values(this.cuentas).reduce((a, b) => a + b, 0);
@@ -258,11 +263,11 @@ const zona = {
           `Prueba con más radio o con otra ubicación.`;
       this.pintarEstado();
     } catch (e) {
-      // Suele ser 429 (saturación puntual de Overpass) o un corte de red,
-      // no un bug del mapa. El fallo se cuenta como lo que es: el escenario.
+      // El snapshot estático no llegó (CDN caído, sin red). El fallo se cuenta
+      // como lo que es: el escenario. Ya no hay Overpass en vivo que sature.
       aviso.innerHTML = 'Sin datos de OpenStreetMap ahora mismo. ' +
         '<b>El 112 no depende de esta web.</b>';
-      this.alertaMapa(navigator.onLine === false ? 'sinred' : 'overpass');
+      this.alertaMapa(navigator.onLine === false ? 'sinred' : 'datos');
     } finally {
       this.cargando = false;
     }
@@ -279,8 +284,8 @@ const zona = {
     const MOTIVOS = {
       leaflet:  ['EL MAPA NO HA CARGADO',
                  'La librería del mapa no ha llegado. Bloqueada, sin conexión o el CDN caído. Da igual el motivo: ahora mismo no puedes ver dónde está el hospital más cercano.'],
-      overpass: ['OPENSTREETMAP NO CONTESTA',
-                 'La consulta de hospitales, farmacias y refugios ha muerto. Ahora mismo esta web no sabe decirte dónde hay ayuda.'],
+      datos:    ['LOS DATOS NO HAN CARGADO',
+                 'La descarga de hospitales, farmacias y refugios ha fallado. Ahora mismo esta web no sabe decirte dónde hay ayuda.'],
       busqueda: ['NO SÉ DÓNDE ESTÁS',
                  'La búsqueda de direcciones ha fallado. La web se ha quedado sin saber en qué pueblo estás.'],
       teselas:  ['EL MAPA ESTÁ EN BLANCO',
@@ -288,7 +293,7 @@ const zona = {
       sinred:   ['TE HAS QUEDADO SIN CONEXIÓN',
                  'Sin red no hay mapa, ni datos, ni avisos que lleguen. Solo lo que tengas en casa y en la cabeza.']
     };
-    const [titulo, que] = MOTIVOS[motivo] || MOTIVOS.overpass;
+    const [titulo, que] = MOTIVOS[motivo] || MOTIVOS.datos;
 
     caja.innerHTML =
       '<div class="zona-alerta-cuerpo">' +
@@ -335,38 +340,50 @@ const zona = {
     } catch (e) { /* sin reverse: nos quedamos con las coordenadas */ }
   },
 
-  async overpass(lat, lon, km) {
+  /* ---------- Datos estáticos (snapshot OSM semanal) ---------- */
+  async cargarDatos() {
+    if (this.datos) return this.datos;
+    if (this.cargandoDatos) return this.cargandoDatos;
+    this.cargandoDatos = (async () => {
+      const resultados = await Promise.allSettled(this.CAPAS.map(async c => {
+        const r = await fetch(`/data/zona/${c.id}.geojson`);
+        if (!r.ok) throw new Error('HTTP ' + r.status + ' ' + c.id);
+        const gj = await r.json();
+        return (gj.features || []).map(f => {
+          const p = f.properties || {};
+          const tags = Object.assign({}, p);
+          if (p._o) tags._osm = 'https://www.openstreetmap.org/' +
+            (p._o[0] === 'n' ? 'node' : 'way') + '/' + p._o.slice(1);
+          return { tags, lat: f.geometry.coordinates[1], lon: f.geometry.coordinates[0] };
+        });
+      }));
+      const listas = resultados.filter(x => x.status === 'fulfilled').map(x => x.value);
+      if (!listas.length) throw new Error('sin datos');
+      this.datos = [].concat(...listas);
+      return this.datos;
+    })();
+    try {
+      return await this.cargandoDatos;
+    } catch (e) {
+      this.cargandoDatos = null;   // permite reintentar
+      throw e;
+    }
+  },
+
+  /* Filtra el snapshot por radio (haversine) alrededor de un punto. */
+  cerca(lat, lon, km) {
     const dLat = km / 111.32;
     const dLon = km / (111.32 * Math.max(0.15, Math.cos(lat * Math.PI / 180)));
-    const bbox = [lat - dLat, lon - dLon, lat + dLat, lon + dLon].join(',');
-
-    const partes = [];
-    this.CAPAS.forEach(c => c.filtros.forEach(([k, v]) => {
-      partes.push(`  node["${k}"="${v}"](${bbox});`);
-      partes.push(`   way["${k}"="${v}"](${bbox});`);
-    }));
-    const query = '[out:json][timeout:60];(\n' + partes.join('\n') + '\n);\nout tags center 6000;';
-
-    const endpoints = ['https://overpass-api.de/api/interpreter',
-                       'https://overpass.kumi.systems/api/interpreter'];
-    let ultimo = null;
-    for (const ep of endpoints) {
-      try {
-        const ctrl = new AbortController();
-        const reloj = setTimeout(() => ctrl.abort(), 25000);
-        const r = await fetch(ep, {
-          method: 'POST',
-          signal: ctrl.signal,
-          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-          body: 'data=' + encodeURIComponent(query)
-        });
-        clearTimeout(reloj);
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        const j = await r.json();
-        return j.elements || [];
-      } catch (e) { ultimo = e; }
+    const R = 6371, rad = Math.PI / 180;
+    const out = [];
+    for (const e of this.datos) {
+      if (Math.abs(e.lat - lat) > dLat || Math.abs(e.lon - lon) > dLon) continue;
+      const dLa = (e.lat - lat) * rad, dLo = (e.lon - lon) * rad;
+      const a = Math.sin(dLa / 2) ** 2 +
+        Math.cos(lat * rad) * Math.cos(e.lat * rad) * Math.sin(dLo / 2) ** 2;
+      if (R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a)) <= km) out.push(e);
     }
-    throw ultimo || new Error('sin respuesta');
+    return out;
   },
 
   /* ---------- Pintado ---------- */
@@ -415,6 +432,7 @@ const zona = {
     if (dir) h += `<br>${esc(dir)}${t['addr:postcode'] ? ' · ' + esc(t['addr:postcode']) : ''}`;
     if (tel) h += `<br><a href="tel:${String(tel).replace(/[^+\d]/g, '')}">${esc(tel)}</a>`;
     if (t.opening_hours) h += `<br><small>${esc(t.opening_hours)}</small>`;
+    if (t._osm) h += `<br><small><a href="${esc(t._osm)}" target="_blank" rel="noopener">Fuente: OpenStreetMap</a></small>`;
     return h;
   },
 

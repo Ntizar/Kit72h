@@ -88,8 +88,8 @@
         <h1>Cuando algo falla, qué tienes cerca</h1>
         <p class="zona-lead">Un mapa con los puntos que de verdad importan en los primeros
         minutos: dónde hay un hospital, una farmacia, quién atiende, y dónde refugiarte o
-        encontrarte. Elige tu ubicación y el radio; los datos los pinta OpenStreetMap en
-        directo, desde tu navegador y sin cuenta de nada.</p>
+        encontrarte. Elige tu ubicación y el radio; los datos son de OpenStreetMap (copia
+        actualizada cada semana) y se cargan en tu navegador, sin cuenta de nada.</p>
 
         <div class="zona-acciones">
           <button class="btn ambar" type="button" onclick="zona.usarMiUbicacion()">Usar mi ubicación →</button>
@@ -100,8 +100,10 @@
         </div>
 
         <p id="zona-aviso" class="zona-aviso">Pulsa «Usar mi ubicación», escribe tu ciudad o toca
-        directamente el mapa. <b>Nada se guarda</b>: la consulta va de tu navegador a
-        OpenStreetMap y vuelta.</p>
+        directamente el mapa. <b>Nada se guarda</b>: los recursos se cargan de una copia de
+        OpenStreetMap actualizada cada semana.</p>
+
+        <div id="zona-alerta" class="zona-alerta" role="alert" aria-live="assertive" hidden></div>
 
         <div class="avisos-esp zona-avisos" id="zona-alertas">
           <div class="avisos-esp-cab">
@@ -171,7 +173,7 @@
           </div>
         </div>
 
-        <p class="disclaimer">Los puntos proceden de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL) y se consultan en directo: pueden
+        <p class="disclaimer">Los puntos proceden de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> (ODbL) en una copia actualizada cada semana: pueden
         estar incompletos o desactualizados, sobre todo en refugios y protecciones civiles. El mapa
         base es del <a href="https://www.ign.es" target="_blank" rel="noopener">IGN</a> (CC BY 4.0)
         y los avisos por zona, de <a href="https://www.aemet.es/es/eltiempo/prediccion/avisos" target="_blank" rel="noopener">AEMET</a> (Meteoalerta).
@@ -195,7 +197,7 @@
 <script src="/js/blog.js?v=20261114f"></script>
 <script src="/js/noticias.js?v=20261025a"></script>
 <script src="/js/ui.js?v=20261114f"></script>
-<script src="/js/zona.js?v=20261025b"></script>
+<script src="/js/zona.js?v=20261207a"></script>
 <script src="/js/promo-nomerallo.js?v=20261112a"></script>
 <script src="/js/main.js?v=20261114f"></script>
 
