@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-08T04:10:53+01:00",
+  "actualizado": "2026-12-08T07:10:52+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/inundaciones España: HTTPError; inundaciones/google/dana inundación España: HTTPError; apagones/google/corte de luz España: HTTPError"
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/preparación civil 72 horas hogares: HTTPError; provisiones/google/reservas de emergencia población: HTTPError"
  },
  "temas": [
   {
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:44:18+01:00",
-     "fecha_txt": "7 dic"
-    },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://www.msn.com/es-mx/noticias/other/uni%C3%B3n-europea-prepara-nuevas-medidas-para-2027-y-recomienda-tener-suministros-para-72-horas/ar-AA2j3pLL",
@@ -74,6 +66,14 @@
      "resumen": "Una persona que asistió a una reunión informativa privada del Gobierno dijo a POLITICO que los funcionarios aconsejaron a los empleados públicos guardar alimentos y agua para 7 días, mientras que la c ...",
      "fecha": "2026-12-01T22:09:00+01:00",
      "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
+     "fuente": "Claro Sports",
+     "resumen": "",
+     "fecha": "2026-11-30T23:45:56+01:00",
+     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -123,14 +123,6 @@
      "fecha_txt": "2 dic"
     },
     {
-     "titulo": "Bruselas adelanta 22,2 millones por los incendios forestales en España y la ayuda definitiva sigue pendiente",
-     "url": "https://www.ecoticias.com/medio-ambiente/bruselas-adelanta-22-millones-incendios-forestales-espana",
-     "fuente": "Ecoticias",
-     "resumen": "Bruselas aprueba un anticipo de 22,2 millones por los incendios forestales en España en 2026. La ayuda definitiva podría desembolsarse en 2027.",
-     "fecha": "2026-12-02T04:36:00+01:00",
-     "fecha_txt": "2 dic"
-    },
-    {
      "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
      "fuente": "Atresmedia",
@@ -139,12 +131,20 @@
      "fecha_txt": "1 dic"
     },
     {
-     "titulo": "Mueren una mujer y su hija en el incendio de un ático de Torrent",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/mueren-una-mujer-su-hija-incendio-un-atico-torrent_7067393_0.html",
-     "fuente": "20 minutos",
-     "resumen": "Los vecinos de ocho viviendas fueron desalojados y evacuados a la sede del PP de esta localidad valenciana, frente al edificio incendiado, este domingo.",
-     "fecha": "2026-11-29T23:51:00+01:00",
-     "fecha_txt": "29 nov"
+     "titulo": "Bruselas adelanta 22,2 millones de euros a España en ayudas por los incendios forestales del verano",
+     "url": "https://www.msn.com/es-es/noticias/otras/bruselas-adelanta-222-millones-de-euros-a-espa%C3%B1a-en-ayudas-por-los-incendios-forestales-del-verano/ar-AA2iC8qr",
+     "fuente": "Europa Press on MSN",
+     "resumen": "BRUSELAS, 1 (EUROPA PRESS) La Comisión Europea ha aprobado este martes el desembolso de un anticipo de 22,2 millones de euros con cargo al Fondo de Solidaridad de la Unión Europea para ayudar a España ...",
+     "fecha": "2026-12-01T05:38:45+01:00",
+     "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "La CE adelanta 22 millones a España para afrontar los daños de los incendios forestales",
+     "url": "https://www.msn.com/es-es/noticias/otras/la-ce-adelanta-22-millones-a-espa%C3%B1a-para-afrontar-los-da%C3%B1os-de-los-incendios-forestales/ar-AA2iCuGF",
+     "fuente": "Agencia EFE on MSN",
+     "resumen": "UE ESPAÑA ...",
+     "fecha": "2026-12-01T05:19:00+01:00",
+     "fecha_txt": "1 dic"
     }
    ]
   },
@@ -154,12 +154,44 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Andratx refuerza los recursos de Protección Civil para actuar ante posibles inundaciones",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOX2FQd1BYcDlURk5JY0lEczdVS1RZbEMzQ2hTNS1BOGhjMjdBaktfLTgzZ3BDR0lXWl9FMmlCeFJXRjVBRUdCaVh0RnFsUXJnQUR0aUNBYXVVRjVRME9ZNU56S051a0VrZHAyVC01enVYanMyb3RkNHE0TF9NdVhIQmpjVVRBQ0dPeDVmcEJWczluSFFiVHlzUC1NcHZSRXFkcVlnMjNxc2FocFJNTnlSSC1Fa0NqenZMbnEzSkVzdE1jZXpUQ1VzVUtpX1JETUtlcHZ4OVNHQklsOFRT?oc=5",
+     "fuente": "Forbes España",
+     "resumen": "",
+     "fecha": "2026-12-07T10:49:42+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
+     "fuente": "Antena 3 Noticias",
+     "resumen": "",
+     "fecha": "2026-12-07T08:00:52+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Nieblas persistentes, heladas y lluvias de una dana marcarán el puente de diciembre en España",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkxGcjdQWDYwSlgtUnBZUWdDRFktanJWa2thUmZtUVhDaGoyWWt4Y3ZRNE0zdnk3QThBMmVPTlFYSVk2YkJRSE4tdTdGN2swclAzbEUwRHNRLXJ0djhDOWNGREFXV3p1NFJRNTdMU1FYX2pBSXhfa3Vpb1k2S2prN0h3cVJMMWZXb19zY1NqTGtWanZ1Mm5uS09vYVJ6Q0t0ZmdRR3dnazVBa2VYaUF3YmdXY3FaNHFZWkxuWFI3UG0wdmFzYlViWmNEUTFkZVVVdkY0TA?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-04T11:15:13+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
      "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
      "fuente": "ABC",
      "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
      "fecha": "2026-12-04T00:42:00+01:00",
      "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-03T09:05:17+01:00",
+     "fecha_txt": "3 dic"
     },
     {
      "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
@@ -170,17 +202,17 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
+     "fuente": "EWTN News",
+     "resumen": "",
+     "fecha": "2026-11-17T09:00:00+01:00",
+     "fecha_txt": "17 nov"
+    },
+    {
      "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
      "fuente": "Telecinco",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
-    },
-    {
-     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
-     "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
