@@ -98,3 +98,5 @@
 | 2026-12-06 | prerender-bloqueado | incidencia | propuesto | Publicador cae en prerender.py (Connection closed from driver / timeout 900s); 3 dias de cola sin publicar, blog sin pieza nueva desde noviembre |
 | 2026-12-07 | fichas-dp-pendientes | asins | propuesto | Play del dia: 12 items de kits sin ficha /dp/, el cuello real es el carrito; no ejecutable por el consejero |
 | 2026-12-07 | mejor-estufa-emergencia-apagon-invierno | comparativa | encolado | Comparativa 1190 pal, tabla 4 tipos, 6 internos verificados, 3 fuentes oficiales HTTP 200, 3 busquedas Amazon tag kit72h-21; candidatos 1,2,4 ya existen en blog |
+| 2026-12-08 | mejor-manta-termica-emergencia | comparativa | encolado | Comparativa manta termica 1361 pal, tabla 4 tipos, 5 blog + 5 kit verificados, 6 ASIN tag kit72h-21, 4 fuentes 200 (PCivil, AEMET, IDAE, REE) |
+| 2026-12-08 | calentar-casa-sin-electricidad-invierno | revamp | propuesto | Descartado: 1470 pal > 800, revamp imposible; cocinar tambien duplicado (2094); el cluster pide angulo nuevo, no revamp |
