@@ -474,7 +474,7 @@ def publicar(ruta_json, reemplazo=False):
         ("prerender", _cmd_prerender()),
     ]
     for nombre, cmd in pasos:
-        r = run(*cmd, timeout=2400)  # horneado completo en 2 vCPU: 900s cortaban un prerender sano (8-dic-2026)
+        r = run(*cmd, timeout=3600)  # horneado completo en 2 vCPU y RAM compartida: 2400s aun se quedan cortos (8-dic-2026)
         if r.returncode != 0:
             cola = (r.stdout or r.stderr or "").strip().splitlines()[-3:]
             print("FALLIDO en %s (rc=%d): %s" % (nombre, r.returncode, " | ".join(cola)))
