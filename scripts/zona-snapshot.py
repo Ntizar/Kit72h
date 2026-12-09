@@ -94,10 +94,23 @@ def main():
     for cat, filtros in CATS.items():
         log(f"== {cat} ==")
         els = fetch(filtros)
-        if els is None:
+        if not els:
             log(f"   {cat}: SIN DATOS tras reintentos (se conserva el snapshot previo)")
             continue
         feats = compact(els, cat)
+        if not feats:
+            log(f"   {cat}: respuesta vacía (se conserva el snapshot previo)")
+            continue
+        # No clobbear un snapshot bueno con uno mucho menor (respuesta parcial/vacía).
+        prev = out / f"{cat}.geojson"
+        if prev.exists():
+            try:
+                n_prev = len(json.loads(prev.read_text()).get("features", []))
+                if n_prev > 100 and len(feats) < n_prev * 0.5:
+                    log(f"   {cat}: {len(feats)} << previo {n_prev}; conservo el previo (sospechoso)")
+                    continue
+            except Exception:
+                pass
         s = json.dumps({"type": "FeatureCollection", "features": feats},
                        ensure_ascii=False, separators=(",", ":"))
         (out / f"{cat}.geojson").write_text(s)
