@@ -214,6 +214,36 @@ def main():
         mercados = [m for m in mercados if m["id"] in solo]
     rev = (datos["es"]["kits"].get("meta") or {}).get("ultima_revision", "2026-09-28")
 
+    # --incluir home,blogidx,blog/<slug> → hornea SOLO esas claves lógicas en cada
+    # mercado (publicación incremental del consejero). El horneado completo son ~692
+    # rutas × ~6 s ≈ 70 min en 2 vCPU: no cabe en ningún tope, y de ahí los timeouts
+    # del publicador (kit72h-publicador, 25 runs en rojo). Una entrada nueva solo
+    # cambia la portada, el índice del blog y su propia ficha.
+    incluir = None
+    if "--incluir" in sys.argv:
+        crudo = sys.argv[sys.argv.index("--incluir") + 1].split(",")
+        incluir = {c.strip().strip("/") for c in crudo if c.strip()}
+
+    def casa(clave):
+        """`home`, `blog/<slug>` o `kit/*` (el `*` final casa por prefijo)."""
+        for p in incluir or ():
+            if p.endswith("*") and clave.startswith(p[:-1]):
+                return True
+            if clave == p:
+                return True
+        return False
+
+    if incluir:
+        hits = sum(1 for m in mercados
+                   for _, clave in rutas_de(m, datos[m["id"]]) if casa(clave))
+        if not hits:
+            print("prerender: --incluir %s no casa con ninguna ruta → horneado completo"
+                  % ",".join(sorted(incluir)), flush=True)
+            incluir = None
+        else:
+            print("prerender: horneado incremental (%d rutas): %s"
+                  % (hits, ",".join(sorted(incluir))), flush=True)
+
     # Índice global clave lógica -> {id_mercado: ruta}: empareja los hreflang.
     indice = indice_hreflang(datos)
 
@@ -235,7 +265,10 @@ def main():
             d = datos[m["id"]]
             ui = d["ui"]
             print(f"\n== {m['id']} ({m['locale']}) ==", flush=True)
-            for ruta, clave in rutas_de(m, datos[m["id"]]):
+            rutas = rutas_de(m, datos[m["id"]])
+            if incluir is not None:
+                rutas = [(r, c) for r, c in rutas if casa(c)]
+            for ruta, clave in rutas:
                 url = f"http://127.0.0.1:{puerto}{ruta}"
                 try:
                     # Marca que SOLO existe en la página de destino (una marca

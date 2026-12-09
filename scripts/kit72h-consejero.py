@@ -362,9 +362,15 @@ def _marcar_keyword_hecha(keyword):
     print("mapa: fila «%s» marcada hecha" % keyword)
 
 
-def _cmd_prerender():
+def _cmd_prerender(slug=None):
     """Horneado: en el VM el CLI de Chrome cuelga, así que preferimos Playwright
-    (venv ~/.mastermind/venv). Si no hay venv/playwright, caemos al CLI."""
+    (venv ~/.mastermind/venv). Si no hay venv/playwright, caemos al CLI.
+
+    Con `slug`, se hornea solo lo que cambia al publicar una entrada (portada,
+    índice del blog y su ficha) en cada mercado: el horneado completo son ~692
+    rutas × ~6 s ≈ 70 min en 2 vCPU, que no cabe en ningún tope y tumbaba el
+    publicador por timeout."""
+    cmd = []
     venv = Path.home() / ".mastermind" / "venv" / "bin" / "python"
     if venv.exists():
         # OJO 2026-10-20: el venv puede existir SIN el paquete playwright (venv
@@ -376,8 +382,12 @@ def _cmd_prerender():
             # y el chromium tiene que existir de verdad: la caché se poda (8-dic-2026).
             import glob as _glob
             if _glob.glob(str(Path.home() / ".cache/ms-playwright/chromium-*/chrome-linux*/chrome")):
-                return [str(venv), "scripts/prerender_playwright.py"]
-    return ["python3", "scripts/prerender.py"]
+                cmd = [str(venv), "scripts/prerender_playwright.py"]
+    if not cmd:
+        cmd = ["python3", "scripts/prerender.py"]
+    if slug:
+        cmd += ["--incluir", "home,blogidx,blog/%s" % slug]
+    return cmd
 
 
 def _norm(s):
@@ -471,10 +481,13 @@ def publicar(ruta_json, reemplazo=False):
     pasos = [
         ("generar-blog-home", ["python3", "scripts/generar-blog-home.py"]),
         ("generar-seo", ["python3", "scripts/generar-seo.py"]),
-        ("prerender", _cmd_prerender()),
+        ("prerender", _cmd_prerender(slug)),
     ]
+    # El horneado va incremental (~20 rutas, ~2 min). El wrapper del cron corta a
+    # 3900 s, así que ningún paso puede quedarse con un tope mayor (antes: 3600).
+    topes = {"prerender": 1800}
     for nombre, cmd in pasos:
-        r = run(*cmd, timeout=3600)  # horneado completo en 2 vCPU y RAM compartida: 2400s aun se quedan cortos (8-dic-2026)
+        r = run(*cmd, timeout=topes.get(nombre, 600))
         if r.returncode != 0:
             cola = (r.stdout or r.stderr or "").strip().splitlines()[-3:]
             print("FALLIDO en %s (rc=%d): %s" % (nombre, r.returncode, " | ".join(cola)))

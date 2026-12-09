@@ -89,7 +89,11 @@ seo = run(PY, "scripts/generar-seo.py")
 if seo.returncode != 0:
     print(f"⚠️ generar-seo.py falló (exit {seo.returncode}): {(seo.stderr or '').strip()[:200]}")
 
-pre = run(PY, "scripts/prerender.py", timeout=3600)  # horneado completo en 2 vCPU y RAM compartida (8-dic-2026)
+pre = run(PY, "scripts/prerender.py", "--incluir", "home,kit/*", timeout=1800)
+# Solo lo que cambian los precios/ASINs: portada (selección del día) y las fichas
+# de kit en cada mercado (~154 rutas, ~15 min). El horneado completo son ~692
+# rutas ≈ 70 min: por eso el job llevaba 14 noches muriendo con «timeout duro de
+# 1860s» justo aquí, después de haber buscado y verificado todo.
 if pre.returncode != 0:
     cola = [l for l in (pre.stdout or "").splitlines() if l.strip()][-3:]
     # GATE: sin prerender NO se pushea. La REGLA DE ORO de arriba dice que datos y
