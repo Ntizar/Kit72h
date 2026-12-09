@@ -100,3 +100,5 @@
 | 2026-12-07 | mejor-estufa-emergencia-apagon-invierno | comparativa | encolado | Comparativa 1190 pal, tabla 4 tipos, 6 internos verificados, 3 fuentes oficiales HTTP 200, 3 busquedas Amazon tag kit72h-21; candidatos 1,2,4 ya existen en blog |
 | 2026-12-08 | mejor-manta-termica-emergencia | comparativa | encolado | Comparativa manta termica 1361 pal, tabla 4 tipos, 5 blog + 5 kit verificados, 6 ASIN tag kit72h-21, 4 fuentes 200 (PCivil, AEMET, IDAE, REE) |
 | 2026-12-08 | calentar-casa-sin-electricidad-invierno | revamp | propuesto | Descartado: 1470 pal > 800, revamp imposible; cocinar tambien duplicado (2094); el cluster pide angulo nuevo, no revamp |
+| 2026-12-09 | tuberias-congeladas-invierno | guia | encolado | 1389 pal, 7 internos HTTP 200 (4 blog + 3 kit), 2 busquedas Amazon tag kit72h-21, 4 fuentes oficiales (AEMET, PC, IDAE, REE) |
+| 2026-12-09 | publicador-sin-desplegar | incidencia | propuesto | manta horneada (19KB) y en sitemap pero 404 en vivo; 44 ficheros blog/ sin commit; el push no llega, jugar diagnostico publicador |
