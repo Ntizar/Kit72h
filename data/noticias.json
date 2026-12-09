@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-09T01:11:11+01:00",
+  "actualizado": "2026-12-09T04:11:10+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError"
  },
  "temas": [
   {
@@ -20,19 +20,19 @@
      "fecha_txt": "8 dic"
     },
     {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:44:18+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://www.msn.com/es-mx/noticias/other/uni%C3%B3n-europea-prepara-nuevas-medidas-para-2027-y-recomienda-tener-suministros-para-72-horas/ar-AA2j3pLL",
+     "fuente": "Debate on MSN",
+     "resumen": "La Unión Europea propone reforzar la preparación de sus ciudadanos ante emergencias en 2027, incluyendo la recomendación de almacenar agua y alimentos para 72 horas ...",
+     "fecha": "2026-12-07T09:46:00+01:00",
      "fecha_txt": "7 dic"
     },
     {
@@ -83,6 +83,14 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Tordesillas estudia el aprovechamiento energético de sus recursos forestales y agrícolas a través del Proyecto Fénix",
+     "url": "https://www.lavozdemedinadigital.com/2026/12/tordesillas-estudia-el-aprovechamiento-energetico-de-sus-recursos-forestales-y-agricolas-a-traves-del-proyecto-fenix/",
+     "fuente": "La Voz de Medina",
+     "resumen": "La iniciativa de cooperación entre España y Portugal analiza las posibilidades de aprovechamiento de los recursos naturales del municipio, cuyos ...",
+     "fecha": "2026-12-07T06:05:00+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "Nueve bisontes llegan a un pequeño pueblo de Guadalajara para ayudar a prevenir los incendios forestales",
      "url": "https://www.msn.com/es-es/noticias/otras/nueve-bisontes-llegan-a-un-peque%C3%B1o-pueblo-de-guadalajara-para-ayudar-a-prevenir-los-incendios-forestales/ar-AA2j1y31",
      "fuente": "MARCA on MSN",
@@ -91,12 +99,12 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Soltaron 9 bisontes europeos en un parque natural de España para combatir el cambio climático y reducir el riesgo de incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQSHU4aW5PMTA4RGttVDVpWUUyREJ2dElDWkk0MndobjZfTUNaNEFycTU3WUpENmhYQlQ5QTR4VzlyaWYwZ0JsTnFoOTNSbUltLVJOSVdMNkI1c3ZJUTM0a1FLRlpSY2tsMjhhOGZxbGIzakZ0N0xTd3V2YUU5MklhUnZjSWdiUFMzWER2aTdZUHBXOG1BVGZrWmQ0RlpjM3M4MWRxaDBEQkM3RmdIX3FRRHlESTZUanhockdmcFpZVVNkdk5JQXZCbjlYSjdCbk9FdU9lOHpJRUF5THdtc3ktQmVQZFR6TGJfUFJjQWxzNWtCZmt1SWdCRdIBjAJBVV95cUxOVFBaTTJHWjRjZ2IwS1JlQlBzLTNja0tFcnVGcUZJaEFZVzVqckpJQW5GUjhqRWs4VmRRWUlTc2hhcWllSWdfM2p2S1RPbDN0dzlmR3VwSXpnUGhXZXJHeXBPSUtDalZQMm10Ujk3NVM2VGM5VEhUYzRkc0J6cXFjbnM0OVA1ejJwNUVtVDVlZmVRdG8xVWhNbEh2RndWNFZ1QVd1MDJNZUFZRUdESExPbFF2ZURiWE9tWGlaWUhHYmd5OER4UXhLelFDWlNWVGFXRXlXOFdNRGhBdzdkRGZ2Q1d6c0dGZ2dxZWtlczJ1V3NQazVnaWNoZFY5eUplSXZZSGZWdGxUSkhnZXp3?oc=5",
-     "fuente": "TN",
-     "resumen": "",
-     "fecha": "2026-12-04T23:10:38+01:00",
-     "fecha_txt": "4 dic"
+     "titulo": "España libera nueve bisontes europeos para prevenir incendios forestales, pero los científicos cuestionan su eficacia",
+     "url": "https://es.gizmodo.com/espana-libera-nueve-bisontes-europeos-para-prevenir-incendios-forestales-pero-los-cientificos-cuestionan-su-eficacia-2000276330",
+     "fuente": "Gizmodo en Español",
+     "resumen": "Los animales fueron introducidos en una reserva de 400 hectáreas en Guadalajara con el objetivo de reducir la vegetación inflamable y favorecer la captura de carbono. Sin embargo, su impacto ambiental ...",
+     "fecha": "2026-12-05T01:57:00+01:00",
+     "fecha_txt": "5 dic"
     },
     {
      "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
@@ -132,18 +140,10 @@
     },
     {
      "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVRwcHRHSFhDUVpIeUtLcXlKSGRocEQ4cEY1aHN6NG9yOTdCWG1RbjNsdUtGWldhczFxR1JTT19rT0hNZFU2MkMzQnNkMl9RelBaa3kzTllHdmcycURINlBmc0JZZl9TTkw3VzZ4TkxfcUpqdFh1YjhaaW8zNTNRUDB4UmxNOEdtV2ExbzJ3Y19pSDUxR0FUcU5NQXZyYTlPWUt6OHAyLXltR0dRUnktZ0otTmN0akd2MlpQdVQxSEg0NUY1Yk1feWpRVThOWVZreklSV1VpWkFHU0dLbVdZ?oc=5",
+     "url": "https://www.europapress.es/sociedad/noticia-incendios-crecidas-2026-afectan-250606-hectareas-24846-fincas-espana-registradores-20261202180642.html",
      "fuente": "Europa Press",
-     "resumen": "",
-     "fecha": "2026-12-02T18:06:42+01:00",
-     "fecha_txt": "2 dic"
-    },
-    {
-     "titulo": "Bruselas adelanta 22,2 millones por los incendios forestales en España y la ayuda definitiva sigue pendiente",
-     "url": "https://www.ecoticias.com/medio-ambiente/bruselas-adelanta-22-millones-incendios-forestales-espana",
-     "fuente": "Ecoticias",
-     "resumen": "Bruselas aprueba un anticipo de 22,2 millones por los incendios forestales en España en 2026. La ayuda definitiva podría desembolsarse en 2027.",
-     "fecha": "2026-12-02T04:36:00+01:00",
+     "resumen": "Los principales incendios forestales e inundaciones analizados en España durante 2026 han afectado a 250.606 hectáreas, 24.846 fincas registrales y 4.589 edificaciones, según los datos del Portal ...",
+     "fecha": "2026-12-02T11:06:00+01:00",
      "fecha_txt": "2 dic"
     }
    ]
@@ -160,6 +160,14 @@
      "resumen": "",
      "fecha": "2026-12-07T08:00:52+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Calor extremo, sequía e inundaciones: el verano de 2026 podría costar a España más de 38.500 millones de euros hasta 2030",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXZfN19sZWZBbE9WN2lBRk5BMFNDUnRaWWhWclNxR2pTRkNjSXM4SWxsTXBKcnVPZ3pBUVFvNWxSMWVFMF8xZzB2emtVelg5VDIyeEY2Vm1MeUNoMUtVRHZIeGdteUtQWVlZX2I2WEdvTm5DVU5WMTdIQ3JYdHlKSDRNR0tPY19VTm5pbWN3UVFMMU5CNHF5VFA4U1Z1V1NsV2J6cA?oc=5",
+     "fuente": "ECOticias.com",
+     "resumen": "",
+     "fecha": "2026-12-04T09:06:43+01:00",
+     "fecha_txt": "4 dic"
     },
     {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
@@ -208,14 +216,6 @@
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
-    },
-    {
-     "titulo": "La Aemet avisa a España de fuertes lluvias y tormentas por la llegada de la borrasca Charles: estas son las zonas más afectadas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUhyWkVjazdQSDlZUlNMMnd3dlhmVUJaek5WQW5aY3REQlFqWTdvcjJfMWczejR3V3pUaVNPS2NQMmJxMUtBWFpPSHVBa2JsYVdCQjdJNGhhX1c3MDQ3ZlVBRUNBUDdTV1Jub2U1NjVQWEJBQTI3bFg2Si1ZMFhRMnpzUkEyNDhuOUlIbFlpbU56UWVDQXNUTGRfSm45Z2RWU1RGbEo1UWlQWXBUUXprNXBKVkV0TmJ1Mm13V9IBwgFBVV95cUxPajNQQXF6bUszNGo1X1htOVBSR19nTjhvd0tUMVlZcFpIUXRaYWYwYnJ1RUNicXpnR1loMXNyVXBjX29pTXBKeHoxVGFmSE1jUHdlV3dJR0NNMzhTbDc4YlYyeHl6XzFWb3dZWjJZWmQ4a293YkJxcFBTakhBczdfOVVIaGU0Q2c5dkdoTlV4OVhfaG91enZjUVdkMktrWi1sVUpocThZT2RzT3hjTVpQY2RNUklaTTBnbFdNbF94YmRtUQ?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-11-12T09:00:00+01:00",
-     "fecha_txt": "12 nov"
     }
    ]
   },
