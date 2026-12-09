@@ -1,8 +1,8 @@
 {
   "meta": {
-    "ultima_generacion": "2026-12-07",
-    "total": 97,
-    "png_total": 97
+    "ultima_generacion": "2026-12-09",
+    "total": 99,
+    "png_total": 99
   },
   "pins": [
     {
@@ -877,6 +877,24 @@
       "emoji": "📖",
       "pin": "pin-blog-phaenyx-alert-avisos-oficiales.html",
       "png": "png/pin-blog-phaenyx-alert-avisos-oficiales.png"
+    },
+    {
+      "slug": "pin-blog-tuberias-congeladas-invierno",
+      "tipo": "blog",
+      "titulo": "Cómo evitar que se congelen las tuberías en casa (y qué hacer si ya ha pasado)",
+      "url": "https://kit72h.com/blog/tuberias-congeladas-invierno/",
+      "emoji": "📖",
+      "pin": "pin-blog-tuberias-congeladas-invierno.html",
+      "png": "png/pin-blog-tuberias-congeladas-invierno.png"
+    },
+    {
+      "slug": "pin-blog-mejor-manta-termica-emergencia",
+      "tipo": "blog",
+      "titulo": "Mejor manta térmica de emergencia: los 4 tipos y cuál te sirve",
+      "url": "https://kit72h.com/blog/mejor-manta-termica-emergencia/",
+      "emoji": "📖",
+      "pin": "pin-blog-mejor-manta-termica-emergencia.html",
+      "png": "png/pin-blog-mejor-manta-termica-emergencia.png"
     }
   ]
 }
