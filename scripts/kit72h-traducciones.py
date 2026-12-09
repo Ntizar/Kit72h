@@ -62,6 +62,7 @@ def main():
 
     t0 = time.time()
     total_antes = {}
+    slugs_antes = set()
 
     for lang in IDIOMAS:
         p = pendientes(lang)
@@ -69,6 +70,7 @@ def main():
             print(f"  {lang}: sin overlay todavía, se salta", flush=True)
             continue
         total_antes[lang] = len(p)
+        slugs_antes.update(p)
     print(f"pendientes: {total_antes}", flush=True)
 
     # Nada nuevo que traducir: salir sin rehornear 700 páginas (el cron corre
@@ -98,7 +100,12 @@ def main():
     if corre([sys.executable, "scripts/generar-seo.py"]) != 0:
         print("SEO falló: no se publica")
         return 1
-    if corre([sys.executable, "scripts/prerender.py"], timeout=7200) != 0:
+    # Horneado incremental: al traducir solo cambian la portada, el índice del blog y
+    # las fichas de las entradas que acaban de entrar (~30 rutas, ~3 min). El completo
+    # son ~692 rutas ≈ 70 min por pasada, y este cron corre dos veces al día.
+    claves = ["home", "blogidx"] + ["blog/%s" % s for s in sorted(slugs_antes)]
+    if corre([sys.executable, "scripts/prerender.py", "--incluir", ",".join(claves)],
+             timeout=3600) != 0:
         print("prerender falló: no se publica")
         return 1
     if corre([sys.executable, "scripts/verificar-sitio.py"]) != 0:
