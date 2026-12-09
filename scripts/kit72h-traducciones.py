@@ -103,9 +103,20 @@ def main():
     # Horneado incremental: al traducir solo cambian la portada, el índice del blog y
     # las fichas de las entradas que acaban de entrar (~30 rutas, ~3 min). El completo
     # son ~692 rutas ≈ 70 min por pasada, y este cron corre dos veces al día.
+    # Mercado a mercado (un proceso por mercado): el driver de Playwright se muere a
+    # mitad en el VM y con un solo proceso se perdía el horneado entero.
     claves = ["home", "blogidx"] + ["blog/%s" % s for s in sorted(slugs_antes)]
-    if corre([sys.executable, "scripts/prerender.py", "--incluir", ",".join(claves)],
-             timeout=3600) != 0:
+    MERCADOS = ("es", "en-gb", "de", "fr", "it", "nl", "en-us")
+    rc_pre = 0
+    for _m in MERCADOS:
+        for _intento in range(2):
+            rc_pre = corre([sys.executable, "scripts/prerender.py", "--solo", _m,
+                            "--incluir", ",".join(claves), "--tolera-fallos", "34"],
+                           timeout=900)
+            if rc_pre == 0:
+                break
+            print(f"  horneado {_m}: fallo (intento {_intento + 1})", flush=True)
+    if rc_pre != 0:
         print("prerender falló: no se publica")
         return 1
     if corre([sys.executable, "scripts/verificar-sitio.py"]) != 0:

@@ -429,6 +429,22 @@ def main():
     finally:
         srv.shutdown()
     print(f"\nprerender: {ok} rutas generadas, {fallos} fallos")
+    # Tolerancia para el horneado rutinario de los crons: en esta VM el navegador se cae
+    # de vez en cuando y sin esto una sola ruta perdida tumbaba el run entero (14 noches
+    # seguidas sin publicar precios). Las rutas que fallan CONSERVAN su HTML anterior, así
+    # que el sitio sigue entero; se listan para poder rehornearlas. El gate del publicador
+    # (verificar-sitio.py) sigue siendo estricto con la entrada nueva.
+    tolera = 0.0
+    if "--tolera-fallos" in sys.argv:
+        try:
+            tolera = float(sys.argv[sys.argv.index("--tolera-fallos") + 1])
+        except (IndexError, ValueError):
+            tolera = 0.0
+    pct = 100.0 * fallos / max(1, ok + fallos)
+    if fallos and tolera and pct <= tolera:
+        print("  aviso: %d rutas sin hornear (%.1f%% <= %g%%): heredan el HTML anterior"
+              % (fallos, pct, tolera))
+        sys.exit(0)
     sys.exit(1 if fallos else 0)
 
 

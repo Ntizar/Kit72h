@@ -41,6 +41,31 @@ except ImportError:
     raise SystemExit(3)
 
 _ctx = {"pw": None, "browser": None, "page": None}
+_vueltas = 0
+CADA_PAGINA = 8   # rutas por página antes de cambiarla (el renderer acumula memoria)
+
+
+def _nueva_pagina():
+    """Página limpia: con una sola página para 692 rutas el renderer crecía hasta
+    que chromium se caía («Target page, context or browser has been closed») y el
+    horneado moría a la ruta 17 de 154, tirando el run entero."""
+    if _ctx["page"] is not None:
+        try:
+            _ctx["page"].close()
+        except Exception:
+            pass
+    _ctx["page"] = _ctx["browser"].new_page(viewport={"width": 1366, "height": 900})
+
+
+def _reiniciar():
+    """Navegador nuevo tras una caída del proceso (memoria, crash del renderer)."""
+    try:
+        if _ctx["browser"] is not None:
+            _ctx["browser"].close()
+    except Exception:
+        pass
+    _ctx["browser"] = _launch(_ctx["pw"])
+    _nueva_pagina()
 
 
 def _chromium_instalado():
@@ -55,8 +80,10 @@ def _chromium_instalado():
     """
     import glob
     casa = Path.home() / ".cache" / "ms-playwright"
-    patrones = ("chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell",
-                "chromium-*/chrome-linux*/chrome")
+    # Chromium completo ANTES que el headless shell: el shell (1255) aborta con SIGTRAP
+    # («trap int3») a las ~15 rutas y se lleva por delante el horneado entero (9-dic-2026).
+    patrones = ("chromium-*/chrome-linux*/chrome",
+                "chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell")
     for p in patrones:
         cands = sorted(glob.glob(str(casa / p)))
         if cands:
@@ -65,7 +92,14 @@ def _chromium_instalado():
 
 
 def _launch(pw):
-    kw = {"args": ["--no-sandbox", "--disable-dev-shm-usage"]}
+    # --js-flags acota el heap del renderer: sin tope, en 3,9 GB de RAM el proceso
+    # crecía hasta abortar (SIGTRAP) a mitad del horneado.
+    # --in-process-gpu: en esta VM el proceso GPU muere y Chromium aborta con
+    # «GPU process isn't usable. Goodbye.» (SIGABRT) a mitad del horneado. Con el GPU
+    # dentro del proceso del navegador no hay proceso aparte que se caiga.
+    kw = {"args": ["--no-sandbox", "--disable-dev-shm-usage", "--disable-gpu",
+                   "--in-process-gpu", "--disable-gpu-sandbox",
+                   "--js-flags=--max-old-space-size=512"]}
     try:
         esperado = Path(pw.chromium.executable_path)
         falta = not esperado.exists()
@@ -82,16 +116,27 @@ def _launch(pw):
 
 def dump_pw(chrome, url, marca_esperada, timeout=45000):
     """Igual que P.dump pero con Playwright: 3 intentos hasta ver la marca."""
+    global _vueltas
     html = ""
     for intento in range(3):
         try:
+            if _ctx["page"] is None or _ctx["page"].is_closed():
+                _nueva_pagina()
             _ctx["page"].goto(url, wait_until="domcontentloaded", timeout=timeout)
             _ctx["page"].wait_for_timeout(4500)
             html = _ctx["page"].content()
         except Exception as ex:
             print("    retry %d %s: %s" % (intento, url, ex), flush=True)
+            # Navegador caído (memoria): otro proceso y se reintenta la misma ruta.
+            if "closed" in str(ex).lower() or "crash" in str(ex).lower():
+                _reiniciar()
         if marca_esperada in html:
             break
+    _vueltas += 1
+    if _vueltas % CADA_PAGINA == 0:
+        # Reciclar el NAVEGADOR, no solo la página: la memoria del renderer se recupera
+        # y, si el proceso se ha caído, el siguiente arranca limpio (~1,5 s cada 8 rutas).
+        _reiniciar()
     if "<title>" not in html or 'id="app"' not in html:
         raise AssertionError("dump vacío: %s" % url)
     return html

@@ -362,6 +362,27 @@ def _marcar_keyword_hecha(keyword):
     print("mapa: fila «%s» marcada hecha" % keyword)
 
 
+MERCADOS = ("es", "en-gb", "de", "fr", "it", "nl", "en-us")
+
+
+def _hornear_por_mercado(cmd, tope=600):
+    """Hornea mercado a mercado, un proceso por mercado.
+
+    El driver de Playwright se muere a mitad en el VM (3,9 GB sin swap): con un
+    solo proceso, una caída en la ruta 7 de 154 tiraba el run entero y no se
+    publicaba nada. Un proceso por mercado acota el daño a ese mercado y se
+    reintenta una vez.
+    """
+    ultimo = None
+    for mercado in MERCADOS:
+        for intento in range(2):
+            ultimo = run(*cmd, "--solo", mercado, timeout=tope)
+            if ultimo.returncode == 0:
+                break
+            print("  horneado %s: fallo (intento %d)" % (mercado, intento + 1))
+    return ultimo
+
+
 def _cmd_prerender(slug=None):
     """Horneado: en el VM el CLI de Chrome cuelga, así que preferimos Playwright
     (venv ~/.mastermind/venv). Si no hay venv/playwright, caemos al CLI.
@@ -387,6 +408,9 @@ def _cmd_prerender(slug=None):
         cmd = ["python3", "scripts/prerender.py"]
     if slug:
         cmd += ["--incluir", "home,blogidx,blog/%s" % slug]
+    # Una ruta perdida conserva su HTML anterior; el gate (verificar-sitio.py) sigue
+    # siendo estricto con la entrada nueva, así que tolerar aquí no publica huecos.
+    cmd += ["--tolera-fallos", "34"]
     return cmd
 
 
@@ -485,9 +509,12 @@ def publicar(ruta_json, reemplazo=False):
     ]
     # El horneado va incremental (~20 rutas, ~2 min). El wrapper del cron corta a
     # 3900 s, así que ningún paso puede quedarse con un tope mayor (antes: 3600).
-    topes = {"prerender": 1800}
+    topes = {"prerender": 600}
     for nombre, cmd in pasos:
-        r = run(*cmd, timeout=topes.get(nombre, 600))
+        if nombre == "prerender":
+            r = _hornear_por_mercado(cmd)
+        else:
+            r = run(*cmd, timeout=topes.get(nombre, 600))
         if r.returncode != 0:
             cola = (r.stdout or r.stderr or "").strip().splitlines()[-3:]
             print("FALLIDO en %s (rc=%d): %s" % (nombre, r.returncode, " | ".join(cola)))

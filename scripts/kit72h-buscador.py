@@ -89,11 +89,21 @@ seo = run(PY, "scripts/generar-seo.py")
 if seo.returncode != 0:
     print(f"⚠️ generar-seo.py falló (exit {seo.returncode}): {(seo.stderr or '').strip()[:200]}")
 
-pre = run(PY, "scripts/prerender.py", "--incluir", "home,kit/*", timeout=1800)
+# Horneado mercado a mercado, un proceso por mercado: el driver de Playwright se muere
+# a mitad en el VM (3,9 GB sin swap) y con un solo proceso una caída en la ruta 7 de 154
+# dejaba 137 fallos y tiraba el run entero. Cada mercado se reintenta una vez.
+MERCADOS = ("es", "en-gb", "de", "fr", "it", "nl", "en-us")
+pre = None
+for _m in MERCADOS:
+    for _intento in range(2):
+        pre = run(PY, "scripts/prerender.py", "--solo", _m, "--incluir", "home,kit/*",
+                  "--tolera-fallos", "20", timeout=600)
+        if pre.returncode == 0:
+            break
+        print(f"  horneado {_m}: fallo (intento {_intento + 1})", flush=True)
 # Solo lo que cambian los precios/ASINs: portada (selección del día) y las fichas
-# de kit en cada mercado (~154 rutas, ~15 min). El horneado completo son ~692
-# rutas ≈ 70 min: por eso el job llevaba 14 noches muriendo con «timeout duro de
-# 1860s» justo aquí, después de haber buscado y verificado todo.
+# de kit de cada mercado (~22 rutas por mercado). El horneado completo son ~692
+# rutas ≈ 70 min: por eso el job llevaba 14 noches muriendo aquí.
 if pre.returncode != 0:
     cola = [l for l in (pre.stdout or "").splitlines() if l.strip()][-3:]
     # GATE: sin prerender NO se pushea. La REGLA DE ORO de arriba dice que datos y
