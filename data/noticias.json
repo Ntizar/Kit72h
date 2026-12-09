@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-08T22:11:16+01:00",
+  "actualizado": "2026-12-09T01:11:11+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,20 +83,12 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Tordesillas estudia el aprovechamiento energético de sus recursos forestales y agrícolas a través del Proyecto Fénix",
-     "url": "https://www.lavozdemedinadigital.com/2026/12/tordesillas-estudia-el-aprovechamiento-energetico-de-sus-recursos-forestales-y-agricolas-a-traves-del-proyecto-fenix/",
-     "fuente": "La Voz de Medina",
-     "resumen": "La iniciativa de cooperación entre España y Portugal analiza las posibilidades de aprovechamiento de los recursos naturales del municipio, cuyos ...",
-     "fecha": "2026-12-07T06:05:00+01:00",
+     "titulo": "Nueve bisontes llegan a un pequeño pueblo de Guadalajara para ayudar a prevenir los incendios forestales",
+     "url": "https://www.msn.com/es-es/noticias/otras/nueve-bisontes-llegan-a-un-peque%C3%B1o-pueblo-de-guadalajara-para-ayudar-a-prevenir-los-incendios-forestales/ar-AA2j1y31",
+     "fuente": "MARCA on MSN",
+     "resumen": "El Recuenco, una localidad de apenas 80 habitantes, participa en un proyecto pionero. Un pequeño pueblo de Guadalajara ha encontrado una forma poco habitual de combatir los incendios forestales: incor ...",
+     "fecha": "2026-12-07T03:50:37+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "España libera nueve bisontes europeos para prevenir incendios forestales, pero los científicos cuestionan su eficacia",
-     "url": "https://es.gizmodo.com/espana-libera-nueve-bisontes-europeos-para-prevenir-incendios-forestales-pero-los-cientificos-cuestionan-su-eficacia-2000276330",
-     "fuente": "Gizmodo en Español",
-     "resumen": "Los animales fueron introducidos en una reserva de 400 hectáreas en Guadalajara con el objetivo de reducir la vegetación inflamable y favorecer la captura de carbono. Sin embargo, su impacto ambiental ...",
-     "fecha": "2026-12-05T01:57:00+01:00",
-     "fecha_txt": "5 dic"
     },
     {
      "titulo": "Soltaron 9 bisontes europeos en un parque natural de España para combatir el cambio climático y reducir el riesgo de incendios forestales",
@@ -131,6 +123,14 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "España acumula 302.096 ha quemadas hasta el 2 de diciembre, el 42,8% del total de la UE, según Copernicus",
+     "url": "https://www.msn.com/es-es/noticias/otras/espa%C3%B1a-acumula-302096-ha-quemadas-hasta-el-2-de-diciembre-el-428-del-total-de-la-ue-seg%C3%BAn-copernicus/ar-AA2iMqbU",
+     "fuente": "Europa Press on MSN",
+     "resumen": "MADRID, 3 (EUROPA PRESS) España ha registrado un total de 302.096 hectáreas quemadas desde el 1 de enero hasta el 2 de diciembre de 2026, según el Sistema de Información de Incendios Forestales de la ...",
+     "fecha": "2026-12-03T03:50:18+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "Incendios y crecidas de 2026 afectan a 250.606 hectáreas y 24.846 fincas en España, según los registradores",
      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZVRwcHRHSFhDUVpIeUtLcXlKSGRocEQ4cEY1aHN6NG9yOTdCWG1RbjNsdUtGWldhczFxR1JTT19rT0hNZFU2MkMzQnNkMl9RelBaa3kzTllHdmcycURINlBmc0JZZl9TTkw3VzZ4TkxfcUpqdFh1YjhaaW8zNTNRUDB4UmxNOEdtV2ExbzJ3Y19pSDUxR0FUcU5NQXZyYTlPWUt6OHAyLXltR0dRUnktZ0otTmN0akd2MlpQdVQxSEg0NUY1Yk1feWpRVThOWVZreklSV1VpWkFHU0dLbVdZ?oc=5",
      "fuente": "Europa Press",
@@ -139,12 +139,12 @@
      "fecha_txt": "2 dic"
     },
     {
-     "titulo": "El 84,5% de los núcleos de población en España está expuesto a los incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1FjVkdYcHF6T1YxTllLdWxadm5NY21YcVFQU0IwOGl5SVozLUZwZkU2WHRsTXRzcUJIeDJfTGJlX2lUbkVTVVMzVFdZS0NiU0hfR3U5S1prSmRzWW9EN0xVWlpPNmlBdnJOcmhhR2dTcUNZd2FKVDBVSEZYZlBzc3RuV2RqNW5rLXp6Z2hfaEN1dHNrOFRnQUFESXh6UHBwMXg2Rnk4OWRuUl9Rc1Y2Mk5mT29VWm5kODQwODNGaTRXVXlfWVNIbGJJOTVUR1JqV2JGZmNnRE94RnpSWjNVSjQwRdIB4wFBVV95cUxQNDhqd2EtVE1fei03X2xUQl9MVUdUTFQ4QXlqUzl5LUNOcUVZNnJzNTI5dFVSV1lyT3gtWHFNZ1hXZ1RyOV84bHdhUTUtbWdYdkcwam8tbm1weXA4QWxkcGU3ZFFMTHVJLXoyQUNrQXMxS1lXaGZwWDBxcHNjaE5vUGhxTXQ5UFgwZFNsNUxydEc2UGxmQXM4aTdmQzZBeG1xTTlBdVVoMDJqeEZPQ3VNTVZueTBXOWhfSVBUTk42Y0pIZEoxN3FqQ2QxT1I4X0FXeFQ2OHV4UVNoMkVLREJiSU9Raw?oc=5",
-     "fuente": "Atresmedia",
-     "resumen": "",
-     "fecha": "2026-12-01T12:19:24+01:00",
-     "fecha_txt": "1 dic"
+     "titulo": "Bruselas adelanta 22,2 millones por los incendios forestales en España y la ayuda definitiva sigue pendiente",
+     "url": "https://www.ecoticias.com/medio-ambiente/bruselas-adelanta-22-millones-incendios-forestales-espana",
+     "fuente": "Ecoticias",
+     "resumen": "Bruselas aprueba un anticipo de 22,2 millones por los incendios forestales en España en 2026. La ayuda definitiva podría desembolsarse en 2027.",
+     "fecha": "2026-12-02T04:36:00+01:00",
+     "fecha_txt": "2 dic"
     }
    ]
   },
@@ -160,22 +160,6 @@
      "resumen": "",
      "fecha": "2026-12-07T08:00:52+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Nieblas persistentes, heladas y lluvias de una dana marcarán el puente de diciembre en España",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONkxGcjdQWDYwSlgtUnBZUWdDRFktanJWa2thUmZtUVhDaGoyWWt4Y3ZRNE0zdnk3QThBMmVPTlFYSVk2YkJRSE4tdTdGN2swclAzbEUwRHNRLXJ0djhDOWNGREFXV3p1NFJRNTdMU1FYX2pBSXhfa3Vpb1k2S2prN0h3cVJMMWZXb19zY1NqTGtWanZ1Mm5uS09vYVJ6Q0t0ZmdRR3dnazVBa2VYaUF3YmdXY3FaNHFZWkxuWFI3UG0wdmFzYlViWmNEUTFkZVVVdkY0TA?oc=5",
-     "fuente": "Europa Press",
-     "resumen": "",
-     "fecha": "2026-12-04T11:15:13+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Calor extremo, sequía e inundaciones: el verano de 2026 podría costar a España más de 38.500 millones de euros hasta 2030",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVXZfN19sZWZBbE9WN2lBRk5BMFNDUnRaWWhWclNxR2pTRkNjSXM4SWxsTXBKcnVPZ3pBUVFvNWxSMWVFMF8xZzB2emtVelg5VDIyeEY2Vm1MeUNoMUtVRHZIeGdteUtQWVlZX2I2WEdvTm5DVU5WMTdIQ3JYdHlKSDRNR0tPY19VTm5pbWN3UVFMMU5CNHF5VFA4U1Z1V1NsV2J6cA?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-04T09:06:43+01:00",
-     "fecha_txt": "4 dic"
     },
     {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
@@ -216,6 +200,22 @@
      "resumen": "",
      "fecha": "2026-11-15T09:00:00+01:00",
      "fecha_txt": "15 nov"
+    },
+    {
+     "titulo": "Ourense registra inundaciones en viviendas, calles y bajos por las intensas lluvias",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSGxxQnB3d1BoajNNR3FkdzRmWkpOaEdWcW5SbGNaR2RwMDdWc0UwNjV5WU03QkFMUXZTTlhYZ19lTHlvZUIxR0ZNQUctbk1pb1Z1OWZNU2ZtX2ZLd3dTU0ZJTjQ3WnBkem1nZFN3ZFZNaVdYcTUyX0pGRzQyQWstQ2lpaEMwNVl2S3lMOVVwNmxFMmQ5SGxwM2Q2djBVYllHYmRnMmhmakhvaWp5ckppVnNZN19zWS12Q20wSGEzMkZZNlFHdHQxNVBRUDc?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-11-15T09:00:00+01:00",
+     "fecha_txt": "15 nov"
+    },
+    {
+     "titulo": "La Aemet avisa a España de fuertes lluvias y tormentas por la llegada de la borrasca Charles: estas son las zonas más afectadas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNUhyWkVjazdQSDlZUlNMMnd3dlhmVUJaek5WQW5aY3REQlFqWTdvcjJfMWczejR3V3pUaVNPS2NQMmJxMUtBWFpPSHVBa2JsYVdCQjdJNGhhX1c3MDQ3ZlVBRUNBUDdTV1Jub2U1NjVQWEJBQTI3bFg2Si1ZMFhRMnpzUkEyNDhuOUlIbFlpbU56UWVDQXNUTGRfSm45Z2RWU1RGbEo1UWlQWXBUUXprNXBKVkV0TmJ1Mm13V9IBwgFBVV95cUxPajNQQXF6bUszNGo1X1htOVBSR19nTjhvd0tUMVlZcFpIUXRaYWYwYnJ1RUNicXpnR1loMXNyVXBjX29pTXBKeHoxVGFmSE1jUHdlV3dJR0NNMzhTbDc4YlYyeHl6XzFWb3dZWjJZWmQ4a293YkJxcFBTakhBczdfOVVIaGU0Q2c5dkdoTlV4OVhfaG91enZjUVdkMktrWi1sVUpocThZT2RzT3hjTVpQY2RNUklaTTBnbFdNbF94YmRtUQ?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-11-12T09:00:00+01:00",
+     "fecha_txt": "12 nov"
     }
    ]
   },
@@ -265,14 +265,6 @@
      "fecha_txt": "4 dic"
     },
     {
-     "titulo": "El legado de Corredor en Redeia: se va dejando el primer apagón total de la historia de España y enfrentada con las eléctricas",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRGNMLUlCV2JiVHpNN3dUTDhjUjNlQUV0cU02VlRZTjM3ZE1LbGlmd1BGWmpSc1J1VUtsUW96OXR1bGZzNW1uT1Q2WTFkMnNIRFh3QUN6S216VW5Va2Etd0tCR1VJOTNVLWpoYU81OC1HSVN5Rlh1R0RISGlhTnBiSkNjekg1S0tBVlhGd2JlWENmdkFHMG1LMGR6V2drdUY0OUdMZzN6ZlBEZVdocG5qeS1JbGY0U005eS1KV0JJeG9ycEhzNi1RNVBTRXF5bk1Wd1R4WWRVOXVkT2k4TWMxRDAzbVNYdUEwTmtQMWxUSHU5NVdfZ0pEZkljNzk0MUV2Wmg00gGIAkFVX3lxTFAzZm1qR1dabUZFQTljMjhpNzdLY1oxSHpiRzc5R202TElmSmFzRGdOWW1LS2ZkVlFjZkxKSHVzZFZJSFBoUzlodkh3UTZkbFRGVk9WTGhSdkVJeEpfWURZdFllNTh0LTRLRlBtTzV4bTFkZDVaT216UV9BYmI0SUFhZDRmR19ZOWliUi1DRldtdHVzdjdLNG9WcXFsQ19obENFMENldUVMRU9ZTUVGVHJWTXJZXzlGUjI4Q0hobW10MGFKdmhjUHhocHE1em5uOEVPSE5NNGJZZWxtcjBVT19uMzB0SVVySDlPbGdKRzBMaG55UDU1OFNnSlFkMm9sV2I1QUw2eFdreQ?oc=5",
-     "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2026-12-04T05:00:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTd0NmtSQkx2MkJiTl9ibzRiSWlldXh5TVU3NHZURWZBY1ppQ09id3N4MDU4VHpSek4yR0hTcmF1eEd0NlQ3ZDMydEZEYjZaTE4wOWlSSGFRbTVJVncxN0tfNmNUNWtFY0x1M2pyZVVIY3phTU1CdlE3LWJhTC1EYTJaN0R3ZnNnb3dqVi1tQVhwYUJjLWV0NER0XzA0eHI5TzEwWEhhWUxxNjBsUlE?oc=5",
      "fuente": "RTVE.es",
@@ -286,6 +278,14 @@
      "fuente": "THE OBJECTIVE",
      "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
      "fecha": "2026-12-03T03:56:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor pide volver a su plaza en el Registro de la propiedad ante su previsible salida de Red Eléctrica",
+     "url": "https://www.abc.es/economia/beatriz-corredor-deja-red-electrica-vuelve-registro-20261203094609-nt.html",
+     "fuente": "ABC",
+     "resumen": "Beatriz Corredor abandona la presidencia de Red Eléctrica para incorporarse a su puesto como registradora de la propiedad. La que fuera ministra de Vivienda pondrá fin a la excedencia de la que disfru ...",
+     "fecha": "2026-12-03T01:47:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
