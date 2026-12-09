@@ -373,13 +373,20 @@ def _hornear_por_mercado(cmd, tope=600):
     publicaba nada. Un proceso por mercado acota el daño a ese mercado y se
     reintenta una vez.
     """
-    ultimo = None
+    ultimo, degradados = None, []
     for mercado in MERCADOS:
         for intento in range(2):
             ultimo = run(*cmd, "--solo", mercado, timeout=tope)
             if ultimo.returncode == 0:
                 break
             print("  horneado %s: fallo (intento %d)" % (mercado, intento + 1))
+        if ultimo.returncode != 0:
+            degradados.append(mercado)
+    if degradados and len(degradados) < len(MERCADOS):
+        # Se publica igual (esas rutas conservan su HTML anterior); el gate de
+        # verificar-sitio.py sigue siendo estricto con la entrada nueva.
+        print("  aviso: mercados con rutas sin hornear: %s" % ", ".join(degradados))
+        ultimo = subprocess.CompletedProcess(ultimo.args, 0, ultimo.stdout, ultimo.stderr)
     return ultimo
 
 

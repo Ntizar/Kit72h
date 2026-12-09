@@ -93,7 +93,7 @@ if seo.returncode != 0:
 # a mitad en el VM (3,9 GB sin swap) y con un solo proceso una caída en la ruta 7 de 154
 # dejaba 137 fallos y tiraba el run entero. Cada mercado se reintenta una vez.
 MERCADOS = ("es", "en-gb", "de", "fr", "it", "nl", "en-us")
-pre = None
+pre, _degradados = None, []
 for _m in MERCADOS:
     for _intento in range(2):
         pre = run(PY, "scripts/prerender.py", "--solo", _m, "--incluir", "home,kit/*",
@@ -101,6 +101,14 @@ for _m in MERCADOS:
         if pre.returncode == 0:
             break
         print(f"  horneado {_m}: fallo (intento {_intento + 1})", flush=True)
+    if pre.returncode != 0:
+        _degradados.append(_m)
+if _degradados and len(_degradados) < len(MERCADOS):
+    # Se publica igual: esas rutas conservan su HTML anterior. Se dice cuáles, para que
+    # el aviso llegue a Telegram y no haya que entrar a mirar el log.
+    print("  aviso: mercados con rutas sin hornear (mantienen su HTML anterior): %s"
+          % ", ".join(_degradados))
+    pre = subprocess.CompletedProcess(pre.args, 0, (pre.stdout or ""), (pre.stderr or ""))
 # Solo lo que cambian los precios/ASINs: portada (selección del día) y las fichas
 # de kit de cada mercado (~22 rutas por mercado). El horneado completo son ~692
 # rutas ≈ 70 min: por eso el job llevaba 14 noches muriendo aquí.
