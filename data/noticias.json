@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-10T01:11:10+01:00",
+  "actualizado": "2026-12-10T04:11:10+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError"
+  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError; provisiones/google/reservas de emergencia población: HTTPError"
  },
  "temas": [
   {
@@ -18,14 +18,6 @@
      "resumen": "De cara a una eventual emergencia, el Servicio Nacional de Prevención y Respuesta Ante Desastres (Senapred) recomienda tener un kit que contenga provisiones básicas para 48-72 horas. Junto con detalla ...",
      "fecha": "2026-12-09T14:05:54+01:00",
      "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:44:18+01:00",
-     "fecha_txt": "7 dic"
     },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
@@ -74,6 +66,14 @@
      "resumen": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días ...",
      "fecha": "2026-12-03T07:19:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Funcionarios del Reino Unido aconsejaron en privado a los empleados públicos que almacenaran provisiones para 7 días",
+     "url": "https://mezha.net/es/news/mezha-2465e9de543dbeef429b7fa4_funcionarios-del-reino-unido-aconsejaron-en/",
+     "fuente": "Mezha",
+     "resumen": "Una persona que asistió a una reunión informativa privada del Gobierno dijo a POLITICO que los funcionarios aconsejaron a los empleados públicos guardar alimentos y agua para 7 días, mientras que la c ...",
+     "fecha": "2026-12-01T22:09:00+01:00",
+     "fecha_txt": "1 dic"
     }
    ]
   },
@@ -139,12 +139,12 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "España libera nueve bisontes europeos para prevenir incendios forestales, pero los científicos cuestionan su eficacia",
-     "url": "https://es.gizmodo.com/espana-libera-nueve-bisontes-europeos-para-prevenir-incendios-forestales-pero-los-cientificos-cuestionan-su-eficacia-2000276330",
-     "fuente": "Gizmodo en Español",
-     "resumen": "Los animales fueron introducidos en una reserva de 400 hectáreas en Guadalajara con el objetivo de reducir la vegetación inflamable y favorecer la captura de carbono. Sin embargo, su impacto ambiental ...",
-     "fecha": "2026-12-05T01:57:00+01:00",
-     "fecha_txt": "5 dic"
+     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
+     "url": "https://www.europapress.es/temas/incendios-forestales/55/",
+     "fuente": "Europa Press",
+     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España. No te pierdas ninguna noticia relevante sobre incendios suscribiéndote a nuestro boletín informativo diario.",
+     "fecha": "2026-12-08T17:01:00+01:00",
+     "fecha_txt": "8 dic"
     }
    ]
   },
@@ -233,14 +233,6 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
      "titulo": "Advierten de que la transición energética limpia de Europa podría aumentar los riesgos de apagones",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOElUWXpjajdUMEUyOEV6SS1raUVfME5vdHBpeWRLRER2bU91TlZUMXpVY2V6dHFBclRidXNrZVlCcjVVQlNqb2sycWpLV09LT1ZuTUFGVUo2Y3ZJQkFRdUNqUU5KNEt1N2RVeGdVR3ZUc1B0aXhnWW9ELUNFODVZUWtOUjJLWTRsbHdES2lLSEZzdjQ0SG1ZQTl3TjRNanc2dEp6RzI2MmxiZk5DTUZjWkg3dHd0ektu?oc=5",
      "fuente": "Zamora24horas",
@@ -282,10 +274,18 @@
     },
     {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
-     "fuente": "RTVE",
-     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
-     "fecha": "2026-12-03T12:05:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTd0NmtSQkx2MkJiTl9ibzRiSWlldXh5TVU3NHZURWZBY1ppQ09id3N4MDU4VHpSek4yR0hTcmF1eEd0NlQ3ZDMydEZEYjZaTE4wOWlSSGFRbTVJVncxN0tfNmNUNWtFY0x1M2pyZVVIY3phTU1CdlE3LWJhTC1EYTJaN0R3ZnNnb3dqVi1tQVhwYUJjLWV0NER0XzA0eHI5TzEwWEhhWUxxNjBsUlE?oc=5",
+     "fuente": "RTVE.es",
+     "resumen": "",
+     "fecha": "2026-12-03T19:06:13+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
