@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-09T22:11:08+01:00",
+  "actualizado": "2026-12-10T01:11:10+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError"
  },
  "temas": [
   {
@@ -12,12 +12,12 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
-     "titulo": "Indeci advierte que varios municipios carecen de almacenes para emergencias: Municipalidad de Lima le responde con cifras",
-     "url": "https://www.infobae.com/peru/2026/12/08/indeci-advierte-que-varios-municipios-carecen-de-almacenes-para-emergencias-municipalidad-de-lima-le-responde-con-cifras/",
-     "fuente": "Infobae",
-     "resumen": "La gestión de Renzo Reggiardo reportó más de 2.200 kits de ayuda humanitaria, un almacén operativo las 24 horas y una inversión superior a los S/20 millones en la adquisición de bienes para atender em ...",
-     "fecha": "2026-12-08T15:42:00+01:00",
-     "fecha_txt": "8 dic"
+     "titulo": "Los elementos que no pueden faltar en un kit de emergencia según Senapred",
+     "url": "https://www.msn.com/es-cl/noticias/otras/los-elementos-que-no-pueden-faltar-en-un-kit-de-emergencia-seg%C3%BAn-senapred/ar-AA2jeeYK",
+     "fuente": "BioBioChile on MSN",
+     "resumen": "De cara a una eventual emergencia, el Servicio Nacional de Prevención y Respuesta Ante Desastres (Senapred) recomienda tener un kit que contenga provisiones básicas para 48-72 horas. Junto con detalla ...",
+     "fecha": "2026-12-09T14:05:54+01:00",
+     "fecha_txt": "9 dic"
     },
     {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
@@ -84,10 +84,10 @@
    "items": [
     {
      "titulo": "España suma 284.828 hectáreas quemadas, 66.500 menos que en 2025, con cuatro fuegos activos",
-     "url": "https://www.ecoavant.com/medio-ambiente/espana-suma-284828-hectareas-quemadas-66500-menos-en-2025-con-cuatro-fuegos-activos_17963_102.html",
-     "fuente": "EcoAvant",
-     "resumen": "Cuatro incendios siguen activos a 9 de diciembre, dos entre Navarra y Zaragoza. Las hectáreas quemadas hasta el 30 de noviembre suman 284.827,73 ...",
-     "fecha": "2026-12-09T13:31:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVlaRFpsOHlta3ViMHI4d1BzMVQ2LWxfWEZzRkdiRkstaVQxVFRvWjZSc2tOMTNfeXk0QjNjeTkydXlZUklldmdRNjRtLW8yNGp5dFNfQVl5VlNrdXJBVVFDcUk2UW5teXlaQzAxb1BxMkd1SmROTHlIaUpmTVZTdEZYdC12cFh5SG1KdjF2Z3l2eDBWUjVYdUhsVl81Yjd5UDYxeTJSUm10SHY3RG9aY3FWalNTVC1scWN6b1U4YjhZNGlyYXJOSTFJZ1V5NVpNMlRRUtIB2gFBVV95cUxNal9kU0FlLTAya241dG1TaG5WZXpmbVVNcEY5YTZWaGhtVkhEWnlpb3hVN3hPdlMzZnRzWXNxRVJtWHo4emFyOENDSzVBTk1XSWhFdzZ6cm5hSjZQdlNEQ2gwWmFCNFhWemtDYmxVY2tNM1d6TzhEUDM5OVZsN2htVk9uSzlmZVZUYWtxeXFVdEZtMXZnREp6b0pxbkI2cFlSeUtJSHdkOGZJMjhYUnBGN3JUd3NVUXZVWDlWd3pqa1hPUDNFZ1lDaE5RN21KODZxeVFueVhqWWF1dw?oc=5",
+     "fuente": "EcoAvant.com",
+     "resumen": "",
+     "fecha": "2026-12-09T21:31:48+01:00",
      "fecha_txt": "9 dic"
     },
     {
@@ -139,12 +139,12 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "La española AirWorks compra dos helicópteros Chinook para luchar contra incendios forestales",
-     "url": "https://theobjective.com/economia/2026-12-04/airworks-helicopteros-chinook-incendios/",
-     "fuente": "THE OBJECTIVE",
-     "resumen": "La lucha contra los incendios forestales en España se prepara para dar un salto de escala. La compañía salmantina Airworks Helicopters, S.L. ha adquirido ...",
-     "fecha": "2026-12-04T11:21:00+01:00",
-     "fecha_txt": "4 dic"
+     "titulo": "España libera nueve bisontes europeos para prevenir incendios forestales, pero los científicos cuestionan su eficacia",
+     "url": "https://es.gizmodo.com/espana-libera-nueve-bisontes-europeos-para-prevenir-incendios-forestales-pero-los-cientificos-cuestionan-su-eficacia-2000276330",
+     "fuente": "Gizmodo en Español",
+     "resumen": "Los animales fueron introducidos en una reserva de 400 hectáreas en Guadalajara con el objetivo de reducir la vegetación inflamable y favorecer la captura de carbono. Sin embargo, su impacto ambiental ...",
+     "fecha": "2026-12-05T01:57:00+01:00",
+     "fecha_txt": "5 dic"
     }
    ]
   },
@@ -233,6 +233,14 @@
      "fecha_txt": "9 dic"
     },
     {
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
      "titulo": "Advierten de que la transición energética limpia de Europa podría aumentar los riesgos de apagones",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOElUWXpjajdUMEUyOEV6SS1raUVfME5vdHBpeWRLRER2bU91TlZUMXpVY2V6dHFBclRidXNrZVlCcjVVQlNqb2sycWpLV09LT1ZuTUFGVUo2Y3ZJQkFRdUNqUU5KNEt1N2RVeGdVR3ZUc1B0aXhnWW9ELUNFODVZUWtOUjJLWTRsbHdES2lLSEZzdjQ0SG1ZQTl3TjRNanc2dEp6RzI2MmxiZk5DTUZjWkg3dHd0ektu?oc=5",
      "fuente": "Zamora24horas",
@@ -274,18 +282,10 @@
     },
     {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLTd0NmtSQkx2MkJiTl9ibzRiSWlldXh5TVU3NHZURWZBY1ppQ09id3N4MDU4VHpSek4yR0hTcmF1eEd0NlQ3ZDMydEZEYjZaTE4wOWlSSGFRbTVJVncxN0tfNmNUNWtFY0x1M2pyZVVIY3phTU1CdlE3LWJhTC1EYTJaN0R3ZnNnb3dqVi1tQVhwYUJjLWV0NER0XzA0eHI5TzEwWEhhWUxxNjBsUlE?oc=5",
-     "fuente": "RTVE.es",
-     "resumen": "",
-     "fecha": "2026-12-03T19:06:13+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
-     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
-     "fuente": "THE OBJECTIVE",
-     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
-     "fecha": "2026-12-03T03:56:00+01:00",
+     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
+     "fuente": "RTVE",
+     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
+     "fecha": "2026-12-03T12:05:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
