@@ -102,3 +102,5 @@
 | 2026-12-08 | calentar-casa-sin-electricidad-invierno | revamp | propuesto | Descartado: 1470 pal > 800, revamp imposible; cocinar tambien duplicado (2094); el cluster pide angulo nuevo, no revamp |
 | 2026-12-09 | tuberias-congeladas-invierno | guia | encolado | 1389 pal, 7 internos HTTP 200 (4 blog + 3 kit), 2 busquedas Amazon tag kit72h-21, 4 fuentes oficiales (AEMET, PC, IDAE, REE) |
 | 2026-12-09 | publicador-sin-desplegar | incidencia | propuesto | manta horneada (19KB) y en sitemap pero 404 en vivo; 44 ficheros blog/ sin commit; el push no llega, jugar diagnostico publicador |
+| 2026-12-10 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal) y el revamp no pasa el gate <=800; play = consolidar cluster con enlazado interno, no cuart |
+| 2026-12-10 | que-llevar-en-el-coche-si-nieva | guia | encolado | 1092 pal, 4 blog + 3 kit internos, 3 busquedas Amazon tag kit72h-21, 4 fuentes oficiales HTTP 200 (AEMET, DGT, Proteccion Civil, DG ECHO) |
