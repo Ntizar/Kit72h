@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-12T13:10:08+01:00",
+  "actualizado": "2026-12-12T16:10:09+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,6 +83,14 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "España concentra el 42,8% de la superficie quemada en la UE en 2026",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXJ2aGZDQmdRREV1WElkN0U0a0t0TjVCQkxuN2ZpbGI1Ymhzc0xRTG9SdXlfWmVuRHA5Qmc4XzBlVjFCTGstY2xmOUNXTmJjN0FKQmJrenRaWDJ5NmVXRjZEN2FOYnd6YWFhZ2Q5ZjJUM0UzRGppbjVBQWJ0VlRjYzJyZ19wVzY5MkVMbmNycTZrX2V1VzVKSlktaGN3d1V4NlYxMTBFTUFBUmNjYkR5dDVpOGs?oc=5",
+     "fuente": "CatalunyaPress",
+     "resumen": "",
+     "fecha": "2026-12-12T16:00:00+01:00",
+     "fecha_txt": "12 dic"
+    },
+    {
      "titulo": "El Seprona eleva a cifras récord el número de detenidos por provocar incendios forestales en Castilla y León",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFZ1T1dTQWJXNEYyQ3lpQWoyTmpKWkhDS1M2cHhyVU1HMG1RekRub3V2aElTMERuTXpfRHdSWVZrcVZGVjRtWEVTcEUzaHpSWldGcWttSjhwRTdJM0RKanBWT1hUUVRUekJ1aG9CUlBQZ1dBUG1yd052eGRSV3I3R2tDSXR6X0VvRjFacDNmVjhGbU0xSDFycnREN3BpanJQejZ0TG1HNU9LZWRaeFlaNnBSUWx0aFnSAbwBQVVfeXFMTzlYMmFQaU9kbDZ5MG9CcXk4WHF3X014aXl0VFdrRGJXaF9ZY2doVkJvN2s0c25mMlZKSm5yOERoekVjSDNOWGowanZSc1dwWTJPYlFEeHozWEJsQXljVkRDOXZ3OWoxaHdGV2ZBNE04Wnc2WTUydjlkWXQ1b1NXc3hpZU01Umwxc0lLRzBPcE5HMXJzVnNCT3RMUE5RMXRHT3Jmc2t4aU1aWkRibmFodEwzRUhqOXQwWU9nczU?oc=5",
      "fuente": "ABC",
@@ -137,14 +145,6 @@
      "resumen": "Con 39.821 hectáreas afectadas y 700 vecinos desalojados durante quince días en vilo, el suceso de este verano lideró todas las consultas en Google sobre territorio onubense en 2026 ...",
      "fecha": "2026-12-09T03:50:00+01:00",
      "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
-     "url": "https://www.europapress.es/temas/incendios-forestales/55/",
-     "fuente": "Europa Press",
-     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España. No te pierdas ninguna noticia relevante sobre incendios suscribiéndote a nuestro boletín informativo diario.",
-     "fecha": "2026-12-08T17:01:00+01:00",
-     "fecha_txt": "8 dic"
     }
    ]
   },
