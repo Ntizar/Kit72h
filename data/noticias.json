@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-12T19:10:13+01:00",
+  "actualizado": "2026-12-12T22:10:09+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -69,10 +69,10 @@
     },
     {
      "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas",
-     "url": "https://www.msn.com/es-co/noticias/other/as%C3%AD-se-prepara-un-kit-de-emergencia-para-sobrevivir-las-primeras-72-horas/ar-AA2iytNg",
-     "fuente": "El Colombiano on MSN",
-     "resumen": "Una emergencia puede comenzar en cuestión de segundos. Un movimiento sísmico, una inundación, un deslizamiento o una tormenta que interrumpa el suministro de energía y agua pueden cambiar de un moment ...",
-     "fecha": "2026-11-30T12:44:33+01:00",
+     "url": "https://www.elcolombiano.com/colombia/como-preparar-un-kit-de-emergencias-lista-elementos-necesarios-NH44252609",
+     "fuente": "El Colombiano",
+     "resumen": "Una emergencia puede comenzar en cuestión de segundos. Un movimiento sísmico, una inundación, un deslizamiento o una tormenta que interrumpa el ...",
+     "fecha": "2026-11-30T12:44:00+01:00",
      "fecha_txt": "30 nov"
     }
    ]
@@ -202,20 +202,20 @@
      "fecha_txt": "3 dic"
     },
     {
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
      "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
      "fuente": "EWTN News",
      "resumen": "",
      "fecha": "2026-11-17T09:00:00+01:00",
      "fecha_txt": "17 nov"
-    },
-    {
-     "titulo": "La Agencia Espacial Europea y la española (ESA) trabajan en un sistema para elaborar mapas de inundaciones en 2 horas",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOOHB1czVmVlN6aktucHN2NHF3dmM2ZmtKYXRQYnloenRYWmQ1T1VQOHdpZDdTQktmS3g2NUFyLUZDTlNEV2xhZnJaWmZpRHJxVi1vMmpuck90XzNVcTRIWExGbjB2eGNLZ2ZKcjA3MDRabk52NW9IOFpXdG5tbTFKWXlaOE9ycDhhTW5rbHFfcVVoNDJWQ19aUzdMVGhQWFQ0OEt4M0NwTWhjMWRDNWpJanE0UGd5WnhRY1J0MkZqY3Nmb09NVVAwaTF0S1NxMzY0NHdZaGZtWmJHMUxCckFZTlJ5Vkx3dUpmZlpWdlA0dlhZdUZGY0E?oc=5",
-     "fuente": "Meteored España",
-     "resumen": "",
-     "fecha": "2026-11-15T09:00:00+01:00",
-     "fecha_txt": "15 nov"
     }
    ]
   },
@@ -238,6 +238,14 @@
      "fuente": "Vozpopuli",
      "resumen": "",
      "fecha": "2026-12-10T10:00:00+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
+     "titulo": "Endesa acusa a Red Eléctrica de un conflicto de interés tras el apagón de Ceuta",
+     "url": "https://www.elconfidencial.com/empresas/2026-12-10/endesa-acusa-red-electrica-conflicto-de-interes-apagon-ceuta_4481547/",
+     "fuente": "El Confidencial",
+     "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
+     "fecha": "2026-12-10T07:55:00+01:00",
      "fecha_txt": "10 dic"
     },
     {
@@ -279,14 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-05T05:45:00+01:00",
      "fecha_txt": "5 dic"
-    },
-    {
-     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGcyOEJ3Smh2blBpM3B4SXJoUU1XWGEyVkZ4Mkt0Xzc5UlBFcENGakllMEVCbjJuaG43bzVXTUhGYlE1Vko5eGFuRzA2ZjRTQWV1N2lVZ081UjhIRUpjeHN1b01lSDFIM0hXNzhadlpvak96VFNFZ1Qyd1JJT09WWUVjeVJXMnE1SmpDVHJVVTRjSTdWVjd2c0RiLWgtNUdxNFZLWVptR2FMRUZzLVZBS2t0TVh0OXh5Uk9FekE4QTh4YzdOdzFWRk11YnNhbHJIQXd4S3RqdV91TURLTHl1VlVnSzRhRFNwMFZCWlFqTmZwbU9pQkE?oc=5",
-     "fuente": "notiecuador",
-     "resumen": "",
-     "fecha": "2026-12-04T17:01:26+01:00",
-     "fecha_txt": "4 dic"
     }
    ]
   }
