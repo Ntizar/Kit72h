@@ -2,13 +2,13 @@
  "meta": {
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-  "elaborado": "20261212103921",
-  "actualizado": "2026-12-12T16:10:21+01:00",
+  "elaborado": "20261212180118",
+  "actualizado": "2026-12-12T19:10:27+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20261212103921_can_20261212WET_1797087600.geojson",
-   "r_D+0_20261212103921_penbal_20261212CET_1797087600.geojson"
+   "r_D+0_20261212180118_can_20261212WET_1797098880.geojson",
+   "r_D+0_20261212180118_penbal_20261212CET_1797098880.geojson"
   ]
  },
  "resumen": {
