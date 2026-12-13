@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-13T07:10:09+01:00",
+  "actualizado": "2026-12-13T10:10:09+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,6 +83,22 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "España registra el año con más árboles quemados por incendios del último decenio",
+     "url": "https://www.servimedia.es/noticias/espana-registra-ano-mas-arboles-quemados-incendios-ultimo-decenio/1413717377",
+     "fuente": "Servimedia",
+     "resumen": "Los incendios forestales quemaron más de 156.000 hectáreas de superficie arbolada durante los 11 primeros meses de este año, lo que supone ...",
+     "fecha": "2026-12-13T01:33:00+01:00",
+     "fecha_txt": "13 dic"
+    },
+    {
+     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
+     "url": "https://www.europapress.es/temas/incendios-forestales/55/",
+     "fuente": "Europa Press",
+     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España. No te pierdas ninguna noticia relevante sobre incendios suscribiéndote a nuestro boletín informativo diario.",
+     "fecha": "2026-12-12T17:00:00+01:00",
+     "fecha_txt": "12 dic"
+    },
+    {
      "titulo": "España concentra el 42,8% de la superficie quemada en la UE en 2026",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXJ2aGZDQmdRREV1WElkN0U0a0t0TjVCQkxuN2ZpbGI1Ymhzc0xRTG9SdXlfWmVuRHA5Qmc4XzBlVjFCTGstY2xmOUNXTmJjN0FKQmJrenRaWDJ5NmVXRjZEN2FOYnd6YWFhZ2Q5ZjJUM0UzRGppbjVBQWJ0VlRjYzJyZ19wVzY5MkVMbmNycTZrX2V1VzVKSlktaGN3d1V4NlYxMTBFTUFBUmNjYkR5dDVpOGs?oc=5",
      "fuente": "CatalunyaPress",
@@ -96,14 +112,6 @@
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2026-12-12T12:56:56+01:00",
-     "fecha_txt": "12 dic"
-    },
-    {
-     "titulo": "El campus de Pontevedra prueba las medidas de prevención de grandes incendios",
-     "url": "https://www.farodevigo.es/pontevedra/2026/12/12/campus-pontevedra-prueba-medidas-prevencion-137418902.html",
-     "fuente": "Faro de Vigo",
-     "resumen": "El proyecto abarcó un conjunto de actuaciones en diferentes puntos «del espacio fronterizo entre España y Portugal», según destaca su investigador principal, el subdirector de la Escola de Enxeñaría F ...",
-     "fecha": "2026-12-12T04:27:00+01:00",
      "fecha_txt": "12 dic"
     },
     {
@@ -136,14 +144,6 @@
      "fuente": "Blogthinkbig.com",
      "resumen": "",
      "fecha": "2026-12-09T19:10:34+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La Audiencia de Granada condena a una mujer por provocar por imprudencia un incendio que arrasó 122 hectáreas: pagará 1.260 euros de multa y 235.649 euros en indemnizaciones",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQMUtsVDNFRkVmQVE5b3hnZEhOZENBUzNMMHlWYUROM0xoall1NGdNYzV6aFpxcE5pbzVjMG1adkZXMG5pNXNIQjZ3Vi1nOUZ6THNKdndxS2l6aUV3ZFViZHpISVhDOGpDWEtiVGlUUWZGTTFsTktqdDlBRF94V0JVT1ladVNiQmJhQ1FPRS1CR0QxeHlZeFZVaXkwNmNJXzZMdV9HY3B3Uzlodzd6QU9VTlRhRm9ialFrclBxSDlqV0pYUWVyY1NTZmFVVWJQa1YxNnBNbWhIWXZtd2x5Q0ptUGJXaUhPVnJ1MUM1YjZjN3ZDaFVxMEk4aWFCX2tfWXBXSllBQ25xajUyMlQwVk1MQXBUanJrdlBjcjNjcmlmZFhJM1Jnd0V0SXJaRVZmeUcwS2pkWHJuZE_SAdMCQVVfeXFMTWphU3Zzb0FCQkFJeDI3dTdQeWQ4dEJkWDhMYi1pNS1oMDZNcGxieVl3X1BOb2FqSUViSlFJdkd1V2VMTjIzSTdZeEJ3VlFjaHhrbldMWUlwMkM2R0FjQ2VsUU5fcmlDaDM4TWRHaFdONVpRUXQzQ1Nqd2xMdmNXWlFVMVNWWXBzZ0h1TFRVTldLeEhKSkw4VE1VU044dXNZWGI3S2N0alpULTNBS3d2YWJoNG9STDczVkRtOWZTVmZWRjJtNlZjNktzT1A2YU9xMzJZRnNmUDZLN1FoQThvSFpFYS05QWpiUmFZa3NFdkt5WS12YlphaDJmckRQcVNoZ0hSRnZEQzNZUVNLeC1jckRLeWE0N1ZGV2wtR09hVlhSWkx3T09EU0JSY1pjQzhmXy1sRGNSQmoxb1JOR2V4UTlURTk1cDBHaVpINk9yYTVUOXNr?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-09T08:58:00+01:00",
      "fecha_txt": "9 dic"
     }
    ]
@@ -210,12 +210,12 @@
      "fecha_txt": "3 dic"
     },
     {
-     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
-     "fuente": "EWTN News",
-     "resumen": "",
-     "fecha": "2026-11-17T09:00:00+01:00",
-     "fecha_txt": "17 nov"
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -233,11 +233,11 @@
      "fecha_txt": "10 dic"
     },
     {
-     "titulo": "En 1935 Ricobayo arrancó con 100 MW y mandaba luz al norte de España: 90 años después, con más del triple de potencia, fue la central que ayudó a sacar a España del apagón de abril de 2025",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPSDBoNVlBVGhsR2l3UkJlWl9tTG5wbXlFTjBhTzB4SFNZb0JzQlFBdUZqMU1CX21hWUhnSERGT04ydkh5UHAyenkyXzhIU2pabURZbkppZ2h4VTA5OEEtQXk0OGE1TU05Z0xwcXJCVjV3bjMtQ3YzTmZaZUdWZEMwTWxDVTY5aUVPdTF1eThHRDBGZl9MX29tR19HMmNteXpRd1FtMllhYWttNTlCSEFoMGpiSXJOODBaWEdvTm12eGlpSmtyUzN3cGplOHJBQUNIQmo2X3E5Q21KNVRVTGc2d3RNNm1DZk8xOGQtUl95WmNHMkZDajdQZmlJczBkS1FiLUxCZGtLNXU3VDdHY1NtU2pQVTZPTUFzT0FOYU9XT3lGREJjdlhmdTlTT1ZJd25RRHEyaGR2UjdjbEhIYllpZXRONW_SAcoCQVVfeXFMTkR0cWlGOW1iQ01yenRUTnV3NGhrRFNVTHl4TlNOQTVpT1FSbllJRFZrWUNBT2lscng3NEYtOUJMRmlOZ0h5cE8tRElXVFljamQ1WUNCRXRqY1NwN1p5cEJEdE1wNnJ3b1djVUxSelM2X2Z3Q2pneE5lNTB4WlFORnVfOVFydVFGN040dU1kcWlQQUh5WVJ2eFdFd2FJelRxX2ZwYzZDTXh2Tm5XMmNkdVlLcE45NkhmeFVNeDRFRG8tWDdWYUp1czE2ZHJQOVpPMnFnUHRxTHRja3VkV1E0Q1JXZzJIWWVDMEtKODA1MVFnVWdnS3BjZGtCdkE3SngtRDZhQXJzRlJBYmgwcHdRODQ1M2F3dGRDVnNCU0hiUWEzajBUZWRvTEY5Mnc3YXFUOE85QjFkYWVudXFPQ2NBNWxWa2xHMi05NFdB?oc=5",
-     "fuente": "Vozpopuli",
-     "resumen": "",
-     "fecha": "2026-12-10T10:00:00+01:00",
+     "titulo": "En 1935 Ricobayo arrancó con 100 MW y mandaba luz al norte de España: 90 años después, con más del triple de potencia, fue la central que ayudó a sacar a España del ...",
+     "url": "https://www.vozpopuli.com/indux/en-1935-ricobayo-arranco-con-100-mw-y-mandaba-luz-al-norte-de-espana-90-anos-despues-con-mas-del-triple-de-potencia-fue-la-central-que-ayudo-a-sacar-a-espana-del-apagon-de-abril-de-2025.html",
+     "fuente": "Vozpópuli",
+     "resumen": "La central hidroeléctrica de Ricobayo, construida en 1935, activó su 'arranque en negro' y ayudó a restaurar la red eléctrica tras el apagón del 28 de abril de 2025. Así funciona hoy.",
+     "fecha": "2026-12-10T02:01:00+01:00",
      "fecha_txt": "10 dic"
     },
     {
@@ -246,14 +246,6 @@
      "fuente": "Levante-EMV",
      "resumen": "",
      "fecha": "2026-12-09T15:07:58+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
      "fecha_txt": "9 dic"
     },
     {
@@ -273,20 +265,28 @@
      "fecha_txt": "5 dic"
     },
     {
-     "titulo": "El Gobierno de Portugal apunta directamente a Red Eléctrica por el apagón: «Hubo errores de programación»",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQX2JHSjhvcWtGQVJycEZnMnlFWEpvY1MyVGZzWFc1YzlrOHFUUW1JMVh2NllaLWVoMUw4aVE1YVd6cGdiMjJLS09jcU1wMUg3SEZOeXExeUtnNzU0RExzVjNfb2txNFE3cmhKSnJlX25xX2xObEp5UFdCRFFCNFFLQ3p6S1RfczFTS0QxWUlqLUdTNkZlTm03Ri05a29neTN4dHJBeHdaMVVCYlUtd3Q0XzRlNzhPV0VfMi1uS2ExaXkyS2Jkc21IdXdVTdIB0AFBVV95cUxOVFl4WUZnQkdxb01lTHNEOFNxNXRFb1NDUXN4ZjNpSUswSFJaZUpRdXNhUnpSLTJvX2NxdXdFYXNwZ05YWC1yNlh4elRGN3NPbE81WHVybDRKQ0toel9HUUZpM1dacUVwQ0J4ZVNpUjRoTk1FcFd3bl9xV1dHV1p3US1qdmFBTVVGMU1EdHpWUUpfZF9mZVBLX0U2dlBFM2QyNEpxdlB5Tm93aGNXaENPWUJzSFd3TnRfejFleW1sbnFRdFAxRzNJS3NGQ01NRFFv?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-05T05:45:00+01:00",
-     "fecha_txt": "5 dic"
-    },
-    {
      "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS28zSlEtRXp2OG02b0h1YmpTSllXbnYwcThWX0JpOXdxOHFQX090MkF2ZWFXRURrYzRZX3d0TXRPMWhzR25ReWdFR3FPNTNjWFBiZnZWSnk5X19hMEl2TkdBLXU2UURGb050c2dlU0Y1b0ZReURiWjFRTDdBSWVRZVQ2NXF4Q1dBNnFtdkpNVkJQTUFvQnZjdl9GLXJvWUcxbDFiekYwXy02TlFLMW5sdUs0c1FPQjlwLWtfdUNlU19wS3RXQkxYWFZIVkRNYWhHT1N5VzZQb1lWc1NZcV9vVmwySHRyU3pOblNyQkZ1TzI?oc=5",
      "fuente": "Notimérica",
      "resumen": "",
      "fecha": "2026-12-04T17:01:26+01:00",
      "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://www.europapress.es/ciencia/laboratorio/noticia-transicion-energetica-limpia-europa-podria-aumentar-riesgos-apagones-posible-mitigarlos-20261204170056.html",
+     "fuente": "Europa Press",
+     "resumen": "Investigadores del Centro de Investigación Jülich, en Alemania, señalan en un nuevo trabajo que la red eléctrica europea podría volverse más vulnerable a los apagones a medida que se acerca a las cero ...",
+     "fecha": "2026-12-04T10:00:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
+     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
+     "fuente": "RTVE",
+     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
+     "fecha": "2026-12-03T12:05:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   }
