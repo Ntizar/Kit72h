@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-13T10:10:09+01:00",
+  "actualizado": "2026-12-13T13:10:11+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,6 +83,30 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Los incendios queman más de 156.500 hectáreas arboladas en España hasta noviembre",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVmR1OEZiQU1GZjFySEF2eUsxREhjM1hMbXlOWUxUMzl1aFp3ZTBlUzBlN3NUcXdEUzFndm9Rb3A3dTYwT3pPbGp5aUlPcXJKQ090ZWZHMGpOZzIxYm01WGpCWWtHUE9UUHYwWDlfY2JCMWVGeDVpczlMd251Vm5NZ1hEUURZMVVZWDJOU2JRVnh0WU1DRWRaQjhrZjZpdEwzb1FDYUhFR3M2eFZDSFVmOTd1NVRmVjlJQnliRGRTRlFXSFI0X1JPc3JKZ19RRm9aMFJQVdIB2gFBVV95cUxNWGRnZjJUNUdwTFR1VFFwQVotNl8wcFZZaDZwY1lTaGF2ZTBBTzlVLVcwdkFwVXZjdU1fOFExRllnaW1UTE9VN1JKbkpaQnpIOVFhNmJrc19GS1R5dDVvOHh6RTROdHdRR0JKb2xzc095MTQzRnNZNFkwRXZkY1hVbVZGbExTNExBMGMyQnhpMGFrWm0zOWRObG9xakVCbDFGcVJJS0E1c2ZDeGZvZTFTWEtaQTk1cVVzTXQtUWFUWVUzck0zLUx4dGR5bmtzemplb0t4OFhTNUxlZw?oc=5",
+     "fuente": "El Diario de Madrid",
+     "resumen": "",
+     "fecha": "2026-12-13T09:48:35+01:00",
+     "fecha_txt": "13 dic"
+    },
+    {
+     "titulo": "Castilla y León restaurará suelos de zonas quemadas de dificil acceso lanzando semillas desde drones",
+     "url": "https://www.msn.com/es-es/tecnolog%C3%ADa/aviaci%C3%B3n/castilla-y-le%C3%B3n-restaurar%C3%A1-suelos-de-zonas-quemadas-de-dificil-acceso-lanzando-semillas-desde-drones/ar-AA2jsdOA",
+     "fuente": "elEconomista.es on MSN",
+     "resumen": "La Junta de Castilla y León ha incorporado 14 drones equipados con sistemas de captación de imágenes y datos en tiempo real para realizar labores de gestión forestal, recuperación de zonas afectadas p ...",
+     "fecha": "2026-12-13T04:10:27+01:00",
+     "fecha_txt": "13 dic"
+    },
+    {
+     "titulo": "España registra el año con más superficie arbolada quemada por incendios del último decenio",
+     "url": "https://www.eldiariodemadrid.es/sociedad/medio-ambiente/espana-record-superficie-arbolada-quemada-incendios-2026/20261213094835149444.html",
+     "fuente": "eldiariodemadrid",
+     "resumen": "España registra el año con más superficie arbolada quemada por incendios del último decenio ...",
+     "fecha": "2026-12-13T01:48:00+01:00",
+     "fecha_txt": "13 dic"
+    },
+    {
      "titulo": "España registra el año con más árboles quemados por incendios del último decenio",
      "url": "https://www.servimedia.es/noticias/espana-registra-ano-mas-arboles-quemados-incendios-ultimo-decenio/1413717377",
      "fuente": "Servimedia",
@@ -121,30 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-11T10:06:00+01:00",
      "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "España acumula 302.096 hectáreas quemadas desde el 1 de enero, el 42,8% de toda la UE, según Copernicus",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3dZdE1SajExZHZ1VTByZ2NfWnc4anJ0QjdiaUNOU243WTlDT1Y1cjJLZUJYeXpOY05maE14SGxUQXh3amtqSmxBZ2haMkh2RlNGRzlFelM0dGNwTS1rYTdUd20zcHdZSTNucDhJQnZzTllOZ1ZuU3FZa3V0dHZRdnotU1EyOUZlc2V2b2lhM19nM25sVExtRS04MDJobFZfS044TXUya3FXSjlNMERJcWUwSjlaQ29ILWZGRXNqaHNEdWdfZVF2VEszdUctQQ?oc=5",
-     "fuente": "Europa Press",
-     "resumen": "",
-     "fecha": "2026-12-10T10:36:48+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
-     "titulo": "España suma 284.828 hectáreas quemadas, 66.500 menos que en 2025, con cuatro fuegos activos",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVlaRFpsOHlta3ViMHI4d1BzMVQ2LWxfWEZzRkdiRkstaVQxVFRvWjZSc2tOMTNfeXk0QjNjeTkydXlZUklldmdRNjRtLW8yNGp5dFNfQVl5VlNrdXJBVVFDcUk2UW5teXlaQzAxb1BxMkd1SmROTHlIaUpmTVZTdEZYdC12cFh5SG1KdjF2Z3l2eDBWUjVYdUhsVl81Yjd5UDYxeTJSUm10SHY3RG9aY3FWalNTVC1scWN6b1U4YjhZNGlyYXJOSTFJZ1V5NVpNMlRRUtIB2gFBVV95cUxNal9kU0FlLTAya241dG1TaG5WZXpmbVVNcEY5YTZWaGhtVkhEWnlpb3hVN3hPdlMzZnRzWXNxRVJtWHo4emFyOENDSzVBTk1XSWhFdzZ6cm5hSjZQdlNEQ2gwWmFCNFhWemtDYmxVY2tNM1d6TzhEUDM5OVZsN2htVk9uSzlmZVZUYWtxeXFVdEZtMXZnREp6b0pxbkI2cFlSeUtJSHdkOGZJMjhYUnBGN3JUd3NVUXZVWDlWd3pqa1hPUDNFZ1lDaE5RN21KODZxeVFueVhqWWF1dw?oc=5",
-     "fuente": "EcoAvant.com",
-     "resumen": "",
-     "fecha": "2026-12-09T21:31:48+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Cómo ver el mapa de los incendios activos en España desde Google Maps",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9nd0ZacU9hMjdWcVluVmljak94dkZUcGRtXzVaX3B1YmR4YnI2VzM0eEsyckd1NnRZdmVPWkE5WGRVbnVzd2I5ZkdCUG5yNlpJVzBmNmNCZ3VpYXdNOVo2MTA5cFpHX3JBYm0zc3lFb0I4ZjRz?oc=5",
-     "fuente": "Blogthinkbig.com",
-     "resumen": "",
-     "fecha": "2026-12-09T19:10:34+01:00",
-     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -249,12 +249,12 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://notipress.mx/internacional/transicion-energetica-europa-podria-aumentar-riesgo-apagones-41042",
-     "fuente": "NotiPress",
-     "resumen": "Las simulaciones de fallos en cascada identifican nuevas vulnerabilidades en la red eléctrica europea y alternativas de inversión para reducir los riesgos ...",
-     "fecha": "2026-12-07T14:15:00+01:00",
-     "fecha_txt": "7 dic"
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
+     "fecha_txt": "9 dic"
     },
     {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
@@ -273,19 +273,19 @@
      "fecha_txt": "4 dic"
     },
     {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://www.europapress.es/ciencia/laboratorio/noticia-transicion-energetica-limpia-europa-podria-aumentar-riesgos-apagones-posible-mitigarlos-20261204170056.html",
-     "fuente": "Europa Press",
-     "resumen": "Investigadores del Centro de Investigación Jülich, en Alemania, señalan en un nuevo trabajo que la red eléctrica europea podría volverse más vulnerable a los apagones a medida que se acerca a las cero ...",
-     "fecha": "2026-12-04T10:00:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
      "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
      "fuente": "RTVE",
      "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
      "fecha": "2026-12-03T12:05:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
