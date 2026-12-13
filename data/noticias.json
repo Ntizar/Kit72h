@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-13T19:10:08+01:00",
+  "actualizado": "2026-12-13T22:10:09+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,6 +83,14 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Más de 800 incendios intencionados abrasan 15.000 hectáreas en 2026 en Castilla y León",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakdka3VQbmwwaEUwWGR0UGx4cGlCamYteU5hUFdERG8zbGFEcTA4MVIwN1I4Mkx1VFY0RVFnRmJoTlBmQjdzNFZYbm5SX3RLTjAydmpscVJzSmpJemlCWURpTV9CYWNWZld2cFEycTlSbGx4c1hUa21KaGI0am1jbHBFTjFQdUVqMnlyc1k0N3VBcndLTDZLSmZJT3ZXVEdNZ3VJZ3VfZlA5Ym00V1k3WWNaTmwxSG1E0gG-AUFVX3lxTFBPdVJVNXdFSk9XODJjUlZhcTc4NVdyNlNURFRvRFMySmI0NlQ3QUlZNmttVFctS19EYzU2R0R3OGd3QzAydEd0ekhkQ2lsWXQ4WjJaX0pOdWx3MHFUUGtGMGZMdUNBUjhmV3o0RjhJcjJ5aC0wZXVKc1ZTYk4ybEVsNDkxVk1KY1ZTY1RvN3BPUXhCd1oxMTUwT1prNE5ad0tFdjJvOGpiU3NMVmo5U0dIS2I3cW5veXhzYjh0dEE?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-12-13T21:33:43+01:00",
+     "fecha_txt": "13 dic"
+    },
+    {
      "titulo": "Serbia: explosiones en la fábrica Prva Iskra de Baric dejan 11 muertos y activan alertas por contaminación",
      "url": "https://prensamercosur.org/2026/12/13/serbia-explosiones-en-la-fabrica-prva-iskra-de-baric-dejan-11-muertos-y-activan-alertas-por-contaminacion/",
      "fuente": "prensamercosur",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-12T12:56:56+01:00",
      "fecha_txt": "12 dic"
-    },
-    {
-     "titulo": "La superficie quemada en España se mantiene en 302.096 hectáreas, el 42,8% del total de la UE",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1hDS1k1NjV5XzRWa3FXM2ZOaWVwMUR5S3F0REE2YWRpMEwtekpmM0pocVZJOW05TVd4YUVnMXlFLWpWbFlKbjdIV3R5dGExM0NoSEJFVVR2THBTNHRxbnFKd0NwZzNLTXVRSnc5QzJCX2JHdFFmMnV1NHBvUmtiV1NMZVlONWxMN1F0VThidTJFZ0ZIVTBKLVNLWDlVWHhfMWY1dEZhMngxVDlSbWRCVnNnVmszUHZoUlRXUUJKZEFrdmNLVVVZ0gHMAUFVX3lxTE5KeGFWWXoyZ1B4Z3A3YXBRY1BkTGs5LW5PaE5IaWZaeTFmbHRsQlBEZVdXZkgyVmJHMjdZaG9xcmFxWVg4Y2dnSVR3bDQybl80MFJmWnZmUjBBaVRfdUhxMkhWcUx6dXYzOHVOR2dKNTFBTVF1RXVXNHI1TDg4NkR5Qm85YTZFcm1nZmZqbWpxQTZCZ00tU1VjaHJkZjVOeUJiNEhoVkFLT2VLeDcyeXVPd2d0bURmRWNfMHhCQ3NaWERVTExIeWNDaXlIag?oc=5",
-     "fuente": "EcoAvant.com",
-     "resumen": "",
-     "fecha": "2026-12-11T10:06:00+01:00",
-     "fecha_txt": "11 dic"
     }
    ]
   },
@@ -225,6 +225,14 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "Endesa acusa a Red Eléctrica de un conflicto de interés tras el apagón de Ceuta",
+     "url": "https://www.elconfidencial.com/empresas/2026-12-10/endesa-acusa-red-electrica-conflicto-de-interes-apagon-ceuta_4481547/",
+     "fuente": "El Confidencial",
+     "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
+     "fecha": "2026-12-10T07:55:00+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
      "titulo": "En 1935 Ricobayo arrancó con 100 MW y mandaba luz al norte de España: 90 años después, con más del triple de potencia, fue la central que ayudó a sacar a España del ...",
      "url": "https://www.vozpopuli.com/indux/en-1935-ricobayo-arranco-con-100-mw-y-mandaba-luz-al-norte-de-espana-90-anos-despues-con-mas-del-triple-de-potencia-fue-la-central-que-ayudo-a-sacar-a-espana-del-apagon-de-abril-de-2025.html",
      "fuente": "Vozpópuli",
@@ -241,19 +249,19 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://notipress.mx/internacional/transicion-energetica-europa-podria-aumentar-riesgo-apagones-41042",
-     "fuente": "NotiPress",
-     "resumen": "Las simulaciones de fallos en cascada identifican nuevas vulnerabilidades en la red eléctrica europea y alternativas de inversión para reducir los riesgos ...",
-     "fecha": "2026-12-07T14:15:00+01:00",
-     "fecha_txt": "7 dic"
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
+     "fecha_txt": "9 dic"
     },
     {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
      "fuente": "OkDiario",
      "resumen": "",
-     "fecha": "2026-12-05T13:49:13+01:00",
+     "fecha": "2026-12-05T09:00:00+01:00",
      "fecha_txt": "5 dic"
     },
     {
@@ -278,14 +286,6 @@
      "fuente": "RTVE",
      "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
      "fecha": "2026-12-03T12:05:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
-     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
-     "fuente": "THE OBJECTIVE",
-     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
-     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
