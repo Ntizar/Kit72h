@@ -104,3 +104,5 @@
 | 2026-12-09 | publicador-sin-desplegar | incidencia | propuesto | manta horneada (19KB) y en sitemap pero 404 en vivo; 44 ficheros blog/ sin commit; el push no llega, jugar diagnostico publicador |
 | 2026-12-10 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal) y el revamp no pasa el gate <=800; play = consolidar cluster con enlazado interno, no cuart |
 | 2026-12-10 | que-llevar-en-el-coche-si-nieva | guia | encolado | 1092 pal, 4 blog + 3 kit internos, 3 busquedas Amazon tag kit72h-21, 4 fuentes oficiales HTTP 200 (AEMET, DGT, Proteccion Civil, DG ECHO) |
+| 2026-12-13 | publicador-no-despacha | incidencia | propuesto | Publicador con Next run 10-dic y last run 9-dic: 3 borradores encolados en 404 (coche-si-neva, estufa, burbuja-frio); no se escribe pieza nueva hasta que despeg |
+| 2026-12-13 | que-llevar-en-el-coche-si-neva | guia | encolado | Se mantiene _entrada.json del 10-dic (1101 pal, 4 fuentes), sin pisarlo; 404 tras 4 dias, es del publicador |
