@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-12T22:10:09+01:00",
+  "actualizado": "2026-12-13T01:10:09+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -99,6 +99,14 @@
      "fecha_txt": "12 dic"
     },
     {
+     "titulo": "El campus de Pontevedra prueba las medidas de prevención de grandes incendios",
+     "url": "https://www.farodevigo.es/pontevedra/2026/12/12/campus-pontevedra-prueba-medidas-prevencion-137418902.html",
+     "fuente": "Faro de Vigo",
+     "resumen": "El proyecto abarcó un conjunto de actuaciones en diferentes puntos «del espacio fronterizo entre España y Portugal», según destaca su investigador principal, el subdirector de la Escola de Enxeñaría F ...",
+     "fecha": "2026-12-12T04:27:00+01:00",
+     "fecha_txt": "12 dic"
+    },
+    {
      "titulo": "La superficie quemada en España se mantiene en 302.096 hectáreas, el 42,8% del total de la UE",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR1hDS1k1NjV5XzRWa3FXM2ZOaWVwMUR5S3F0REE2YWRpMEwtekpmM0pocVZJOW05TVd4YUVnMXlFLWpWbFlKbjdIV3R5dGExM0NoSEJFVVR2THBTNHRxbnFKd0NwZzNLTXVRSnc5QzJCX2JHdFFmMnV1NHBvUmtiV1NMZVlONWxMN1F0VThidTJFZ0ZIVTBKLVNLWDlVWHhfMWY1dEZhMngxVDlSbWRCVnNnVmszUHZoUlRXUUJKZEFrdmNLVVVZ0gHMAUFVX3lxTE5KeGFWWXoyZ1B4Z3A3YXBRY1BkTGs5LW5PaE5IaWZaeTFmbHRsQlBEZVdXZkgyVmJHMjdZaG9xcmFxWVg4Y2dnSVR3bDQybl80MFJmWnZmUjBBaVRfdUhxMkhWcUx6dXYzOHVOR2dKNTFBTVF1RXVXNHI1TDg4NkR5Qm85YTZFcm1nZmZqbWpxQTZCZ00tU1VjaHJkZjVOeUJiNEhoVkFLT2VLeDcyeXVPd2d0bURmRWNfMHhCQ3NaWERVTExIeWNDaXlIag?oc=5",
      "fuente": "EcoAvant.com",
@@ -137,14 +145,6 @@
      "resumen": "Diferentes tipos de empresas, para diferentes tipos de madera. Desde el Gobierno de Castilla la Mancha estiman conseguir unos 4,3 millones de euros por todos los lotes sacados a subasta, convirtiendo ...",
      "fecha": "2026-12-09T07:50:00+01:00",
      "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "El incendio de Niebla, el mayor registrado en la historia de España, es la noticia más buscada sobre Huelva en Google en 2026",
-     "url": "https://www.huelvainformacion.es/huelva/incendio-niebla-mayor-registrado-historia_0_2008692652.html",
-     "fuente": "Huelva Información",
-     "resumen": "Con 39.821 hectáreas afectadas y 700 vecinos desalojados durante quince días en vilo, el suceso de este verano lideró todas las consultas en Google sobre territorio onubense en 2026 ...",
-     "fecha": "2026-12-09T03:50:00+01:00",
-     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -171,10 +171,10 @@
     },
     {
      "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
-     "url": "https://www.antena3.com/noticias/el-tiempo/actualidad/dana-deja-inundaciones-desvios-vuelos-malaga-amenaza-litoral-valenciano_202612076b1659a41a01822aa0b84ccf.html",
-     "fuente": "Antena 3",
-     "resumen": "Las precipitaciones han dejado hasta 89 litros por metro cuadrado en Valencia. El litoral valenciano y el norte de Alicante concentran la preocupación durante la jornada de este lunes.",
-     "fecha": "2026-12-07T00:00:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
+     "fuente": "Antena 3 Noticias",
+     "resumen": "",
+     "fecha": "2026-12-07T08:00:52+01:00",
      "fecha_txt": "7 dic"
     },
     {
@@ -241,14 +241,6 @@
      "fecha_txt": "10 dic"
     },
     {
-     "titulo": "Endesa acusa a Red Eléctrica de un conflicto de interés tras el apagón de Ceuta",
-     "url": "https://www.elconfidencial.com/empresas/2026-12-10/endesa-acusa-red-electrica-conflicto-de-interes-apagon-ceuta_4481547/",
-     "fuente": "El Confidencial",
-     "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
-     "fecha": "2026-12-10T07:55:00+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
      "fuente": "Levante-EMV",
@@ -287,6 +279,14 @@
      "resumen": "",
      "fecha": "2026-12-05T05:45:00+01:00",
      "fecha_txt": "5 dic"
+    },
+    {
+     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS28zSlEtRXp2OG02b0h1YmpTSllXbnYwcThWX0JpOXdxOHFQX090MkF2ZWFXRURrYzRZX3d0TXRPMWhzR25ReWdFR3FPNTNjWFBiZnZWSnk5X19hMEl2TkdBLXU2UURGb050c2dlU0Y1b0ZReURiWjFRTDdBSWVRZVQ2NXF4Q1dBNnFtdkpNVkJQTUFvQnZjdl9GLXJvWUcxbDFiekYwXy02TlFLMW5sdUs0c1FPQjlwLWtfdUNlU19wS3RXQkxYWFZIVkRNYWhHT1N5VzZQb1lWc1NZcV9vVmwySHRyU3pOblNyQkZ1TzI?oc=5",
+     "fuente": "Notimérica",
+     "resumen": "",
+     "fecha": "2026-12-04T17:01:26+01:00",
+     "fecha_txt": "4 dic"
     }
    ]
   }
