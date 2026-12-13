@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-13T13:10:11+01:00",
+  "actualizado": "2026-12-13T16:10:18+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -91,14 +91,6 @@
      "fecha_txt": "13 dic"
     },
     {
-     "titulo": "Castilla y León restaurará suelos de zonas quemadas de dificil acceso lanzando semillas desde drones",
-     "url": "https://www.msn.com/es-es/tecnolog%C3%ADa/aviaci%C3%B3n/castilla-y-le%C3%B3n-restaurar%C3%A1-suelos-de-zonas-quemadas-de-dificil-acceso-lanzando-semillas-desde-drones/ar-AA2jsdOA",
-     "fuente": "elEconomista.es on MSN",
-     "resumen": "La Junta de Castilla y León ha incorporado 14 drones equipados con sistemas de captación de imágenes y datos en tiempo real para realizar labores de gestión forestal, recuperación de zonas afectadas p ...",
-     "fecha": "2026-12-13T04:10:27+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
      "titulo": "España registra el año con más superficie arbolada quemada por incendios del último decenio",
      "url": "https://www.eldiariodemadrid.es/sociedad/medio-ambiente/espana-record-superficie-arbolada-quemada-incendios-2026/20261213094835149444.html",
      "fuente": "eldiariodemadrid",
@@ -145,6 +137,14 @@
      "resumen": "",
      "fecha": "2026-12-11T10:06:00+01:00",
      "fecha_txt": "11 dic"
+    },
+    {
+     "titulo": "España acumula 302.096 hectáreas quemadas desde el 1 de enero, el 42,8% de toda la UE, según Copernicus",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3dZdE1SajExZHZ1VTByZ2NfWnc4anJ0QjdiaUNOU243WTlDT1Y1cjJLZUJYeXpOY05maE14SGxUQXh3amtqSmxBZ2haMkh2RlNGRzlFelM0dGNwTS1rYTdUd20zcHdZSTNucDhJQnZzTllOZ1ZuU3FZa3V0dHZRdnotU1EyOUZlc2V2b2lhM19nM25sVExtRS04MDJobFZfS044TXUya3FXSjlNMERJcWUwSjlaQ29ILWZGRXNqaHNEdWdfZVF2VEszdUctQQ?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-10T10:36:48+01:00",
+     "fecha_txt": "10 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Valencia elaborará un mapa de riesgo de inundaciones calle a calle basado en la dana",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmZWNXZSOENQMnVhdVVyay1QVlA3MWJ6NUJaVzJpVFdkSEVjbFROdWJiTE9ZOC1xVHV2dVpXQzAtdVBqVUd4SDhMUEdqSnNxS2VuUmlYdmtOQlhyY1RxNDZKbG1pekZWZUNLWi1nNHVvRzl0WlpWb3I5QUgxZVFqcktjeDdHalVQeVFnNTVfd2dPTjhxS2xyLU9Vb2FiaG9IenR1ZlM2X0NtR3FCVWNMZmM2T1VCR3VKQllMQ3IteDVVd0nSAcgBQVVfeXFMT0w5c3N6TTEtSWdsSm5xdjV0Rkt0empqSGhpM0JJa3BhTVNkVTNiZ3lCcEczd2tLZm1PUkVCNHNwLW45Q3FjSVJKRmFSRjZKX2x5N29ubXk5T3ZScGdxdmsyNFRaQzlwM0kxWFpYVXQtSUpTMm05bGM0dzdPS3E0NGlDXzBUMWYyaldrbkwyUnpFYmRfaEdSemdEbC0yUmZiZTF3NHk0a3ZqSHFDcURMcUZFY0VERnlKd2F1S1FHUG4wYV94SGVIaGo?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-12-13T13:51:11+01:00",
+     "fecha_txt": "13 dic"
+    },
     {
      "titulo": "Gobierno de Aragón y CHE inician estudio para prevenir inundaciones en el Huerva",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYU1oZGZpaXdwR0d2aVQ4WXFMZmNZc2pwcnotQVRrLTc4RjR3UG9yaUpvbFFsb2tCY1MyMVBHWmxreF9vZDBrbmgzT0l1dkRiMUJjc0lMWTlRSHowb2Nrc2tXSHZkS2ZNQ2RzUUZJZnJTQXFDM1QxZzY5Ul9kbWptdW9ra2RXYS1Pb0RUS3h1dUJDamFCSjUwMkxKMDlPNTA3QlpGYnBWb2piQ1U?oc=5",
@@ -208,14 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-03T09:05:17+01:00",
      "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
-     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
-     "fuente": "MARCA",
-     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
-     "fecha": "2026-12-03T00:00:00+01:00",
-     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -224,14 +224,6 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
-    {
-     "titulo": "España | Las reformas del nuevo Gobierno con las ‘telecos’: desde evitar los apagones hasta el futuro de Telefónica y el veto a Huawei",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcDJOaFdrMzFteE9jZWJEX1JncjlxbTdUdHU2T0FMV1N1NHp1VURHS2RXMFYxNmYyLVpSRUN0ZWVCTkd6clpxczVaZ29BWlpRVEZZRnJKY01fT3lsTm8tVGNuTU5OV3FueWxVMkwtQmptb1RCMy11YmZGbTA4Sl9pOVY3Y0VLVFFhZzc2TEhadDkzRTFHWnhyWHI5Tl9IS0ZQeHk3Z21yeTNrZE9CNEZILWwtNmZ5ZkY5OGVZaUJWRUxlLUlEQlREY3FvZVZKYXp3VGVQS21IOE5mcFNva3YxS0xTQ3I?oc=5",
-     "fuente": "DPL News",
-     "resumen": "",
-     "fecha": "2026-12-10T15:22:50+01:00",
-     "fecha_txt": "10 dic"
-    },
     {
      "titulo": "En 1935 Ricobayo arrancó con 100 MW y mandaba luz al norte de España: 90 años después, con más del triple de potencia, fue la central que ayudó a sacar a España del ...",
      "url": "https://www.vozpopuli.com/indux/en-1935-ricobayo-arranco-con-100-mw-y-mandaba-luz-al-norte-de-espana-90-anos-despues-con-mas-del-triple-de-potencia-fue-la-central-que-ayudo-a-sacar-a-espana-del-apagon-de-abril-de-2025.html",
@@ -249,12 +241,12 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
+     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
+     "url": "https://notipress.mx/internacional/transicion-energetica-europa-podria-aumentar-riesgo-apagones-41042",
+     "fuente": "NotiPress",
+     "resumen": "Las simulaciones de fallos en cascada identifican nuevas vulnerabilidades en la red eléctrica europea y alternativas de inversión para reducir los riesgos ...",
+     "fecha": "2026-12-07T14:15:00+01:00",
+     "fecha_txt": "7 dic"
     },
     {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
@@ -265,11 +257,11 @@
      "fecha_txt": "5 dic"
     },
     {
-     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS28zSlEtRXp2OG02b0h1YmpTSllXbnYwcThWX0JpOXdxOHFQX090MkF2ZWFXRURrYzRZX3d0TXRPMWhzR25ReWdFR3FPNTNjWFBiZnZWSnk5X19hMEl2TkdBLXU2UURGb050c2dlU0Y1b0ZReURiWjFRTDdBSWVRZVQ2NXF4Q1dBNnFtdkpNVkJQTUFvQnZjdl9GLXJvWUcxbDFiekYwXy02TlFLMW5sdUs0c1FPQjlwLWtfdUNlU19wS3RXQkxYWFZIVkRNYWhHT1N5VzZQb1lWc1NZcV9vVmwySHRyU3pOblNyQkZ1TzI?oc=5",
-     "fuente": "Notimérica",
-     "resumen": "",
-     "fecha": "2026-12-04T17:01:26+01:00",
+     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://www.europapress.es/ciencia/laboratorio/noticia-transicion-energetica-limpia-europa-podria-aumentar-riesgos-apagones-posible-mitigarlos-20261204170056.html",
+     "fuente": "Europa Press",
+     "resumen": "Investigadores del Centro de Investigación Jülich, en Alemania, señalan en un nuevo trabajo que la red eléctrica europea podría volverse más vulnerable a los apagones a medida que se acerca a las cero ...",
+     "fecha": "2026-12-04T10:00:00+01:00",
      "fecha_txt": "4 dic"
     },
     {
@@ -287,6 +279,14 @@
      "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
      "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
+     "fuente": "Economía 3",
+     "resumen": "",
+     "fecha": "2026-11-29T01:54:41+01:00",
+     "fecha_txt": "29 nov"
     }
    ]
   }
