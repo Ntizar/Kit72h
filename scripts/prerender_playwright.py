@@ -88,6 +88,13 @@ def _chromium_instalado():
         cands = sorted(glob.glob(str(casa / p)))
         if cands:
             return cands[-1]
+    # Último recurso: el headless shell que vive fuera de la caché de Playwright
+    # (Chrome for Testing 131). Sobrevive a una limpieza de ~/.cache/ms-playwright,
+    # que dejó el chromium-1255 vacío el 14-dic-2026 y mataba el horneado entero.
+    local = (Path.home() / ".local" / "share" / "chrome-headless-shell"
+             / "chrome-headless-shell-linux64" / "chrome-headless-shell")
+    if local.exists():
+        return str(local)
     return None
 
 
