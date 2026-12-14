@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-14T01:10:10+01:00",
+  "actualizado": "2026-12-14T04:10:09+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "¿Cómo sobrevivir a un terremoto? Así se prepara Japón ante una emergencia sísmica",
+     "url": "https://www.france24.com/es/video/20261214-c%C3%B3mo-sobrevivir-a-un-terremoto-as%C3%AD-se-prepara-jap%C3%B3n-ante-una-emergencia-s%C3%ADsmica",
+     "fuente": "France 24",
+     "resumen": "¿Qué hacer durante un terremoto y cómo sobrevivir a las primeras 72 horas tras el desastre? En Japón, uno de los países más expuestos a la actividad sísmica, la prevención es fundamental. Desde prepar ...",
+     "fecha": "2026-12-13T19:35:00+01:00",
+     "fecha_txt": "13 dic"
+    },
     {
      "titulo": "Mejor kit de emergencia para casa: guía de compra",
      "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
@@ -66,14 +74,6 @@
      "resumen": "Una persona que asistió a una reunión informativa privada del Gobierno dijo a POLITICO que los funcionarios aconsejaron a los empleados públicos guardar alimentos y agua para 7 días, mientras que la c ...",
      "fecha": "2026-12-01T22:09:00+01:00",
      "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
-     "fuente": "Claro Sports",
-     "resumen": "",
-     "fecha": "2026-11-30T23:45:56+01:00",
-     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -96,14 +96,6 @@
      "fuente": "Moncloa",
      "resumen": "Castilla y León cierra 2026 con más de 800 incendios intencionados y 15.000 hectáreas quemadas; Burgohondo, por negligencia, suma 37.818.",
      "fecha": "2026-12-13T15:51:00+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "Serbia: explosiones en la fábrica Prva Iskra de Baric dejan 11 muertos y activan alertas por contaminación",
-     "url": "https://prensamercosur.org/2026/12/13/serbia-explosiones-en-la-fabrica-prva-iskra-de-baric-dejan-11-muertos-y-activan-alertas-por-contaminacion/",
-     "fuente": "prensamercosur",
-     "resumen": "Una serie de explosiones en la fábrica estatal de explosivos Prva Iskra, en Baric, Serbia, dejó 11 muertos, cientos de heridos y miles de evacuados. Las detonaciones dañaron viviendas, instalaciones i ...",
-     "fecha": "2026-12-13T10:22:00+01:00",
      "fecha_txt": "13 dic"
     },
     {
@@ -144,6 +136,14 @@
      "fuente": "CatalunyaPress",
      "resumen": "",
      "fecha": "2026-12-12T16:00:00+01:00",
+     "fecha_txt": "12 dic"
+    },
+    {
+     "titulo": "El Seprona eleva a cifras récord el número de detenidos por provocar incendios forestales en Castilla y León",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFZ1T1dTQWJXNEYyQ3lpQWoyTmpKWkhDS1M2cHhyVU1HMG1RekRub3V2aElTMERuTXpfRHdSWVZrcVZGVjRtWEVTcEUzaHpSWldGcWttSjhwRTdJM0RKanBWT1hUUVRUekJ1aG9CUlBQZ1dBUG1yd052eGRSV3I3R2tDSXR6X0VvRjFacDNmVjhGbU0xSDFycnREN3BpanJQejZ0TG1HNU9LZWRaeFlaNnBSUWx0aFnSAbwBQVVfeXFMTzlYMmFQaU9kbDZ5MG9CcXk4WHF3X014aXl0VFdrRGJXaF9ZY2doVkJvN2s0c25mMlZKSm5yOERoekVjSDNOWGowanZSc1dwWTJPYlFEeHozWEJsQXljVkRDOXZ3OWoxaHdGV2ZBNE04Wnc2WTUydjlkWXQ1b1NXc3hpZU01Umwxc0lLRzBPcE5HMXJzVnNCT3RMUE5RMXRHT3Jmc2t4aU1aWkRibmFodEwzRUhqOXQwWU9nczU?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-12-12T12:56:56+01:00",
      "fecha_txt": "12 dic"
     }
    ]
@@ -186,14 +186,6 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "El puente de diciembre arranca con nieblas matinales y una dana se acerca a la costa mediterránea",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b12dfcce4d4d8466c8b45c1.html",
-     "fuente": "EL MUNDO",
-     "resumen": "Durante el puente de la Constitución que comienza hoy habrá tiempo en general anticiclónico y estable en buena parte de España, pero la entrada de una pequeña dana dejará ...",
-     "fecha": "2026-12-04T10:10:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
      "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
      "fuente": "ABC",
@@ -216,6 +208,14 @@
      "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
      "fecha": "2026-12-03T00:00:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
+     "fuente": "EWTN News",
+     "resumen": "",
+     "fecha": "2026-11-17T09:00:00+01:00",
+     "fecha_txt": "17 nov"
     }
    ]
   },
@@ -265,14 +265,6 @@
      "fecha_txt": "4 dic"
     },
     {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://www.europapress.es/ciencia/laboratorio/noticia-transicion-energetica-limpia-europa-podria-aumentar-riesgos-apagones-posible-mitigarlos-20261204170056.html",
-     "fuente": "Europa Press",
-     "resumen": "Investigadores del Centro de Investigación Jülich, en Alemania, señalan en un nuevo trabajo que la red eléctrica europea podría volverse más vulnerable a los apagones a medida que se acerca a las cero ...",
-     "fecha": "2026-12-04T10:00:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
      "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
      "fuente": "RTVE",
@@ -287,6 +279,14 @@
      "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
      "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
+     "fuente": "Economía 3",
+     "resumen": "",
+     "fecha": "2026-11-29T01:54:41+01:00",
+     "fecha_txt": "29 nov"
     }
    ]
   }
