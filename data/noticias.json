@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-14T07:10:10+01:00",
+  "actualizado": "2026-12-14T10:10:18+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "¿Cómo sobrevivir a un terremoto? Así se prepara Japón ante una emergencia sísmica",
-     "url": "https://www.france24.com/es/video/20261214-c%C3%B3mo-sobrevivir-a-un-terremoto-as%C3%AD-se-prepara-jap%C3%B3n-ante-una-emergencia-s%C3%ADsmica",
-     "fuente": "France 24",
-     "resumen": "¿Qué hacer durante un terremoto y cómo sobrevivir a las primeras 72 horas tras el desastre? En Japón, uno de los países más expuestos a la actividad sísmica, la prevención es fundamental. Desde prepar ...",
-     "fecha": "2026-12-13T19:35:00+01:00",
-     "fecha_txt": "13 dic"
-    },
     {
      "titulo": "Mejor kit de emergencia para casa: guía de compra",
      "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
@@ -74,6 +66,14 @@
      "resumen": "",
      "fecha": "2026-11-30T23:45:56+01:00",
      "fecha_txt": "30 nov"
+    },
+    {
+     "titulo": "Kit de emergencia: qué debe incluir para enfrentar un desastre",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3VvYVRvRjd2elVGRG9EZDhjTWg3Nlg0MG1lcDkwU3JyNVBFVnpTZFhNcEJzU2sySWFHSHpsVjRDWVFNbFMxMHlaM3dsWk5uMWVvRlhmdGpsb2hQSkxEZzV0NjJkNXNvaTV2OWwyZW5rcW9nV3g5TEQ5YXZpWUJ4a0VhcVJXV3Y5N2xwVXdZWUNlWFZ0Qk93LQ?oc=5",
+     "fuente": "Portal Metropolitano",
+     "resumen": "",
+     "fecha": "2026-11-29T16:25:24+01:00",
+     "fecha_txt": "29 nov"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "La herida del incendio de Burgohondo: «Décadas» para recuperar y «si todo va bien, el año que viene puede haber cierta regeneración»",
+     "url": "https://www.abc.es/espana/castilla-leon/herida-incendio-burgohondo-decadas-recuperar-bien-ano-20261213094118-nt.html",
+     "fuente": "ABC",
+     "resumen": "Tras arrasar más de 37.800 hectáreas en la provincia de Ávila, el que ya es uno de los mayores fuegos de la historia ha dejado tras de sí un paisaje negro ante el que los ingenieros de Montes inciden ...",
+     "fecha": "2026-12-14T01:42:00+01:00",
+     "fecha_txt": "14 dic"
+    },
     {
      "titulo": "Más de 800 incendios intencionados abrasan 15.000 hectáreas en 2026 en Castilla y León",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakdka3VQbmwwaEUwWGR0UGx4cGlCamYteU5hUFdERG8zbGFEcTA4MVIwN1I4Mkx1VFY0RVFnRmJoTlBmQjdzNFZYbm5SX3RLTjAydmpscVJzSmpJemlCWURpTV9CYWNWZld2cFEycTlSbGx4c1hUa21KaGI0am1jbHBFTjFQdUVqMnlyc1k0N3VBcndLTDZLSmZJT3ZXVEdNZ3VJZ3VfZlA5Ym00V1k3WWNaTmwxSG1E0gG-AUFVX3lxTFBPdVJVNXdFSk9XODJjUlZhcTc4NVdyNlNURFRvRFMySmI0NlQ3QUlZNmttVFctS19EYzU2R0R3OGd3QzAydEd0ekhkQ2lsWXQ4WjJaX0pOdWx3MHFUUGtGMGZMdUNBUjhmV3o0RjhJcjJ5aC0wZXVKc1ZTYk4ybEVsNDkxVk1KY1ZTY1RvN3BPUXhCd1oxMTUwT1prNE5ad0tFdjJvOGpiU3NMVmo5U0dIS2I3cW5veXhzYjh0dEE?oc=5",
@@ -99,36 +107,12 @@
      "fecha_txt": "13 dic"
     },
     {
-     "titulo": "Los incendios queman más de 156.500 hectáreas arboladas en España hasta noviembre",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVmR1OEZiQU1GZjFySEF2eUsxREhjM1hMbXlOWUxUMzl1aFp3ZTBlUzBlN3NUcXdEUzFndm9Rb3A3dTYwT3pPbGp5aUlPcXJKQ090ZWZHMGpOZzIxYm01WGpCWWtHUE9UUHYwWDlfY2JCMWVGeDVpczlMd251Vm5NZ1hEUURZMVVZWDJOU2JRVnh0WU1DRWRaQjhrZjZpdEwzb1FDYUhFR3M2eFZDSFVmOTd1NVRmVjlJQnliRGRTRlFXSFI0X1JPc3JKZ19RRm9aMFJQVdIB2gFBVV95cUxNWGRnZjJUNUdwTFR1VFFwQVotNl8wcFZZaDZwY1lTaGF2ZTBBTzlVLVcwdkFwVXZjdU1fOFExRllnaW1UTE9VN1JKbkpaQnpIOVFhNmJrc19GS1R5dDVvOHh6RTROdHdRR0JKb2xzc095MTQzRnNZNFkwRXZkY1hVbVZGbExTNExBMGMyQnhpMGFrWm0zOWRObG9xakVCbDFGcVJJS0E1c2ZDeGZvZTFTWEtaQTk1cVVzTXQtUWFUWVUzck0zLUx4dGR5bmtzemplb0t4OFhTNUxlZw?oc=5",
-     "fuente": "El Diario de Madrid",
-     "resumen": "",
-     "fecha": "2026-12-13T09:48:35+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
      "titulo": "España registra el año con más superficie arbolada quemada por incendios del último decenio",
      "url": "https://www.eldiariodemadrid.es/sociedad/medio-ambiente/espana-record-superficie-arbolada-quemada-incendios-2026/20261213094835149444.html",
      "fuente": "eldiariodemadrid",
      "resumen": "España registra el año con más superficie arbolada quemada por incendios del último decenio ...",
      "fecha": "2026-12-13T01:48:00+01:00",
      "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "España registra el año con más árboles quemados por incendios del último decenio",
-     "url": "https://www.servimedia.es/noticias/espana-registra-ano-mas-arboles-quemados-incendios-ultimo-decenio/1413717377",
-     "fuente": "Servimedia",
-     "resumen": "Los incendios forestales quemaron más de 156.000 hectáreas de superficie arbolada durante los 11 primeros meses de este año, lo que supone ...",
-     "fecha": "2026-12-13T01:33:00+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
-     "url": "https://www.europapress.es/temas/incendios-forestales/55/",
-     "fuente": "Europa Press",
-     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España. No te pierdas ninguna noticia relevante sobre incendios suscribiéndote a nuestro boletín informativo diario.",
-     "fecha": "2026-12-12T17:00:00+01:00",
-     "fecha_txt": "12 dic"
     },
     {
      "titulo": "El Seprona eleva a cifras récord el número de detenidos por provocar incendios forestales en Castilla y León",
@@ -145,6 +129,22 @@
      "resumen": "",
      "fecha": "2026-12-11T10:06:00+01:00",
      "fecha_txt": "11 dic"
+    },
+    {
+     "titulo": "España acumula 302.096 hectáreas quemadas desde el 1 de enero, el 42,8% de toda la UE, según Copernicus",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3dZdE1SajExZHZ1VTByZ2NfWnc4anJ0QjdiaUNOU243WTlDT1Y1cjJLZUJYeXpOY05maE14SGxUQXh3amtqSmxBZ2haMkh2RlNGRzlFelM0dGNwTS1rYTdUd20zcHdZSTNucDhJQnZzTllOZ1ZuU3FZa3V0dHZRdnotU1EyOUZlc2V2b2lhM19nM25sVExtRS04MDJobFZfS044TXUya3FXSjlNMERJcWUwSjlaQ29ILWZGRXNqaHNEdWdfZVF2VEszdUctQQ?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-10T10:36:48+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
+     "titulo": "España suma 284.828 hectáreas quemadas, 66.500 menos que en 2025, con cuatro fuegos activos",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVlaRFpsOHlta3ViMHI4d1BzMVQ2LWxfWEZzRkdiRkstaVQxVFRvWjZSc2tOMTNfeXk0QjNjeTkydXlZUklldmdRNjRtLW8yNGp5dFNfQVl5VlNrdXJBVVFDcUk2UW5teXlaQzAxb1BxMkd1SmROTHlIaUpmTVZTdEZYdC12cFh5SG1KdjF2Z3l2eDBWUjVYdUhsVl81Yjd5UDYxeTJSUm10SHY3RG9aY3FWalNTVC1scWN6b1U4YjhZNGlyYXJOSTFJZ1V5NVpNMlRRUtIB2gFBVV95cUxNal9kU0FlLTAya241dG1TaG5WZXpmbVVNcEY5YTZWaGhtVkhEWnlpb3hVN3hPdlMzZnRzWXNxRVJtWHo4emFyOENDSzVBTk1XSWhFdzZ6cm5hSjZQdlNEQ2gwWmFCNFhWemtDYmxVY2tNM1d6TzhEUDM5OVZsN2htVk9uSzlmZVZUYWtxeXFVdEZtMXZnREp6b0pxbkI2cFlSeUtJSHdkOGZJMjhYUnBGN3JUd3NVUXZVWDlWd3pqa1hPUDNFZ1lDaE5RN21KODZxeVFueVhqWWF1dw?oc=5",
+     "fuente": "EcoAvant.com",
+     "resumen": "",
+     "fecha": "2026-12-09T21:31:48+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Valencia elaborará un mapa de riesgo de inundación calle a calle para prevenir episodios de lluvia extrema",
+     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/valencia-elaborara-mapa-riesgo-inundacion-calle-calle-prevenir-episodios-lluvia-extrema-dana_7072308_0.html",
+     "fuente": "20 minutos",
+     "resumen": "El Ayuntamiento adjudica por 190.000 euros a la UPV la confección de un estudio de modelación a escala municipal. Medirá el arrastre de coches y el comportamiento de la Albufera, ante eventuales riada ...",
+     "fecha": "2026-12-13T17:00:00+01:00",
+     "fecha_txt": "13 dic"
+    },
     {
      "titulo": "Valencia elaborará un mapa de riesgo de inundaciones calle a calle basado en la dana",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmZWNXZSOENQMnVhdVVyay1QVlA3MWJ6NUJaVzJpVFdkSEVjbFROdWJiTE9ZOC1xVHV2dVpXQzAtdVBqVUd4SDhMUEdqSnNxS2VuUmlYdmtOQlhyY1RxNDZKbG1pekZWZUNLWi1nNHVvRzl0WlpWb3I5QUgxZVFqcktjeDdHalVQeVFnNTVfd2dPTjhxS2xyLU9Vb2FiaG9IenR1ZlM2X0NtR3FCVWNMZmM2T1VCR3VKQllMQ3IteDVVd0nSAcgBQVVfeXFMT0w5c3N6TTEtSWdsSm5xdjV0Rkt0empqSGhpM0JJa3BhTVNkVTNiZ3lCcEczd2tLZm1PUkVCNHNwLW45Q3FjSVJKRmFSRjZKX2x5N29ubXk5T3ZScGdxdmsyNFRaQzlwM0kxWFpYVXQtSUpTMm05bGM0dzdPS3E0NGlDXzBUMWYyaldrbkwyUnpFYmRfaEdSemdEbC0yUmZiZTF3NHk0a3ZqSHFDcURMcUZFY0VERnlKd2F1S1FHUG4wYV94SGVIaGo?oc=5",
@@ -186,27 +194,11 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
-     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
-     "fuente": "ABC",
-     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
-     "fecha": "2026-12-04T00:42:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
      "fuente": "eComercio Agrario",
      "resumen": "",
      "fecha": "2026-12-03T09:05:17+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
-     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
-     "fuente": "MARCA",
-     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
-     "fecha": "2026-12-03T00:00:00+01:00",
      "fecha_txt": "3 dic"
     },
     {
@@ -216,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-11-17T09:00:00+01:00",
      "fecha_txt": "17 nov"
+    },
+    {
+     "titulo": "Inundaciones en Ourense por las fuertes lluvias: varios pueblos quedan incomunicados por desbordamientos de ríos",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQ3pRVl9RLVhvN3ZoODZ3enVETHE5MWdXVy1CS3VmZ01WTXNKWUVjSzB6c1V6THlCTUJRQnpxcmg2OUstZGNVc0F0SDJReXgxV0pGUkZUZ19xZ3NSeTdndGdmVFNMQmYxei1VdHlLekVOcm96azhNT0JKZ25TNlA5YV9UWDZ2eTlPRmNRVElxN3ZjNTJ2Yl93ZTNBMWZqbXlrdk5DbUFQMmdMbTJBR3o3NmlOT25ZTUh0ckRNMmdXUFl6QnEyWWpHcGJUSUNnakg4YlVHTTB1TGJyTV9lYjlKN0hQQQ?oc=5",
+     "fuente": "Telecinco",
+     "resumen": "",
+     "fecha": "2026-11-15T09:00:00+01:00",
+     "fecha_txt": "15 nov"
     }
    ]
   },
@@ -225,20 +225,20 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
+     "fuente": "101TV",
+     "resumen": "",
+     "fecha": "2026-12-14T08:11:00+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
      "fuente": "OkDiario",
      "resumen": "",
      "fecha": "2026-12-14T05:45:14+01:00",
      "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Endesa acusa a Red Eléctrica de un conflicto de interés tras el apagón de Ceuta",
-     "url": "https://www.elconfidencial.com/empresas/2026-12-10/endesa-acusa-red-electrica-conflicto-de-interes-apagon-ceuta_4481547/",
-     "fuente": "El Confidencial",
-     "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
-     "fecha": "2026-12-10T07:55:00+01:00",
-     "fecha_txt": "10 dic"
     },
     {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
