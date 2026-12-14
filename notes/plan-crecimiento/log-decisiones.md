@@ -106,3 +106,6 @@
 | 2026-12-10 | que-llevar-en-el-coche-si-nieva | guia | encolado | 1092 pal, 4 blog + 3 kit internos, 3 busquedas Amazon tag kit72h-21, 4 fuentes oficiales HTTP 200 (AEMET, DGT, Proteccion Civil, DG ECHO) |
 | 2026-12-13 | publicador-no-despacha | incidencia | propuesto | Publicador con Next run 10-dic y last run 9-dic: 3 borradores encolados en 404 (coche-si-neva, estufa, burbuja-frio); no se escribe pieza nueva hasta que despeg |
 | 2026-12-13 | que-llevar-en-el-coche-si-neva | guia | encolado | Se mantiene _entrada.json del 10-dic (1101 pal, 4 fuentes), sin pisarlo; 404 tras 4 dias, es del publicador |
+| 2026-12-14 | cómo calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); revamp imposible (>800). Sin pieza nueva de frio. |
+| 2026-12-14 | publicador-desactivado | incidencia | propuesto | kit72h-publicador enabled=False desde 9-dic: entrada del 10-dic (coche-si-nieva, 1101 pal) sigue 404. Requiere resume del cron por David. |
+| 2026-12-14 | que-llevar-en-el-coche-si-nieva | guia | encolado | Se mantiene _entrada.json del 10-dic intacta (1101 pal, 4 fuentes); 404 por publicador apagado, no por el texto. |
