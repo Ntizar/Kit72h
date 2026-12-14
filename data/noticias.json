@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-13T22:10:09+01:00",
+  "actualizado": "2026-12-14T01:10:10+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -91,6 +91,14 @@
      "fecha_txt": "13 dic"
     },
     {
+     "titulo": "Más de 800 incendios intencionados en Castilla y León: las claves del balance que deja 15.000 hectáreas calcinadas",
+     "url": "https://www.moncloa.com/2026/12/13/incendios-intencionados-castilla-leon-2026-3486479/",
+     "fuente": "Moncloa",
+     "resumen": "Castilla y León cierra 2026 con más de 800 incendios intencionados y 15.000 hectáreas quemadas; Burgohondo, por negligencia, suma 37.818.",
+     "fecha": "2026-12-13T15:51:00+01:00",
+     "fecha_txt": "13 dic"
+    },
+    {
      "titulo": "Serbia: explosiones en la fábrica Prva Iskra de Baric dejan 11 muertos y activan alertas por contaminación",
      "url": "https://prensamercosur.org/2026/12/13/serbia-explosiones-en-la-fabrica-prva-iskra-de-baric-dejan-11-muertos-y-activan-alertas-por-contaminacion/",
      "fuente": "prensamercosur",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-12T16:00:00+01:00",
      "fecha_txt": "12 dic"
-    },
-    {
-     "titulo": "El Seprona eleva a cifras récord el número de detenidos por provocar incendios forestales en Castilla y León",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNFZ1T1dTQWJXNEYyQ3lpQWoyTmpKWkhDS1M2cHhyVU1HMG1RekRub3V2aElTMERuTXpfRHdSWVZrcVZGVjRtWEVTcEUzaHpSWldGcWttSjhwRTdJM0RKanBWT1hUUVRUekJ1aG9CUlBQZ1dBUG1yd052eGRSV3I3R2tDSXR6X0VvRjFacDNmVjhGbU0xSDFycnREN3BpanJQejZ0TG1HNU9LZWRaeFlaNnBSUWx0aFnSAbwBQVVfeXFMTzlYMmFQaU9kbDZ5MG9CcXk4WHF3X014aXl0VFdrRGJXaF9ZY2doVkJvN2s0c25mMlZKSm5yOERoekVjSDNOWGowanZSc1dwWTJPYlFEeHozWEJsQXljVkRDOXZ3OWoxaHdGV2ZBNE04Wnc2WTUydjlkWXQ1b1NXc3hpZU01Umwxc0lLRzBPcE5HMXJzVnNCT3RMUE5RMXRHT3Jmc2t4aU1aWkRibmFodEwzRUhqOXQwWU9nczU?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-12T12:56:56+01:00",
-     "fecha_txt": "12 dic"
     }
    ]
   },
@@ -159,14 +159,6 @@
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2026-12-13T13:51:11+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "Gobierno de Aragón y CHE inician estudio para prevenir inundaciones en el Huerva",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYU1oZGZpaXdwR0d2aVQ4WXFMZmNZc2pwcnotQVRrLTc4RjR3UG9yaUpvbFFsb2tCY1MyMVBHWmxreF9vZDBrbmgzT0l1dkRiMUJjc0lMWTlRSHowb2Nrc2tXSHZkS2ZNQ2RzUUZJZnJTQXFDM1QxZzY5Ul9kbWptdW9ra2RXYS1Pb0RUS3h1dUJDamFCSjUwMkxKMDlPNTA3QlpGYnBWb2piQ1U?oc=5",
-     "fuente": "Espacio Diario",
-     "resumen": "",
-     "fecha": "2026-12-13T03:31:21+01:00",
      "fecha_txt": "13 dic"
     },
     {
@@ -216,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-12-03T09:05:17+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -230,14 +230,6 @@
      "fuente": "El Confidencial",
      "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
      "fecha": "2026-12-10T07:55:00+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
-     "titulo": "En 1935 Ricobayo arrancó con 100 MW y mandaba luz al norte de España: 90 años después, con más del triple de potencia, fue la central que ayudó a sacar a España del ...",
-     "url": "https://www.vozpopuli.com/indux/en-1935-ricobayo-arranco-con-100-mw-y-mandaba-luz-al-norte-de-espana-90-anos-despues-con-mas-del-triple-de-potencia-fue-la-central-que-ayudo-a-sacar-a-espana-del-apagon-de-abril-de-2025.html",
-     "fuente": "Vozpópuli",
-     "resumen": "La central hidroeléctrica de Ricobayo, construida en 1935, activó su 'arranque en negro' y ayudó a restaurar la red eléctrica tras el apagón del 28 de abril de 2025. Así funciona hoy.",
-     "fecha": "2026-12-10T02:01:00+01:00",
      "fecha_txt": "10 dic"
     },
     {
@@ -286,6 +278,14 @@
      "fuente": "RTVE",
      "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
      "fecha": "2026-12-03T12:05:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
