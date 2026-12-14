@@ -1,19 +1,15 @@
 {
-  "generado": "2026-12-13T09:09:20Z",
+  "generado": "2026-12-14T09:09:33Z",
   "fuente": "cloudflare-zona",
   "estado": "ok",
-  "mensaje": "El beacon de Cloudflare Web Analytics está caído (últimos 3 días: 0 medidos frente a 1879 reales en la CDN). Se está midiendo con la analítica de ZONA de Cloudflare (sin beacon): cuenta todo el tráfico que pasa por la CDN, incluidos bots, y no puede desglosar orígenes ni clics a Amazon.",
+  "mensaje": "El beacon de Cloudflare Web Analytics está caído (últimos 3 días: 0 medidos frente a 2565 reales en la CDN). Se está midiendo con la analítica de ZONA de Cloudflare (sin beacon): cuenta todo el tráfico que pasa por la CDN, incluidos bots, y no puede desglosar orígenes ni clics a Amazon.",
   "ventana_dias": 30,
   "totales": {
-    "visitas": 28165,
-    "paginas": 93500,
+    "visitas": 28990,
+    "paginas": 96990,
     "clics_amazon": 0
   },
   "serie_diaria": [
-    {
-      "fecha": "2026-11-14",
-      "visitas": 577
-    },
     {
       "fecha": "2026-11-15",
       "visitas": 929
@@ -128,14 +124,18 @@
     },
     {
       "fecha": "2026-12-13",
-      "visitas": 347
+      "visitas": 1014
+    },
+    {
+      "fecha": "2026-12-14",
+      "visitas": 735
     }
   ],
   "paginas": [
     {
       "ruta": "/",
-      "visitas": 7970,
-      "pct": 8.5
+      "visitas": 7760,
+      "pct": 8.0
     },
     {
       "ruta": "/kit/kit-basico-72h/",
@@ -144,7 +144,7 @@
     },
     {
       "ruta": "/noticias/",
-      "visitas": 740,
+      "visitas": 770,
       "pct": 0.8
     },
     {
@@ -154,56 +154,81 @@
     },
     {
       "ruta": "/kit/kit-suiza/",
-      "visitas": 690,
+      "visitas": 700,
       "pct": 0.7
     },
     {
       "ruta": "/kit/kit-kit-profesional/",
-      "visitas": 680,
+      "visitas": 690,
       "pct": 0.7
     },
     {
       "ruta": "/zona/",
-      "visitas": 670,
+      "visitas": 650,
       "pct": 0.7
     },
     {
       "ruta": "/kit/kit-bebe/",
-      "visitas": 600,
+      "visitas": 610,
       "pct": 0.6
     },
     {
       "ruta": "/kit/kit-starlink/",
-      "visitas": 570,
-      "pct": 0.6
-    },
-    {
-      "ruta": "/kit/kit-apagon/",
-      "visitas": 520,
-      "pct": 0.6
-    },
-    {
-      "ruta": "/kit/kit-coche/",
-      "visitas": 520,
+      "visitas": 580,
       "pct": 0.6
     },
     {
       "ruta": "/kit/kit-evacuacion/",
-      "visitas": 520,
+      "visitas": 550,
       "pct": 0.6
     },
     {
+      "ruta": "/kit/kit-coche/",
+      "visitas": 540,
+      "pct": 0.6
+    },
+    {
+      "ruta": "/kit/kit-montana/",
+      "visitas": 530,
+      "pct": 0.5
+    },
+    {
       "ruta": "/blog/comunicar-sin-red-movil/",
-      "visitas": 500,
+      "visitas": 520,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/blog/el-conocimiento-dartnell/",
+      "visitas": 520,
       "pct": 0.5
     },
     {
       "ruta": "/en-gb/blog/mascotas-plan-emergencia/",
-      "visitas": 500,
+      "visitas": 520,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/kit/kit-apagon/",
+      "visitas": 520,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/kit/huerto-autosuficiencia/",
+      "visitas": 510,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/kit/kit-hogar/",
+      "visitas": 510,
       "pct": 0.5
     },
     {
       "ruta": "/fuentes/",
+      "visitas": 500,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/it/fuentes/",
       "visitas": 500,
       "pct": 0.5
     },
@@ -213,62 +238,92 @@
       "pct": 0.5
     },
     {
-      "ruta": "/kit/kit-montana/",
-      "visitas": 500,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/it/fuentes/",
+      "ruta": "/blog/kit-72h-vs-30-dias/",
       "visitas": 490,
       "pct": 0.5
     },
     {
-      "ruta": "/blog/el-conocimiento-dartnell/",
-      "visitas": 480,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/blog/kit-72h-vs-30-dias/",
-      "visitas": 480,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/en-us/",
-      "visitas": 480,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/kit/kit-hogar/",
-      "visitas": 480,
-      "pct": 0.5
-    },
-    {
       "ruta": "/en-gb/kit/huerto-autosuficiencia/",
-      "visitas": 470,
+      "visitas": 480,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/kit/kit-dana/",
+      "visitas": 480,
       "pct": 0.5
     },
     {
       "ruta": "/kit/kit-mayores/",
-      "visitas": 470,
+      "visitas": 480,
       "pct": 0.5
     },
     {
       "ruta": "/en-gb/kit/kit-evacuacion/",
-      "visitas": 450,
+      "visitas": 470,
       "pct": 0.5
     },
     {
-      "ruta": "/fr/blog/mascotas-plan-emergencia/",
-      "visitas": 450,
+      "ruta": "/en-gb/kit/kit-dana/",
+      "visitas": 460,
       "pct": 0.5
     },
     {
-      "ruta": "/fr/blog/agua-cuanta-y-como/",
-      "visitas": 440,
+      "ruta": "/en-us/",
+      "visitas": 460,
       "pct": 0.5
     },
     {
       "ruta": "/fr/blog/comunicar-sin-red-movil/",
+      "visitas": 460,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/fr/blog/kit-emergencia-50-euros/",
+      "visitas": 460,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/fr/blog/mascotas-plan-emergencia/",
+      "visitas": 460,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/kit/kit-calor/",
+      "visitas": 460,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/kit/kit-incendio/",
+      "visitas": 460,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/de/kit/huerto-autosuficiencia/",
+      "visitas": 450,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/de/kit/kit-frio/",
+      "visitas": 450,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/it/kit/kit-dana/",
+      "visitas": 450,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/en-gb/blog/",
+      "visitas": 440,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/en-us/kit/kit-hogar/",
+      "visitas": 440,
+      "pct": 0.5
+    },
+    {
+      "ruta": "/fr/blog/agua-cuanta-y-como/",
       "visitas": 440,
       "pct": 0.5
     },
@@ -283,82 +338,82 @@
       "pct": 0.5
     },
     {
-      "ruta": "/it/kit/kit-dana/",
-      "visitas": 440,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/kit/huerto-autosuficiencia/",
-      "visitas": 440,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/kit/kit-calor/",
-      "visitas": 440,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/kit/kit-incendio/",
-      "visitas": 440,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/de/kit/kit-frio/",
-      "visitas": 430,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/fr/blog/kit-emergencia-50-euros/",
-      "visitas": 430,
-      "pct": 0.5
-    },
-    {
       "ruta": "/kit/kit-comunicacion/",
-      "visitas": 430,
-      "pct": 0.5
-    },
-    {
-      "ruta": "/kit/kit-dana/",
-      "visitas": 430,
+      "visitas": 440,
       "pct": 0.5
     },
     {
       "ruta": "/kit/kit-electricidad/",
-      "visitas": 430,
+      "visitas": 440,
       "pct": 0.5
     },
     {
-      "ruta": "/blog/agua-cuanta-y-como/",
-      "visitas": 420,
+      "ruta": "/blog/mascotas-plan-emergencia/",
+      "visitas": 430,
       "pct": 0.4
     },
     {
       "ruta": "/de/fuentes/",
-      "visitas": 420,
+      "visitas": 430,
       "pct": 0.4
     },
     {
       "ruta": "/en-gb/kit/kit-30-dias/",
-      "visitas": 420,
+      "visitas": 430,
       "pct": 0.4
     },
     {
       "ruta": "/en-gb/kit/kit-apagon/",
+      "visitas": 430,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/en-gb/kit/kit-frio/",
+      "visitas": 430,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/de/kit/kit-mayores/",
       "visitas": 420,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/kit/kit-dana/",
+      "ruta": "/en-gb/kit/kit-kit-profesional/",
       "visitas": 420,
       "pct": 0.4
     },
     {
-      "ruta": "/blog/como-montar-tu-kit-72h/",
+      "ruta": "/en-us/kit/kit-suiza/",
+      "visitas": 420,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/fr/kit/kit-evacuacion/",
+      "visitas": 420,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/fr/kit/kit-kit-profesional/",
+      "visitas": 420,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/kit/kit-frio/",
+      "visitas": 420,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/kit/kit-mascotas/",
+      "visitas": 420,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/blog/agua-cuanta-y-como/",
       "visitas": 410,
       "pct": 0.4
     },
     {
-      "ruta": "/blog/mascotas-plan-emergencia/",
+      "ruta": "/blog/como-montar-tu-kit-72h/",
       "visitas": 410,
       "pct": 0.4
     },
@@ -368,22 +423,42 @@
       "pct": 0.4
     },
     {
-      "ruta": "/de/kit/huerto-autosuficiencia/",
+      "ruta": "/de/kit/kit-incendio/",
       "visitas": 410,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/blog/",
+      "ruta": "/en-gb/kit/kit-bebe/",
       "visitas": 410,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/kit/kit-kit-profesional/",
+      "ruta": "/en-gb/kit/kit-calor/",
       "visitas": 410,
       "pct": 0.4
     },
     {
-      "ruta": "/kit/kit-mascotas/",
+      "ruta": "/en-us/blog/montana-kit-salvavidas/",
+      "visitas": 410,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/en-us/kit/kit-evacuacion/",
+      "visitas": 410,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/it/kit/kit-30-dias/",
+      "visitas": 410,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/it/kit/kit-calor/",
+      "visitas": 410,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/nl/kit/kit-mascotas/",
       "visitas": 410,
       "pct": 0.4
     },
@@ -393,12 +468,12 @@
       "pct": 0.4
     },
     {
-      "ruta": "/de/kit/kit-mayores/",
+      "ruta": "/de/blog/como-montar-tu-kit-72h/",
       "visitas": 400,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/kit/kit-frio/",
+      "ruta": "/en-gb/fuentes/",
       "visitas": 400,
       "pct": 0.4
     },
@@ -413,27 +488,32 @@
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/kit/kit-evacuacion/",
+      "ruta": "/en-us/blog/",
       "visitas": 400,
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/kit/kit-suiza/",
+      "ruta": "/en-us/blog/comunicar-sin-red-movil/",
       "visitas": 400,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/kit/kit-evacuacion/",
+      "ruta": "/en-us/blog/mascotas-plan-emergencia/",
       "visitas": 400,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/kit/kit-kit-profesional/",
+      "ruta": "/en-us/kit/kit-calor/",
       "visitas": 400,
       "pct": 0.4
     },
     {
-      "ruta": "/kit/kit-frio/",
+      "ruta": "/fr/kit/kit-montana/",
+      "visitas": 400,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/it/kit/kit-mayores/",
       "visitas": 400,
       "pct": 0.4
     },
@@ -443,57 +523,67 @@
       "pct": 0.4
     },
     {
-      "ruta": "/nl/kit/kit-mascotas/",
+      "ruta": "/nl/kit/kit-30-dias/",
       "visitas": 400,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/fuentes/",
+      "ruta": "/blog/mejor-extintor-domestico/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/kit/kit-bebe/",
+      "ruta": "/en-gb/blog/el-conocimiento-dartnell/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/blog/",
+      "ruta": "/en-gb/kit/kit-incendio/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/kit/kit-hogar/",
+      "ruta": "/en-us/kit/kit-coche/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/it/",
+      "ruta": "/it/kit/kit-suiza/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/it/kit/kit-calor/",
+      "ruta": "/it/kit/kit-terremoto/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/it/kit/kit-mayores/",
+      "ruta": "/nl/blog/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/nl/kit/kit-30-dias/",
+      "ruta": "/nl/blog/apagon-lecciones-28a/",
       "visitas": 390,
       "pct": 0.4
     },
     {
-      "ruta": "/de/blog/como-montar-tu-kit-72h/",
+      "ruta": "/nl/blog/el-conocimiento-dartnell/",
+      "visitas": 390,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/blog/apagon-lecciones-28a/",
       "visitas": 380,
       "pct": 0.4
     },
     {
-      "ruta": "/de/kit/kit-incendio/",
+      "ruta": "/de/blog/",
+      "visitas": 380,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/de/kit/kit-hogar/",
       "visitas": 380,
       "pct": 0.4
     },
@@ -503,37 +593,62 @@
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/kit/kit-calor/",
-      "visitas": 380,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/blog/mascotas-plan-emergencia/",
-      "visitas": 380,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/blog/montana-kit-salvavidas/",
-      "visitas": 380,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/kit/kit-calor/",
-      "visitas": 380,
-      "pct": 0.4
-    },
-    {
       "ruta": "/en-us/kit/kit-incendio/",
       "visitas": 380,
       "pct": 0.4
     },
     {
-      "ruta": "/nl/blog/el-conocimiento-dartnell/",
+      "ruta": "/en-us/kit/kit-terremoto/",
       "visitas": 380,
       "pct": 0.4
     },
     {
-      "ruta": "/blog/apagon-lecciones-28a/",
+      "ruta": "/fr/blog/",
+      "visitas": 380,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/fr/kit/kit-basico-72h/",
+      "visitas": 380,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/fr/kit/kit-mascotas/",
+      "visitas": 380,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/it/kit/kit-comunicacion/",
+      "visitas": 380,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/nl/kit/huerto-autosuficiencia/",
+      "visitas": 380,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/nl/kit/kit-evacuacion/",
+      "visitas": 380,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/de/blog/el-conocimiento-dartnell/",
+      "visitas": 370,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/de/blog/kit-72h-vs-30-dias/",
+      "visitas": 370,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/de/blog/mascotas-plan-emergencia/",
+      "visitas": 370,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/de/kit/kit-30-dias/",
       "visitas": 370,
       "pct": 0.4
     },
@@ -548,32 +663,47 @@
       "pct": 0.4
     },
     {
+      "ruta": "/de/kit/kit-evacuacion/",
+      "visitas": 370,
+      "pct": 0.4
+    },
+    {
       "ruta": "/en-gb/blog/como-montar-tu-kit-72h/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/blog/el-conocimiento-dartnell/",
+      "ruta": "/en-gb/blog/kit-emergencia-50-euros/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/kit/kit-incendio/",
+      "ruta": "/en-us/blog/el-conocimiento-dartnell/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/kit/kit-basico-72h/",
+      "ruta": "/en-us/kit/kit-30-dias/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/kit/kit-mascotas/",
+      "ruta": "/en-us/kit/kit-comunicacion/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/kit/kit-montana/",
+      "ruta": "/en-us/kit/kit-mayores/",
+      "visitas": 370,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/fr/kit/huerto-autosuficiencia/",
+      "visitas": 370,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/it/",
       "visitas": 370,
       "pct": 0.4
     },
@@ -583,67 +713,57 @@
       "pct": 0.4
     },
     {
-      "ruta": "/it/kit/kit-terremoto/",
+      "ruta": "/it/kit/kit-evacuacion/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/nl/blog/apagon-lecciones-28a/",
+      "ruta": "/nl/kit/kit-coche/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/nl/kit/kit-evacuacion/",
+      "ruta": "/nl/kit/kit-incendio/",
       "visitas": 370,
       "pct": 0.4
     },
     {
-      "ruta": "/blog/mejor-extintor-domestico/",
+      "ruta": "/de/kit/kit-apagon/",
       "visitas": 360,
       "pct": 0.4
     },
     {
-      "ruta": "/de/blog/",
+      "ruta": "/en-us/blog/mejor-extintor-domestico/",
       "visitas": 360,
       "pct": 0.4
     },
     {
-      "ruta": "/de/kit/kit-evacuacion/",
+      "ruta": "/en-us/kit/huerto-autosuficiencia/",
       "visitas": 360,
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/blog/comunicar-sin-red-movil/",
+      "ruta": "/fr/",
       "visitas": 360,
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/kit/kit-coche/",
+      "ruta": "/fr/blog/kit-72h-vs-30-dias/",
       "visitas": 360,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/blog/",
+      "ruta": "/fr/blog/montana-kit-salvavidas/",
       "visitas": 360,
       "pct": 0.4
     },
     {
-      "ruta": "/it/kit/kit-30-dias/",
+      "ruta": "/fr/kit/kit-apagon/",
       "visitas": 360,
       "pct": 0.4
     },
     {
-      "ruta": "/it/kit/kit-comunicacion/",
-      "visitas": 360,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/it/kit/kit-suiza/",
-      "visitas": 360,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/nl/kit/huerto-autosuficiencia/",
+      "ruta": "/it/kit/kit-electricidad/",
       "visitas": 360,
       "pct": 0.4
     },
@@ -653,67 +773,27 @@
       "pct": 0.4
     },
     {
-      "ruta": "/de/blog/el-conocimiento-dartnell/",
+      "ruta": "/en-gb/kit/kit-suiza/",
       "visitas": 350,
       "pct": 0.4
     },
     {
-      "ruta": "/de/blog/kit-72h-vs-30-dias/",
+      "ruta": "/fr/kit/kit-coche/",
       "visitas": 350,
       "pct": 0.4
     },
     {
-      "ruta": "/de/kit/kit-30-dias/",
+      "ruta": "/fr/kit/kit-electricidad/",
       "visitas": 350,
       "pct": 0.4
     },
     {
-      "ruta": "/de/kit/kit-apagon/",
+      "ruta": "/it/blog/comunicar-sin-red-movil/",
       "visitas": 350,
       "pct": 0.4
     },
     {
-      "ruta": "/en-gb/blog/kit-emergencia-50-euros/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/blog/el-conocimiento-dartnell/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/blog/mejor-extintor-domestico/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/kit/huerto-autosuficiencia/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/kit/kit-30-dias/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/kit/kit-terremoto/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/fr/blog/kit-72h-vs-30-dias/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/it/kit/kit-evacuacion/",
-      "visitas": 350,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/nl/blog/",
+      "ruta": "/it/kit/kit-incendio/",
       "visitas": 350,
       "pct": 0.4
     },
@@ -723,13 +803,23 @@
       "pct": 0.4
     },
     {
-      "ruta": "/nl/kit/kit-coche/",
-      "visitas": 350,
+      "ruta": "/de/blog/mejor-extintor-domestico/",
+      "visitas": 340,
       "pct": 0.4
     },
     {
-      "ruta": "/nl/kit/kit-incendio/",
-      "visitas": 350,
+      "ruta": "/de/kit/kit-kit-profesional/",
+      "visitas": 340,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/de/kit/kit-mascotas/",
+      "visitas": 340,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/en-gb/blog/apagon-lecciones-28a/",
+      "visitas": 340,
       "pct": 0.4
     },
     {
@@ -738,27 +828,32 @@
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/kit/kit-comunicacion/",
+      "ruta": "/en-gb/kit/kit-mascotas/",
       "visitas": 340,
       "pct": 0.4
     },
     {
-      "ruta": "/en-us/kit/kit-mayores/",
+      "ruta": "/en-us/blog/kit-72h-vs-30-dias/",
       "visitas": 340,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/",
+      "ruta": "/en-us/kit/kit-apagon/",
       "visitas": 340,
       "pct": 0.4
     },
     {
-      "ruta": "/fr/blog/montana-kit-salvavidas/",
+      "ruta": "/en-us/kit/kit-montana/",
       "visitas": 340,
       "pct": 0.4
     },
     {
-      "ruta": "/it/blog/comunicar-sin-red-movil/",
+      "ruta": "/fr/blog/como-montar-tu-kit-72h/",
+      "visitas": 340,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/fr/kit/kit-mayores/",
       "visitas": 340,
       "pct": 0.4
     },
@@ -768,7 +863,22 @@
       "pct": 0.4
     },
     {
-      "ruta": "/it/kit/kit-electricidad/",
+      "ruta": "/it/kit/kit-hogar/",
+      "visitas": 340,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/it/kit/kit-mascotas/",
+      "visitas": 340,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/nl/kit/kit-hogar/",
+      "visitas": 340,
+      "pct": 0.4
+    },
+    {
+      "ruta": "/nl/kit/kit-mayores/",
       "visitas": 340,
       "pct": 0.4
     },
@@ -778,72 +888,72 @@
       "pct": 0.4
     },
     {
-      "ruta": "/de/blog/mascotas-plan-emergencia/",
+      "ruta": "/blog/montana-kit-salvavidas/",
       "visitas": 330,
-      "pct": 0.4
+      "pct": 0.3
+    },
+    {
+      "ruta": "/de/blog/apagon-lecciones-28a/",
+      "visitas": 330,
+      "pct": 0.3
     },
     {
       "ruta": "/de/kit/kit-calor/",
       "visitas": 330,
-      "pct": 0.4
+      "pct": 0.3
     },
     {
-      "ruta": "/de/kit/kit-hogar/",
+      "ruta": "/de/kit/kit-comunicacion/",
       "visitas": 330,
-      "pct": 0.4
+      "pct": 0.3
     },
     {
-      "ruta": "/en-gb/blog/apagon-lecciones-28a/",
+      "ruta": "/de/kit/kit-electricidad/",
       "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-gb/kit/kit-suiza/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/en-us/blog/kit-72h-vs-30-dias/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/fr/blog/como-montar-tu-kit-72h/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/fr/kit/kit-apagon/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/it/kit/kit-mascotas/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/nl/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/nl/kit/kit-hogar/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/nl/kit/kit-mayores/",
-      "visitas": 330,
-      "pct": 0.4
-    },
-    {
-      "ruta": "/de/blog/apagon-lecciones-28a/",
-      "visitas": 320,
       "pct": 0.3
     },
     {
       "ruta": "/de/kit/kit-starlink/",
+      "visitas": 330,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/en-us/kit/kit-starlink/",
+      "visitas": 330,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/fr/kit/kit-30-dias/",
+      "visitas": 330,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/fr/kit/kit-bebe/",
+      "visitas": 330,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/nl/",
+      "visitas": 330,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/nl/kit/kit-frio/",
+      "visitas": 330,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/de/blog/comunicar-sin-red-movil/",
+      "visitas": 320,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/de/kit/kit-terremoto/",
+      "visitas": 320,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/en-gb/",
       "visitas": 320,
       "pct": 0.3
     },
@@ -853,7 +963,7 @@
       "pct": 0.3
     },
     {
-      "ruta": "/fr/kit/huerto-autosuficiencia/",
+      "ruta": "/en-gb/kit/kit-mayores/",
       "visitas": 320,
       "pct": 0.3
     },
@@ -863,48 +973,28 @@
       "pct": 0.3
     },
     {
-      "ruta": "/fr/kit/kit-coche/",
+      "ruta": "/fr/kit/kit-dana/",
       "visitas": 320,
       "pct": 0.3
     },
     {
-      "ruta": "/fr/kit/kit-electricidad/",
+      "ruta": "/it/blog/como-montar-tu-kit-72h/",
       "visitas": 320,
       "pct": 0.3
     },
     {
-      "ruta": "/fr/kit/kit-mayores/",
+      "ruta": "/it/blog/mascotas-plan-emergencia/",
       "visitas": 320,
       "pct": 0.3
     },
     {
-      "ruta": "/it/kit/kit-hogar/",
+      "ruta": "/nl/kit/kit-comunicacion/",
       "visitas": 320,
       "pct": 0.3
     },
     {
-      "ruta": "/de/blog/comunicar-sin-red-movil/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/de/blog/mejor-extintor-domestico/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/de/kit/kit-comunicacion/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/de/kit/kit-kit-profesional/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-gb/",
-      "visitas": 310,
+      "ruta": "/nl/kit/kit-dana/",
+      "visitas": 320,
       "pct": 0.3
     },
     {
@@ -913,12 +1003,12 @@
       "pct": 0.3
     },
     {
-      "ruta": "/en-gb/kit/kit-mascotas/",
+      "ruta": "/en-gb/blog/mejor-extintor-domestico/",
       "visitas": 310,
       "pct": 0.3
     },
     {
-      "ruta": "/en-gb/kit/kit-mayores/",
+      "ruta": "/en-gb/kit/kit-hogar/",
       "visitas": 310,
       "pct": 0.3
     },
@@ -928,7 +1018,7 @@
       "pct": 0.3
     },
     {
-      "ruta": "/en-us/kit/kit-apagon/",
+      "ruta": "/en-us/fuentes/",
       "visitas": 310,
       "pct": 0.3
     },
@@ -938,27 +1028,12 @@
       "pct": 0.3
     },
     {
+      "ruta": "/en-us/kit/kit-electricidad/",
+      "visitas": 310,
+      "pct": 0.3
+    },
+    {
       "ruta": "/en-us/kit/kit-frio/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-us/kit/kit-montana/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-us/kit/kit-starlink/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/fr/kit/kit-dana/",
-      "visitas": 310,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/it/blog/mascotas-plan-emergencia/",
       "visitas": 310,
       "pct": 0.3
     },
@@ -968,57 +1043,37 @@
       "pct": 0.3
     },
     {
-      "ruta": "/nl/kit/kit-dana/",
+      "ruta": "/nl/fuentes/",
       "visitas": 310,
       "pct": 0.3
     },
     {
-      "ruta": "/nl/kit/kit-frio/",
+      "ruta": "/nl/kit/kit-starlink/",
       "visitas": 310,
       "pct": 0.3
     },
     {
-      "ruta": "/blog/montana-kit-salvavidas/",
+      "ruta": "/de/kit/kit-basico-72h/",
       "visitas": 300,
       "pct": 0.3
     },
     {
-      "ruta": "/de/kit/kit-electricidad/",
+      "ruta": "/en-gb/blog/montana-kit-salvavidas/",
       "visitas": 300,
       "pct": 0.3
     },
     {
-      "ruta": "/de/kit/kit-mascotas/",
+      "ruta": "/en-us/kit/kit-bebe/",
       "visitas": 300,
       "pct": 0.3
     },
     {
-      "ruta": "/de/kit/kit-terremoto/",
+      "ruta": "/it/blog/",
       "visitas": 300,
       "pct": 0.3
     },
     {
-      "ruta": "/en-gb/blog/mejor-extintor-domestico/",
-      "visitas": 300,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/fr/kit/kit-30-dias/",
-      "visitas": 300,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/fr/kit/kit-bebe/",
-      "visitas": 300,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/it/blog/como-montar-tu-kit-72h/",
-      "visitas": 300,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/it/kit/kit-incendio/",
+      "ruta": "/it/kit/kit-coche/",
       "visitas": 300,
       "pct": 0.3
     },
@@ -1033,27 +1088,27 @@
       "pct": 0.3
     },
     {
-      "ruta": "/nl/kit/kit-starlink/",
-      "visitas": 300,
-      "pct": 0.3
-    },
-    {
       "ruta": "/de/blog/agua-cuanta-y-como/",
       "visitas": 290,
       "pct": 0.3
     },
     {
-      "ruta": "/en-gb/kit/kit-hogar/",
+      "ruta": "/de/blog/montana-kit-salvavidas/",
       "visitas": 290,
       "pct": 0.3
     },
     {
-      "ruta": "/en-us/kit/kit-bebe/",
+      "ruta": "/de/kit/kit-montana/",
       "visitas": 290,
       "pct": 0.3
     },
     {
-      "ruta": "/en-us/kit/kit-electricidad/",
+      "ruta": "/de/kit/kit-suiza/",
+      "visitas": 290,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/en-gb/kit/kit-starlink/",
       "visitas": 290,
       "pct": 0.3
     },
@@ -1063,22 +1118,22 @@
       "pct": 0.3
     },
     {
+      "ruta": "/fr/kit/kit-hogar/",
+      "visitas": 290,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/fr/kit/kit-starlink/",
+      "visitas": 290,
+      "pct": 0.3
+    },
+    {
       "ruta": "/fr/kit/kit-terremoto/",
       "visitas": 290,
       "pct": 0.3
     },
     {
-      "ruta": "/it/blog/",
-      "visitas": 290,
-      "pct": 0.3
-    },
-    {
       "ruta": "/it/blog/mejor-extintor-domestico/",
-      "visitas": 290,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/it/kit/kit-coche/",
       "visitas": 290,
       "pct": 0.3
     },
@@ -1093,27 +1148,22 @@
       "pct": 0.3
     },
     {
-      "ruta": "/nl/fuentes/",
+      "ruta": "/nl/kit/kit-suiza/",
       "visitas": 290,
       "pct": 0.3
     },
     {
-      "ruta": "/nl/kit/kit-comunicacion/",
-      "visitas": 290,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/de/blog/montana-kit-salvavidas/",
+      "ruta": "/de/blog/kit-emergencia-50-euros/",
       "visitas": 280,
       "pct": 0.3
     },
     {
-      "ruta": "/de/kit/kit-basico-72h/",
+      "ruta": "/en-gb/blog/agua-cuanta-y-como/",
       "visitas": 280,
       "pct": 0.3
     },
     {
-      "ruta": "/en-gb/blog/montana-kit-salvavidas/",
+      "ruta": "/en-gb/kit/kit-comunicacion/",
       "visitas": 280,
       "pct": 0.3
     },
@@ -1123,7 +1173,7 @@
       "pct": 0.3
     },
     {
-      "ruta": "/fr/kit/kit-hogar/",
+      "ruta": "/it/blog/agua-cuanta-y-como/",
       "visitas": 280,
       "pct": 0.3
     },
@@ -1133,42 +1183,42 @@
       "pct": 0.3
     },
     {
+      "ruta": "/it/blog/kit-72h-vs-30-dias/",
+      "visitas": 280,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/it/kit/kit-basico-72h/",
+      "visitas": 280,
+      "pct": 0.3
+    },
+    {
       "ruta": "/nl/blog/agua-cuanta-y-como/",
       "visitas": 280,
       "pct": 0.3
     },
     {
-      "ruta": "/nl/kit/kit-suiza/",
+      "ruta": "/nl/blog/kit-72h-vs-30-dias/",
       "visitas": 280,
       "pct": 0.3
     },
     {
-      "ruta": "/privacidad/",
+      "ruta": "/nl/blog/kit-emergencia-50-euros/",
       "visitas": 280,
       "pct": 0.3
     },
     {
-      "ruta": "/de/blog/kit-emergencia-50-euros/",
-      "visitas": 270,
+      "ruta": "/nl/blog/mascotas-plan-emergencia/",
+      "visitas": 280,
       "pct": 0.3
     },
     {
-      "ruta": "/de/kit/kit-montana/",
-      "visitas": 270,
+      "ruta": "/nl/kit/kit-basico-72h/",
+      "visitas": 280,
       "pct": 0.3
     },
     {
-      "ruta": "/de/kit/kit-suiza/",
-      "visitas": 270,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-gb/blog/agua-cuanta-y-como/",
-      "visitas": 270,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-us/fuentes/",
+      "ruta": "/en-gb/kit/kit-coche/",
       "visitas": 270,
       "pct": 0.3
     },
@@ -1178,17 +1228,22 @@
       "pct": 0.3
     },
     {
-      "ruta": "/it/blog/agua-cuanta-y-como/",
+      "ruta": "/fr/fuentes/",
       "visitas": 270,
       "pct": 0.3
     },
     {
-      "ruta": "/it/blog/kit-72h-vs-30-dias/",
+      "ruta": "/fr/kit/kit-comunicacion/",
       "visitas": 270,
       "pct": 0.3
     },
     {
-      "ruta": "/nl/blog/kit-72h-vs-30-dias/",
+      "ruta": "/fr/kit/kit-incendio/",
+      "visitas": 270,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/it/blog/apagon-lecciones-28a/",
       "visitas": 270,
       "pct": 0.3
     },
@@ -1198,12 +1253,12 @@
       "pct": 0.3
     },
     {
-      "ruta": "/nl/kit/kit-basico-72h/",
+      "ruta": "/privacidad/",
       "visitas": 270,
       "pct": 0.3
     },
     {
-      "ruta": "/en-gb/kit/kit-starlink/",
+      "ruta": "/de/kit/kit-bebe/",
       "visitas": 260,
       "pct": 0.3
     },
@@ -1213,7 +1268,7 @@
       "pct": 0.3
     },
     {
-      "ruta": "/fr/kit/kit-comunicacion/",
+      "ruta": "/en-us/kit/kit-mascotas/",
       "visitas": 260,
       "pct": 0.3
     },
@@ -1223,28 +1278,8 @@
       "pct": 0.3
     },
     {
-      "ruta": "/it/blog/apagon-lecciones-28a/",
+      "ruta": "/nl/blog/como-montar-tu-kit-72h/",
       "visitas": 260,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/it/kit/kit-basico-72h/",
-      "visitas": 260,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/nl/blog/mascotas-plan-emergencia/",
-      "visitas": 260,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-gb/kit/kit-coche/",
-      "visitas": 250,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-gb/kit/kit-comunicacion/",
-      "visitas": 250,
       "pct": 0.3
     },
     {
@@ -1253,78 +1288,43 @@
       "pct": 0.3
     },
     {
-      "ruta": "/fr/kit/kit-starlink/",
-      "visitas": 250,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/nl/blog/kit-emergencia-50-euros/",
-      "visitas": 250,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/en-us/kit/kit-mascotas/",
-      "visitas": 240,
-      "pct": 0.3
-    },
-    {
       "ruta": "/fr/blog/el-conocimiento-dartnell/",
-      "visitas": 240,
+      "visitas": 250,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/nl/kit/kit-apagon/",
+      "visitas": 250,
+      "pct": 0.3
+    },
+    {
+      "ruta": "/nl/kit/kit-kit-profesional/",
+      "visitas": 250,
       "pct": 0.3
     },
     {
       "ruta": "/fr/blog/mejor-extintor-domestico/",
       "visitas": 240,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/fr/fuentes/",
-      "visitas": 240,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/nl/blog/como-montar-tu-kit-72h/",
-      "visitas": 240,
-      "pct": 0.3
-    },
-    {
-      "ruta": "/fr/kit/kit-incendio/",
-      "visitas": 230,
-      "pct": 0.2
-    },
-    {
-      "ruta": "/nl/kit/kit-kit-profesional/",
-      "visitas": 230,
-      "pct": 0.2
-    },
-    {
-      "ruta": "/de/kit/kit-bebe/",
-      "visitas": 220,
-      "pct": 0.2
-    },
-    {
-      "ruta": "/nl/blog/mejor-extintor-domestico/",
-      "visitas": 220,
-      "pct": 0.2
-    },
-    {
-      "ruta": "/nl/kit/kit-apagon/",
-      "visitas": 220,
-      "pct": 0.2
-    },
-    {
-      "ruta": "/nl/kit/kit-calor/",
-      "visitas": 220,
       "pct": 0.2
     },
     {
       "ruta": "/blog/kit-emergencia-50-euros/",
-      "visitas": 210,
+      "visitas": 230,
+      "pct": 0.2
+    },
+    {
+      "ruta": "/nl/blog/mejor-extintor-domestico/",
+      "visitas": 230,
+      "pct": 0.2
+    },
+    {
+      "ruta": "/nl/kit/kit-calor/",
+      "visitas": 230,
       "pct": 0.2
     },
     {
       "ruta": "/en-us/blog/agua-cuanta-y-como/",
-      "visitas": 200,
+      "visitas": 220,
       "pct": 0.2
     },
     {
@@ -1334,7 +1334,7 @@
     },
     {
       "ruta": "/it/kit/kit-frio/",
-      "visitas": 180,
+      "visitas": 190,
       "pct": 0.2
     },
     {
@@ -1362,28 +1362,28 @@
   "paises": [
     {
       "pais": "US",
-      "visitas": 78100,
-      "pct": 83.5
+      "visitas": 81770,
+      "pct": 84.3
     },
     {
       "pais": "ES",
-      "visitas": 6090,
-      "pct": 6.5
+      "visitas": 5780,
+      "pct": 6.0
     },
     {
       "pais": "FI",
-      "visitas": 1760,
-      "pct": 1.9
+      "visitas": 1750,
+      "pct": 1.8
     },
     {
       "pais": "NL",
-      "visitas": 1300,
+      "visitas": 1320,
       "pct": 1.4
     },
     {
       "pais": "DE",
-      "visitas": 910,
-      "pct": 1.0
+      "visitas": 920,
+      "pct": 0.9
     },
     {
       "pais": "CA",
@@ -1392,52 +1392,47 @@
     },
     {
       "pais": "CN",
-      "visitas": 510,
+      "visitas": 520,
       "pct": 0.5
     },
     {
       "pais": "RU",
-      "visitas": 500,
+      "visitas": 520,
       "pct": 0.5
     },
     {
       "pais": "GB",
-      "visitas": 410,
+      "visitas": 470,
+      "pct": 0.5
+    },
+    {
+      "pais": "SG",
+      "visitas": 380,
       "pct": 0.4
     },
     {
       "pais": "FR",
-      "visitas": 360,
-      "pct": 0.4
-    },
-    {
-      "pais": "SG",
       "visitas": 350,
       "pct": 0.4
     },
     {
       "pais": "BR",
-      "visitas": 270,
+      "visitas": 260,
       "pct": 0.3
     },
     {
       "pais": "BE",
-      "visitas": 180,
+      "visitas": 190,
+      "pct": 0.2
+    },
+    {
+      "pais": "PL",
+      "visitas": 160,
       "pct": 0.2
     },
     {
       "pais": "KR",
-      "visitas": 150,
-      "pct": 0.2
-    },
-    {
-      "pais": "T1",
-      "visitas": 130,
-      "pct": 0.1
-    },
-    {
-      "pais": "PL",
-      "visitas": 120,
+      "visitas": 140,
       "pct": 0.1
     },
     {
@@ -1461,13 +1456,18 @@
       "pct": 0.1
     },
     {
-      "pais": "MX",
-      "visitas": 90,
+      "pais": "T1",
+      "visitas": 100,
       "pct": 0.1
     },
     {
       "pais": "CH",
-      "visitas": 70,
+      "visitas": 80,
+      "pct": 0.1
+    },
+    {
+      "pais": "MX",
+      "visitas": 80,
       "pct": 0.1
     },
     {
@@ -1521,11 +1521,6 @@
       "pct": 0.0
     },
     {
-      "pais": "MA",
-      "visitas": 40,
-      "pct": 0.0
-    },
-    {
       "pais": "PT",
       "visitas": 40,
       "pct": 0.0
@@ -1541,6 +1536,11 @@
       "pct": 0.0
     },
     {
+      "pais": "DZ",
+      "visitas": 30,
+      "pct": 0.0
+    },
+    {
       "pais": "HR",
       "visitas": 30,
       "pct": 0.0
@@ -1551,17 +1551,17 @@
       "pct": 0.0
     },
     {
+      "pais": "MA",
+      "visitas": 30,
+      "pct": 0.0
+    },
+    {
       "pais": "PK",
       "visitas": 30,
       "pct": 0.0
     },
     {
       "pais": "AE",
-      "visitas": 20,
-      "pct": 0.0
-    },
-    {
-      "pais": "DZ",
       "visitas": 20,
       "pct": 0.0
     },
@@ -1582,6 +1582,11 @@
     },
     {
       "pais": "NO",
+      "visitas": 20,
+      "pct": 0.0
+    },
+    {
+      "pais": "NP",
       "visitas": 20,
       "pct": 0.0
     },
@@ -1636,22 +1641,12 @@
       "pct": 0.0
     },
     {
-      "pais": "LU",
-      "visitas": 10,
-      "pct": 0.0
-    },
-    {
       "pais": "MU",
       "visitas": 10,
       "pct": 0.0
     },
     {
       "pais": "NG",
-      "visitas": 10,
-      "pct": 0.0
-    },
-    {
-      "pais": "NP",
       "visitas": 10,
       "pct": 0.0
     },
@@ -1684,13 +1679,13 @@
   "dispositivos": [
     {
       "tipo": "escritorio",
-      "visitas": 87150,
-      "pct": 93.2
+      "visitas": 90750,
+      "pct": 93.6
     },
     {
       "tipo": "móvil",
-      "visitas": 6300,
-      "pct": 6.7
+      "visitas": 6190,
+      "pct": 6.4
     },
     {
       "tipo": "tableta",
