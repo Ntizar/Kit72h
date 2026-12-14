@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-14T13:10:13+01:00",
+  "actualizado": "2026-12-14T16:10:10+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/kit de emergencia 72 horas: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -18,6 +18,14 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
+    },
+    {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
+     "fuente": "Tiempo de San Juan",
+     "resumen": "",
+     "fecha": "2026-12-08T14:24:00+01:00",
+     "fecha_txt": "8 dic"
     },
     {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
@@ -36,36 +44,36 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "La UE recomienda prepararse para afrontar 72 horas de emergencia: qué tener en casa",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMlBBYnNhNjE2V2lDWVU4YkwyNDBFMVdqYVpNQlFjQlhmRmg1WDFRVWtmSVRkMjFHNWtHdUtYNThiSnVVakpueFhRYkhNT0xuNWR4SlZqZVp2a2kxZEVsXzZ0MV9TM3lBOFJrZGNRMXdBQnlETzNjRHlaemZ3a3k2eVhvbHlDc2lmSnliTWxB?oc=5",
-     "fuente": "Euronews.com",
+     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
+     "fuente": "Del Sur Diario",
      "resumen": "",
-     "fecha": "2026-11-17T09:00:00+01:00",
-     "fecha_txt": "17 nov"
+     "fecha": "2026-12-06T13:31:38+01:00",
+     "fecha_txt": "6 dic"
     },
     {
-     "titulo": "Kit de emergencia para 72 horas para un apagón: qué recomienda la Unión Europea tener en casa",
-     "url": "https://www.msn.com/es-es/noticias/internacional/kit-de-emergencia-para-72-horas-para-un-apag%C3%B3n-qu%C3%A9-recomienda-la-uni%C3%B3n-europea-tener-en-casa/ar-AA2hBGTP",
-     "fuente": "El Confidencial on MSN",
-     "resumen": "La Comisión Europea ha ampliado sus recomendaciones para ayudar a los hogares a prepararse ante emergencias ...",
-     "fecha": "2026-11-17T04:28:00+01:00",
-     "fecha_txt": "17 nov"
-    },
-    {
-     "titulo": "Cómo preparar un kit de emergencia en casa: lista para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVTJRQzJFU0c4WEVQSWl0MFRPQTRUZDBDQU5uVC0zV0pYVkk4RU9lTTg0QnJyTTlWeXBSMFlDUWIza1JlMmxPaU5GNkY2U21GUF9IMkVhNUU0V3l5WmtlMnBsNXU1LXNMcUtpQ2MwaEk0bkgwVzBmRUZxbDJFcEN4bThTQ0FEUUMwY0JhTmx4WU04MGhPUG84?oc=5",
-     "fuente": "Diario de Sevilla",
+     "titulo": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQR2Y1dWRQdXJNeU5laURhekJaUmZ6TF9PdkNXbm5WSm5WUlFrRlZQYnY2VTc1SnNLSjlTQnpZMUp2cDdsWEJtNHZhcDJxWjhqb0dubHhDdjZBUGdkOUc2ZFYxQkZrY1I5c0hjek1xblBObjc3N2pUU3FXd2xiNGtXb2QxckJLTHRCUlR0eERMZWJMZmZiRVVTRl9PZUNteW1YSmFxTllib0tHVnVpRVBlVExMRmRqLUR1QkhwX1hWeFZnUXhCbjhfcFRLYk05X2hlV01EVW1mYnVfclh3UngzS3pVMHZYT3Y4azJQbTBiZ01DSEJ4?oc=5",
+     "fuente": "Itón Gadol",
      "resumen": "",
-     "fecha": "2026-11-16T12:16:18+01:00",
-     "fecha_txt": "16 nov"
+     "fecha": "2026-12-03T15:19:50+01:00",
+     "fecha_txt": "3 dic"
     },
     {
-     "titulo": "La UE lo hace oficial y recomienda a los tinerfeños estar preparados para 72 horas: esto es lo que debe llevar el kit de emergencia",
-     "url": "https://www.msn.com/es-es/noticias/other/la-ue-lo-hace-oficial-y-recomienda-a-los-tinerfe%C3%B1os-estar-preparados-para-72-horas-esto-es-lo-que-debe-llevar-el-kit-de-emergencia/ar-AA2hxi1R",
-     "fuente": "MSN",
-     "resumen": "La Unión Europea recomienda que los ciudadanos puedan mantener una autonomía mínima de 72 horas ante una emergencia. Esta media forma parte de la estrategia europea de preparación ante una crisis y ...",
-     "fecha": "2026-11-16T01:48:00+01:00",
-     "fecha_txt": "16 nov"
+     "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
+     "fuente": "Claro Sports",
+     "resumen": "",
+     "fecha": "2026-11-30T23:45:56+01:00",
+     "fecha_txt": "30 nov"
+    },
+    {
+     "titulo": "Kit de emergencia: qué debe incluir para enfrentar un desastre",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ3VvYVRvRjd2elVGRG9EZDhjTWg3Nlg0MG1lcDkwU3JyNVBFVnpTZFhNcEJzU2sySWFHSHpsVjRDWVFNbFMxMHlaM3dsWk5uMWVvRlhmdGpsb2hQSkxEZzV0NjJkNXNvaTV2OWwyZW5rcW9nV3g5TEQ5YXZpWUJ4a0VhcVJXV3Y5N2xwVXdZWUNlWFZ0Qk93LQ?oc=5",
+     "fuente": "Portal Metropolitano",
+     "resumen": "",
+     "fecha": "2026-11-29T16:25:24+01:00",
+     "fecha_txt": "29 nov"
     }
    ]
   },
@@ -146,14 +154,6 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "Valencia elaborará un mapa de riesgo de inundación calle a calle para prevenir episodios de lluvia extrema",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/valencia-elaborara-mapa-riesgo-inundacion-calle-calle-prevenir-episodios-lluvia-extrema-dana_7072308_0.html",
-     "fuente": "20 minutos",
-     "resumen": "El Ayuntamiento adjudica por 190.000 euros a la UPV la confección de un estudio de modelación a escala municipal. Medirá el arrastre de coches y el comportamiento de la Albufera, ante eventuales riada ...",
-     "fecha": "2026-12-13T17:00:00+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
      "titulo": "Valencia elaborará un mapa de riesgo de inundaciones calle a calle basado en la dana",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmZWNXZSOENQMnVhdVVyay1QVlA3MWJ6NUJaVzJpVFdkSEVjbFROdWJiTE9ZOC1xVHV2dVpXQzAtdVBqVUd4SDhMUEdqSnNxS2VuUmlYdmtOQlhyY1RxNDZKbG1pekZWZUNLWi1nNHVvRzl0WlpWb3I5QUgxZVFqcktjeDdHalVQeVFnNTVfd2dPTjhxS2xyLU9Vb2FiaG9IenR1ZlM2X0NtR3FCVWNMZmM2T1VCR3VKQllMQ3IteDVVd0nSAcgBQVVfeXFMT0w5c3N6TTEtSWdsSm5xdjV0Rkt0empqSGhpM0JJa3BhTVNkVTNiZ3lCcEczd2tLZm1PUkVCNHNwLW45Q3FjSVJKRmFSRjZKX2x5N29ubXk5T3ZScGdxdmsyNFRaQzlwM0kxWFpYVXQtSUpTMm05bGM0dzdPS3E0NGlDXzBUMWYyaldrbkwyUnpFYmRfaEdSemdEbC0yUmZiZTF3NHk0a3ZqSHFDcURMcUZFY0VERnlKd2F1S1FHUG4wYV94SGVIaGo?oc=5",
      "fuente": "ABC",
@@ -208,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-12-03T09:05:17+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -233,12 +241,12 @@
      "fecha_txt": "14 dic"
     },
     {
-     "titulo": "Endesa acusa a Red Eléctrica de un conflicto de interés tras el apagón de Ceuta",
-     "url": "https://www.elconfidencial.com/empresas/2026-12-10/endesa-acusa-red-electrica-conflicto-de-interes-apagon-ceuta_4481547/",
-     "fuente": "El Confidencial",
-     "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
-     "fecha": "2026-12-10T07:55:00+01:00",
-     "fecha_txt": "10 dic"
+     "titulo": "Caída mundial de WhatsApp, Instagram y Facebook: más de dos horas sin servicio en España",
+     "url": "https://www.msn.com/es-es/noticias/otras/ca%C3%ADda-mundial-de-whatsapp-instagram-y-facebook-m%C3%A1s-de-dos-horas-sin-servicio-en-espa%C3%B1a/ar-AA2jw3HE",
+     "fuente": "Diario Que! on MSN",
+     "resumen": "WhatsApp, Instagram y Facebook han estado más de dos horas caídos en todo el mundo, también en España, y Muse, la IA de Meta, se ha sumado al apagón. La entrada Caída mundial de WhatsApp, Instagram y ...",
+     "fecha": "2026-12-14T05:23:45+01:00",
+     "fecha_txt": "14 dic"
     },
     {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
@@ -246,6 +254,14 @@
      "fuente": "Levante-EMV",
      "resumen": "",
      "fecha": "2026-12-09T15:07:58+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
      "fecha_txt": "9 dic"
     },
     {
@@ -263,14 +279,6 @@
      "resumen": "",
      "fecha": "2026-12-04T17:01:26+01:00",
      "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
-     "fuente": "RTVE",
-     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
-     "fecha": "2026-12-03T12:05:00+01:00",
-     "fecha_txt": "3 dic"
     },
     {
      "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
