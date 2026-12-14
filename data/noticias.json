@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-14T19:10:39+01:00",
+  "actualizado": "2026-12-14T22:10:39+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError"
  },
  "temas": [
   {
@@ -36,28 +36,12 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:44:18+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
      "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
      "fuente": "Del Sur Diario",
      "resumen": "",
      "fecha": "2026-12-06T13:31:38+01:00",
      "fecha_txt": "6 dic"
-    },
-    {
-     "titulo": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días",
-     "url": "https://itongadol.com/internacionales/la-orden-secreta-a-los-ciudadanos-les-dijeron-que-es-por-72-horas-pero-a-los-empleados-del-gobierno-britanico-por-siete-dias",
-     "fuente": "Itón Gadol",
-     "resumen": "La orden secreta: a los ciudadanos les dijeron que es por 72 horas, pero a los empleados del gobierno británico por siete días ...",
-     "fecha": "2026-12-03T07:19:00+01:00",
-     "fecha_txt": "3 dic"
     },
     {
      "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
@@ -68,12 +52,28 @@
      "fecha_txt": "30 nov"
     },
     {
+     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas",
+     "url": "https://www.msn.com/es-co/noticias/other/as%C3%AD-se-prepara-un-kit-de-emergencia-para-sobrevivir-las-primeras-72-horas/ar-AA2iytNg",
+     "fuente": "MSN",
+     "resumen": "Una emergencia puede comenzar en cuestión de segundos. Un movimiento sísmico, una inundación, un deslizamiento o una tormenta que interrumpa el suministro de energía y agua pueden cambiar de un ...",
+     "fecha": "2026-11-30T12:44:00+01:00",
+     "fecha_txt": "30 nov"
+    },
+    {
      "titulo": "Gobiernos de varios países recomiendan preparar mochilas de emergencia para sobrevivir al menos 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX1NDclhMODUyd0phYTRVNXFocm5LRTh5aG5sbzBjajRDM2FmR1lQdG5mZUc3cnRnLXNiYmxRMThzSlFWQlo3Ti1WeGc0UjJzc1ktVkZkYy1LS1BYdmp1VjlvTUxZVmptbjVVOVBKcFloVkxmT2NFcE5zT2sxRW1zYmZjeUNzcFhISnN4WUJLdnM3UW5GS3p4cHlFbEFnY05VdVJySVViRlRoS2o0amk0cURrNWlXdjBmUXF4VTBNblQ5b1Z1cDExbE9uSXh2eXNnRkN5OXgtd2tjNlBzOUlaOWxlczFYN2Y4NTYw?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-11-30T09:00:00+01:00",
      "fecha_txt": "30 nov"
+    },
+    {
+     "titulo": "Ante desastres socionaturales: ¿Qué debería tener nuestro kit de emergencia?",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1REbnNXS0dISnZRcy1vb0JHdE1xQzBSTTVjM1BBZkxwNHVLTmNhWkF4WWRtSmFCUnNyQnNuS2NfSW5kRWw2eG1SWm5kUXlZaXhPM1NsNkx4S0tTVExPNGxqTFU3S2ZYdHhKZmxNbEFqaVNEQkpsaldXQTFteEJYOG50TzhVRGZYUU5mT1AyU1oxVTNNbGhXODF0T3lGRk5aU3VPSQ?oc=5",
+     "fuente": "Universidad de Chile",
+     "resumen": "",
+     "fecha": "2026-11-27T16:24:50+01:00",
+     "fecha_txt": "27 nov"
     }
    ]
   },
@@ -82,6 +82,22 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "La UME condecora en Torrejón de Ardoz a 16 militares por sus intervenciones en inundaciones, incendios y emergencias internacionales",
+     "url": "https://www.elconfidencialdigital.com/defensa/ume-condecora-16-militares-labor-inundaciones-incendios/202612141816141510643.html",
+     "fuente": "Confidencial Digital",
+     "resumen": "Conoce cómo la UME ha reconocido a 16 militares por intervenir en inundaciones e incendios y qué condecoraciones recibieron en el acto de Torrejón.",
+     "fecha": "2026-12-14T11:17:00+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
+     "titulo": "Incendios: dramática situación en España y Francia",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
+     "fuente": "DW.com",
+     "resumen": "",
+     "fecha": "2026-12-14T05:54:54+01:00",
+     "fecha_txt": "14 dic"
+    },
     {
      "titulo": "La herida del incendio de Burgohondo: «Décadas» para recuperar y «si todo va bien, el año que viene puede haber cierta regeneración»",
      "url": "https://www.abc.es/espana/castilla-leon/herida-incendio-burgohondo-decadas-recuperar-bien-ano-20261213094118-nt.html",
@@ -96,22 +112,6 @@
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2026-12-13T21:33:43+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "La UME condecora en Torrejón de Ardoz a 16 militares por sus intervenciones en inundaciones, incendios y emergencias internacionales",
-     "url": "https://www.elconfidencialdigital.com/defensa/ume-condecora-16-militares-labor-inundaciones-incendios/202612141816141510643.html",
-     "fuente": "Confidencial Digital",
-     "resumen": "Conoce cómo la UME ha reconocido a 16 militares por intervenir en inundaciones e incendios y qué condecoraciones recibieron en el acto de Torrejón.",
-     "fecha": "2026-12-13T21:15:00+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "Más de 800 incendios intencionados en Castilla y León: las claves del balance que deja 15.000 hectáreas calcinadas",
-     "url": "https://www.moncloa.com/2026/12/13/incendios-intencionados-castilla-leon-2026-3486479/",
-     "fuente": "Moncloa",
-     "resumen": "Castilla y León cierra 2026 con más de 800 incendios intencionados y 15.000 hectáreas quemadas; Burgohondo, por negligencia, suma 37.818.",
-     "fecha": "2026-12-13T15:51:00+01:00",
      "fecha_txt": "13 dic"
     },
     {
@@ -153,14 +153,6 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
-    {
-     "titulo": "Valencia elaborará un mapa de riesgo de inundación calle a calle para prevenir episodios de lluvia extrema",
-     "url": "https://www.20minutos.es/comunidad-valenciana/valencia/valencia-elaborara-mapa-riesgo-inundacion-calle-calle-prevenir-episodios-lluvia-extrema-dana_7072308_0.html",
-     "fuente": "20 minutos",
-     "resumen": "El Ayuntamiento adjudica por 190.000 euros a la UPV la confección de un estudio de modelación a escala municipal. Medirá el arrastre de coches y el comportamiento de la Albufera, ante eventuales riada ...",
-     "fecha": "2026-12-13T23:02:00+01:00",
-     "fecha_txt": "13 dic"
-    },
     {
      "titulo": "Valencia elaborará un mapa de riesgo de inundaciones calle a calle basado en la dana",
      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmZWNXZSOENQMnVhdVVyay1QVlA3MWJ6NUJaVzJpVFdkSEVjbFROdWJiTE9ZOC1xVHV2dVpXQzAtdVBqVUd4SDhMUEdqSnNxS2VuUmlYdmtOQlhyY1RxNDZKbG1pekZWZUNLWi1nNHVvRzl0WlpWb3I5QUgxZVFqcktjeDdHalVQeVFnNTVfd2dPTjhxS2xyLU9Vb2FiaG9IenR1ZlM2X0NtR3FCVWNMZmM2T1VCR3VKQllMQ3IteDVVd0nSAcgBQVVfeXFMT0w5c3N6TTEtSWdsSm5xdjV0Rkt0empqSGhpM0JJa3BhTVNkVTNiZ3lCcEczd2tLZm1PUkVCNHNwLW45Q3FjSVJKRmFSRjZKX2x5N29ubXk5T3ZScGdxdmsyNFRaQzlwM0kxWFpYVXQtSUpTMm05bGM0dzdPS3E0NGlDXzBUMWYyaldrbkwyUnpFYmRfaEdSemdEbC0yUmZiZTF3NHk0a3ZqSHFDcURMcUZFY0VERnlKd2F1S1FHUG4wYV94SGVIaGo?oc=5",
@@ -216,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-12-03T09:05:17+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -257,14 +257,6 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
      "titulo": "Armengol dice que Sánchez deja «una España mejor» ignorando el apagón, los accidentes de tren o el precio r...",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFN2MW94Y0UxcmtJd0ZJdkZocUV5Qkgwd3M0eVEtNWpOb1BCbXJjRWk2SW0zSFBObDRLMmF6NkJQS2pRcEdON1B6VkFJREFmZTU1WU9ET1lPUVlZdy1Ua3pFUE9JRVBuRlA0QU9DUlVOUjdGSkxEb19IYjZHSF9jeUlBYlVCTHNoajFTUjdrRENfQnlnTHpWQkJVT3BVcWxHeFBtdjNCQzVKQ196cHN6dGFCYWVHWTJYTU9nLXJPV2xhV0tKSE9OVzZLQ1Flb1pma1pCZTI2aVNHc2FYcm5GRGVsQdIB6AFBVV95cUxNenFpUGpLV21zVktYY2pxRlJ2MVp2WDZ6VFpuWXY3cnBfVlYwTWx1a1JtcWR2NURiY1l6ZGJ6blJpanR4VkJVOC1IbllqQVo0OW5VaEdpN1NHNW1iZmZLM2lIUW5FYmY0WC00M29CcDhsM1pVWlhMSkNGbHVQS0N3NUpkNTVOdUxheGtRRXA1TUhSU2p0eVFMd1FoN2xzYUxMQlJJYTRPaG9pT21SaVZidURsMnRxTk0zZ3VkUGhBeUxfUlljY2h5ejd6amE0UTlpc3ZOQThZMnhqTWpfdnB3X3ktNlAzdC1k?oc=5",
      "fuente": "OkDiario",
@@ -286,6 +278,14 @@
      "fuente": "RTVE",
      "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
      "fecha": "2026-12-03T12:05:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
     }
    ]
