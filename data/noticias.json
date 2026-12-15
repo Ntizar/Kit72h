@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-15T13:10:39+01:00",
+  "actualizado": "2026-12-15T16:10:39+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,6 +83,14 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Una empresa ibicenca, reconocida por su carácter innovador para prevenir incendios forestales",
+     "url": "https://www.msn.com/es-es/noticias/otras/una-empresa-ibicenca-reconocida-por-su-car%C3%A1cter-innovador-para-prevenir-incendios-forestales/ar-AA2jBfUM",
+     "fuente": "Europa Press on MSN",
+     "resumen": "EIVISSA, 15 (EUROPA PRESS) La empresa ibicenca Sentinella ha recogido en Madrid el accésit de los premios 'Quality & Sustainability Innovation Award (QSIA) España 2026', un reconocimiento que pone en ...",
+     "fecha": "2026-12-15T07:59:32+01:00",
+     "fecha_txt": "15 dic"
+    },
+    {
      "titulo": "La UME condecora en Torrejón de Ardoz a 16 militares por sus intervenciones en inundaciones, incendios y emergencias internacionales",
      "url": "https://www.elconfidencialdigital.com/defensa/ume-condecora-16-militares-labor-inundaciones-incendios/202612141816141510643.html",
      "fuente": "Confidencial Digital",
@@ -96,14 +104,6 @@
      "fuente": "DW.com",
      "resumen": "",
      "fecha": "2026-12-14T05:54:54+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "La herida del incendio de Burgohondo: «Décadas» para recuperar y «si todo va bien, el año que viene puede haber cierta regeneración»",
-     "url": "https://www.abc.es/espana/castilla-leon/herida-incendio-burgohondo-decadas-recuperar-bien-ano-20261213094118-nt.html",
-     "fuente": "ABC",
-     "resumen": "Tras arrasar más de 37.800 hectáreas en la provincia de Ávila, el que ya es uno de los mayores fuegos de la historia ha dejado tras de sí un paisaje negro ante el que los ingenieros de Montes inciden ...",
-     "fecha": "2026-12-14T01:42:00+01:00",
      "fecha_txt": "14 dic"
     },
     {
@@ -154,12 +154,12 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "La Generalitat concede ayudas a comercios afectados por la dana Adam",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVWRobW1qcXBzazlGODBRd2dROWhLVW05ZV9kdlBPUy1tMEFMWm5lQVluQ3JJODEyZXU3Vk1vd2I3XzVLY1R1Ujd1SkNlakpXQmRrNjBvaHNqMXFrUUV1TFlMMkc2NV9mZjR4RHIzajZGbDZ4SnVSTnVBSGZMRUNldXlHaHlWcF83VS1xcFhaQnBSVlZjVmdjR2dRaGZoS0s5bWsxSmViT20wdjhwLXRIM2t4RGI?oc=5",
-     "fuente": "Valencia News",
-     "resumen": "",
-     "fecha": "2026-12-14T11:39:18+01:00",
-     "fecha_txt": "14 dic"
+     "titulo": "Asturias necesita 3.139 millones para blindarse frente a sequías e inundaciones, según los expertos en infraestructuras",
+     "url": "https://www.lne.es/asturias/2026/12/15/asturias-necesita-3-139-millones-137506755.html",
+     "fuente": "La Nueva España",
+     "resumen": "Un informe de la ingeniería Typsa y la asociación de empresas concesionarias de obras de construcción cifra en 149.256 las personas que viven en zonas inundables de mayor riesgo en la cuenca del Cantá ...",
+     "fecha": "2026-12-15T05:03:00+01:00",
+     "fecha_txt": "15 dic"
     },
     {
      "titulo": "Valencia elaborará un mapa de riesgo de inundaciones calle a calle basado en la dana",
@@ -210,11 +210,11 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "El puente de diciembre arranca con nieblas matinales y una dana se acerca a la costa mediterránea",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b12dfcce4d4d8466c8b45c1.html",
-     "fuente": "EL MUNDO",
-     "resumen": "Durante el puente de la Constitución que comienza hoy habrá tiempo en general anticiclónico y estable en buena parte de España, pero la entrada de una pequeña dana dejará ...",
-     "fecha": "2026-12-04T10:10:00+01:00",
+     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
+     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
+     "fuente": "ABC",
+     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
+     "fecha": "2026-12-04T00:42:00+01:00",
      "fecha_txt": "4 dic"
     }
    ]
@@ -249,6 +249,14 @@
      "fecha_txt": "10 dic"
     },
     {
+     "titulo": "Endesa acusa a Red Eléctrica de un conflicto de interés tras el apagón de Ceuta",
+     "url": "https://www.elconfidencial.com/empresas/2026-12-10/endesa-acusa-red-electrica-conflicto-de-interes-apagon-ceuta_4481547/",
+     "fuente": "El Confidencial",
+     "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
+     "fecha": "2026-12-10T07:55:00+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
      "fuente": "Levante-EMV",
@@ -271,14 +279,6 @@
      "resumen": "",
      "fecha": "2026-12-04T09:00:00+01:00",
      "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
-     "fuente": "RTVE",
-     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
-     "fecha": "2026-12-03T12:05:00+01:00",
-     "fecha_txt": "3 dic"
     },
     {
      "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
