@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-15T07:10:43+01:00",
+  "actualizado": "2026-12-15T10:10:39+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/riada desbordamiento río: HTTPError; apagones/google/apagón España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -18,14 +18,6 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
-     "fuente": "Tiempo de San Juan",
-     "resumen": "",
-     "fecha": "2026-12-08T14:24:00+01:00",
-     "fecha_txt": "8 dic"
     },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
@@ -52,11 +44,19 @@
      "fecha_txt": "6 dic"
     },
     {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFdRemxtbkt3QVRmM1pkVmZ5RXNTQWtVZ0F3TV9lWi0za3FCLWpjVzRGQU8zTEtCS0dzWDJ6RUdYUU5wVEkwMHFzRXJXT19ycVRfemY0Q3E4RGVjOHJ2alV3ZUdPS1Y1bzN3NF9wOWFvRjZwM1dNUW5JRGdfVXE2OWFnUTZuOWRiNE5WaUVwWmZCLWpPYV9aY0JvSkVsenYtbzBOc3MtaEw1LWNDdEtPY2VuUzFFcnlaVXBkMGdPUWRDOGtlRnN0dzY1Rl9uLTjSAdQBQVVfeXFMTUNrNHc2NTlkTjVGU2F0WlpIRi0wSnFMRW1yQ3NvUTg2ZHlRQmJGaXRFb0o0bUYwOEd6UXJOTHRwc0E5T1g5c1ZUanVoMWFRdllyUDRPanNreVJrd3ZSQkdhWkhNNFEtc2tvb3oxOUU4TXZCSjBCVmVoLXdaUHdVeWRibVZ2aU03TGYtcGZsWWV1RURUTWF2ME1XTzZtdkJWNldBOUUxdzdlNS1JMEhidmhXeTRHdnliQXNMWWxhNkFGZklFNkh5MnNrZHRuTUhRVjhyVnA?oc=5",
+     "fuente": "SI SAN JUAN",
+     "resumen": "",
+     "fecha": "2026-12-05T05:44:00+01:00",
+     "fecha_txt": "5 dic"
+    },
+    {
      "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
      "fuente": "Claro Sports",
      "resumen": "",
-     "fecha": "2026-11-30T23:45:56+01:00",
+     "fecha": "2026-11-30T09:00:00+01:00",
      "fecha_txt": "30 nov"
     },
     {
@@ -99,6 +99,14 @@
      "fecha_txt": "14 dic"
     },
     {
+     "titulo": "La herida del incendio de Burgohondo: «Décadas» para recuperar y «si todo va bien, el año que viene puede haber cierta regeneración»",
+     "url": "https://www.abc.es/espana/castilla-leon/herida-incendio-burgohondo-decadas-recuperar-bien-ano-20261213094118-nt.html",
+     "fuente": "ABC",
+     "resumen": "Tras arrasar más de 37.800 hectáreas en la provincia de Ávila, el que ya es uno de los mayores fuegos de la historia ha dejado tras de sí un paisaje negro ante el que los ingenieros de Montes inciden ...",
+     "fecha": "2026-12-14T01:42:00+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
      "titulo": "Más de 800 incendios intencionados abrasan 15.000 hectáreas en 2026 en Castilla y León",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakdka3VQbmwwaEUwWGR0UGx4cGlCamYteU5hUFdERG8zbGFEcTA4MVIwN1I4Mkx1VFY0RVFnRmJoTlBmQjdzNFZYbm5SX3RLTjAydmpscVJzSmpJemlCWURpTV9CYWNWZld2cFEycTlSbGx4c1hUa21KaGI0am1jbHBFTjFQdUVqMnlyc1k0N3VBcndLTDZLSmZJT3ZXVEdNZ3VJZ3VfZlA5Ym00V1k3WWNaTmwxSG1E0gG-AUFVX3lxTFBPdVJVNXdFSk9XODJjUlZhcTc4NVdyNlNURFRvRFMySmI0NlQ3QUlZNmttVFctS19EYzU2R0R3OGd3QzAydEd0ekhkQ2lsWXQ4WjJaX0pOdWx3MHFUUGtGMGZMdUNBUjhmV3o0RjhJcjJ5aC0wZXVKc1ZTYk4ybEVsNDkxVk1KY1ZTY1RvN3BPUXhCd1oxMTUwT1prNE5ad0tFdjJvOGpiU3NMVmo5U0dIS2I3cW5veXhzYjh0dEE?oc=5",
      "fuente": "ABC",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-10T10:36:48+01:00",
      "fecha_txt": "10 dic"
-    },
-    {
-     "titulo": "España suma 284.828 hectáreas quemadas, 66.500 menos que en 2025, con cuatro fuegos activos",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVlaRFpsOHlta3ViMHI4d1BzMVQ2LWxfWEZzRkdiRkstaVQxVFRvWjZSc2tOMTNfeXk0QjNjeTkydXlZUklldmdRNjRtLW8yNGp5dFNfQVl5VlNrdXJBVVFDcUk2UW5teXlaQzAxb1BxMkd1SmROTHlIaUpmTVZTdEZYdC12cFh5SG1KdjF2Z3l2eDBWUjVYdUhsVl81Yjd5UDYxeTJSUm10SHY3RG9aY3FWalNTVC1scWN6b1U4YjhZNGlyYXJOSTFJZ1V5NVpNMlRRUtIB2gFBVV95cUxNal9kU0FlLTAya241dG1TaG5WZXpmbVVNcEY5YTZWaGhtVkhEWnlpb3hVN3hPdlMzZnRzWXNxRVJtWHo4emFyOENDSzVBTk1XSWhFdzZ6cm5hSjZQdlNEQ2gwWmFCNFhWemtDYmxVY2tNM1d6TzhEUDM5OVZsN2htVk9uSzlmZVZUYWtxeXFVdEZtMXZnREp6b0pxbkI2cFlSeUtJSHdkOGZJMjhYUnBGN3JUd3NVUXZVWDlWd3pqa1hPUDNFZ1lDaE5RN21KODZxeVFueVhqWWF1dw?oc=5",
-     "fuente": "EcoAvant.com",
-     "resumen": "",
-     "fecha": "2026-12-09T21:31:48+01:00",
-     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -160,22 +160,6 @@
      "resumen": "",
      "fecha": "2026-12-14T11:39:18+01:00",
      "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Valencia elaborará un mapa de riesgo de inundaciones calle a calle basado en la dana",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmZWNXZSOENQMnVhdVVyay1QVlA3MWJ6NUJaVzJpVFdkSEVjbFROdWJiTE9ZOC1xVHV2dVpXQzAtdVBqVUd4SDhMUEdqSnNxS2VuUmlYdmtOQlhyY1RxNDZKbG1pekZWZUNLWi1nNHVvRzl0WlpWb3I5QUgxZVFqcktjeDdHalVQeVFnNTVfd2dPTjhxS2xyLU9Vb2FiaG9IenR1ZlM2X0NtR3FCVWNMZmM2T1VCR3VKQllMQ3IteDVVd0nSAcgBQVVfeXFMT0w5c3N6TTEtSWdsSm5xdjV0Rkt0empqSGhpM0JJa3BhTVNkVTNiZ3lCcEczd2tLZm1PUkVCNHNwLW45Q3FjSVJKRmFSRjZKX2x5N29ubXk5T3ZScGdxdmsyNFRaQzlwM0kxWFpYVXQtSUpTMm05bGM0dzdPS3E0NGlDXzBUMWYyaldrbkwyUnpFYmRfaEdSemdEbC0yUmZiZTF3NHk0a3ZqSHFDcURMcUZFY0VERnlKd2F1S1FHUG4wYV94SGVIaGo?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-13T13:51:11+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "Gobierno de Aragón y CHE inician estudio para prevenir inundaciones en el Huerva",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYU1oZGZpaXdwR0d2aVQ4WXFMZmNZc2pwcnotQVRrLTc4RjR3UG9yaUpvbFFsb2tCY1MyMVBHWmxreF9vZDBrbmgzT0l1dkRiMUJjc0lMWTlRSHowb2Nrc2tXSHZkS2ZNQ2RzUUZJZnJTQXFDM1QxZzY5Ul9kbWptdW9ra2RXYS1Pb0RUS3h1dUJDamFCSjUwMkxKMDlPNTA3QlpGYnBWb2piQ1U?oc=5",
-     "fuente": "Espacio Diario",
-     "resumen": "",
-     "fecha": "2026-12-13T03:31:21+01:00",
-     "fecha_txt": "13 dic"
     },
     {
      "titulo": "Gobierno de Aragón y CHE minimizarán las inundaciones en el bajo Huerva",
@@ -202,11 +186,11 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
-     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
-     "fuente": "ABC",
-     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
-     "fecha": "2026-12-04T00:42:00+01:00",
+     "titulo": "El puente de diciembre arranca con nieblas matinales y una dana se acerca a la costa mediterránea",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b12dfcce4d4d8466c8b45c1.html",
+     "fuente": "EL MUNDO",
+     "resumen": "Durante el puente de la Constitución que comienza hoy habrá tiempo en general anticiclónico y estable en buena parte de España, pero la entrada de una pequeña dana dejará ...",
+     "fecha": "2026-12-04T10:10:00+01:00",
      "fecha_txt": "4 dic"
     },
     {
@@ -216,6 +200,14 @@
      "resumen": "",
      "fecha": "2026-12-03T09:05:17+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbHhQYXhfRXkyRHUxbTZ6OUR6MzlVLXRDOFRidzd1V1NoSGRCM29BNTl2SWl3VWFxWEszVExsRnhBSjRiRjJwczJTcjQ1SEk1UHRZSkxVbkJGdzJRRjlxSEw5TnFqdmNONHozODFwajB2OU5LRzEzbU15T05VR2JWVldNeGVCY0k2T1VqeFFrTEMyZndKZEtadGhyYWtPWlFiOWV5MmNia0x1OEhGSlFqbGNKazkwVmRRdjVKZHVIUDJ6NWMxRV9aZ1ZzQnZpdEpFV0E?oc=5",
+     "fuente": "EWTN News",
+     "resumen": "",
+     "fecha": "2026-11-17T09:00:00+01:00",
+     "fecha_txt": "17 nov"
     }
    ]
   },
@@ -224,6 +216,14 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
+     "fuente": "101TV",
+     "resumen": "",
+     "fecha": "2026-12-14T08:11:00+01:00",
+     "fecha_txt": "14 dic"
+    },
     {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
@@ -234,11 +234,19 @@
     },
     {
      "titulo": "Caída mundial de WhatsApp, Instagram y Facebook: más de dos horas sin servicio en España",
-     "url": "https://www.msn.com/es-es/noticias/otras/ca%C3%ADda-mundial-de-whatsapp-instagram-y-facebook-m%C3%A1s-de-dos-horas-sin-servicio-en-espa%C3%B1a/ar-AA2jw3HE",
-     "fuente": "Diario Que! on MSN",
-     "resumen": "WhatsApp, Instagram y Facebook han estado más de dos horas caídos en todo el mundo, también en España, y Muse, la IA de Meta, se ha sumado al apagón. La entrada Caída mundial de WhatsApp, Instagram y ...",
-     "fecha": "2026-12-14T05:23:45+01:00",
-     "fecha_txt": "14 dic"
+     "url": "https://www.que.es/2026/12/14/caida-whatsapp-instagram-facebook-espana/",
+     "fuente": "Diario Que!",
+     "resumen": "WhatsApp, Instagram y Facebook han estado más de dos horas caídos en todo el mundo, también en España, y Muse, la IA de Meta, se ha sumado al apagón.",
+     "fecha": "2026-12-13T23:00:00+01:00",
+     "fecha_txt": "13 dic"
+    },
+    {
+     "titulo": "En 1935 Ricobayo arrancó con 100 MW y mandaba luz al norte de España: 90 años después, con más del triple de potencia, fue la central que ayudó a sacar a España del apagón de abril de 2025",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPSDBoNVlBVGhsR2l3UkJlWl9tTG5wbXlFTjBhTzB4SFNZb0JzQlFBdUZqMU1CX21hWUhnSERGT04ydkh5UHAyenkyXzhIU2pabURZbkppZ2h4VTA5OEEtQXk0OGE1TU05Z0xwcXJCVjV3bjMtQ3YzTmZaZUdWZEMwTWxDVTY5aUVPdTF1eThHRDBGZl9MX29tR19HMmNteXpRd1FtMllhYWttNTlCSEFoMGpiSXJOODBaWEdvTm12eGlpSmtyUzN3cGplOHJBQUNIQmo2X3E5Q21KNVRVTGc2d3RNNm1DZk8xOGQtUl95WmNHMkZDajdQZmlJczBkS1FiLUxCZGtLNXU3VDdHY1NtU2pQVTZPTUFzT0FOYU9XT3lGREJjdlhmdTlTT1ZJd25RRHEyaGR2UjdjbEhIYllpZXRONW_SAcoCQVVfeXFMTkR0cWlGOW1iQ01yenRUTnV3NGhrRFNVTHl4TlNOQTVpT1FSbllJRFZrWUNBT2lscng3NEYtOUJMRmlOZ0h5cE8tRElXVFljamQ1WUNCRXRqY1NwN1p5cEJEdE1wNnJ3b1djVUxSelM2X2Z3Q2pneE5lNTB4WlFORnVfOVFydVFGN040dU1kcWlQQUh5WVJ2eFdFd2FJelRxX2ZwYzZDTXh2Tm5XMmNkdVlLcE45NkhmeFVNeDRFRG8tWDdWYUp1czE2ZHJQOVpPMnFnUHRxTHRja3VkV1E0Q1JXZzJIWWVDMEtKODA1MVFnVWdnS3BjZGtCdkE3SngtRDZhQXJzRlJBYmgwcHdRODQ1M2F3dGRDVnNCU0hiUWEzajBUZWRvTEY5Mnc3YXFUOE85QjFkYWVudXFPQ2NBNWxWa2xHMi05NFdB?oc=5",
+     "fuente": "Vozpopuli",
+     "resumen": "",
+     "fecha": "2026-12-10T10:00:00+01:00",
+     "fecha_txt": "10 dic"
     },
     {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
@@ -257,20 +265,12 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS28zSlEtRXp2OG02b0h1YmpTSllXbnYwcThWX0JpOXdxOHFQX090MkF2ZWFXRURrYzRZX3d0TXRPMWhzR25ReWdFR3FPNTNjWFBiZnZWSnk5X19hMEl2TkdBLXU2UURGb050c2dlU0Y1b0ZReURiWjFRTDdBSWVRZVQ2NXF4Q1dBNnFtdkpNVkJQTUFvQnZjdl9GLXJvWUcxbDFiekYwXy02TlFLMW5sdUs0c1FPQjlwLWtfdUNlU19wS3RXQkxYWFZIVkRNYWhHT1N5VzZQb1lWc1NZcV9vVmwySHRyU3pOblNyQkZ1TzI?oc=5",
-     "fuente": "Notimérica",
+     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
+     "fuente": "Infobae",
      "resumen": "",
-     "fecha": "2026-12-04T17:01:26+01:00",
+     "fecha": "2026-12-04T09:00:00+01:00",
      "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
-     "fuente": "RTVE",
-     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
-     "fecha": "2026-12-03T12:05:00+01:00",
-     "fecha_txt": "3 dic"
     },
     {
      "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
@@ -279,14 +279,6 @@
      "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
      "fecha": "2026-12-03T03:56:00+01:00",
      "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Red Eléctrica avisa de posibles episodios de escasez este invierno: qué supone para el riesgo de apagón",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWpPVHA2S2J6dmtSaFRtal9vbHJrUVV2X050cmJ2THdYQ0dvNEUtTXh1X3lGWFllVmQ2bUxJYTVma1VMYjBCcW1CMU5ENDlvSVRpOVJ5ZUwxeDhxNmU2WHMwODVIaFJHMVV0OE9UQVA0eERLVFE3RV90SEZoZTlzSQ?oc=5",
-     "fuente": "TarifaLuzHora",
-     "resumen": "",
-     "fecha": "2026-11-25T09:00:00+01:00",
-     "fecha_txt": "25 nov"
     }
    ]
   }
