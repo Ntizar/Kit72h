@@ -109,3 +109,5 @@
 | 2026-12-14 | cómo calentar la casa sin electricidad | guia | propuesto | Top score 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); revamp imposible (>800). Sin pieza nueva de frio. |
 | 2026-12-14 | publicador-desactivado | incidencia | propuesto | kit72h-publicador enabled=False desde 9-dic: entrada del 10-dic (coche-si-nieva, 1101 pal) sigue 404. Requiere resume del cron por David. |
 | 2026-12-14 | que-llevar-en-el-coche-si-nieva | guia | encolado | Se mantiene _entrada.json del 10-dic intacta (1101 pal, 4 fuentes); 404 por publicador apagado, no por el texto. |
+| 2026-12-15 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 pero duplica calentar-casa-sin-electricidad-invierno (1470 pal) y el revamp no cabe; sin ejecutable >=55 hoy |
+| 2026-12-15 | que-llevar-en-el-coche-si-nieva | guia | encolado | Se mantiene _entrada.json del 10-dic (1101 pal, 4 fuentes); sigue 404, publicador con Next run 10-dic (6 dias parado) |
