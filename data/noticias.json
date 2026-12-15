@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-15T04:10:39+01:00",
+  "actualizado": "2026-12-15T07:10:43+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "inundaciones/google/riada desbordamiento río: HTTPError; apagones/google/apagón España: HTTPError"
  },
  "temas": [
   {
@@ -87,7 +87,7 @@
      "url": "https://www.elconfidencialdigital.com/defensa/ume-condecora-16-militares-labor-inundaciones-incendios/202612141816141510643.html",
      "fuente": "Confidencial Digital",
      "resumen": "Conoce cómo la UME ha reconocido a 16 militares por intervenir en inundaciones e incendios y qué condecoraciones recibieron en el acto de Torrejón.",
-     "fecha": "2026-12-14T11:17:00+01:00",
+     "fecha": "2026-12-14T22:00:00+01:00",
      "fecha_txt": "14 dic"
     },
     {
@@ -96,14 +96,6 @@
      "fuente": "DW.com",
      "resumen": "",
      "fecha": "2026-12-14T05:54:54+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "La herida del incendio de Burgohondo: «Décadas» para recuperar y «si todo va bien, el año que viene puede haber cierta regeneración»",
-     "url": "https://www.abc.es/espana/castilla-leon/herida-incendio-burgohondo-decadas-recuperar-bien-ano-20261213094118-nt.html",
-     "fuente": "ABC",
-     "resumen": "Tras arrasar más de 37.800 hectáreas en la provincia de Ávila, el que ya es uno de los mayores fuegos de la historia ha dejado tras de sí un paisaje negro ante el que los ingenieros de Montes inciden ...",
-     "fecha": "2026-12-14T01:42:00+01:00",
      "fecha_txt": "14 dic"
     },
     {
@@ -145,6 +137,14 @@
      "resumen": "",
      "fecha": "2026-12-10T10:36:48+01:00",
      "fecha_txt": "10 dic"
+    },
+    {
+     "titulo": "España suma 284.828 hectáreas quemadas, 66.500 menos que en 2025, con cuatro fuegos activos",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZVlaRFpsOHlta3ViMHI4d1BzMVQ2LWxfWEZzRkdiRkstaVQxVFRvWjZSc2tOMTNfeXk0QjNjeTkydXlZUklldmdRNjRtLW8yNGp5dFNfQVl5VlNrdXJBVVFDcUk2UW5teXlaQzAxb1BxMkd1SmROTHlIaUpmTVZTdEZYdC12cFh5SG1KdjF2Z3l2eDBWUjVYdUhsVl81Yjd5UDYxeTJSUm10SHY3RG9aY3FWalNTVC1scWN6b1U4YjhZNGlyYXJOSTFJZ1V5NVpNMlRRUtIB2gFBVV95cUxNal9kU0FlLTAya241dG1TaG5WZXpmbVVNcEY5YTZWaGhtVkhEWnlpb3hVN3hPdlMzZnRzWXNxRVJtWHo4emFyOENDSzVBTk1XSWhFdzZ6cm5hSjZQdlNEQ2gwWmFCNFhWemtDYmxVY2tNM1d6TzhEUDM5OVZsN2htVk9uSzlmZVZUYWtxeXFVdEZtMXZnREp6b0pxbkI2cFlSeUtJSHdkOGZJMjhYUnBGN3JUd3NVUXZVWDlWd3pqa1hPUDNFZ1lDaE5RN21KODZxeVFueVhqWWF1dw?oc=5",
+     "fuente": "EcoAvant.com",
+     "resumen": "",
+     "fecha": "2026-12-09T21:31:48+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -225,22 +225,6 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
-     "fuente": "101TV",
-     "resumen": "",
-     "fecha": "2026-12-14T08:11:00+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Las ciudades de Colombia que están en riesgo de apagón por bajas en el suministro eléctrico",
-     "url": "https://www.msn.com/es-co/noticias/other/las-ciudades-de-colombia-que-est%C3%A1n-en-riesgo-de-apag%C3%B3n-por-bajas-en-el-suministro-el%C3%A9ctrico/ar-AA2jvWIo",
-     "fuente": "El Tiempo on MSN",
-     "resumen": "Las alertas incluyen zonas de Bogotá, Meta, Chocó, Cauca, Nariño y departamentos de la región Caribe, como Bolívar, Córdoba y Atlántico.",
-     "fecha": "2026-12-14T06:44:50+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
      "fuente": "OkDiario",
@@ -250,27 +234,11 @@
     },
     {
      "titulo": "Caída mundial de WhatsApp, Instagram y Facebook: más de dos horas sin servicio en España",
-     "url": "https://www.que.es/2026/12/14/caida-whatsapp-instagram-facebook-espana/",
-     "fuente": "Diario Que!",
-     "resumen": "WhatsApp, Instagram y Facebook han estado más de dos horas caídos en todo el mundo, también en España, y Muse, la IA de Meta, se ha sumado al apagón.",
-     "fecha": "2026-12-13T23:00:00+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "En 1935 Ricobayo arrancó con 100 MW y mandaba luz al norte de España: 90 años después, con más del triple de potencia, fue la central que ayudó a sacar a España del apagón de abril de 2025",
-     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPSDBoNVlBVGhsR2l3UkJlWl9tTG5wbXlFTjBhTzB4SFNZb0JzQlFBdUZqMU1CX21hWUhnSERGT04ydkh5UHAyenkyXzhIU2pabURZbkppZ2h4VTA5OEEtQXk0OGE1TU05Z0xwcXJCVjV3bjMtQ3YzTmZaZUdWZEMwTWxDVTY5aUVPdTF1eThHRDBGZl9MX29tR19HMmNteXpRd1FtMllhYWttNTlCSEFoMGpiSXJOODBaWEdvTm12eGlpSmtyUzN3cGplOHJBQUNIQmo2X3E5Q21KNVRVTGc2d3RNNm1DZk8xOGQtUl95WmNHMkZDajdQZmlJczBkS1FiLUxCZGtLNXU3VDdHY1NtU2pQVTZPTUFzT0FOYU9XT3lGREJjdlhmdTlTT1ZJd25RRHEyaGR2UjdjbEhIYllpZXRONW_SAcoCQVVfeXFMTkR0cWlGOW1iQ01yenRUTnV3NGhrRFNVTHl4TlNOQTVpT1FSbllJRFZrWUNBT2lscng3NEYtOUJMRmlOZ0h5cE8tRElXVFljamQ1WUNCRXRqY1NwN1p5cEJEdE1wNnJ3b1djVUxSelM2X2Z3Q2pneE5lNTB4WlFORnVfOVFydVFGN040dU1kcWlQQUh5WVJ2eFdFd2FJelRxX2ZwYzZDTXh2Tm5XMmNkdVlLcE45NkhmeFVNeDRFRG8tWDdWYUp1czE2ZHJQOVpPMnFnUHRxTHRja3VkV1E0Q1JXZzJIWWVDMEtKODA1MVFnVWdnS3BjZGtCdkE3SngtRDZhQXJzRlJBYmgwcHdRODQ1M2F3dGRDVnNCU0hiUWEzajBUZWRvTEY5Mnc3YXFUOE85QjFkYWVudXFPQ2NBNWxWa2xHMi05NFdB?oc=5",
-     "fuente": "Vozpopuli",
-     "resumen": "",
-     "fecha": "2026-12-10T10:00:00+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
-     "titulo": "Endesa acusa a Red Eléctrica de un conflicto de interés tras el apagón de Ceuta",
-     "url": "https://www.elconfidencial.com/empresas/2026-12-10/endesa-acusa-red-electrica-conflicto-de-interes-apagon-ceuta_4481547/",
-     "fuente": "El Confidencial",
-     "resumen": "La eléctrica cuestiona el doble papel como transportista y operador del sistema. Su foco está en retraso de la interconexión con la Península ...",
-     "fecha": "2026-12-10T07:55:00+01:00",
-     "fecha_txt": "10 dic"
+     "url": "https://www.msn.com/es-es/noticias/otras/ca%C3%ADda-mundial-de-whatsapp-instagram-y-facebook-m%C3%A1s-de-dos-horas-sin-servicio-en-espa%C3%B1a/ar-AA2jw3HE",
+     "fuente": "Diario Que! on MSN",
+     "resumen": "WhatsApp, Instagram y Facebook han estado más de dos horas caídos en todo el mundo, también en España, y Muse, la IA de Meta, se ha sumado al apagón. La entrada Caída mundial de WhatsApp, Instagram y ...",
+     "fecha": "2026-12-14T05:23:45+01:00",
+     "fecha_txt": "14 dic"
     },
     {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
@@ -287,6 +255,38 @@
      "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
      "fecha": "2026-12-09T10:30:00+01:00",
      "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS28zSlEtRXp2OG02b0h1YmpTSllXbnYwcThWX0JpOXdxOHFQX090MkF2ZWFXRURrYzRZX3d0TXRPMWhzR25ReWdFR3FPNTNjWFBiZnZWSnk5X19hMEl2TkdBLXU2UURGb050c2dlU0Y1b0ZReURiWjFRTDdBSWVRZVQ2NXF4Q1dBNnFtdkpNVkJQTUFvQnZjdl9GLXJvWUcxbDFiekYwXy02TlFLMW5sdUs0c1FPQjlwLWtfdUNlU19wS3RXQkxYWFZIVkRNYWhHT1N5VzZQb1lWc1NZcV9vVmwySHRyU3pOblNyQkZ1TzI?oc=5",
+     "fuente": "Notimérica",
+     "resumen": "",
+     "fecha": "2026-12-04T17:01:26+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
+     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
+     "fuente": "RTVE",
+     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
+     "fecha": "2026-12-03T12:05:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor, la presidenta que logró resistir al frente de Red Eléctrica pese al apagón",
+     "url": "https://theobjective.com/economia/energia/2026-12-03/beatriz-corredor-resistir-red-electrica-apagon/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "La presidenta de Red Eléctrica, Beatriz Corredor, ha pedido volver a su puesto como registradora de la propiedad. Una decisión que ha tomado después de la ...",
+     "fecha": "2026-12-03T03:56:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Red Eléctrica avisa de posibles episodios de escasez este invierno: qué supone para el riesgo de apagón",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTWpPVHA2S2J6dmtSaFRtal9vbHJrUVV2X050cmJ2THdYQ0dvNEUtTXh1X3lGWFllVmQ2bUxJYTVma1VMYjBCcW1CMU5ENDlvSVRpOVJ5ZUwxeDhxNmU2WHMwODVIaFJHMVV0OE9UQVA0eERLVFE3RV90SEZoZTlzSQ?oc=5",
+     "fuente": "TarifaLuzHora",
+     "resumen": "",
+     "fecha": "2026-11-25T09:00:00+01:00",
+     "fecha_txt": "25 nov"
     }
    ]
   }
