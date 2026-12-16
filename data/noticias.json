@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-15T22:10:39+01:00",
+  "actualizado": "2026-12-16T01:10:39+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -12,19 +12,19 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
+     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
+     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
+     "fuente": "El Confidencial",
+     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
+     "fecha": "2026-12-15T09:12:00+01:00",
+     "fecha_txt": "15 dic"
+    },
+    {
      "titulo": "El Servicio de Urgencias Canario hace un llamamiento urgente para donar sangre y reforzar las reservas de los hospitales",
      "url": "https://www.msn.com/es-es/noticias/other/el-servicio-de-urgencias-canario-hace-un-llamamiento-urgente-para-donar-sangre-y-reforzar-las-reservas-de-los-hospitales/ar-AA2jB3Xn",
      "fuente": "Europa Press on MSN",
      "resumen": "LAS PALMAS DE GRAN CANARIA, 15 (EUROPA PRESS) La Dirección General de Hemodonación y Hemoterapia del Servicio Canario de la Salud (SCS) ha hecho un llamamiento urgente a la población para que acuda a ...",
      "fecha": "2026-12-15T08:21:51+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
-     "url": "https://www.infosalus.com/asistencia/noticia-menos-mitad-poblacion-cree-espana-preparada-responder-nuevas-amenazas-sanitarias-20261215131234.html",
-     "fuente": "Infosalus",
-     "resumen": "El 57,1 por ciento de la población considera probable otra pandemia o emergencia sanitaria importante en los próximos 20 años, pero menos de la mitad (46,5%) cree que España está suficientemente ...",
-     "fecha": "2026-12-15T06:12:00+01:00",
      "fecha_txt": "15 dic"
     },
     {
