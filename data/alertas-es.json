@@ -2,12 +2,12 @@
  "meta": {
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-  "elaborado": "20261216175030",
-  "actualizado": "2026-12-16T19:10:45+01:00",
+  "elaborado": "20261216215634",
+  "actualizado": "2026-12-16T23:12:55+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20261216175030_penbal_20261216CET_1797444000.geojson"
+   "r_D+0_20261216215634_penbal_20261216CET_1797458520.geojson"
   ]
  },
  "resumen": {
@@ -3430,8 +3430,8 @@
     "properties": {
      "zona": "Litoral de Huelva",
      "provincia": "",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
      "avisos": []
     },
     "geometry": {

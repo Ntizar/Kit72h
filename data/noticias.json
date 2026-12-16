@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-16T19:10:30+01:00",
+  "actualizado": "2026-12-16T23:12:42+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Nueva Zelanda pidió a la población prepararse para ciberataques: dinero en efectivo, alimentos y documentos impresos",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdHBRN3RjNTExdjdXN05KWWljdTBLaWhrU2gyRk1VbnFFLXBIVzNpQ0NWS0VGb0VzXzg1b0hyQkNEd2dfMEhhNVpFVzlLUVQwVElWeVlmdC02VmlqeFJic2pfNVU0WEVCdUMtNkVRdUV4WmwtRUNydTRJUmMyUDVDSEkyNC03eEdCVFFLM3RZNlVUTV83S21pR25PQ1hoQ3cyRm1rSGE1Y0dvZTIxemFoZkROZmRsWmNPODlXVWtqZEV6VXhoSmtoVjNLUm9nak5FQ2NrS2FncjI5YTFUbVlpMDU3QmhrT25BX0pfdEV6V2xCdnREQzc00gGSAkFVX3lxTE05X1VEQmM3RVM2aTVabnNCVndvRmpuTjFhZWJsZmZpUmVxdWlsdFo4X1RvdXlFZ2k4eEtRVEFjX0NQVmh2U05YRGIzQkNVaFlwWWl3V3pReGJmOTVmN3hISmYwbmRmaWE4MnY1bjY1Y2FlZHd6V2ExRFY4N3RmNjlZY2U4MmNHck9oRnJLMXdURU1ONUVBSWhEd1JMTFhoZHFyMHlTMDNmOEMxMzBCbmp1V25MdDlwZzE1RjFoNW5adVVJZHFUMnZhMXVsNlNuc21qM3VNYUpjSzZUdHpTdGNNVlhaNDJ5UjJiRWpENlcza2padnF0VVZpT0RvM3hsdjlBUVNEVHMtNUlaVm9JTTAzZ1E?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-16T12:12:00+01:00",
+     "fecha_txt": "16 dic"
+    },
     {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
@@ -28,20 +36,20 @@
      "fecha_txt": "15 dic"
     },
     {
-     "titulo": "El Servicio de Urgencias Canario hace un llamamiento urgente para donar sangre y reforzar las reservas de los hospitales",
-     "url": "https://www.msn.com/es-es/noticias/other/el-servicio-de-urgencias-canario-hace-un-llamamiento-urgente-para-donar-sangre-y-reforzar-las-reservas-de-los-hospitales/ar-AA2jB3Xn",
-     "fuente": "Europa Press on MSN",
-     "resumen": "LAS PALMAS DE GRAN CANARIA, 15 (EUROPA PRESS) La Dirección General de Hemodonación y Hemoterapia del Servicio Canario de la Salud (SCS) ha hecho un llamamiento urgente a la población para que acuda a ...",
-     "fecha": "2026-12-15T08:21:51+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
      "titulo": "Mejor kit de emergencia para casa: guía de compra",
      "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
      "fuente": "El Pespunte",
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
+    },
+    {
+     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
+     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
+     "fuente": "ABC",
+     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
+     "fecha": "2026-12-10T11:39:00+01:00",
+     "fecha_txt": "10 dic"
     },
     {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-06T13:31:38+01:00",
      "fecha_txt": "6 dic"
-    },
-    {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUFdRemxtbkt3QVRmM1pkVmZ5RXNTQWtVZ0F3TV9lWi0za3FCLWpjVzRGQU8zTEtCS0dzWDJ6RUdYUU5wVEkwMHFzRXJXT19ycVRfemY0Q3E4RGVjOHJ2alV3ZUdPS1Y1bzN3NF9wOWFvRjZwM1dNUW5JRGdfVXE2OWFnUTZuOWRiNE5WaUVwWmZCLWpPYV9aY0JvSkVsenYtbzBOc3MtaEw1LWNDdEtPY2VuUzFFcnlaVXBkMGdPUWRDOGtlRnN0dzY1Rl9uLTjSAdQBQVVfeXFMTUNrNHc2NTlkTjVGU2F0WlpIRi0wSnFMRW1yQ3NvUTg2ZHlRQmJGaXRFb0o0bUYwOEd6UXJOTHRwc0E5T1g5c1ZUanVoMWFRdllyUDRPanNreVJrd3ZSQkdhWkhNNFEtc2tvb3oxOUU4TXZCSjBCVmVoLXdaUHdVeWRibVZ2aU03TGYtcGZsWWV1RURUTWF2ME1XTzZtdkJWNldBOUUxdzdlNS1JMEhidmhXeTRHdnliQXNMWWxhNkFGZklFNkh5MnNrZHRuTUhRVjhyVnA?oc=5",
-     "fuente": "Si San Juan",
-     "resumen": "",
-     "fecha": "2026-12-05T09:00:00+01:00",
-     "fecha_txt": "5 dic"
     }
    ]
   },
@@ -107,6 +107,14 @@
      "fecha_txt": "16 dic"
     },
     {
+     "titulo": "Emisiones por incendios: mínimo mundial y España, segunda peor",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWpMb1NBcDV0b3l1b1M3RzRHRUJxVDZyWTdxSnY2OS1YN2M4ajd3cUVVWUo1YnpFN256U2hRelBXQy1Ca2ppZnkwUlF3dFF4Sld2eDNRYVUwU3ZONG1iMGtGRFZlMnN5TXBEMTNya1pDNlRmZDd6eWhqTWNlcTdNcHBDT2MwMjJtQlVMdGtIVlNMc2JpeUdQOUU1aVc?oc=5",
+     "fuente": "ECOticias.com",
+     "resumen": "",
+     "fecha": "2026-12-16T09:08:53+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "En 2026 el mundo registra el nivel más bajo de emisiones por fuego, España alcanza su segundo máximo",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcTNUNVVYbVVNUzBNZmxZOUt1VDNRVXFiMzg2WW1vMzJMeGI4R2Zvd09aS1F3SmdfMWhQQXBHT1p4d3VXT1RoUVdmNVo1MFlaQjJjVDkxaC02NEdKTmdaTEFlTk9MT2RDdzVsMTNfUEllWkZya0Z0MkNsRV9WZjA3Q1ZTWXRWNlk1ZGxZWnk3V01UdDZUTkxjUVk5b2ZKdDZTNk1HbFd5WThValNuY3VHalZwUE5jWkFTUnlXblFBc0pIU015TEMxS1g5c29CYktBRG5UY3lKZkVaT1NMS1prRHdOcVF4MHl5c2E4dmln0gHzAUFVX3lxTE12djFYenhuZnE0VjFHNTdic2hCVEZ4U241Vm9hX2RhUkF5YTdWMDdYRzdfMVFVYnhNNUNENkFSTTJpV0Utd2p6eDFhdnByeWNDNUppWlJ6d1RrVmdBWFhOckwzMXBKVDZ0Skh5eEtjb0FpU2xxNU9wektiTmlZYVFZdzNEY3lkWUpBNzdiSXFDbDNXV09qdWt0Zk00OThuR3g4a3JucVZVTzM4TU1UMEpYMFJHb2dmS19oY3IyZEc4NTZ2MF9tRFFGLWJ5YTh0U1ltRlZVRUM1VWJ5RnVvdmFvam83cVBRN2g2TFBRN041Rmh4NA?oc=5",
      "fuente": "Diario en Positivo",
@@ -137,14 +145,6 @@
      "resumen": "Castilla y León registra más de 1.700 incendios forestales y confirma que ocho de los diez grandes fuegos tuvieron su origen en la actividad humana.",
      "fecha": "2026-12-16T01:49:00+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "La UME condecora en Torrejón de Ardoz a 16 militares por sus intervenciones en inundaciones, incendios y emergencias internacionales",
-     "url": "https://www.elconfidencialdigital.com/defensa/ume-condecora-16-militares-labor-inundaciones-incendios/202612141816141510643.html",
-     "fuente": "Confidencial Digital",
-     "resumen": "Conoce cómo la UME ha reconocido a 16 militares por intervenir en inundaciones e incendios y qué condecoraciones recibieron en el acto de Torrejón.",
-     "fecha": "2026-12-14T22:00:00+01:00",
-     "fecha_txt": "14 dic"
     }
    ]
   },
@@ -153,6 +153,22 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA",
+     "url": "https://www.moncloa.com/2026/12/16/supremo-consell-es-alert-dana-3488173/",
+     "fuente": "Moncloa",
+     "resumen": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA y revoca el aval del TSJCV.",
+     "fecha": "2026-12-16T11:11:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-16T09:22:05+01:00",
+     "fecha_txt": "16 dic"
+    },
     {
      "titulo": "Asturias necesita 3.139 millones para blindarse frente a sequías e inundaciones, según los expertos en infraestructuras",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVR4SHl4cjY1ZTNUdFVzdUJmWFRsV1pXcXlYY1Y1TTdCTEVBVGFxdnk4VHRGdkptOEZiaTVVTTdqdktEX0twTEVmeFRBZmJ2eFpDTWwxWEFuLUhKbG9POXdKaDhvR0pkZ2RnN2YxSlpIb3BHUDQ5SkhPdU1TeVZDVGFCT2VqX0pPRWJzRnlTQdIBlAFBVV95cUxOdTZ4clVwQktwaUdvUm5adjdMZWFFUXg0eTZpTXlfUS01UWw4bk4zWklNcktFemNJVFppb2hFNkhqZUVTc2Q1N0RSS0xzeWlJbVl0bGNvalBFWUdkQ21SQ0xCZ3FSTkxadWw3QWxGdENpUGNLSm5XbHJaNFhuZXBuVHZyTkN4dFhWd0ozZ2t4dVRDY21s?oc=5",
@@ -167,14 +183,6 @@
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2026-12-13T13:51:11+01:00",
-     "fecha_txt": "13 dic"
-    },
-    {
-     "titulo": "Gobierno de Aragón y CHE inician estudio para prevenir inundaciones en el Huerva",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYU1oZGZpaXdwR0d2aVQ4WXFMZmNZc2pwcnotQVRrLTc4RjR3UG9yaUpvbFFsb2tCY1MyMVBHWmxreF9vZDBrbmgzT0l1dkRiMUJjc0lMWTlRSHowb2Nrc2tXSHZkS2ZNQ2RzUUZJZnJTQXFDM1QxZzY5Ul9kbWptdW9ra2RXYS1Pb0RUS3h1dUJDamFCSjUwMkxKMDlPNTA3QlpGYnBWb2piQ1U?oc=5",
-     "fuente": "Espacio Diario",
-     "resumen": "",
-     "fecha": "2026-12-13T03:31:21+01:00",
      "fecha_txt": "13 dic"
     },
     {
@@ -208,14 +216,6 @@
      "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
      "fecha": "2026-12-04T00:42:00+01:00",
      "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
-     "fuente": "eComercio Agrario",
-     "resumen": "",
-     "fecha": "2026-12-03T09:05:17+01:00",
-     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -265,14 +265,6 @@
      "fecha_txt": "14 dic"
     },
     {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
-     "resumen": "",
-     "fecha": "2026-12-09T15:07:58+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
      "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
      "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
      "fuente": "Estrella Digital",
@@ -281,12 +273,20 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-04T09:00:00+01:00",
-     "fecha_txt": "4 dic"
+     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
+     "url": "https://www.msn.com/es-es/noticias/otras/la-transici%C3%B3n-energ%C3%A9tica-podr%C3%ADa-aumentar-el-riesgo-de-apagones-en-europa-seg%C3%BAn-un-estudio/ar-AA2jcB8D",
+     "fuente": "El Periódico on MSN",
+     "resumen": "La expansión de las energías renovables puede comprometer la estabilidad de la red eléctrica si no se modernizan las infraestructuras: los expertos calculan que serían necesarios hasta 2.500 millones ...",
+     "fecha": "2026-12-09T08:08:00+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
+     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
+     "fuente": "RTVE",
+     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
+     "fecha": "2026-12-03T12:05:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   }
