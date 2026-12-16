@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-16T01:10:39+01:00",
+  "actualizado": "2026-12-16T04:10:39+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
-     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
-     "fuente": "El Confidencial",
-     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
-     "fecha": "2026-12-15T09:12:00+01:00",
-     "fecha_txt": "15 dic"
-    },
     {
      "titulo": "El Servicio de Urgencias Canario hace un llamamiento urgente para donar sangre y reforzar las reservas de los hospitales",
      "url": "https://www.msn.com/es-es/noticias/other/el-servicio-de-urgencias-canario-hace-un-llamamiento-urgente-para-donar-sangre-y-reforzar-las-reservas-de-los-hospitales/ar-AA2jB3Xn",
@@ -34,14 +26,6 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
-     "fuente": "Tiempo de San Juan",
-     "resumen": "",
-     "fecha": "2026-12-08T14:24:00+01:00",
-     "fecha_txt": "8 dic"
     },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
@@ -66,6 +50,22 @@
      "resumen": "",
      "fecha": "2026-12-06T13:31:38+01:00",
      "fecha_txt": "6 dic"
+    },
+    {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ2s0dzY1OWRONUZTYXRaWkhGLTBKcUxFbXJDc29RODZkeVFCYkZpdEVvSjRtRjA4R3pRck5MdHBzQTlPWDlzVlRqdWgxYVF2WXJQNE9qc2t5Umt3dlJCR2FaSE00US1za29vejE5RThNdkJKMEJWZWgtd1pQd1V5ZGJtVnZpTTdMZi1wZmxZZXVFRFRNYXYwTVdPNm12QlY2V0E5RTF3N2U1LUkwSGJ2aFd5NEd2eWJBc0xZbGE2QUZmSUU2SHkyc2tkdG5NSFFWOHJWcNIB1AFBVV95cUxNQ2s0dzY1OWRONUZTYXRaWkhGLTBKcUxFbXJDc29RODZkeVFCYkZpdEVvSjRtRjA4R3pRck5MdHBzQTlPWDlzVlRqdWgxYVF2WXJQNE9qc2t5Umt3dlJCR2FaSE00US1za29vejE5RThNdkJKMEJWZWgtd1pQd1V5ZGJtVnZpTTdMZi1wZmxZZXVFRFRNYXYwTVdPNm12QlY2V0E5RTF3N2U1LUkwSGJ2aFd5NEd2eWJBc0xZbGE2QUZmSUU2SHkyc2tkdG5NSFFWOHJWcA?oc=5",
+     "fuente": "Si San Juan",
+     "resumen": "",
+     "fecha": "2026-12-04T17:57:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas | El Colombiano",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEN0VlpIMnFvUExIdnkzOE9tOGpjMWNXWkVkSjR6UmNSVkpZM0dxTHhMM3lXcElPemx5X1R1b0lJYURReVI4bFRia1JNbzQtZ1gxa2FPRHRobUx4UkF0QVNRVHNiYVROc1d6QUtaUnZVQ1A3UnktUXVjVThKR1hHRi1wcHY5MTNTcXI1RzNVdWtIb3JTQVYyWERyODBCZ3NXQThpSjRfU1VJTVJYWXEwQdIBtgFBVV95cUxNVVpVelhvNEVpcXlrdHB1dE1teWg1VGd5ZEJ6SzR2SVd4UDFJQXNzVW9ueHdoNy1ZUFBjY0xnU3BtbmYzLTBUSUhyeVowd3NXVlQ4Z0JwYnJKb0dBZXFVMk1rT3d3QjRmRGstUkwyNVdsdTV6UkUyMHNBeVVzQkd6S0EyaWxFTS1hM1BTV1V6MWEzbE9IUWR4UC1JWEFXVk9YOE1wU0pONWdLYS1FaEV1SzVJOVlEQQ?oc=5",
+     "fuente": "El Colombiano",
+     "resumen": "",
+     "fecha": "2026-11-30T21:40:58+01:00",
+     "fecha_txt": "30 nov"
     },
     {
      "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
