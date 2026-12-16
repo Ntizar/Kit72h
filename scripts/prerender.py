@@ -55,11 +55,26 @@ from mercados import (  # noqa: E402  (import tras fijar la raíz)
 
 def encontrar_chrome():
     import os
+
+    def _libs():
+        # Ubuntu 24.04 sin root: las libs de Chrome (libatk, etc.) viven extraídas en
+        # ~/.chrome-libs. Se aplican SIEMPRE, también al chrome que esté en el PATH
+        # (~/.local/bin/google-chrome): sin esto el binario muere con «libatk-1.0.so.0»
+        # y --dump-dom devuelve vacío (16-dic-2026).
+        libs = os.path.expanduser("~/.chrome-libs")
+        if os.path.isdir(libs):
+            extra = f"{libs}/usr/lib/x86_64-linux-gnu:{libs}/lib/x86_64-linux-gnu"
+            actual = os.environ.get("LD_LIBRARY_PATH", "")
+            if extra not in actual:
+                os.environ["LD_LIBRARY_PATH"] = f"{extra}:{actual}" if actual else extra
+
     cand = os.environ.get("CHROME_BIN")
     if cand:
+        _libs()
         return cand
     w = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
     if w:
+        _libs()
         return w
     # VM NaN (sin root): chromium de playwright + librerías extraídas en ~/.chrome-libs.
     import glob as _glob
