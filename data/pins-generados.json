@@ -1,8 +1,8 @@
 {
   "meta": {
-    "ultima_generacion": "2026-12-14",
-    "total": 99,
-    "png_total": 99
+    "ultima_generacion": "2026-12-16",
+    "total": 100,
+    "png_total": 100
   },
   "pins": [
     {
@@ -895,6 +895,15 @@
       "emoji": "📖",
       "pin": "pin-blog-mejor-manta-termica-emergencia.html",
       "png": "png/pin-blog-mejor-manta-termica-emergencia.png"
+    },
+    {
+      "slug": "pin-blog-que-llevar-en-el-coche-si-nieva",
+      "tipo": "blog",
+      "titulo": "Qué llevar en el coche si nieva: la lista que de verdad sirve",
+      "url": "https://kit72h.com/blog/que-llevar-en-el-coche-si-nieva/",
+      "emoji": "📖",
+      "pin": "pin-blog-que-llevar-en-el-coche-si-nieva.html",
+      "png": "png/pin-blog-que-llevar-en-el-coche-si-nieva.png"
     }
   ]
 }
