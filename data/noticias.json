@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-17T04:10:31+01:00",
+  "actualizado": "2026-12-17T07:10:31+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/bing/provisiones emergencia gobierno: HTTPError; provisiones/bing/kit de emergencia 72 horas: HTTPError; provisiones/bing/preparación civil 72 horas hogares: HTTPError; provisiones/bing/reservas de emergencia población: HTTPError; incendios/bing/incendio forestal España: HTTPError; incendios/bing/incendio activo evacuados: HTTPError; incendios/bing/incendios hectáreas quemadas España: HTTPError; inundaciones/bing/inundaciones España: HTTPError; inundaciones/bing/dana inundación España: HTTPError; inundaciones/bing/riada desbordamiento río: HTTPError; apagones/bing/apagón España: HTTPError; apagones/bing/corte de luz España: HTTPError; apagones/bing/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -20,12 +20,28 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
-     "fuente": "Tiempo de San Juan",
-     "resumen": "",
-     "fecha": "2026-12-08T14:24:00+01:00",
-     "fecha_txt": "8 dic"
+     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
+     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
+     "fuente": "El Confidencial",
+     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
+     "fecha": "2026-12-15T09:12:00+01:00",
+     "fecha_txt": "15 dic"
+    },
+    {
+     "titulo": "Mejor kit de emergencia para casa: guía de compra",
+     "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
+     "fuente": "El Pespunte",
+     "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
+     "fecha": "2026-12-11T09:45:00+01:00",
+     "fecha_txt": "11 dic"
+    },
+    {
+     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
+     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
+     "fuente": "ABC",
+     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
+     "fecha": "2026-12-10T11:39:00+01:00",
+     "fecha_txt": "10 dic"
     },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
@@ -40,7 +56,7 @@
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
      "fuente": "Debate",
      "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha": "2026-12-07T17:44:18+01:00",
      "fecha_txt": "7 dic"
     },
     {
@@ -57,22 +73,6 @@
      "fuente": "El Colombiano",
      "resumen": "",
      "fecha": "2026-11-30T21:40:58+01:00",
-     "fecha_txt": "30 nov"
-    },
-    {
-     "titulo": "Los 5 ítems que FEMA recomienda para tu kit de emergencia ante un terremoto",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHM2NlpveFZTYjZpU2NvWlkyQ3V3MDhySnQ5SUpCVk9SQmFzTF9FbDduX040WHVJWEZBT213MnBLUUNmVldVYVFWWmpRQWFXU1h4WXVMd2hxT2p5a3lic0ZJQ0VDMnp6UjlkU2xudlRzQjFUbVdyQ1JEcmdIWlNzcHZXRWFHSGozZ0J4ZHRVLWcwYTBaMzdjWDNjNUFyUU5IeXprV2cwcWpxNGZKVXJBT1puN1NVcE5WTWlrV0tB?oc=5",
-     "fuente": "Claro Sports",
-     "resumen": "",
-     "fecha": "2026-11-30T09:00:00+01:00",
-     "fecha_txt": "30 nov"
-    },
-    {
-     "titulo": "Gobiernos de varios países recomiendan preparar mochilas de emergencia para sobrevivir al menos 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX1NDclhMODUyd0phYTRVNXFocm5LRTh5aG5sbzBjajRDM2FmR1lQdG5mZUc3cnRnLXNiYmxRMThzSlFWQlo3Ti1WeGc0UjJzc1ktVkZkYy1LS1BYdmp1VjlvTUxZVmptbjVVOVBKcFloVkxmT2NFcE5zT2sxRW1zYmZjeUNzcFhISnN4WUJLdnM3UW5GS3p4cHlFbEFnY05VdVJySVViRlRoS2o0amk0cURrNWlXdjBmUXF4VTBNblQ5b1Z1cDExbE9uSXh2eXNnRkN5OXgtd2tjNlBzOUlaOWxlczFYN2Y4NTYw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-11-30T09:00:00+01:00",
      "fecha_txt": "30 nov"
     }
    ]
@@ -139,12 +139,12 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Más de 800 incendios intencionados abrasan 15.000 hectáreas en 2026 en Castilla y León",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPakdka3VQbmwwaEUwWGR0UGx4cGlCamYteU5hUFdERG8zbGFEcTA4MVIwN1I4Mkx1VFY0RVFnRmJoTlBmQjdzNFZYbm5SX3RLTjAydmpscVJzSmpJemlCWURpTV9CYWNWZld2cFEycTlSbGx4c1hUa21KaGI0am1jbHBFTjFQdUVqMnlyc1k0N3VBcndLTDZLSmZJT3ZXVEdNZ3VJZ3VfZlA5Ym00V1k3WWNaTmwxSG1E0gG-AUFVX3lxTFBPdVJVNXdFSk9XODJjUlZhcTc4NVdyNlNURFRvRFMySmI0NlQ3QUlZNmttVFctS19EYzU2R0R3OGd3QzAydEd0ekhkQ2lsWXQ4WjJaX0pOdWx3MHFUUGtGMGZMdUNBUjhmV3o0RjhJcjJ5aC0wZXVKc1ZTYk4ybEVsNDkxVk1KY1ZTY1RvN3BPUXhCd1oxMTUwT1prNE5ad0tFdjJvOGpiU3NMVmo5U0dIS2I3cW5veXhzYjh0dEE?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-13T21:33:43+01:00",
-     "fecha_txt": "13 dic"
+     "titulo": "El mundo registra en 2026 las emisiones por incendios más bajas en 24 años, mientras España alcanza su segundo valor más alto",
+     "url": "https://www.larazon.es/sociedad/mundo-registra-2026-emisiones-incendios-mas-bajas-24-anos-mientras-espana-alcanza-segundo-valor-mas-alto_202612166b22507e5f2d1a5f71421620.html",
+     "fuente": "La Razón",
+     "resumen": "Los incendios elevaron las emisiones en España hasta los 3,5 millones de toneladas de carbono, solo por detrás de los 6,6 millones registrados en 2025, según el informe anual de Copernicus ...",
+     "fecha": "2026-12-16T02:50:00+01:00",
+     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -163,19 +163,43 @@
     },
     {
      "titulo": "Asturias necesita 3.139 millones para blindarse frente a sequías e inundaciones, según los expertos en infraestructuras",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVR4SHl4cjY1ZTNUdFVzdUJmWFRsV1pXcXlYY1Y1TTdCTEVBVGFxdnk4VHRGdkptOEZiaTVVTTdqdktEX0twTEVmeFRBZmJ2eFpDTWwxWEFuLUhKbG9POXdKaDhvR0pkZ2RnN2YxSlpIb3BHUDQ5SkhPdU1TeVZDVGFCT2VqX0pPRWJzRnlTQdIBlAFBVV95cUxOdTZ4clVwQktwaUdvUm5adjdMZWFFUXg0eTZpTXlfUS01UWw4bk4zWklNcktFemNJVFppb2hFNkhqZUVTc2Q1N0RSS0xzeWlJbVl0bGNvalBFWUdkQ21SQ0xCZ3FSTkxadWw3QWxGdENpUGNLSm5XbHJaNFhuZXBuVHZyTkN4dFhWd0ozZ2t4dVRDY21s?oc=5",
+     "url": "https://www.lne.es/asturias/2026/12/15/asturias-necesita-3-139-millones-137506755.html",
      "fuente": "La Nueva España",
-     "resumen": "",
-     "fecha": "2026-12-15T13:03:18+01:00",
+     "resumen": "Un informe de la ingeniería Typsa y la asociación de empresas concesionarias de obras de construcción cifra en 149.256 las personas que viven en zonas inundables de mayor riesgo en la cuenca del Cantá ...",
+     "fecha": "2026-12-15T05:03:00+01:00",
      "fecha_txt": "15 dic"
     },
     {
-     "titulo": "Valencia elaborará un mapa de riesgo de inundaciones calle a calle basado en la dana",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMmZWNXZSOENQMnVhdVVyay1QVlA3MWJ6NUJaVzJpVFdkSEVjbFROdWJiTE9ZOC1xVHV2dVpXQzAtdVBqVUd4SDhMUEdqSnNxS2VuUmlYdmtOQlhyY1RxNDZKbG1pekZWZUNLWi1nNHVvRzl0WlpWb3I5QUgxZVFqcktjeDdHalVQeVFnNTVfd2dPTjhxS2xyLU9Vb2FiaG9IenR1ZlM2X0NtR3FCVWNMZmM2T1VCR3VKQllMQ3IteDVVd0nSAcgBQVVfeXFMT0w5c3N6TTEtSWdsSm5xdjV0Rkt0empqSGhpM0JJa3BhTVNkVTNiZ3lCcEczd2tLZm1PUkVCNHNwLW45Q3FjSVJKRmFSRjZKX2x5N29ubXk5T3ZScGdxdmsyNFRaQzlwM0kxWFpYVXQtSUpTMm05bGM0dzdPS3E0NGlDXzBUMWYyaldrbkwyUnpFYmRfaEdSemdEbC0yUmZiZTF3NHk0a3ZqSHFDcURMcUZFY0VERnlKd2F1S1FHUG4wYV94SGVIaGo?oc=5",
+     "titulo": "La DANA de Valencia expuso el peligro de dejar sin respuesta los bulos en plena emergencia",
+     "url": "https://www.ecoticias.com/medio-ambiente/dana-valencia-expuso-peligro-dejar-sin-respuesta-bulos",
+     "fuente": "Ecoticias",
+     "resumen": "En España hemos vivido, por desgracia, varios episodios consecutivos en los últimos años que ilustran esta realidad. Desde la pandemia de la covid-19 hasta la dana de Valencia de 2024 o los grandes ...",
+     "fecha": "2026-12-10T01:30:00+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
+     "titulo": "Los fenómenos climáticos extremos han costado a España 3.316 euros por habitante desde 1980, la segunda cifra más alta de la UE",
+     "url": "https://www.iagua.es/noticias/redaccion/los-fenomenos-climaticos-extremos-han-costado-a-espana-3-316-euros-por-habitante-desde-1980-la-segunda-cifra-mas-alta-de-la-ue",
+     "fuente": "iAgua",
+     "resumen": "Pérdidas por fenómenos climáticos extremos en España y la UE entre 1980 y 2025, parte asegurada que estima la EEA y pagos del Consorcio por inundaciones.",
+     "fecha": "2026-12-09T06:21:00+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
+     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
      "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-13T13:51:11+01:00",
-     "fecha_txt": "13 dic"
+     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
+     "fecha": "2026-12-04T00:42:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
     },
     {
      "titulo": "La Iglesia Católica en España reza y se moviliza ante graves inundaciones que dejan al menos 95 muertos",
@@ -200,6 +224,14 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
+     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
+     "fuente": "Vozpópuli",
+     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
+     "fecha": "2026-12-16T20:45:00+01:00",
+     "fecha_txt": "16 dic"
+    },
     {
      "titulo": "El apagón 2G podría dejar inmovilizados millones de ascensores en Francia: ¿podría ocurrir lo mismo en España?",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclpaY25ZSjRPNjd0NGcyRGdjb0NkZEZ6R1FuOFY5SmNXaHFhM1hxbldBay1OdmRGN2oxcWl6aVhMcWc1d3kxODRSTEwwMmNHUjhrQWE2Ry1GaG1sRnNzTFdGZmUzZ3BLZDFwcnMyRF92VjZhQmhtdkk5MzBscnFRWkxEUV92VFRMcG0xOVRSWTN5YUd5UlI1dm5UNU96S0JuMUtaYmN1cjBXZldiTVBmWHNYZ0M0Zmo2Q2lHMXdPeU5WV25mUjlCWGVrT0tIWnFrTHNYTDZpeXU4cjZpYm5Hc3d3?oc=5",
@@ -249,20 +281,12 @@
      "fecha_txt": "9 dic"
     },
     {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-04T09:00:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-03T11:39:00+01:00",
-     "fecha_txt": "3 dic"
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   }
