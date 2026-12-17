@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-16T23:12:42+01:00",
+  "actualizado": "2026-12-17T01:10:32+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -52,19 +52,19 @@
      "fecha_txt": "10 dic"
     },
     {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "debate.com.mx",
+     "resumen": "",
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:44:18+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://www.msn.com/es-mx/noticias/other/uni%C3%B3n-europea-prepara-nuevas-medidas-para-2027-y-recomienda-tener-suministros-para-72-horas/ar-AA2j3pLL",
-     "fuente": "Debate on MSN",
-     "resumen": "La Unión Europea propone reforzar la preparación de sus ciudadanos ante emergencias en 2027, incluyendo la recomendación de almacenar agua y alimentos para 72 horas ...",
-     "fecha": "2026-12-07T09:46:00+01:00",
      "fecha_txt": "7 dic"
     },
     {
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Incendios: dramática situación en España y Francia",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
+     "fuente": "DW.com",
+     "resumen": "",
+     "fecha": "2026-12-16T20:43:54+01:00",
+     "fecha_txt": "16 dic"
+    },
     {
      "titulo": "Las emisiones por incendios bajan en el mundo pero España registra su segundo valor más alto",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjVmTnd4VUNvMlo3czB0c0xodWpTOW5tSHFtdFo4aFJ6dXdjSzFtUTBPSl9zX3dYZ1Zsb0ZWTUJ1bktIOWJ2VEhjSWdiZ2FfcGk1a3ZwTW9SMW1ZUWNGeG1qYmNLX3ZqVk1lMDYta1A3RGVldzVCOGRoNVNLeG9CaDBzdV9fc19KT1hfZnJVenNGRE9WRW1xMWp4ZEY0QU8tV0JSWjBPbEdmck9GNzMxTU0zZFo5cE9IdXA1bFNNR2VIZU5pY1FCbzBR0gHPAUFVX3lxTE5QVzdIZUFWMmZsc2NlZ1lXWVJIOGE4WnBKRTRxTm1DVFYtWkNoQkpTcVdZZDM1em5RZDJGaC1pazVFQTNTdXZlRlUyOENWRnIwcFc4Um9WLUtwT0dyNi1ZSXNnbTFkYmItV2xVTjdHN3ZtNW1SMEplYXAyTThiSW1lTEVZVld1ZkQtQWJULVZkaHBCRm9GTVBLTlNmNWVmdVhqSThERE02MmQ5VXpraC1ONVVHQ2dzS1BPbDdMd21iVjk1MG5WQlYwaTlOR3czZw?oc=5",
@@ -137,14 +145,6 @@
      "resumen": "Los incendios elevaron las emisiones en España hasta los 3,5 millones de toneladas de carbono, solo por detrás de los 6,6 millones registrados en 2025, según el informe anual de Copernicus ...",
      "fecha": "2026-12-16T02:50:00+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "La mano humana estuvo detrás de ocho de los diez grandes incendios forestales de Castilla y León en una campaña con más de 1.700 fuegos",
-     "url": "https://www.ecoticias.com/medio-ambiente/mano-humana-detras-grandes-incendios-castilla-leon",
-     "fuente": "Ecoticias",
-     "resumen": "Castilla y León registra más de 1.700 incendios forestales y confirma que ocho de los diez grandes fuegos tuvieron su origen en la actividad humana.",
-     "fecha": "2026-12-16T01:49:00+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -153,14 +153,6 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
-    {
-     "titulo": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA",
-     "url": "https://www.moncloa.com/2026/12/16/supremo-consell-es-alert-dana-3488173/",
-     "fuente": "Moncloa",
-     "resumen": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA y revoca el aval del TSJCV.",
-     "fecha": "2026-12-16T11:11:00+01:00",
-     "fecha_txt": "16 dic"
-    },
     {
      "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
@@ -216,6 +208,14 @@
      "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
      "fecha": "2026-12-04T00:42:00+01:00",
      "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
+     "url": "https://www.marca.com/tiramillas/tiempo/2026/12/03/puente-diciembre-marcado-dana-seran-zonas-afectadas-espana.html",
+     "fuente": "MARCA",
+     "resumen": "La jornada dominical estará marcada por la intensidad de esas precipitaciones y, coincidiendo con el primer festivo del puente, la DANA se desplazará hacia el sur, extendiendo las lluvias a más zonas ...",
+     "fecha": "2026-12-03T00:00:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -224,6 +224,14 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "El apagón 2G podría dejar inmovilizados millones de ascensores en Francia: ¿podría ocurrir lo mismo en España?",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclpaY25ZSjRPNjd0NGcyRGdjb0NkZEZ6R1FuOFY5SmNXaHFhM1hxbldBay1OdmRGN2oxcWl6aVhMcWc1d3kxODRSTEwwMmNHUjhrQWE2Ry1GaG1sRnNzTFdGZmUzZ3BLZDFwcnMyRF92VjZhQmhtdkk5MzBscnFRWkxEUV92VFRMcG0xOVRSWTN5YUd5UlI1dm5UNU96S0JuMUtaYmN1cjBXZldiTVBmWHNYZ0M0Zmo2Q2lHMXdPeU5WV25mUjlCWGVrT0tIWnFrTHNYTDZpeXU4cjZpYm5Hc3d3?oc=5",
+     "fuente": "Computer Hoy",
+     "resumen": "",
+     "fecha": "2026-12-16T06:55:00+01:00",
+     "fecha_txt": "16 dic"
+    },
     {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
@@ -265,28 +273,20 @@
      "fecha_txt": "14 dic"
     },
     {
+     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
+     "fuente": "Levante-EMV",
+     "resumen": "",
+     "fecha": "2026-12-09T15:07:58+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
      "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
      "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
      "fuente": "Estrella Digital",
      "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
      "fecha": "2026-12-09T10:30:00+01:00",
      "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://www.msn.com/es-es/noticias/otras/la-transici%C3%B3n-energ%C3%A9tica-podr%C3%ADa-aumentar-el-riesgo-de-apagones-en-europa-seg%C3%BAn-un-estudio/ar-AA2jcB8D",
-     "fuente": "El Periódico on MSN",
-     "resumen": "La expansión de las energías renovables puede comprometer la estabilidad de la red eléctrica si no se modernizan las infraestructuras: los expertos calculan que serían necesarios hasta 2.500 millones ...",
-     "fecha": "2026-12-09T08:08:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Beatriz Corredor ultima su salida de Red Eléctrica tras pedir su reingreso en el Registro de la Propiedad",
-     "url": "https://www.rtve.es/noticias/20261203/beatriz-corredor-salida-red-electrica-registro-propiedad/17343671.shtml",
-     "fuente": "RTVE",
-     "resumen": "La presidenta de Redeia, Beatriz Corredor, ultima su salida de Red Eléctrica tras haber pedido su reincorporación al Registro de la Propiedad, aunque por ahora continúa al frente de la compañía que ...",
-     "fecha": "2026-12-03T12:05:00+01:00",
-     "fecha_txt": "3 dic"
     }
    ]
   }
