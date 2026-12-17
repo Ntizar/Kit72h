@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-17T10:10:31+01:00",
+  "actualizado": "2026-12-17T13:10:36+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Habitantes de Reservas de San Fermín denuncian emergencia sanitaria por aguas negras: llevan 15 días esperando solución",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcUV0Sk1GLTFXekRTT3Racy03ejRGTXY4OW5SeVB5SC1UUS1BT3ItY2tGbU1NdW1VZTY5TG5SU0UtOG1UZGt1MjhyQWNwT2xxeUVDUFJ5Um0tamRCR3FHd0drRk5jNmpkc3ByVTlOU3dZRVVnY2xkaHE4MVpXb0k3SldyQ2k2dTV3dUhoTWJQdUw2cVV0Sl9yOHpoSlEwT1ZCSjVtQ1Rxai1SdDZocW1PNVg5d2FaQlJzWXNuUnQxZ1MwaWRWOGZj?oc=5",
+     "fuente": "Ecos del Combeima",
+     "resumen": "",
+     "fecha": "2026-12-17T12:11:07+01:00",
+     "fecha_txt": "17 dic"
+    },
     {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-06T13:31:38+01:00",
      "fecha_txt": "6 dic"
-    },
-    {
-     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas | El Colombiano",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEN0VlpIMnFvUExIdnkzOE9tOGpjMWNXWkVkSjR6UmNSVkpZM0dxTHhMM3lXcElPemx5X1R1b0lJYURReVI4bFRia1JNbzQtZ1gxa2FPRHRobUx4UkF0QVNRVHNiYVROc1d6QUtaUnZVQ1A3UnktUXVjVThKR1hHRi1wcHY5MTNTcXI1RzNVdWtIb3JTQVYyWERyODBCZ3NXQThpSjRfU1VJTVJYWXEwQdIBtgFBVV95cUxNVVpVelhvNEVpcXlrdHB1dE1teWg1VGd5ZEJ6SzR2SVd4UDFJQXNzVW9ueHdoNy1ZUFBjY0xnU3BtbmYzLTBUSUhyeVowd3NXVlQ4Z0JwYnJKb0dBZXFVMk1rT3d3QjRmRGstUkwyNVdsdTV6UkUyMHNBeVVzQkd6S0EyaWxFTS1hM1BTV1V6MWEzbE9IUWR4UC1JWEFXVk9YOE1wU0pONWdLYS1FaEV1SzVJOVlEQQ?oc=5",
-     "fuente": "El Colombiano",
-     "resumen": "",
-     "fecha": "2026-11-30T21:40:58+01:00",
-     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -82,6 +82,54 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "España acumula 302.131 hectáreas quemadas, el 42,8% de la UE",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVRESnpvVG1SRHNUNXY1ZXU5cnNkWlNDRHQ1aTRHYTJNOU1yLUhycGswZmlpckQxdGdBZ3pBemhFeHJxWVVmbnRKU3hCemRIME1SN3c5WTVFaHRwV1hQSlZmLUdEclptOTVvbUh2LXNQZy1TWU51OHFYN29RdWdTTDFoWmdidVoyUlNrWdIBkgFBVV95cUxQLVRLV2M4OW9kZkhhUWtoaDlmeG9nOEtQNzRxRm9LMWs2UThJMGdjal8xQWpuMG5WVlEyZE1XUnhydEdXMllFZFp6TEh2SlY0U2VRTU9rZ29pQ0tLTC1DR21tUG1uekI3S0VUYzRvQTZidkIzbUFEN3NQa3N6a3NHU0ZTdkxoOE9uTzFDMFIxOW1xUQ?oc=5",
+     "fuente": "The Objective",
+     "resumen": "",
+     "fecha": "2026-12-17T12:03:02+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "España acumula 302.131 hectáreas quemadas hasta el 16 de diciembre, el 42,8% de toda la UE",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV3RMQTRBM2hqOTV0dGNpa0VoU3pZbDlUaXBGX1BCSlhJajNlTDR3OGg2eVl0R3YwMDVhVXJIcFhmOF84RTJ4M0hmQ1dDTF9NQkk0VE5OczN5UnNpWmdqZzhjRWw3LU56ZGJPUFpCUzZZc3hNRHdBbzhUUEdIZHp2RHRvcnJSQXpOVGZQc0tweWlGbjJENEhVWGs1azRPRDJqXzJUN2haNHVWWklkM0lQNklCLXVtVko4RV9NRU03ZGI4Skdlcl9NaA?oc=5",
+     "fuente": "Europa Press",
+     "resumen": "",
+     "fecha": "2026-12-17T11:20:11+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Validan un método rápido para cartografiar grandes incendios forestales con imágenes del satélite Sentinel-2",
+     "url": "https://ruvid.org/validan-un-metodo-rapido-para-cartografiar-grandes-incendios-forestales-con-imagenes-del-satelite-sentinel-2/",
+     "fuente": "ruvid.org",
+     "resumen": "Un estudio de la Universitat de València (UV) analiza seiscientos grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, Francia e Italia mediante imágenes del satélite Sentinel ...",
+     "fecha": "2026-12-17T04:09:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Los satélites permiten cartografiar casi al instante los daños de grandes incendios",
+     "url": "https://actualidadcastellon.com/danos-incendios-forestales-sentinel-2-mapas/",
+     "fuente": "actualidadcastellon.com",
+     "resumen": "Un estudio de la Universitat de València concluye que las imágenes gratuitas de Sentinel-2 permiten cartografiar rápidamente los daños. La técnica, sin embargo, no ofrece datos fiables en todos los in ...",
+     "fecha": "2026-12-17T03:05:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Un umbral único del satélite Sentinel-2 mapea grandes incendios con alta precisión, pero choca con las nubes y el humo",
+     "url": "https://noticiasciudadanas.com/satelite-sentinel-2-mapea-grandes-incendios/",
+     "fuente": "Noticias Ciudadanas",
+     "resumen": "Un estudio de la Universitat de Valéncia analiza 602 grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, ...",
+     "fecha": "2026-12-17T02:21:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Mínimo mundial de emisiones por incendios en 2026, aunque España registra su segundo valor más alto",
+     "url": "https://www.ecoavant.com/medio-ambiente/emisiones-por-incendios-2026-minimo-mundial-en-24-anos_18012_102.html",
+     "fuente": "EcoAvant",
+     "resumen": "Copernicus cifra en 1.320 Mt C las emisiones globales por incendios en 2026, las más bajas en 24 años, mientras España registra su segundo valor más alto ...",
+     "fecha": "2026-12-17T02:10:00+01:00",
+     "fecha_txt": "17 dic"
+    },
     {
      "titulo": "Incendios: dramática situación en España y Francia",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
@@ -97,54 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-16T11:00:46+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "El mundo registró en 2026 el nivel más bajo de emisiones por fuego, pero España alcanza su segundo valor más alto",
-     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQYU1ERk1oR0FaNGYzanlrVl9rYmFkUDF3Wmo2c0RRaFp3WnhYdEthbURFaWJiTS1uYkVHTUthRW1mR3h3YXpBcFFTbmE3MWJwcDdDNzIwSVRsTmlKdWNhbThjZ3VFRHBUNEhVMi1pTFA2cDJIdVRGQnJpRF9fVmxWRThUaXduU19sOUhTU2ViLUt5OXo5aVd1X1h4UXQwTGdSS0Vkb081cF9wY3EtS3pZYzRDM0R6SXVDUkVMT2ktOE1ZMW45NDJudWJfTFY0M3EtbEQ5Vlg4OTZkNlFya3JPX1dCd3NhOVlVMURqUi1mVkjSAfYBQVVfeXFMTUJnQmY1dEVsMGdpdmllcTYtOG9IYWdqVzMxTmNJYnRLLXB0b2pxVTZmcUtvUVpUMVdPZDVfbV9obGFjSllZb3JLWEptZGZSZ1EwVm5HRnUxQWJJdVJuNHlhZkpSQnJCNEFwanM4dTMtOXBHUU1ZUXRuYXF2OXZ0SE05SDBCeURLUDJyYUxwZDJmT3VQZDVmWEFHbzMycjQyQVY1NkhoVEpaWU4wR19ERUF3V2tLVW90amlkRjVsNFlQd3hYZ05ONlg0emY3T3dhY0NmUVRlMUNqaFNMMzVkU3ZmRFlsV0tSUFVnc3BXanBjcmNMeld3?oc=5",
-     "fuente": "El Debate",
-     "resumen": "",
-     "fecha": "2026-12-16T10:53:25+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "El mundo registra en 2026 el nivel más bajo de emisiones por incendios, mientras España alcanza su segundo valor más alto",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNEt6MkhpdnlsQ3hOZ3luV2RNcVN5NTdBcFB4Tzk1X3dHekc3OW05WlVTTUJVcS1BbzkzSmNzUnpGTlJHVjNhZUtEYTRybjBqbC1wcjRoWGtVSHI0R2g4UllPaDhMRkYwTU5TTXVDRG00dk9NTDQxR1QzcjNkVE1Lb1J1SWZKejB2cUN4bnRmOTVtWThxX1k5SWlpdFFUSXd5S0Q2X05xR3RZQWVILWt6N0QwNjdHaGRYV2p3c0xkY01kU05TTFM5bURRSmg2empMZGZfaTJrZ1NKNXFZSHN4cmY0bjVWTERvbXdSaFBWSHFmd015U3c?oc=5",
-     "fuente": "20 Minutos",
-     "resumen": "",
-     "fecha": "2026-12-16T10:22:52+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Emisiones por incendios: mínimo mundial y España, segunda peor",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWpMb1NBcDV0b3l1b1M3RzRHRUJxVDZyWTdxSnY2OS1YN2M4ajd3cUVVWUo1YnpFN256U2hRelBXQy1Ca2ppZnkwUlF3dFF4Sld2eDNRYVUwU3ZONG1iMGtGRFZlMnN5TXBEMTNya1pDNlRmZDd6eWhqTWNlcTdNcHBDT2MwMjJtQlVMdGtIVlNMc2JpeUdQOUU1aVc?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-16T09:08:53+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "En 2026 el mundo registra el nivel más bajo de emisiones por fuego, España alcanza su segundo máximo",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcTNUNVVYbVVNUzBNZmxZOUt1VDNRVXFiMzg2WW1vMzJMeGI4R2Zvd09aS1F3SmdfMWhQQXBHT1p4d3VXT1RoUVdmNVo1MFlaQjJjVDkxaC02NEdKTmdaTEFlTk9MT2RDdzVsMTNfUEllWkZya0Z0MkNsRV9WZjA3Q1ZTWXRWNlk1ZGxZWnk3V01UdDZUTkxjUVk5b2ZKdDZTNk1HbFd5WThValNuY3VHalZwUE5jWkFTUnlXblFBc0pIU015TEMxS1g5c29CYktBRG5UY3lKZkVaT1NMS1prRHdOcVF4MHl5c2E4dmln0gHzAUFVX3lxTE12djFYenhuZnE0VjFHNTdic2hCVEZ4U241Vm9hX2RhUkF5YTdWMDdYRzdfMVFVYnhNNUNENkFSTTJpV0Utd2p6eDFhdnByeWNDNUppWlJ6d1RrVmdBWFhOckwzMXBKVDZ0Skh5eEtjb0FpU2xxNU9wektiTmlZYVFZdzNEY3lkWUpBNzdiSXFDbDNXV09qdWt0Zk00OThuR3g4a3JucVZVTzM4TU1UMEpYMFJHb2dmS19oY3IyZEc4NTZ2MF9tRFFGLWJ5YTh0U1ltRlZVRUM1VWJ5RnVvdmFvam83cVBRN2g2TFBRN041Rmh4NA?oc=5",
-     "fuente": "Diario en Positivo",
-     "resumen": "",
-     "fecha": "2026-12-16T09:08:09+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "España registra sus segundas mayores emisiones por incendios forestales mientras las mundiales caen a mínimos históricos",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQenp6M0pwVUZ1bU5xZmgtTWNyQ19BR1prM203WHVVSjAyRWZQNENEazBXVDdxNDhURVlxejhFX2lEdGdNeDQtSlYyNXpQdksybDFNVU45TDNmVWhvOVI0VkhTZHhSVW9zOVJ2SGhFTjR4eGFWRW5mdlhmc0VpYWhzMG9BMllwOWtreG96UjZ2eTFnSXpXdGh6ZjNnVQ?oc=5",
-     "fuente": "Noticias Obreras",
-     "resumen": "",
-     "fecha": "2026-12-16T08:03:14+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "El mundo registra en 2026 las emisiones por incendios más bajas en 24 años, mientras España alcanza su segundo valor más alto",
-     "url": "https://www.larazon.es/sociedad/mundo-registra-2026-emisiones-incendios-mas-bajas-24-anos-mientras-espana-alcanza-segundo-valor-mas-alto_202612166b22507e5f2d1a5f71421620.html",
-     "fuente": "La Razón",
-     "resumen": "Los incendios elevaron las emisiones en España hasta los 3,5 millones de toneladas de carbono, solo por detrás de los 6,6 millones registrados en 2025, según el informe anual de Copernicus ...",
-     "fecha": "2026-12-16T02:50:00+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Jorge Rey, \"el niño meteorólogo\", alerta mediante sus cabañuelas de un nuevo frente con nieve, lluvias y viento por toda España: \"Habrá una masa de aire frío polar\"",
+     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRmdJaXpFanVxWTEtb2lMRXZHc1NyRjVyZVhwQ2F5WmpNaHU5WkhTMHRpYktfa0twaWhfYk5MMUZQNk51NXhuZTFpYVRxR3I1bXdnZWpYV3c1c3RmWF9odC1SdGMzQmNhN002MkVDcE1GeFVCbmJPR0lhejllOU9PRnpyaDZ6c0otRk9fX2ZBdlptQlNRMElpWDZ6aExnd1k1VWFLbjFucGI5dU1fT2c5LUJSeV9nNWQ3SHpHTHNHcWtmM1JTY1k5c3RSR3pzZTUtUGJzdk9FVHJMMUZYOEJjVUVjOTJBYXd2Ull6VVpfdVROU21YeGxycWI1Y0tGVm4tTzhqOG12bDN2UVAtcFppTHI4Y2hhN1FiUkh1MDhWVlZleTTSAbcCQVVfeXFMTjhkRlFQNURvVTV5bERHY21USHUzdklHc080ZXVWTlk1QXNzeG1ZMEItU1dabHVRbEJRM1lVR2xiWXhEaEtEemVQNGlhU0xwYjdibGZRR2IyNTFEYWRId296Vno1RzE4X3I0NWQ3X3RjalNrUWwxbWFmeVlQOEFoTEp6bTdCQl82eHZCUEstSU4wTnRGRnNYUU5ZaHQ2d0pRajB0RE16b183Tmwtc1ZMZzVrQkZIdWVScXpBQThmVG9jOXdYS3NZaW1ZRURWLVhNMTJjVzJmMjRaMEo3dm8zeVZjTG1Ea3NBWDB6aUlVRFBwNDJkMGF3VlBkdjNpT2xBUHQ2MU9aLWZPN0tDWHFocEJwZ3VVVk9HdWFNTU04RFNLc3ZublVaOUZ2UF9CODdOOVp1OEw5MzQ?oc=5",
+     "fuente": "La Razón",
+     "resumen": "",
+     "fecha": "2026-12-17T10:51:53+01:00",
+     "fecha_txt": "17 dic"
+    },
     {
      "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemtwYkpBMFVxWm1ucUJoQm84VFpkRmtpbVctZVFNVXZFcnNDUE9tUVRieGNycDgzN1N3LVdPSXRRdGhFeWl4WXlVMHo2QVFPZGtFTDBodE13TDJIeHhfTmNJWGlFeXFjMXlnOUowcmdTd2dnUjRfNXZaN2pPdmtpb0hxbV91OHRxQkdrYTBpNGctM0pCenhxWU1Lc1pONGZ0b2xWaWxrWXhhRlFHYjVSRjJjR3hyVTh3Q3hYV0hYa2ZiMEFpdWlGbTJ5SENkY1FSS2ttdERPWdIB8gFBVV95cUxQOGtVSEVxcGpSelFJV0l2MjlQMmV2NlE3UW1IRE1nOWVydThBUHVyQ1RJNzFNRlYxYllQSUhLWnNZcDBaQVh4a1kxQnpiMEphN3ZWbFpiR25qT0huSkxFbnMxQnYzaVhuN1JWNXNYZ3hQOFVJUUNxWGdxQVkySnc1VTNSRGVSZncwOU4xTExpekJIT1dYUm5qMVN1V0pNdDFzSE5HXzhrdDJ6NXFHeThFWDYxUVBwTWt2a0M4eEc3QmRXbjF2Rm8zUEdiMF9aMy1nc0d0d3ZwTmZ0WWEyOHVJUXY5S0dpS3Z2azBQMEw5aGJRdw?oc=5",
@@ -208,14 +216,6 @@
      "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
      "fecha": "2026-12-04T00:42:00+01:00",
      "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
-     "url": "https://www.msn.com/es-es/noticias/otras/el-puente-de-diciembre-marcado-por-una-dana-estas-ser%C3%A1n-las-zonas-m%C3%A1s-afectadas-en-espa%C3%B1a/ar-AA2iKztF",
-     "fuente": "MARCA on MSN",
-     "resumen": "La inestabilidad crecerá en varias comunidades del país. El frío se abre paso a lo largo y ancho del país, aunque con cierta estabilidad atmosférica que, al menos por el momento, no está dejando lluvi ...",
-     "fecha": "2026-12-03T00:01:56+01:00",
-     "fecha_txt": "3 dic"
     }
    ]
   },
