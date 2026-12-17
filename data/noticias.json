@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-17T17:29:17+01:00",
+  "actualizado": "2026-12-17T19:11:18+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -116,7 +116,7 @@
     },
     {
      "titulo": "El cambio climático agrava el riesgo de incendios en España: la superficie expuesta a condiciones críticas creció un 26%",
-     "url": "https://www.msn.com/es-es/noticias/otras/el-cambio-clim%C3%A1tico-agrava-el-riesgo-de-incendios-en-espa%C3%B1a-la-superficie-expuesta-a-condiciones-cr%C3%ADticas-creci%C3%B3-un-26/ar-AA2jMLQj",
+     "url": "https://www.msn.com/es-es/eltiempo/cambio-clim%C3%A1tico/el-cambio-clim%C3%A1tico-agrava-el-riesgo-de-incendios-en-espa%C3%B1a-la-superficie-expuesta-a-condiciones-cr%C3%ADticas-creci%C3%B3-un-26/ar-AA2jMLQj",
      "fuente": "elEconomista.es on MSN",
      "resumen": "El cambio climático no se acerca lentamente: ya está elevando el riesgo de incendios en España. Un estudio realizado por investigadores del Instituto de Geociencias, adscrito al Consejo Superior de In ...",
      "fecha": "2026-12-17T08:55:49+01:00",
@@ -249,14 +249,6 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
-     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
-     "fuente": "WWWhat's new",
-     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
-     "fecha": "2026-12-16T02:00:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
      "fuente": "lavozdelsur.es",
@@ -286,6 +278,14 @@
      "fuente": "Levante-EMV",
      "resumen": "",
      "fecha": "2026-12-09T15:07:58+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
      "fecha_txt": "9 dic"
     }
    ]
