@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-17T19:11:18+01:00",
+  "actualizado": "2026-12-17T22:10:47+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "inundaciones/google/dana inundación España: HTTPError; inundaciones/google/riada desbordamiento río: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "¿Por qué Canadá pidió kit de emergencia y efectivo en diciembre?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
+     "fuente": "Chic Magazine",
+     "resumen": "",
+     "fecha": "2026-12-17T19:10:00+01:00",
+     "fecha_txt": "17 dic"
+    },
     {
      "titulo": "Habitantes de Reservas de San Fermín denuncian emergencia sanitaria por aguas negras: llevan 15 días esperando solución",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcUV0Sk1GLTFXekRTT3Racy03ejRGTXY4OW5SeVB5SC1UUS1BT3ItY2tGbU1NdW1VZTY5TG5SU0UtOG1UZGt1MjhyQWNwT2xxeUVDUFJ5Um0tamRCR3FHd0drRk5jNmpkc3ByVTlOU3dZRVVnY2xkaHE4MVpXb0k3SldyQ2k2dTV3dUhoTWJQdUw2cVV0Sl9yOHpoSlEwT1ZCSjVtQ1Rxai1SdDZocW1PNVg5d2FaQlJzWXNuUnQxZ1MwaWRWOGZj?oc=5",
@@ -28,11 +36,11 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
-     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
-     "fuente": "El Confidencial",
-     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
-     "fecha": "2026-12-15T09:12:00+01:00",
+     "titulo": "El Servicio de Urgencias Canario hace un llamamiento urgente para donar sangre y reforzar las reservas de los hospitales",
+     "url": "https://www.msn.com/es-es/noticias/other/el-servicio-de-urgencias-canario-hace-un-llamamiento-urgente-para-donar-sangre-y-reforzar-las-reservas-de-los-hospitales/ar-AA2jB3Xn",
+     "fuente": "Europa Press on MSN",
+     "resumen": "LAS PALMAS DE GRAN CANARIA, 15 (EUROPA PRESS) La Dirección General de Hemodonación y Hemoterapia del Servicio Canario de la Salud (SCS) ha hecho un llamamiento urgente a la población para que acuda a ...",
+     "fecha": "2026-12-15T08:21:51+01:00",
      "fecha_txt": "15 dic"
     },
     {
@@ -42,22 +50,6 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
-     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
-     "fuente": "ABC",
-     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
-     "fecha": "2026-12-10T11:39:00+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
-     "fuente": "Tiempo de San Juan",
-     "resumen": "",
-     "fecha": "2026-12-08T14:24:00+01:00",
-     "fecha_txt": "8 dic"
     },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
@@ -74,6 +66,14 @@
      "resumen": "",
      "fecha": "2026-12-07T17:44:18+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
+     "fuente": "Del Sur Diario",
+     "resumen": "",
+     "fecha": "2026-12-06T13:31:38+01:00",
+     "fecha_txt": "6 dic"
     }
    ]
   },
