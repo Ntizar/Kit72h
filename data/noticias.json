@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-17T13:10:36+01:00",
+  "actualizado": "2026-12-17T17:29:17+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -52,9 +52,17 @@
      "fecha_txt": "10 dic"
     },
     {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
+     "fuente": "Tiempo de San Juan",
+     "resumen": "",
+     "fecha": "2026-12-08T14:24:00+01:00",
+     "fecha_txt": "8 dic"
+    },
+    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "debate.com.mx",
+     "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
      "fecha_txt": "7 dic"
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-07T17:44:18+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
-     "fuente": "Del Sur Diario",
-     "resumen": "",
-     "fecha": "2026-12-06T13:31:38+01:00",
-     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
+     "fuente": "ILEON",
+     "resumen": "",
+     "fecha": "2026-12-17T13:26:56+01:00",
+     "fecha_txt": "17 dic"
+    },
     {
      "titulo": "España acumula 302.131 hectáreas quemadas, el 42,8% de la UE",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVRESnpvVG1SRHNUNXY1ZXU5cnNkWlNDRHQ1aTRHYTJNOU1yLUhycGswZmlpckQxdGdBZ3pBemhFeHJxWVVmbnRKU3hCemRIME1SN3c5WTVFaHRwV1hQSlZmLUdEclptOTVvbUh2LXNQZy1TWU51OHFYN29RdWdTTDFoWmdidVoyUlNrWdIBkgFBVV95cUxQLVRLV2M4OW9kZkhhUWtoaDlmeG9nOEtQNzRxRm9LMWs2UThJMGdjal8xQWpuMG5WVlEyZE1XUnhydEdXMllFZFp6TEh2SlY0U2VRTU9rZ29pQ0tLTC1DR21tUG1uekI3S0VUYzRvQTZidkIzbUFEN3NQa3N6a3NHU0ZTdkxoOE9uTzFDMFIxOW1xUQ?oc=5",
@@ -99,35 +107,27 @@
      "fecha_txt": "17 dic"
     },
     {
+     "titulo": "Mínimo mundial de emisiones por incendios en 2026, aunque España registra su segundo valor más alto",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUldDZThUQW5hb2lSX3QwZkFrX1hsZjhsZUhhYTQ0c1ZOY0JNbUhNaHp4RnBURVBjcFJxRnNEdGpxQS1WYVJIWWRFd3Nqa3dsdWVXNDR2U1VyQnZUajJsWS1pMTNRczJpbUs4YnhRUFZxSFA3LTJ0YlJiczNKdTlwUnlOdDFocXI0alBUYVpjTUdDaHkycXlSclJxS1g3czhFRE50SlpleVA2TnhBd1HSAbMBQVVfeXFMTU52WElXcU5kMTRURjFydXlJTUFEWU43SUZHcHVzTHZIZFVObTVoTnVQbFF0dGMwQWJ0Skc0cUlGWWl0UmtLYTN4dF9zRl85VFhDYm1oQ0t2OFAwNS1FUFpyb2J1bGkyOU03SEFoa2VFbG55Y1BnR1BIMGxaMm4zclU0SFJ4OXBNVFFpZ2t3VWNGcVJLOUdRcjdSWlZDMy1sVXJLZzRBUXBrSlFNdGpVSU5QTDQ?oc=5",
+     "fuente": "EcoAvant.com",
+     "resumen": "",
+     "fecha": "2026-12-17T10:10:36+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "El cambio climático agrava el riesgo de incendios en España: la superficie expuesta a condiciones críticas creció un 26%",
+     "url": "https://www.msn.com/es-es/noticias/otras/el-cambio-clim%C3%A1tico-agrava-el-riesgo-de-incendios-en-espa%C3%B1a-la-superficie-expuesta-a-condiciones-cr%C3%ADticas-creci%C3%B3-un-26/ar-AA2jMLQj",
+     "fuente": "elEconomista.es on MSN",
+     "resumen": "El cambio climático no se acerca lentamente: ya está elevando el riesgo de incendios en España. Un estudio realizado por investigadores del Instituto de Geociencias, adscrito al Consejo Superior de In ...",
+     "fecha": "2026-12-17T08:55:49+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Validan un método rápido para cartografiar grandes incendios forestales con imágenes del satélite Sentinel-2",
      "url": "https://ruvid.org/validan-un-metodo-rapido-para-cartografiar-grandes-incendios-forestales-con-imagenes-del-satelite-sentinel-2/",
      "fuente": "ruvid.org",
      "resumen": "Un estudio de la Universitat de València (UV) analiza seiscientos grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, Francia e Italia mediante imágenes del satélite Sentinel ...",
      "fecha": "2026-12-17T04:09:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Los satélites permiten cartografiar casi al instante los daños de grandes incendios",
-     "url": "https://actualidadcastellon.com/danos-incendios-forestales-sentinel-2-mapas/",
-     "fuente": "actualidadcastellon.com",
-     "resumen": "Un estudio de la Universitat de València concluye que las imágenes gratuitas de Sentinel-2 permiten cartografiar rápidamente los daños. La técnica, sin embargo, no ofrece datos fiables en todos los in ...",
-     "fecha": "2026-12-17T03:05:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Un umbral único del satélite Sentinel-2 mapea grandes incendios con alta precisión, pero choca con las nubes y el humo",
-     "url": "https://noticiasciudadanas.com/satelite-sentinel-2-mapea-grandes-incendios/",
-     "fuente": "Noticias Ciudadanas",
-     "resumen": "Un estudio de la Universitat de Valéncia analiza 602 grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, ...",
-     "fecha": "2026-12-17T02:21:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Mínimo mundial de emisiones por incendios en 2026, aunque España registra su segundo valor más alto",
-     "url": "https://www.ecoavant.com/medio-ambiente/emisiones-por-incendios-2026-minimo-mundial-en-24-anos_18012_102.html",
-     "fuente": "EcoAvant",
-     "resumen": "Copernicus cifra en 1.320 Mt C las emisiones globales por incendios en 2026, las más bajas en 24 años, mientras España registra su segundo valor más alto ...",
-     "fecha": "2026-12-17T02:10:00+01:00",
      "fecha_txt": "17 dic"
     },
     {
@@ -154,6 +154,30 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "España y Portugal impulsan el uso de inteligencia artificial para anticipar riadas y reducir sus daños",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXUydUZadjZETlp1N2tJbVpBalFKTkpWR0JwVF9oLWhRYWl0UGVmVU02Y3ZNSVlLeHE1Rkp3RzB5aC15NF9yMzRnU2NtMlFMbExhVWtFR3JCS0ZjOE5jMUNwbU1URklXYUZoUlpzRjA0VUFuajI0QjhFZnJnODRkZVQ0MDZuVi1RQkdjNjAzb2dKNlFkbmF0dFNET1VveVFoV1FINQ?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-17T17:03:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Un modelo de IA predice el impacto económico de las inundaciones en España",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRVVrSXI3WERheHV4TzRjQndVc0RqdTBUV0JocE41WUJ4dkQyWHJVdzhHdU5rbm0wR3NzR05lNGxBU0hjT3lMVEJmWkxDYTMyV3ZHd0VTYzdLUnV4WHdoTlEzUnlKbmZ2UXlkWFlOei14MzlzLTNSTllyTl9wNW9iR1o5dkRmeDZKSTZUSVNUZFdqREZ5WnNjek5QTW1tYVNMNXFqbEo0dURBUWhXWjB4VUEwMGtNZHI5c1VzczBOWWlOLWhTQmloZFpKeXY3bGtKUGNmYm9tcUpHOVpTNzgzVjl2WER4YUtDVkRaVV9n?oc=5",
+     "fuente": "Universidad de Navarra",
+     "resumen": "",
+     "fecha": "2026-12-17T16:00:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-17T13:28:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Jorge Rey, \"el niño meteorólogo\", alerta mediante sus cabañuelas de un nuevo frente con nieve, lluvias y viento por toda España: \"Habrá una masa de aire frío polar\"",
      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRmdJaXpFanVxWTEtb2lMRXZHc1NyRjVyZVhwQ2F5WmpNaHU5WkhTMHRpYktfa0twaWhfYk5MMUZQNk51NXhuZTFpYVRxR3I1bXdnZWpYV3c1c3RmWF9odC1SdGMzQmNhN002MkVDcE1GeFVCbmJPR0lhejllOU9PRnpyaDZ6c0otRk9fX2ZBdlptQlNRMElpWDZ6aExnd1k1VWFLbjFucGI5dU1fT2c5LUJSeV9nNWQ3SHpHTHNHcWtmM1JTY1k5c3RSR3pzZTUtUGJzdk9FVHJMMUZYOEJjVUVjOTJBYXd2Ull6VVpfdVROU21YeGxycWI1Y0tGVm4tTzhqOG12bDN2UVAtcFppTHI4Y2hhN1FiUkh1MDhWVlZleTTSAbcCQVVfeXFMTjhkRlFQNURvVTV5bERHY21USHUzdklHc080ZXVWTlk1QXNzeG1ZMEItU1dabHVRbEJRM1lVR2xiWXhEaEtEemVQNGlhU0xwYjdibGZRR2IyNTFEYWRId296Vno1RzE4X3I0NWQ3X3RjalNrUWwxbWFmeVlQOEFoTEp6bTdCQl82eHZCUEstSU4wTnRGRnNYUU5ZaHQ2d0pRajB0RE16b183Tmwtc1ZMZzVrQkZIdWVScXpBQThmVG9jOXdYS3NZaW1ZRURWLVhNMTJjVzJmMjRaMEo3dm8zeVZjTG1Ea3NBWDB6aUlVRFBwNDJkMGF3VlBkdjNpT2xBUHQ2MU9aLWZPN0tDWHFocEJwZ3VVVk9HdWFNTU04RFNLc3ZublVaOUZ2UF9CODdOOVp1OEw5MzQ?oc=5",
      "fuente": "La Razón",
@@ -170,6 +194,14 @@
      "fecha_txt": "17 dic"
     },
     {
+     "titulo": "La AEMET advierte de un jueves marcado por lluvias, nevadas o rachas de viento muy fuertes en prácticamente toda la España peninsular",
+     "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPZklDVGY4Q01xUm5SVy1mcmZZVnB4TkZiamZGRkFjdDNIWkxLbU1sOFU4UjEyUnRRVEEtUUp6MDhsV0F3OVdtbTdOVmRUdW1UeUhnZW82aHVoeXpvUFoxb1JENlloOU5QdlowRFNIZUlkcTFyRG5mUktOdV9KQmtKRnY3SFhtVV9HTzd5NEMxdTZObFo5cmhrekc2RzZ6ZmY1aDY5YjE1S0tTd2RPQTJzbEFBbFlfS0xES01qaWR1YV8wSTVMeGItN0ZvMVE3dEFSUWs1ajFKbExuaXhkMmx5NkUxc0ppSWY0UVVIb3JuR3E3eldCdV80RGNwbUZrNE9vOGdCVDA0dnBjZFlhdTI1bkdn0gGmAkFVX3lxTE1ucGRveXY4eFRaYXE0d0VWXzhIRmVPbjhUSkNwSUM3X0E2Mk1rUWg1Rml3VHgzTW5XU1c5STBNbm80MlVjQlJDUEhtUC0zdG9mRDBJUlNJQllBc0tiRzBOWTFyUUFBQjVVMktMc0hwWTljU1hJVG5RNHVwZXkwYkloQk84elJGOGp6Y01MQ0k2eThpYU5QNWpIVzZQNDZvRUNmN2VSMkdlb1ZHVUxCeHJkaWd6T2R5Y2xuY3o1ejRCRE50T2NpWEhUOHFoZUNPZFM0UkJVQVplRUhFd1RGazlJQTNtNmZnaE91MXQ2RWx1VDlBYXpEYkZPaVBaMENaUjNFS29WQ0RvVFJBeWZyOG1HanVJRHlRSENDZ0dUOVlUY3VBUkVJdw?oc=5",
+     "fuente": "La Razón",
+     "resumen": "",
+     "fecha": "2026-12-17T06:30:19+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
      "fuente": "eComercio Agrario",
@@ -178,44 +210,12 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Asturias necesita 3.139 millones para blindarse frente a sequías e inundaciones, según los expertos en infraestructuras",
-     "url": "https://www.lne.es/asturias/2026/12/15/asturias-necesita-3-139-millones-137506755.html",
-     "fuente": "La Nueva España",
-     "resumen": "Un informe de la ingeniería Typsa y la asociación de empresas concesionarias de obras de construcción cifra en 149.256 las personas que viven en zonas inundables de mayor riesgo en la cuenca del Cantá ...",
-     "fecha": "2026-12-15T05:03:00+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "La DANA de Valencia expuso el peligro de dejar sin respuesta los bulos en plena emergencia",
-     "url": "https://www.ecoticias.com/medio-ambiente/dana-valencia-expuso-peligro-dejar-sin-respuesta-bulos",
-     "fuente": "Ecoticias",
-     "resumen": "En España hemos vivido, por desgracia, varios episodios consecutivos en los últimos años que ilustran esta realidad. Desde la pandemia de la covid-19 hasta la dana de Valencia de 2024 o los grandes ...",
-     "fecha": "2026-12-10T01:30:00+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
-     "titulo": "Los fenómenos climáticos extremos han costado a España 3.316 euros por habitante desde 1980, la segunda cifra más alta de la UE",
-     "url": "https://www.iagua.es/noticias/redaccion/los-fenomenos-climaticos-extremos-han-costado-a-espana-3-316-euros-por-habitante-desde-1980-la-segunda-cifra-mas-alta-de-la-ue",
-     "fuente": "iAgua",
-     "resumen": "Pérdidas por fenómenos climáticos extremos en España y la UE entre 1980 y 2025, parte asegurada que estima la EEA y pagos del Consorcio por inundaciones.",
-     "fecha": "2026-12-09T06:21:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
-     "fuente": "Antena 3 Noticias",
+     "titulo": "Frío de hasta -6 grados, lluvias intensas y nieve: las alertas de la AEMET y el cambio de tiempo que llega a España",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZzM1SExiSG1vMWpzVkU0UWlEbm9laEJjNE1pX3JrQldYeTluT1I1Vm9ISE9KOHhNcEdZQl9SUE44V3g0V3FTX2JBU0VuMndSenk2Y0p3MklFZl90c0RiNzdLRHAyQVFURWxUc1Y1cVItbVRvZzBsZExSOE5wSFd6bUc3QXNjcnJYWm10UWMxVTZTZlJZQkFzS1pib1NiTGUzbkpCQmFpNEF1bWhkMTNwQlFnMkR5TUR0YXlOaFdhZENRR3ZXUmVnWU1uSkhGM0tjWW1wcU9mRUJhTjRDQWk1WV92UEFMUnPSAfsBQVVfeXFMUG1kdUpIU1g1Z1ZxcUdEQk5iZHNXSEd6WjJfV2hncXNHT3JOVzZmdGJLNWxXZHFnbWdKOGR1WHJyWGZFejY0SU9aRWZiMHVuaUgzU2gtM1N1S1dpeDE0cFFJY193czlFbzdjdDJXWlV3Y0ltNTBnbUd3NDg4UkFkWmY3aEdzdFdIR01QRGpTZGhGVzRBbVZiMXNsOE9hVzBRRzlzdkUxRVdwTERYbnlGZTk0RDhPYzBvdDgtd1VOT2Y0NU5sam5GMVA2RlJiU3M3RXBvS1lRNzBQMzlfRnpLWEJtRWROazVfZE5wRFpGcURSa1FtbUhYWEtUdzg?oc=5",
+     "fuente": "La Razón",
      "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
-     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
-     "fuente": "ABC",
-     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
-     "fecha": "2026-12-04T00:42:00+01:00",
-     "fecha_txt": "4 dic"
+     "fecha": "2026-12-15T08:37:32+01:00",
+     "fecha_txt": "15 dic"
     }
    ]
   },
@@ -249,6 +249,14 @@
      "fecha_txt": "16 dic"
     },
     {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
      "fuente": "lavozdelsur.es",
@@ -278,14 +286,6 @@
      "fuente": "Levante-EMV",
      "resumen": "",
      "fecha": "2026-12-09T15:07:58+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
      "fecha_txt": "9 dic"
     }
    ]
