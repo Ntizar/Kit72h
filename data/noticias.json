@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-17T22:10:47+01:00",
+  "actualizado": "2026-12-18T01:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/dana inundación España: HTTPError; inundaciones/google/riada desbordamiento río: HTTPError"
+  "aviso": "apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -36,11 +36,11 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "El Servicio de Urgencias Canario hace un llamamiento urgente para donar sangre y reforzar las reservas de los hospitales",
-     "url": "https://www.msn.com/es-es/noticias/other/el-servicio-de-urgencias-canario-hace-un-llamamiento-urgente-para-donar-sangre-y-reforzar-las-reservas-de-los-hospitales/ar-AA2jB3Xn",
-     "fuente": "Europa Press on MSN",
-     "resumen": "LAS PALMAS DE GRAN CANARIA, 15 (EUROPA PRESS) La Dirección General de Hemodonación y Hemoterapia del Servicio Canario de la Salud (SCS) ha hecho un llamamiento urgente a la población para que acuda a ...",
-     "fecha": "2026-12-15T08:21:51+01:00",
+     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
+     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
+     "fuente": "El Confidencial",
+     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
+     "fecha": "2026-12-15T09:12:00+01:00",
      "fecha_txt": "15 dic"
     },
     {
@@ -52,28 +52,28 @@
      "fecha_txt": "11 dic"
     },
     {
+     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
+     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
+     "fuente": "ABC",
+     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
+     "fecha": "2026-12-10T11:39:00+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
+     "fuente": "Tiempo de San Juan",
+     "resumen": "",
+     "fecha": "2026-12-08T14:24:00+01:00",
+     "fecha_txt": "8 dic"
+    },
+    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:44:18+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
-     "fuente": "Del Sur Diario",
-     "resumen": "",
-     "fecha": "2026-12-06T13:31:38+01:00",
-     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "España: Ecologistas en Acción denuncia daños en el monte El Vedado de Abiego por obras contra incendios",
+     "url": "https://prensamercosur.org/2026/12/17/espana-ecologistas-en-accion-denuncia-danos-en-el-monte-el-vedado-de-abiego-por-obras-contra-incendios/",
+     "fuente": "prensamercosur",
+     "resumen": "Ecologistas en Acción denuncia que la maquinaria pesada empleada en trabajos de prevención de incendios en el monte El Vedado, en Abiego (Huesca), está destruyendo vegetación y degradando el suelo, y ...",
+     "fecha": "2026-12-17T14:16:00+01:00",
+     "fecha_txt": "17 dic"
+    },
     {
      "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
@@ -107,6 +115,14 @@
      "fecha_txt": "17 dic"
     },
     {
+     "titulo": "Monitorización de grandes incendios desde el espacio: un método rápido que acierta en el mapa, pero limitado por las nubes y el humo",
+     "url": "https://www.elperiodic.com/valencia/monitorizacion-grandes-incendios-desde-espacio-metodo-rapido-acierta-mapa-pero-limitado-nubes-humo_1108018",
+     "fuente": "El Periódico de Alicante",
+     "resumen": "Un estudio de la Universitat de València (UV) analiza seiscientos grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, Francia e Italia mediante imágenes del satélite Sentinel ...",
+     "fecha": "2026-12-17T10:20:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Mínimo mundial de emisiones por incendios en 2026, aunque España registra su segundo valor más alto",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUldDZThUQW5hb2lSX3QwZkFrX1hsZjhsZUhhYTQ0c1ZOY0JNbUhNaHp4RnBURVBjcFJxRnNEdGpxQS1WYVJIWWRFd3Nqa3dsdWVXNDR2U1VyQnZUajJsWS1pMTNRczJpbUs4YnhRUFZxSFA3LTJ0YlJiczNKdTlwUnlOdDFocXI0alBUYVpjTUdDaHkycXlSclJxS1g3czhFRE50SlpleVA2TnhBd1HSAbMBQVVfeXFMTU52WElXcU5kMTRURjFydXlJTUFEWU43SUZHcHVzTHZIZFVObTVoTnVQbFF0dGMwQWJ0Skc0cUlGWWl0UmtLYTN4dF9zRl85VFhDYm1oQ0t2OFAwNS1FUFpyb2J1bGkyOU03SEFoa2VFbG55Y1BnR1BIMGxaMm4zclU0SFJ4OXBNVFFpZ2t3VWNGcVJLOUdRcjdSWlZDMy1sVXJLZzRBUXBrSlFNdGpVSU5QTDQ?oc=5",
      "fuente": "EcoAvant.com",
@@ -123,28 +139,12 @@
      "fecha_txt": "17 dic"
     },
     {
-     "titulo": "Validan un método rápido para cartografiar grandes incendios forestales con imágenes del satélite Sentinel-2",
-     "url": "https://ruvid.org/validan-un-metodo-rapido-para-cartografiar-grandes-incendios-forestales-con-imagenes-del-satelite-sentinel-2/",
-     "fuente": "ruvid.org",
-     "resumen": "Un estudio de la Universitat de València (UV) analiza seiscientos grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, Francia e Italia mediante imágenes del satélite Sentinel ...",
-     "fecha": "2026-12-17T04:09:00+01:00",
+     "titulo": "Denuncian que las obras forestales para prevenir incendios en Huesca están dañando el monte y amenazan las zonas de nidificación de rapaces",
+     "url": "https://www.ecoticias.com/naturaleza/obras-forestales-prevenir-incendios-huesca-amenazan-rapaces",
+     "fuente": "Ecoticias",
+     "resumen": "Ecologistas en Acción pide a Aragón que inspeccione las pistas abiertas en Abiego por los daños al suelo y el riesgo para las rapaces forestales.",
+     "fecha": "2026-12-17T04:13:00+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Incendios: dramática situación en España y Francia",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
-     "fuente": "DW.com",
-     "resumen": "",
-     "fecha": "2026-12-16T20:43:54+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Las emisiones por incendios bajan en el mundo pero España registra su segundo valor más alto",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjVmTnd4VUNvMlo3czB0c0xodWpTOW5tSHFtdFo4aFJ6dXdjSzFtUTBPSl9zX3dYZ1Zsb0ZWTUJ1bktIOWJ2VEhjSWdiZ2FfcGk1a3ZwTW9SMW1ZUWNGeG1qYmNLX3ZqVk1lMDYta1A3RGVldzVCOGRoNVNLeG9CaDBzdV9fc19KT1hfZnJVenNGRE9WRW1xMWp4ZEY0QU8tV0JSWjBPbEdmck9GNzMxTU0zZFo5cE9IdXA1bFNNR2VIZU5pY1FCbzBR0gHPAUFVX3lxTE5QVzdIZUFWMmZsc2NlZ1lXWVJIOGE4WnBKRTRxTm1DVFYtWkNoQkpTcVdZZDM1em5RZDJGaC1pazVFQTNTdXZlRlUyOENWRnIwcFc4Um9WLUtwT0dyNi1ZSXNnbTFkYmItV2xVTjdHN3ZtNW1SMEplYXAyTThiSW1lTEVZVld1ZkQtQWJULVZkaHBCRm9GTVBLTlNmNWVmdVhqSThERE02MmQ5VXpraC1ONVVHQ2dzS1BPbDdMd21iVjk1MG5WQlYwaTlOR3czZw?oc=5",
-     "fuente": "La Vanguardia",
-     "resumen": "",
-     "fecha": "2026-12-16T11:00:46+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -233,19 +233,19 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "El apagón 2G podría dejar inmovilizados millones de ascensores en Francia: ¿podría ocurrir lo mismo en España?",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclpaY25ZSjRPNjd0NGcyRGdjb0NkZEZ6R1FuOFY5SmNXaHFhM1hxbldBay1OdmRGN2oxcWl6aVhMcWc1d3kxODRSTEwwMmNHUjhrQWE2Ry1GaG1sRnNzTFdGZmUzZ3BLZDFwcnMyRF92VjZhQmhtdkk5MzBscnFRWkxEUV92VFRMcG0xOVRSWTN5YUd5UlI1dm5UNU96S0JuMUtaYmN1cjBXZldiTVBmWHNYZ0M0Zmo2Q2lHMXdPeU5WV25mUjlCWGVrT0tIWnFrTHNYTDZpeXU4cjZpYm5Hc3d3?oc=5",
-     "fuente": "Computer Hoy",
-     "resumen": "",
-     "fecha": "2026-12-16T06:55:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
      "fuente": "The Objective",
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
      "fecha_txt": "16 dic"
     },
     {
