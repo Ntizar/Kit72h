@@ -2,12 +2,12 @@
  "meta": {
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-  "elaborado": "20261218074614",
-  "actualizado": "2026-12-18T10:10:56+01:00",
+  "elaborado": "20261218104423",
+  "actualizado": "2026-12-18T13:10:57+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20261218074614_penbal_20261218CET_1797584400.geojson"
+   "r_D+0_20261218104423_penbal_20261218CET_1797595200.geojson"
   ]
  },
  "resumen": {
@@ -47,8 +47,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T05:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -82,9 +82,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del oeste y suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -96,9 +96,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del oeste y suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -198,7 +198,7 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7).",
+       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 m.",
        "desde": "2026-12-18T12:00:00+01:00",
        "hasta": "2026-12-18T17:59:59+01:00",
        "probabilidad": "40%-70%"
@@ -242,9 +242,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del oeste y suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -287,8 +287,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T02:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -309,8 +309,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Viento del suroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 metros.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -337,8 +337,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Viento del suroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 metros.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -360,7 +360,7 @@
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Viento del suroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 metros.",
        "desde": "2026-12-18T14:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -380,9 +380,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 m aumentando a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T21:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -394,9 +394,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T19:59:59+01:00",
+       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 m aumentando a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T21:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -417,8 +417,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T05:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -431,8 +431,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T05:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -1940,8 +1940,8 @@
        "nivel": 3,
        "severidad": "Amarillo",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T02:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -2779,9 +2779,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 3,
        "severidad": "Amarillo",
-       "descripcion": "Viento del oeste y suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -3437,7 +3437,7 @@
        "severidad": "Amarillo",
        "descripcion": "Viento del suroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 metros.",
        "desde": "2026-12-18T14:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -4982,8 +4982,8 @@
        "nivel": 3,
        "severidad": "Amarillo",
        "descripcion": "Viento del suroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 metros.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -5320,9 +5320,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 3,
        "severidad": "Amarillo",
-       "descripcion": "Viento del oeste y suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -6363,8 +6363,8 @@
        "nivel": 3,
        "severidad": "Amarillo",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T05:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -6667,9 +6667,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 3,
        "severidad": "Amarillo",
-       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 m aumentando a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T21:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -6928,9 +6928,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 3,
        "severidad": "Amarillo",
-       "descripcion": "Viento del oeste y suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -8547,8 +8547,8 @@
        "nivel": 3,
        "severidad": "Amarillo",
        "descripcion": "Viento del suroeste con intervalos de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 metros.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -8732,8 +8732,8 @@
        "nivel": 3,
        "severidad": "Amarillo",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T05:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -9221,8 +9221,8 @@
        "nivel": 3,
        "severidad": "Amarillo",
        "descripcion": "Mar combinada del noroeste de 4 a 5 m.",
-       "desde": "2026-12-18T00:00:00+01:00",
-       "hasta": "2026-12-18T23:59:59+01:00",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T05:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -9317,7 +9317,7 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 3,
        "severidad": "Amarillo",
-       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7).",
+       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 m.",
        "desde": "2026-12-18T12:00:00+01:00",
        "hasta": "2026-12-18T17:59:59+01:00",
        "probabilidad": "40%-70%",
@@ -9442,9 +9442,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 3,
        "severidad": "Amarillo",
-       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 a 3 m.",
-       "desde": "2026-12-18T10:00:00+01:00",
-       "hasta": "2026-12-18T19:59:59+01:00",
+       "descripcion": "Viento del suroeste de 50 a 60 km(h (fuerza 7) y olas de 2 m aumentando a 3 m.",
+       "desde": "2026-12-18T11:00:00+01:00",
+       "hasta": "2026-12-19T21:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }

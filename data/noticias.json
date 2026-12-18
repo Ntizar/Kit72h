@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-18T10:10:46+01:00",
+  "actualizado": "2026-12-18T13:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError"
+  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
+     "fuente": "Chic Magazine",
+     "resumen": "",
+     "fecha": "2026-12-17T19:10:00+01:00",
+     "fecha_txt": "17 dic"
+    },
     {
      "titulo": "Habitantes de Reservas de San Fermín denuncian emergencia sanitaria por aguas negras: llevan 15 días esperando solución",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcUV0Sk1GLTFXekRTT3Racy03ejRGTXY4OW5SeVB5SC1UUS1BT3ItY2tGbU1NdW1VZTY5TG5SU0UtOG1UZGt1MjhyQWNwT2xxeUVDUFJ5Um0tamRCR3FHd0drRk5jNmpkc3ByVTlOU3dZRVVnY2xkaHE4MVpXb0k3SldyQ2k2dTV3dUhoTWJQdUw2cVV0Sl9yOHpoSlEwT1ZCSjVtQ1Rxai1SdDZocW1PNVg5d2FaQlJzWXNuUnQxZ1MwaWRWOGZj?oc=5",
@@ -21,10 +29,10 @@
     },
     {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://www.msn.com/es-es/noticias/other/el-kit-de-emergencia-para-72-horas-qu%C3%A9-guardar-en-casa-si-fallan-la-luz-o-el-agua/ar-AA2jEJxd",
-     "fuente": "elEconomista.es on MSN",
-     "resumen": "El apagón del 28 de abril de 2025 dejó a la España peninsular sin electricidad y recordó hasta qué punto una casa depende del enchufe. Cuando falla la corriente, encontrar una linterna es solo el prin ...",
-     "fecha": "2026-12-16T01:15:49+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
+     "fuente": "El Economista",
+     "resumen": "",
+     "fecha": "2026-12-16T09:15:49+01:00",
      "fecha_txt": "16 dic"
     },
     {
@@ -44,6 +52,14 @@
      "fecha_txt": "10 dic"
     },
     {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
      "fuente": "Debate",
@@ -52,20 +68,12 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "La última tendencia en Europa: un kit de emergencia",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUtxbVJoZzZ4S2hhd2FjWHQ5cE44VDAteTh4Wms1akJVNzRoXzk1dEdrbVpfN3lWcTdwQkg1Yi1XUEU2ajNMQUJURnhvNDVDSGlFazkxQ044NkxDR1hqTmN0aVR6TldmcUlYNGhQVW5NUHg1OUZ1QWFFUG5Xdmh2NXNLNW1FTVlTWnRkaTVtNTlrblpuRi1pZnl3?oc=5",
-     "fuente": "The New York Times",
+     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
+     "fuente": "Del Sur Diario",
      "resumen": "",
-     "fecha": "2026-11-27T09:00:00+01:00",
-     "fecha_txt": "27 nov"
-    },
-    {
-     "titulo": "Kit de emergencia para 72 horas: Guía para sobrevivir a una urgencia",
-     "url": "https://www.debate.com.mx/tendencias/kit-de-emergencia-para-72-horas-guia-para-sobrevivir-a-una-urgencia-20261122-0129.html",
-     "fuente": "El Debate",
-     "resumen": "Ante la creciente preocupación por la seguridad y la posibilidad de enfrentar desastres naturales, como sismos, huracanes o apagones prolongados, tener un kit de emergencia para 72 horas se ha vuelto ...",
-     "fecha": "2026-11-22T17:23:00+01:00",
-     "fecha_txt": "22 nov"
+     "fecha": "2026-12-06T13:31:38+01:00",
+     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -115,14 +123,6 @@
      "fecha_txt": "17 dic"
     },
     {
-     "titulo": "Mínimo mundial de emisiones por incendios en 2026, aunque España registra su segundo valor más alto",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUldDZThUQW5hb2lSX3QwZkFrX1hsZjhsZUhhYTQ0c1ZOY0JNbUhNaHp4RnBURVBjcFJxRnNEdGpxQS1WYVJIWWRFd3Nqa3dsdWVXNDR2U1VyQnZUajJsWS1pMTNRczJpbUs4YnhRUFZxSFA3LTJ0YlJiczNKdTlwUnlOdDFocXI0alBUYVpjTUdDaHkycXlSclJxS1g3czhFRE50SlpleVA2TnhBd1HSAbMBQVVfeXFMTU52WElXcU5kMTRURjFydXlJTUFEWU43SUZHcHVzTHZIZFVObTVoTnVQbFF0dGMwQWJ0Skc0cUlGWWl0UmtLYTN4dF9zRl85VFhDYm1oQ0t2OFAwNS1FUFpyb2J1bGkyOU03SEFoa2VFbG55Y1BnR1BIMGxaMm4zclU0SFJ4OXBNVFFpZ2t3VWNGcVJLOUdRcjdSWlZDMy1sVXJLZzRBUXBrSlFNdGpVSU5QTDQ?oc=5",
-     "fuente": "EcoAvant.com",
-     "resumen": "",
-     "fecha": "2026-12-17T10:10:36+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "El cambio climático agrava el riesgo de incendios en España: la superficie expuesta a condiciones críticas creció un 26%",
      "url": "https://www.msn.com/es-es/eltiempo/cambio-clim%C3%A1tico/el-cambio-clim%C3%A1tico-agrava-el-riesgo-de-incendios-en-espa%C3%B1a-la-superficie-expuesta-a-condiciones-cr%C3%ADticas-creci%C3%B3-un-26/ar-AA2jMLQj",
      "fuente": "elEconomista.es on MSN",
@@ -137,6 +137,14 @@
      "resumen": "Ecologistas en Acción pide a Aragón que inspeccione las pistas abiertas en Abiego por los daños al suelo y el riesgo para las rapaces forestales.",
      "fecha": "2026-12-17T04:13:00+01:00",
      "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Las emisiones por incendios bajan en el mundo pero España registra su segundo valor más alto",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjVmTnd4VUNvMlo3czB0c0xodWpTOW5tSHFtdFo4aFJ6dXdjSzFtUTBPSl9zX3dYZ1Zsb0ZWTUJ1bktIOWJ2VEhjSWdiZ2FfcGk1a3ZwTW9SMW1ZUWNGeG1qYmNLX3ZqVk1lMDYta1A3RGVldzVCOGRoNVNLeG9CaDBzdV9fc19KT1hfZnJVenNGRE9WRW1xMWp4ZEY0QU8tV0JSWjBPbEdmck9GNzMxTU0zZFo5cE9IdXA1bFNNR2VIZU5pY1FCbzBR0gHPAUFVX3lxTE5QVzdIZUFWMmZsc2NlZ1lXWVJIOGE4WnBKRTRxTm1DVFYtWkNoQkpTcVdZZDM1em5RZDJGaC1pazVFQTNTdXZlRlUyOENWRnIwcFc4Um9WLUtwT0dyNi1ZSXNnbTFkYmItV2xVTjdHN3ZtNW1SMEplYXAyTThiSW1lTEVZVld1ZkQtQWJULVZkaHBCRm9GTVBLTlNmNWVmdVhqSThERE02MmQ5VXpraC1ONVVHQ2dzS1BPbDdMd21iVjk1MG5WQlYwaTlOR3czZw?oc=5",
+     "fuente": "La Vanguardia",
+     "resumen": "",
+     "fecha": "2026-12-16T11:00:46+01:00",
+     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -146,19 +154,19 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Un modelo de IA predice el impacto económico de las inundaciones en España",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUNGcUlVNFlkV0txX0k0dWNEZ1FocFg5V1h2ZjdEZXYzTlRRUnBZQmZNaXZzZV9aeFp0eGVhWlBsMW5VR1FhVWJNb3RyYXJBYk5yMWkyZkphbkpEUWY1OU0zN0lhSTdGbzZDcmYxd3VtckdOd29mcmNUWnFXR3RQTkxXRDhoU3k3ajBPZnVqYzNCNVVXNDE4TExkYjZWRzQwNzAyeUZ5NENvRDBzOUl3ZnV5eTlncUlrbVB5Rw?oc=5",
+     "fuente": "navarra información",
+     "resumen": "",
+     "fecha": "2026-12-18T09:19:00+01:00",
+     "fecha_txt": "18 dic"
+    },
+    {
      "titulo": "España y Portugal impulsan el uso de inteligencia artificial para anticipar riadas y reducir sus daños",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXUydUZadjZETlp1N2tJbVpBalFKTkpWR0JwVF9oLWhRYWl0UGVmVU02Y3ZNSVlLeHE1Rkp3RzB5aC15NF9yMzRnU2NtMlFMbExhVWtFR3JCS0ZjOE5jMUNwbU1URklXYUZoUlpzRjA0VUFuajI0QjhFZnJnODRkZVQ0MDZuVi1RQkdjNjAzb2dKNlFkbmF0dFNET1VveVFoV1FINQ?oc=5",
      "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-12-17T17:03:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Un modelo de IA predice el impacto económico de las inundaciones en España",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRVVrSXI3WERheHV4TzRjQndVc0RqdTBUV0JocE41WUJ4dkQyWHJVdzhHdU5rbm0wR3NzR05lNGxBU0hjT3lMVEJmWkxDYTMyV3ZHd0VTYzdLUnV4WHdoTlEzUnlKbmZ2UXlkWFlOei14MzlzLTNSTllyTl9wNW9iR1o5dkRmeDZKSTZUSVNUZFdqREZ5WnNjek5QTW1tYVNMNXFqbEo0dURBUWhXWjB4VUEwMGtNZHI5c1VzczBOWWlOLWhTQmloZFpKeXY3bGtKUGNmYm9tcUpHOVpTNzgzVjl2WER4YUtDVkRaVV9n?oc=5",
-     "fuente": "Universidad de Navarra",
-     "resumen": "",
-     "fecha": "2026-12-17T16:00:00+01:00",
      "fecha_txt": "17 dic"
     },
     {
@@ -225,6 +233,30 @@
      "fecha_txt": "18 dic"
     },
     {
+     "titulo": "Nigeria sufre el segundo apagón nacional en esta semana tras colapsar su red eléctrica",
+     "url": "https://www.abc.com.py/internacionales/2026/12/17/nigeria-sufre-el-segundo-apagon-nacional-en-esta-semana-tras-colapsar-su-red-electrica/",
+     "fuente": "ABC Color",
+     "resumen": "Nairobi, 17 dic (EFE).- Nigeria, una de las principales economías de África, sufrió este jueves el segundo apagón esta semana en todo el país debido al colapso de su red eléctrica, según muestra la pá ...",
+     "fecha": "2026-12-17T13:25:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
+     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
+     "fuente": "Última Hora",
+     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
+     "fecha": "2026-12-17T04:07:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
      "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
      "fuente": "Vozpópuli",
@@ -255,30 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-15T16:43:32+01:00",
      "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
-     "fuente": "101TV",
-     "resumen": "",
-     "fecha": "2026-12-14T08:11:00+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-14T05:45:14+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
     }
    ]
   }
