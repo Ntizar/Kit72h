@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-18T04:10:47+01:00",
+  "actualizado": "2026-12-18T07:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -36,14 +36,6 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
-     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
-     "fuente": "El Confidencial",
-     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
-     "fecha": "2026-12-15T09:12:00+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
      "titulo": "Mejor kit de emergencia para casa: guía de compra",
      "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
      "fuente": "El Pespunte",
@@ -74,6 +66,14 @@
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -82,14 +82,6 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
-    {
-     "titulo": "España: Ecologistas en Acción denuncia daños en el monte El Vedado de Abiego por obras contra incendios",
-     "url": "https://prensamercosur.org/2026/12/17/espana-ecologistas-en-accion-denuncia-danos-en-el-monte-el-vedado-de-abiego-por-obras-contra-incendios/",
-     "fuente": "prensamercosur",
-     "resumen": "Ecologistas en Acción denuncia que la maquinaria pesada empleada en trabajos de prevención de incendios en el monte El Vedado, en Abiego (Huesca), está destruyendo vegetación y degradando el suelo, y ...",
-     "fecha": "2026-12-17T14:16:00+01:00",
-     "fecha_txt": "17 dic"
-    },
     {
      "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
@@ -145,6 +137,14 @@
      "resumen": "Ecologistas en Acción pide a Aragón que inspeccione las pistas abiertas en Abiego por los daños al suelo y el riesgo para las rapaces forestales.",
      "fecha": "2026-12-17T04:13:00+01:00",
      "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Incendios: dramática situación en España y Francia",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
+     "fuente": "DW.com",
+     "resumen": "",
+     "fecha": "2026-12-16T20:43:54+01:00",
+     "fecha_txt": "16 dic"
     }
    ]
   },
