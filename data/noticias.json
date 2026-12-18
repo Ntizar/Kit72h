@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-18T13:10:45+01:00",
+  "actualizado": "2026-12-18T16:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -52,6 +52,14 @@
      "fecha_txt": "10 dic"
     },
     {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
+     "fuente": "Tiempo de San Juan",
+     "resumen": "",
+     "fecha": "2026-12-08T09:00:00+01:00",
+     "fecha_txt": "8 dic"
+    },
+    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
      "fuente": "Debate",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
-     "fuente": "Del Sur Diario",
-     "resumen": "",
-     "fecha": "2026-12-06T13:31:38+01:00",
-     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "La Junta entrega 2,3 millones en ayudas a más de 4.600 familias afectadas por los incendios en Ávila",
+     "url": "https://www.abc.es/espana/castilla-leon/junta-entrega-millones-ayudas-4600-familias-afectadas-20261218154624-nt.html",
+     "fuente": "ABC",
+     "resumen": "Varios ayuntamientos que colaboraron en el alojamiento de personas desalojadas por el incendio de Burgohondo han recibido 60.000 euros para paliar los gastos que tuvieron que afrontar ...",
+     "fecha": "2026-12-18T07:46:00+01:00",
+     "fecha_txt": "18 dic"
+    },
     {
      "titulo": "Incendios: dramática situación en España y Francia",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUFU4OUhfWUZtYmhEa3c3dTJ3WFhIeG1MblRacEVWRnlfS3hoTktGVEpOb2ktYkM2VWpYcU1VVTZTX0paR3ZjcHU1OFN0dFB3b2J2M2Y5TmNmLUt4YkY3WEg3aDJhX2Nqa2g5T2FUM0JqY3hoTmt6ZTZrY3BPQ1hoYjNpeWk3amlBVHdkRFNxc2pLMDdaV2Vuc3JISkluZU5NTGdIbnl2M2ZuVjgx?oc=5",
@@ -131,20 +139,12 @@
      "fecha_txt": "17 dic"
     },
     {
-     "titulo": "Denuncian que las obras forestales para prevenir incendios en Huesca están dañando el monte y amenazan las zonas de nidificación de rapaces",
-     "url": "https://www.ecoticias.com/naturaleza/obras-forestales-prevenir-incendios-huesca-amenazan-rapaces",
-     "fuente": "Ecoticias",
-     "resumen": "Ecologistas en Acción pide a Aragón que inspeccione las pistas abiertas en Abiego por los daños al suelo y el riesgo para las rapaces forestales.",
-     "fecha": "2026-12-17T04:13:00+01:00",
+     "titulo": "Un umbral único del satélite Sentinel-2 mapea grandes incendios con alta precisión, pero choca con las nubes y el humo",
+     "url": "https://noticiasciudadanas.com/satelite-sentinel-2-mapea-grandes-incendios/",
+     "fuente": "Noticias Ciudadanas",
+     "resumen": "Un estudio de la Universitat de Valéncia analiza 602 grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, ...",
+     "fecha": "2026-12-17T02:21:00+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Las emisiones por incendios bajan en el mundo pero España registra su segundo valor más alto",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjVmTnd4VUNvMlo3czB0c0xodWpTOW5tSHFtdFo4aFJ6dXdjSzFtUTBPSl9zX3dYZ1Zsb0ZWTUJ1bktIOWJ2VEhjSWdiZ2FfcGk1a3ZwTW9SMW1ZUWNGeG1qYmNLX3ZqVk1lMDYta1A3RGVldzVCOGRoNVNLeG9CaDBzdV9fc19KT1hfZnJVenNGRE9WRW1xMWp4ZEY0QU8tV0JSWjBPbEdmck9GNzMxTU0zZFo5cE9IdXA1bFNNR2VIZU5pY1FCbzBR0gHPAUFVX3lxTE5QVzdIZUFWMmZsc2NlZ1lXWVJIOGE4WnBKRTRxTm1DVFYtWkNoQkpTcVdZZDM1em5RZDJGaC1pazVFQTNTdXZlRlUyOENWRnIwcFc4Um9WLUtwT0dyNi1ZSXNnbTFkYmItV2xVTjdHN3ZtNW1SMEplYXAyTThiSW1lTEVZVld1ZkQtQWJULVZkaHBCRm9GTVBLTlNmNWVmdVhqSThERE02MmQ5VXpraC1ONVVHQ2dzS1BPbDdMd21iVjk1MG5WQlYwaTlOR3czZw?oc=5",
-     "fuente": "La Vanguardia",
-     "resumen": "",
-     "fecha": "2026-12-16T11:00:46+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -202,20 +202,20 @@
      "fecha_txt": "17 dic"
     },
     {
-     "titulo": "La Región de Murcia activará automáticamente el Es-Alert ante alertas rojas por inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORnpBUm12cWJ1MHo4bVZxT0d1NVJXcC1sNk1XSG1ERkJIdFFXekNhaVhvQjNkcElMeFBldmRvOU1Ga21IcklXRkdHTkpaNnU5NGZray1RQXJxUTIyVk15N0pwdlhDczcyUHM5Rjlna09KZHVPQ0xOeThVM0oxNGxIeE5KMzh0SW0wTmdvc1ZQV1gzYzN0S2NmNlJ5UWExQUY4ZlJzOXVGQ291V1Z3dFphWkFJaDRBdXhGTTBVS1BkODV5b3hsT2FhcW9udDdXTWVyWjVxaDVadU_SAewBQVVfeXFMUGU2cTZDeDNlYlhWUmdMTEpXRENucm1Lc0ttVXBTLVVsZDJLRDRhYkJ1dkdyNnpiV3JWUHVRVlVzVHJTQVR6U0VtTFpBdTRNX0gtVGw5QnZ1TVNlNk0zVG5hWDNpUkdNekpoUzFxSFJpSUNIY0R0WS1GR2czc1JtNHVhTXdIQThteDVFdEpwUDV3bzhxRTFZVnMyemluV3BjdjUxR01qN0dwTkFNRXNYV3d0YXB3MUl0Nl9CNDdseUhjZEZXUlh5TV8xMlpZaWVfNFBBVWV0LVVHQ0Uxb3BUbTN1ZjJvLW5Sd25ZNDE?oc=5",
-     "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-16T11:30:18+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
      "fuente": "eComercio Agrario",
      "resumen": "",
      "fecha": "2026-12-16T09:22:05+01:00",
      "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Frío de hasta -6 grados, lluvias intensas y nieve: las alertas de la AEMET y el cambio de tiempo que llega a España",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZzM1SExiSG1vMWpzVkU0UWlEbm9laEJjNE1pX3JrQldYeTluT1I1Vm9ISE9KOHhNcEdZQl9SUE44V3g0V3FTX2JBU0VuMndSenk2Y0p3MklFZl90c0RiNzdLRHAyQVFURWxUc1Y1cVItbVRvZzBsZExSOE5wSFd6bUc3QXNjcnJYWm10UWMxVTZTZlJZQkFzS1pib1NiTGUzbkpCQmFpNEF1bWhkMTNwQlFnMkR5TUR0YXlOaFdhZENRR3ZXUmVnWU1uSkhGM0tjWW1wcU9mRUJhTjRDQWk1WV92UEFMUnPSAfsBQVVfeXFMUG1kdUpIU1g1Z1ZxcUdEQk5iZHNXSEd6WjJfV2hncXNHT3JOVzZmdGJLNWxXZHFnbWdKOGR1WHJyWGZFejY0SU9aRWZiMHVuaUgzU2gtM1N1S1dpeDE0cFFJY193czlFbzdjdDJXWlV3Y0ltNTBnbUd3NDg4UkFkWmY3aEdzdFdIR01QRGpTZGhGVzRBbVZiMXNsOE9hVzBRRzlzdkUxRVdwTERYbnlGZTk0RDhPYzBvdDgtd1VOT2Y0NU5sam5GMVA2RlJiU3M3RXBvS1lRNzBQMzlfRnpLWEJtRWROazVfZE5wRFpGcURSa1FtbUhYWEtUdzg?oc=5",
+     "fuente": "La Razón",
+     "resumen": "",
+     "fecha": "2026-12-15T08:37:32+01:00",
+     "fecha_txt": "15 dic"
     }
    ]
   },
@@ -233,27 +233,11 @@
      "fecha_txt": "18 dic"
     },
     {
-     "titulo": "Nigeria sufre el segundo apagón nacional en esta semana tras colapsar su red eléctrica",
-     "url": "https://www.abc.com.py/internacionales/2026/12/17/nigeria-sufre-el-segundo-apagon-nacional-en-esta-semana-tras-colapsar-su-red-electrica/",
-     "fuente": "ABC Color",
-     "resumen": "Nairobi, 17 dic (EFE).- Nigeria, una de las principales economías de África, sufrió este jueves el segundo apagón esta semana en todo el país debido al colapso de su red eléctrica, según muestra la pá ...",
-     "fecha": "2026-12-17T13:25:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
      "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
      "fuente": "Perú.21",
      "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
      "fecha": "2026-12-17T05:19:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
-     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
-     "fuente": "Última Hora",
-     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
-     "fecha": "2026-12-17T04:07:00+01:00",
      "fecha_txt": "17 dic"
     },
     {
@@ -287,6 +271,22 @@
      "resumen": "",
      "fecha": "2026-12-15T16:43:32+01:00",
      "fecha_txt": "15 dic"
+    },
+    {
+     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
+     "fuente": "101TV",
+     "resumen": "",
+     "fecha": "2026-12-14T08:11:00+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
+     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-14T05:45:14+01:00",
+     "fecha_txt": "14 dic"
     }
    ]
   }
