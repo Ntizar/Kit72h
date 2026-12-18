@@ -114,3 +114,4 @@
 | 2026-12-16 | cómo cocinar sin electricidad ni gas | guia | propuesto | 75,0 top pero ya existe cocinar-sin-electricidad-gas (1714 pal), revamp no pasa gate <=800; sin ejecutable nuevo >=55: play = desbloquear publicador |
 | 2026-12-16 | que-llevar-en-el-coche-si-nieva | guia | encolado | Se mantiene _entrada.json del 10-dic (1101 pal, 4 fuentes); sigue 404, publicador enabled=false 7 dias; arbol con 5 ficheros sucios bloquea pull --rebase |
 | 2026-12-17 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); sin ejecutable >=55 no se encola _entrada.json; publicador ya activo y coche-si-nieva  |
+| 2026-12-18 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (1470 pal) y el revamp no cabe (>800); sin ejecutable >=55, mapa agotado 4o dia |
