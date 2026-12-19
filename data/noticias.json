@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-19T07:10:45+01:00",
+  "actualizado": "2026-12-19T10:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -44,20 +44,12 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "Kit de emergencia: los elementos esenciales que recomienda Senapred",
-     "url": "https://reportediario.cl/2026/12/10/kit-de-emergencia-los-elementos-esenciales-que-recomienda-senapred-ch-70dc2d17d811716a",
-     "fuente": "El Reporte Diario",
-     "resumen": "Ante eventuales emergencias, Senapred detalla los elementos básicos y provisiones que debe contener el kit familiar para subsistir entre 48 y 72 horas.",
-     "fecha": "2026-12-09T21:45:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
-     "fuente": "Tiempo de San Juan",
-     "resumen": "",
-     "fecha": "2026-12-08T09:00:00+01:00",
-     "fecha_txt": "8 dic"
+     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
+     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
+     "fuente": "ABC",
+     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
+     "fecha": "2026-12-10T11:39:00+01:00",
+     "fecha_txt": "10 dic"
     },
     {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
@@ -74,6 +66,14 @@
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
+     "fuente": "Del Sur Diario",
+     "resumen": "",
+     "fecha": "2026-12-06T13:31:38+01:00",
+     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -83,28 +83,36 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Senapred solicita evacuar comuna de la región de Valparaíso por incendio forestal",
-     "url": "https://www.chilevision.cl/noticias/nacional/senapred-solicita-evacuar-comuna-de-la-region-de-valparaiso-por-incendio-forestal/",
-     "fuente": "Chilevisión",
-     "resumen": "Este viernes, el Servicio Nacional de Prevención y Respuesta ante desastres (Senapred) solicitó evacuar la Población 28 de Marzo, la cual está ubicada en la comuna de La Cruz, región de Valparaíso, ...",
-     "fecha": "2026-12-18T17:31:00+01:00",
+     "titulo": "España suma casi el 43 % de la superficie quemada en la UE en 2026, con 22 muertos y más de 300.000 hectáreas",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5",
+     "fuente": "ECOticias.com",
+     "resumen": "",
+     "fecha": "2026-12-19T10:04:54+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 ha quemadas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmdESzRtM3dqeFlYWkNQaDlhR1FlMzdsOEVocDV0dE9Rek9GSGs2eHJkTEVOMl9la2tTeW5HTFV2Q3JrYkotay1qUWNuZTl3aVhRVC1nNWFqNk9nNk5FYUFQN3h6Q095X2hhbXhDLWV6WUpXZW05Z0JodGRGSWxmQXo2b05FdjI4QUhBanZwMmF4RFlRQWVOaXZQWW13dUR6WGhSNkREWUFxeGpETHJ0QldNUEQ2YmFlQjJoWjVkdHRScGRVUDVyWC1peWxBaFpMOGhqRtIB7wFBVV95cUxOejg0c21sSE9zQzRnNUtRS1NaemhuMGs0SVl4VTJ5S1dDaTd6UFg3RE8xNVBKbGF0TnVBN3NWSXk1SWx4ODFQWVFrdVF5RXRvZ3h4RDltcHlqOWRzcVRRajlCSmQxTHhmYWlvcS1ORnFHWWgxVWN4cWdJTkI4Zm5EazBLcENwWS1oOUo0T0JpejRHczV2dTFGeVJabmg4VnFSQzQxTXZybmNiYmJBU3hnMDQ2TGlwQThXMmhpV1hUTUdvT0RCbHl3X01uM3JXbjlmSThBR3dtYXZTblJKNUFRZF9fN1pqQmRJMlBpUHo2WQ?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-19T09:46:00+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "El reconocimiento de Medio Ambiente a dos \"históricos\" de la lucha contra los incendios forestales en Zamora",
+     "url": "https://www.laopiniondezamora.es/comarcas/2026/12/19/reconocimiento-medio-ambiente-historicos-lucha-137632778.html",
+     "fuente": "La Opinión de Zamora",
+     "resumen": "El alistano Manuel Fagúndez, vigilante en Villarino, y Alberto Blanco, empresario cervato en trabajos forestales, 'premiados' por la Consejería de Medio Ambiente ...",
+     "fecha": "2026-12-18T17:00:00+01:00",
      "fecha_txt": "18 dic"
     },
     {
-     "titulo": "Declaran alerta roja en La Cruz para evacuar población 28 de Marzo por incendio forestal",
-     "url": "https://www.adnradio.cl/2026/12/18/incendio-forestal-en-la-cruz-obliga-a-acuartelamiento-general-de-bomberos-y-ya-afecta-a-al-menos-una-vivienda/",
-     "fuente": "ADN",
-     "resumen": "El fuego presenta una rápida propagación y ya ha dañado cultivos de paltos, movilizando a equipos de la comuna, Quillota, La Calera y Conaf.",
-     "fecha": "2026-12-18T13:15:00+01:00",
-     "fecha_txt": "18 dic"
-    },
-    {
-     "titulo": "Senapred ordena evacuar población 28 de Marzo en La Cruz por incendio forestal",
-     "url": "https://www.vlnradio.cl/noticias/nacional/region-de-valparaiso/2026/12/18/senapred-ordena-evacuar-poblacion-28-de-marzo-en-la-cruz-por-incendio-forestal/",
-     "fuente": "VLN Radio",
-     "resumen": "Servicio Nacional de Prevención y Respuesta ante Desastres activó mensajería SAE para alertar a residentes de la comuna de La Cruz, Región de Valparaíso, ante el avance de un incendio forestal.",
-     "fecha": "2026-12-18T11:00:00+01:00",
-     "fecha_txt": "18 dic"
+     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
+     "fuente": "ILEON",
+     "resumen": "",
+     "fecha": "2026-12-17T13:26:56+01:00",
+     "fecha_txt": "17 dic"
     },
     {
      "titulo": "España acumula 302.131 hectáreas quemadas, el 42,8% de la UE",
@@ -136,14 +144,6 @@
      "fuente": "EcoAvant.com",
      "resumen": "",
      "fecha": "2026-12-17T10:10:36+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "El cambio climático agrava el riesgo de incendios en España: la superficie expuesta a condiciones críticas creció un 26%",
-     "url": "https://www.eleconomista.es/actualidad/noticias/14037555/12/26/el-cambio-climatico-agrava-el-riesgo-de-incendios-en-espana-la-superficie-expuesta-a-condiciones-criticas-crecio-un-26.html",
-     "fuente": "elEconomista.es",
-     "resumen": "El cambio climático no se acerca lentamente: ya está elevando el riesgo de incendios en España. Un estudio realizado por investigadores del Instituto de Geociencias, adscrito al Consejo Superior de In ...",
-     "fecha": "2026-12-17T09:55:00+01:00",
      "fecha_txt": "17 dic"
     }
    ]
@@ -225,14 +225,6 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Mientras España estrena el 4K en la TDT, las cadenas portuguesas quieren un apagón a lo bestia: solo televisión gratis por Internet",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNF9sSDlYU2VTek1FYTlkbmJwNHVmMnltRHRZaDQ3dTFsWXQ2N1FQbmVPblI2R2JjVnFxRWdVazRHTURYZkgzaHYtX3NKWHl1QWNXTUJLVEUzc3hIUUI0NUsxTDJMRjVTVmIxSV9yVzduVFdhQVJCWm11UFJ3MTAzRlV1ZjR0aWtkbnJ3eUpIazRldlZQZXJtWDI2cUdqc2Z6NkFDOXM2dEpabUIycElQRW5JMUVaZFp4VkFKOWZaUFRYV1lqSGNzSjA2WXhzbm4yTE9JNkpiMzZsbHpGSlI40gHkAUFVX3lxTE9kVkYyLUtWeklXNjNYaHV4eGdzcm14cEdvZGplYkpmanQ2di10V1RaT1VfZG9icFgycWgwRWY4ZjlzZXdZREMxeE9jNTBYcDFSRi1xMjlTT0I4Q0pfS0NIZUtNSHZWV2s2VVFSR2o5T28xUkFGamVTM0tMbkhWblBPalRBRHFDWmlNMmY0eXdjUWRBNkkzR3ROcDVHRklib05nM0JZSjZLTnJVNGVhaXpYWkNhLU9NSEtucXVWNnFHVk8tSkhNbkd3VnFaNHBKNmk0SnhEM3JkdVJUZHE0UlZwRU5FeA?oc=5",
-     "fuente": "Xataka Smart Home",
-     "resumen": "",
-     "fecha": "2026-12-18T08:57:43+01:00",
-     "fecha_txt": "18 dic"
-    },
-    {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
      "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
      "fuente": "Vozpópuli",
@@ -246,6 +238,14 @@
      "fuente": "The Objective",
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
+     "url": "https://www.eleconomista.es/actualidad/noticias/14036851/12/26/el-kit-de-emergencia-para-72-horas-que-guardar-en-casa-si-fallan-la-luz-o-el-agua.html",
+     "fuente": "elEconomista.es",
+     "resumen": "El apagón del 28 de abril de 2025 dejó a la España peninsular sin electricidad y recordó hasta qué punto una casa depende del enchufe. Cuando falla la corriente, encontrar una linterna es solo el prin ...",
+     "fecha": "2026-12-16T02:15:00+01:00",
      "fecha_txt": "16 dic"
     },
     {
