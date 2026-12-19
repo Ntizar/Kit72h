@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-19T16:10:46+01:00",
+  "actualizado": "2026-12-19T19:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "apagones/google/corte de luz España: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -20,27 +20,11 @@
      "fecha_txt": "18 dic"
     },
     {
-     "titulo": "Torrent aumentará sus reservas de agua potable con un nuevo depósito de seis millones de litros en la Avenida al Vedat",
-     "url": "https://torrentaldia.com/torrent-aumentara-sus-reservas-de-agua-potable-con-un-nuevo-deposito-de-seis-millones-de-litros-en-la-avenida-al-vedat/",
-     "fuente": "Torrent al Día",
-     "resumen": "La actuación forma parte del Plan EDIL-DANA de Torrent, cofinanciado al 95 % con fondos europeos FEDER, para garantizar los servicios esenciales ante futuras emergencias La redacción del proyecto cuen ...",
-     "fecha": "2026-12-18T09:21:00+01:00",
-     "fecha_txt": "18 dic"
-    },
-    {
      "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
      "fuente": "Chic Magazine",
      "resumen": "",
      "fecha": "2026-12-17T19:10:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "La donación voluntaria permitió reforzar las reservas ante las emergencias de fin de año",
-     "url": "https://lavozdecataratas.com/2026/12/18/la-donacion-voluntaria-permitio-reforzar-las-reservas-ante-las-emergencias-de-fin-de-ano/",
-     "fuente": "La Voz de Cataratas",
-     "resumen": "Desde el Banco de Sangre Central destacaron el compromiso de los donantes y el trabajo conjunto de las instituciones para sostener las reservas. Además, remarcaron la importancia de la donación volunt ...",
-     "fecha": "2026-12-17T17:00:00+01:00",
      "fecha_txt": "17 dic"
     },
     {
@@ -68,12 +52,28 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "Kit de emergencia: los elementos esenciales que recomienda Senapred",
-     "url": "https://reportediario.cl/2026/12/10/kit-de-emergencia-los-elementos-esenciales-que-recomienda-senapred-ch-70dc2d17d811716a",
-     "fuente": "El Reporte Diario",
-     "resumen": "Ante eventuales emergencias, Senapred detalla los elementos básicos y provisiones que debe contener el kit familiar para subsistir entre 48 y 72 horas.",
-     "fecha": "2026-12-09T21:45:00+01:00",
-     "fecha_txt": "9 dic"
+     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
+     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
+     "fuente": "ABC",
+     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
+     "fecha": "2026-12-10T11:39:00+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -83,19 +83,19 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
+     "fuente": "Tribuna de Salamanca.",
+     "resumen": "",
+     "fecha": "2026-12-19T17:10:30+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
      "titulo": "Los incendios forestales de 2026 dejan 22 muertos y más de 302.000 hectáreas quemadas en España",
      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE50d05TWXhkSnNScHJLXy02TTZGZ2ZZb2JVXzlNUnpzRktBVlFueF9wUEp6bTNhcWNwMDBv?oc=5",
      "fuente": "Howl.link",
      "resumen": "",
      "fecha": "2026-12-19T13:55:11+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
-     "fuente": "Tribuna de Salamanca.",
-     "resumen": "",
-     "fecha": "2026-12-19T12:51:20+01:00",
      "fecha_txt": "19 dic"
     },
     {
@@ -155,11 +155,11 @@
    "items": [
     {
      "titulo": "Un modelo de IA predice el impacto económico de las inundaciones en España",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUNGcUlVNFlkV0txX0k0dWNEZ1FocFg5V1h2ZjdEZXYzTlRRUnBZQmZNaXZzZV9aeFp0eGVhWlBsMW5VR1FhVWJNb3RyYXJBYk5yMWkyZkphbkpEUWY1OU0zN0lhSTdGbzZDcmYxd3VtckdOd29mcmNUWnFXR3RQTkxXRDhoU3k3ajBPZnVqYzNCNVVXNDE4TExkYjZWRzQwNzAyeUZ5NENvRDBzOUl3ZnV5eTlncUlrbVB5Rw?oc=5",
-     "fuente": "navarra información",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRVVrSXI3WERheHV4TzRjQndVc0RqdTBUV0JocE41WUJ4dkQyWHJVdzhHdU5rbm0wR3NzR05lNGxBU0hjT3lMVEJmWkxDYTMyV3ZHd0VTYzdLUnV4WHdoTlEzUnlKbmZ2UXlkWFlOei14MzlzLTNSTllyTl9wNW9iR1o5dkRmeDZKSTZUSVNUZFdqREZ5WnNjek5QTW1tYVNMNXFqbEo0dURBUWhXWjB4VUEwMGtNZHI5c1VzczBOWWlOLWhTQmloZFpKeXY3bGtKUGNmYm9tcUpHOVpTNzgzVjl2WER4YUtDVkRaVV9n?oc=5",
+     "fuente": "Universidad de Navarra",
      "resumen": "",
-     "fecha": "2026-12-18T09:19:00+01:00",
-     "fecha_txt": "18 dic"
+     "fecha": "2026-12-17T16:00:00+01:00",
+     "fecha_txt": "17 dic"
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
@@ -210,12 +210,12 @@
      "fecha_txt": "15 dic"
     },
     {
-     "titulo": "Giro radical del tiempo en España: la AEMET anuncia la llegada de un frente atlántico con lluvias generalizadas desde el miércoles",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObUd2YzVQR05CYUdrd2FwZi1OWjhtekZaZTdhT09sVWVDc0k5dnlnOWJCVlh5WVllRzFFdy1XaDhKb1NqNVB6blB6Z2NtTTYya0Z6Q3lWNDluQjB3U2RCSEhiN0RnZjVSVGhXWlgyZXhfNU8wWVpmSEV1cGhyemUxbEd6MklwcGJacXRNQTFYXzF6bmstdU10X2Rudm90cllvNDZkRkZQMlFIUGlmQndJLWZyUGFEYmVSaVpUOGhLNGViV2JXWEJhTmt2QXdkdUx2WEUwQmlWZkMwODdvV3pSUlVUUmhKVUZBXzRBM1gwNUc5bUR5dlNiWHBXcC3SAZACQVVfeXFMTmFYRHlnbHJYX2ZQRnFfNmw0VjJmR3NKUGFRem9ySndVWTBhelh6WGdmRWRSQm4tSTBXc1JyazhnS19KNDZzYjFodkJxeG9lUVFMaXNZTWo3b1pCVFhqNU1zM2hSZ05BVmhoM3BUTFp4aVVWMmRBQ1RLQ3ZlcUlGYk9BVWxMZy1SLWgxRlJvWVpvTGRxSXIwaFdDem1IR2JQUGFwVHdfWm9SNHEtSW1kMHMzOG5aOUFNU3pGRmM3RVZleHlzSWVaSk5nLUVTcEZQS00tNG5tTHJWR1dQS1lrTlN2WHQ4ZUVwM24yR3YtT25BSXpidXgyVzZFQi1zVFBrTXVSOEJCUlc4cEtoQUthc3Q?oc=5",
-     "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-14T14:00:14+01:00",
-     "fecha_txt": "14 dic"
+     "titulo": "La DANA de Valencia expuso el peligro de dejar sin respuesta los bulos en plena emergencia",
+     "url": "https://www.ecoticias.com/medio-ambiente/dana-valencia-expuso-peligro-dejar-sin-respuesta-bulos",
+     "fuente": "Ecoticias",
+     "resumen": "En España hemos vivido, por desgracia, varios episodios consecutivos en los últimos años que ilustran esta realidad. Desde la pandemia de la covid-19 hasta la dana de Valencia de 2024 o los grandes ...",
+     "fecha": "2026-12-10T01:30:00+01:00",
+     "fecha_txt": "10 dic"
     }
    ]
   },
