@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-19T19:10:46+01:00",
+  "actualizado": "2026-12-19T22:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/corte de luz España: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -123,6 +123,14 @@
      "fecha_txt": "19 dic"
     },
     {
+     "titulo": "Extinguido un incendio en el interior de una vivienda de avenida de la Rosaleda de Málaga",
+     "url": "https://www.malagahoy.es/malaga/extinguido-incendio-interior-vivienda-avenida_0_2008777704.html",
+     "fuente": "Málaga Hoy",
+     "resumen": "El Cuerpo de Bomberos de Málaga ha extinguido este sábado un incendio en el interior de una vivienda en la Avenida de la Rosaleda, en el centro de la ciudad. Los efectivos, pertenecientes a la dotació ...",
+     "fecha": "2026-12-19T06:17:00+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
      "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
      "fuente": "ILEON",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-17T12:03:02+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Monitorización de grandes incendios desde el espacio: un método rápido que acierta en el mapa, pero limitado por las nubes y el humo",
-     "url": "https://www.elperiodic.com/valencia/monitorizacion-grandes-incendios-desde-espacio-metodo-rapido-acierta-mapa-pero-limitado-nubes-humo_1108018",
-     "fuente": "El Periódico de Alicante",
-     "resumen": "Un estudio de la Universitat de València (UV) analiza seiscientos grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, Francia e Italia mediante imágenes del satélite Sentinel ...",
-     "fecha": "2026-12-17T10:20:00+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "La dana lo cambió todo: de miles de coches destruidos a más de 100.000 matriculaciones en la Comunitat Valenciana",
+     "url": "https://www.msn.com/es-es/noticias/otras/la-dana-lo-cambi%C3%B3-todo-de-miles-de-coches-destruidos-a-m%C3%A1s-de-100000-matriculaciones-en-la-comunitat-valenciana/ar-AA2jUAze",
+     "fuente": "ElPlural.com on MSN",
+     "resumen": "La tromba de agua del 29 de octubre de 2024 supuso un antes y un después jamás visto para la industria del motor en la Comunitat Valenciana. La inundación dejó inservibles decenas de miles de coches p ...",
+     "fecha": "2026-12-18T22:00:00+01:00",
+     "fecha_txt": "18 dic"
+    },
     {
      "titulo": "Un modelo de IA predice el impacto económico de las inundaciones en España",
      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRVVrSXI3WERheHV4TzRjQndVc0RqdTBUV0JocE41WUJ4dkQyWHJVdzhHdU5rbm0wR3NzR05lNGxBU0hjT3lMVEJmWkxDYTMyV3ZHd0VTYzdLUnV4WHdoTlEzUnlKbmZ2UXlkWFlOei14MzlzLTNSTllyTl9wNW9iR1o5dkRmeDZKSTZUSVNUZFdqREZ5WnNjek5QTW1tYVNMNXFqbEo0dURBUWhXWjB4VUEwMGtNZHI5c1VzczBOWWlOLWhTQmloZFpKeXY3bGtKUGNmYm9tcUpHOVpTNzgzVjl2WER4YUtDVkRaVV9n?oc=5",
@@ -186,6 +194,14 @@
      "fecha_txt": "17 dic"
     },
     {
+     "titulo": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA",
+     "url": "https://www.moncloa.com/2026/12/16/supremo-consell-es-alert-dana-3488173/",
+     "fuente": "Moncloa",
+     "resumen": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA y revoca el aval del TSJCV.",
+     "fecha": "2026-12-16T11:11:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
      "fuente": "eComercio Agrario",
@@ -200,22 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-15T13:03:18+01:00",
      "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "Frío de hasta -6 grados, lluvias intensas y nieve: las alertas de la AEMET y el cambio de tiempo que llega a España",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZzM1SExiSG1vMWpzVkU0UWlEbm9laEJjNE1pX3JrQldYeTluT1I1Vm9ISE9KOHhNcEdZQl9SUE44V3g0V3FTX2JBU0VuMndSenk2Y0p3MklFZl90c0RiNzdLRHAyQVFURWxUc1Y1cVItbVRvZzBsZExSOE5wSFd6bUc3QXNjcnJYWm10UWMxVTZTZlJZQkFzS1pib1NiTGUzbkpCQmFpNEF1bWhkMTNwQlFnMkR5TUR0YXlOaFdhZENRR3ZXUmVnWU1uSkhGM0tjWW1wcU9mRUJhTjRDQWk1WV92UEFMUnPSAfsBQVVfeXFMUG1kdUpIU1g1Z1ZxcUdEQk5iZHNXSEd6WjJfV2hncXNHT3JOVzZmdGJLNWxXZHFnbWdKOGR1WHJyWGZFejY0SU9aRWZiMHVuaUgzU2gtM1N1S1dpeDE0cFFJY193czlFbzdjdDJXWlV3Y0ltNTBnbUd3NDg4UkFkWmY3aEdzdFdIR01QRGpTZGhGVzRBbVZiMXNsOE9hVzBRRzlzdkUxRVdwTERYbnlGZTk0RDhPYzBvdDgtd1VOT2Y0NU5sam5GMVA2RlJiU3M3RXBvS1lRNzBQMzlfRnpLWEJtRWROazVfZE5wRFpGcURSa1FtbUhYWEtUdzg?oc=5",
-     "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-15T08:37:32+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "La DANA de Valencia expuso el peligro de dejar sin respuesta los bulos en plena emergencia",
-     "url": "https://www.ecoticias.com/medio-ambiente/dana-valencia-expuso-peligro-dejar-sin-respuesta-bulos",
-     "fuente": "Ecoticias",
-     "resumen": "En España hemos vivido, por desgracia, varios episodios consecutivos en los últimos años que ilustran esta realidad. Desde la pandemia de la covid-19 hasta la dana de Valencia de 2024 o los grandes ...",
-     "fecha": "2026-12-10T01:30:00+01:00",
-     "fecha_txt": "10 dic"
     }
    ]
   },
