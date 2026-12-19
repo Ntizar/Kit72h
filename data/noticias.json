@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-19T10:10:46+01:00",
+  "actualizado": "2026-12-19T13:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,22 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Mochila de emergencia en Tijuana y qué llevar para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EVERRd1VLS2lfTEtaTFp3RGhWbExJd1NjeE1maVkwQ0VpTm45UlNtUHlpZUYwUU1ON3RpT0hVenRxOFdQeWNWMnRfcVpkd3pGcTJ0QmhpWmx4Q19sZHZwdzU3VTdNYVhzUWZ3bzFRLWJwbVNfempXVw?oc=5",
+     "fuente": "Garabato.info",
+     "resumen": "",
+     "fecha": "2026-12-18T22:38:02+01:00",
+     "fecha_txt": "18 dic"
+    },
+    {
+     "titulo": "Torrent aumentará sus reservas de agua potable con un nuevo depósito de seis millones de litros en la Avenida al Vedat",
+     "url": "https://torrentaldia.com/torrent-aumentara-sus-reservas-de-agua-potable-con-un-nuevo-deposito-de-seis-millones-de-litros-en-la-avenida-al-vedat/",
+     "fuente": "Torrent al Día",
+     "resumen": "La actuación forma parte del Plan EDIL-DANA de Torrent, cofinanciado al 95 % con fondos europeos FEDER, para garantizar los servicios esenciales ante futuras emergencias La redacción del proyecto cuen ...",
+     "fecha": "2026-12-18T09:21:00+01:00",
+     "fecha_txt": "18 dic"
+    },
     {
      "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
@@ -44,14 +60,6 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
-     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
-     "fuente": "ABC",
-     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
-     "fecha": "2026-12-10T11:39:00+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
      "fuente": "Debate",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Cómo armar la mochila familiar de emergencia para aguantar 72 horas sin andar a las corridas",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWF8tTnpsSXI1U1VQZFBnOHlSZnZvZTFJengzMEppOUlJMkliVk1LNnNFeDhqOHJNMWpkcmUtZDhkcDA1Y2JHYzJiREg0MVc3M0hFcUVWNExEdVZlZDRoTnpnRExtMnFUaHRFU2NRMGp0bkdkZ1podFRVRVJBc2pOSUlhWVZHTGpzT01TUnBlMVhsUHc0WFY0OVpnNkNOUHNoODB0RXRwdXRHS21mRTlIZHNnUUx6R1ZzRXFXRUF6WUNYWHQ2UG0xY1Bn?oc=5",
-     "fuente": "Del Sur Diario",
-     "resumen": "",
-     "fecha": "2026-12-06T13:31:38+01:00",
-     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
+     "fuente": "Tribuna de Salamanca.",
+     "resumen": "",
+     "fecha": "2026-12-19T12:51:20+01:00",
+     "fecha_txt": "19 dic"
+    },
     {
      "titulo": "España suma casi el 43 % de la superficie quemada en la UE en 2026, con 22 muertos y más de 300.000 hectáreas",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5",
@@ -107,6 +115,14 @@
      "fecha_txt": "18 dic"
     },
     {
+     "titulo": "Incendios en España 2026: 22 muertos y 302.131 hectáreas quemadas",
+     "url": "https://www.clm24.es/sociedad/incendios-espana-2026-22-muertos-302131-hectareas-quemadas/20261219124251487056.html",
+     "fuente": "CLM24",
+     "resumen": "España ha perdido 302.131 hectáreas por los incendios forestales en lo que va de 2026. Es el país más afectado de la Unión Europea, con 22 fallecidos y la ...",
+     "fecha": "2026-12-18T15:44:00+01:00",
+     "fecha_txt": "18 dic"
+    },
+    {
      "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
      "fuente": "ILEON",
@@ -128,22 +144,6 @@
      "fuente": "Europa Press",
      "resumen": "",
      "fecha": "2026-12-17T11:20:11+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Monitorización de grandes incendios desde el espacio: un método rápido que acierta en el mapa, pero limitado por las nubes y el humo",
-     "url": "https://www.elperiodic.com/valencia/monitorizacion-grandes-incendios-desde-espacio-metodo-rapido-acierta-mapa-pero-limitado-nubes-humo_1108018",
-     "fuente": "El Periódico de Alicante",
-     "resumen": "Un estudio de la Universitat de València (UV) analiza seiscientos grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, Francia e Italia mediante imágenes del satélite Sentinel ...",
-     "fecha": "2026-12-17T10:20:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Mínimo mundial de emisiones por incendios en 2026, aunque España registra su segundo valor más alto",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUldDZThUQW5hb2lSX3QwZkFrX1hsZjhsZUhhYTQ0c1ZOY0JNbUhNaHp4RnBURVBjcFJxRnNEdGpxQS1WYVJIWWRFd3Nqa3dsdWVXNDR2U1VyQnZUajJsWS1pMTNRczJpbUs4YnhRUFZxSFA3LTJ0YlJiczNKdTlwUnlOdDFocXI0alBUYVpjTUdDaHkycXlSclJxS1g3czhFRE50SlpleVA2TnhBd1HSAbMBQVVfeXFMTU52WElXcU5kMTRURjFydXlJTUFEWU43SUZHcHVzTHZIZFVObTVoTnVQbFF0dGMwQWJ0Skc0cUlGWWl0UmtLYTN4dF9zRl85VFhDYm1oQ0t2OFAwNS1FUFpyb2J1bGkyOU03SEFoa2VFbG55Y1BnR1BIMGxaMm4zclU0SFJ4OXBNVFFpZ2t3VWNGcVJLOUdRcjdSWlZDMy1sVXJLZzRBUXBrSlFNdGpVSU5QTDQ?oc=5",
-     "fuente": "EcoAvant.com",
-     "resumen": "",
-     "fecha": "2026-12-17T10:10:36+01:00",
      "fecha_txt": "17 dic"
     }
    ]
@@ -225,6 +225,38 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2E?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-12-19T12:13:15+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "Mientras España estrena el 4K en la TDT, las cadenas portuguesas quieren un apagón a lo bestia: solo televisión gratis por Internet",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNF9sSDlYU2VTek1FYTlkbmJwNHVmMnltRHRZaDQ3dTFsWXQ2N1FQbmVPblI2R2JjVnFxRWdVazRHTURYZkgzaHYtX3NKWHl1QWNXTUJLVEUzc3hIUUI0NUsxTDJMRjVTVmIxSV9yVzduVFdhQVJCWm11UFJ3MTAzRlV1ZjR0aWtkbnJ3eUpIazRldlZQZXJtWDI2cUdqc2Z6NkFDOXM2dEpabUIycElQRW5JMUVaZFp4VkFKOWZaUFRYV1lqSGNzSjA2WXhzbm4yTE9JNkpiMzZsbHpGSlI40gHkAUFVX3lxTE9kVkYyLUtWeklXNjNYaHV4eGdzcm14cEdvZGplYkpmanQ2di10V1RaT1VfZG9icFgycWgwRWY4ZjlzZXdZREMxeE9jNTBYcDFSRi1xMjlTT0I4Q0pfS0NIZUtNSHZWV2s2VVFSR2o5T28xUkFGamVTM0tMbkhWblBPalRBRHFDWmlNMmY0eXdjUWRBNkkzR3ROcDVHRklib05nM0JZSjZLTnJVNGVhaXpYWkNhLU9NSEtucXVWNnFHVk8tSkhNbkd3VnFaNHBKNmk0SnhEM3JkdVJUZHE0UlZwRU5FeA?oc=5",
+     "fuente": "Xataka Smart Home",
+     "resumen": "",
+     "fecha": "2026-12-18T08:57:43+01:00",
+     "fecha_txt": "18 dic"
+    },
+    {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
+     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
+     "fuente": "Última Hora",
+     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
+     "fecha": "2026-12-17T04:07:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
      "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
      "fuente": "Vozpópuli",
@@ -241,14 +273,6 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://www.eleconomista.es/actualidad/noticias/14036851/12/26/el-kit-de-emergencia-para-72-horas-que-guardar-en-casa-si-fallan-la-luz-o-el-agua.html",
-     "fuente": "elEconomista.es",
-     "resumen": "El apagón del 28 de abril de 2025 dejó a la España peninsular sin electricidad y recordó hasta qué punto una casa depende del enchufe. Cuando falla la corriente, encontrar una linterna es solo el prin ...",
-     "fecha": "2026-12-16T02:15:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
      "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
      "fuente": "WWWhat's new",
@@ -257,36 +281,12 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
-     "fuente": "lavozdelsur.es",
-     "resumen": "",
-     "fecha": "2026-12-15T16:43:32+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
      "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
      "fuente": "101TV",
      "resumen": "",
      "fecha": "2026-12-14T08:11:00+01:00",
      "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-14T05:45:14+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
     }
    ]
   }
