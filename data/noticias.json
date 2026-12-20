@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-20T19:11:18+01:00",
+  "actualizado": "2026-12-20T22:11:26+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -60,19 +60,19 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
-     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
-     "fuente": "ABC",
-     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
-     "fecha": "2026-12-10T11:39:00+01:00",
-     "fecha_txt": "10 dic"
-    },
-    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
     }
    ]
@@ -162,6 +162,22 @@
      "fecha_txt": "20 dic"
     },
     {
+     "titulo": "La borrasca Diane deja un fin de semana de inundaciones y cientos de incidencias en Galicia",
+     "url": "https://www.abc.es/espana/galicia/borrasca-diane-deja-fin-semana-inundaciones-cientos-20261220195653-nt.html",
+     "fuente": "ABC",
+     "resumen": "El mar inunda el Aquarium de La Coruña, que cierra hasta nuevo aviso, mientras el litoral continúa este lunes en alerta naranja ...",
+     "fecha": "2026-12-20T11:56:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "El temporal provoca una inundación en el Aquarium Finisterrae de A Coruña, cerrado hasta nuevo aviso",
+     "url": "https://www.msn.com/es-es/noticias/other/el-temporal-provoca-una-inundaci%C3%B3n-en-el-aquarium-finisterrae-de-a-coru%C3%B1a-cerrado-hasta-nuevo-aviso/ar-AA2jZUtu",
+     "fuente": "Europa Press on MSN",
+     "resumen": "El centro sufre daños materiales, aún no cuantificados, aunque la fauna que lo habita está \"en perfecto estado\" A CORUÑA, 20 (EUROPA PRESS) La borrasca Diane, que mantenía al litoral gallego en alerta ...",
+     "fecha": "2026-12-20T10:35:40+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "Aparecen delfines muertos en medio del temporal y las inundaciones que golpean a las costas de Galicia",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ3JMTE1jSmtZOUdSenpXWHpRU21vMzZBWk1PZ2NoSzNuVmh4eEJyOUFWUWxJcGJrNklKSkQtQ012cmlnd3czSlB6VU5RdVc2RXFxSkpZbTZFUjhVZ2dyUHh5V19mOUEtSUZyMFZ2Z0h1RGpzOGpkbGI1NWFZQzg5YzhWb2lQY2ZvMl9SUzFHeWpUc01fV0ZTS2JmdnZEWU1ZLS1uQjJLSmp0bkY2VGdLcGYwSXpLd2pqU3hncnB0REpDdE1abzBOWGdxZTZhdFlUWERCQ3d4S2NkSG5ZZmRJcGZITdIB6AFBVV95cUxNRnBHRXF1MDZZcUVSTGNnU19YUkh0TWFwZ0c2M0J3R0ZnNGx2SDFCZjg0T1hmU3FwRjB5MEhNcklDcGRYT0FKd0FULWJvWEtaQnF2c3UxQWd0RjJIUEJsOFhEVGhoTFlhdDFMZlRiWFlPX1p1NWEyeHY3a3hKZmZRUUt2U0NrMHc4NGhad042Z0pSNkZqb2gwMlp6RU5nOHBkTDJRdUtYWnlqeVhYd3Y5S0NCT1R3TmdtU1p2b0RtdHpqVk9sZVB0X2RxcUhvLU83S3R2WGpDWXdJckxZUHJlMTNHS0pMWENx?oc=5",
      "fuente": "El Observador",
@@ -170,12 +186,28 @@
      "fecha_txt": "20 dic"
     },
     {
-     "titulo": "Un modelo de IA predice el impacto económico de las inundaciones en España",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRVVrSXI3WERheHV4TzRjQndVc0RqdTBUV0JocE41WUJ4dkQyWHJVdzhHdU5rbm0wR3NzR05lNGxBU0hjT3lMVEJmWkxDYTMyV3ZHd0VTYzdLUnV4WHdoTlEzUnlKbmZ2UXlkWFlOei14MzlzLTNSTllyTl9wNW9iR1o5dkRmeDZKSTZUSVNUZFdqREZ5WnNjek5QTW1tYVNMNXFqbEo0dURBUWhXWjB4VUEwMGtNZHI5c1VzczBOWWlOLWhTQmloZFpKeXY3bGtKUGNmYm9tcUpHOVpTNzgzVjl2WER4YUtDVkRaVV9n?oc=5",
-     "fuente": "Universidad de Navarra",
+     "titulo": "Un temporal rompe el dique de El Musel y daña 320 coches en el hub de coches chinos de Gijón",
+     "url": "https://www.msn.com/es-es/motor/general/un-temporal-rompe-el-dique-de-el-musel-y-da%C3%B1a-320-coches-en-el-hub-de-coches-chinos-de-gij%C3%B3n/ar-AA2jZ5gF",
+     "fuente": "Merca2 on MSN",
+     "resumen": "El temporal arranca 60 metros del dique norte de El Musel y provoca un incendio que daña 320 coches en el hub de coches chinos de Gijón. La entrada Un temporal rompe el dique de El Musel y daña 320 co ...",
+     "fecha": "2026-12-20T05:41:37+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1neWZ3VEhZMGdyZklEWEZ1dFZ3TUFSSWUwRVdrWHh6OGZIUlVQNzZVbTVWT2hTTERBd3RxS21wdGxsQ2ZvWmtodHR0UDFNU2RC?oc=5",
+     "fuente": "EFE Verde",
      "resumen": "",
-     "fecha": "2026-12-17T16:00:00+01:00",
-     "fecha_txt": "17 dic"
+     "fecha": "2026-12-19T11:09:44+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "La dana lo cambió todo: de miles de coches destruidos a más de 100.000 matriculaciones en la Comunitat Valenciana",
+     "url": "https://www.msn.com/es-es/noticias/otras/la-dana-lo-cambi%C3%B3-todo-de-miles-de-coches-destruidos-a-m%C3%A1s-de-100000-matriculaciones-en-la-comunitat-valenciana/ar-AA2jUAze",
+     "fuente": "ElPlural.com on MSN",
+     "resumen": "La tromba de agua del 29 de octubre de 2024 supuso un antes y un después jamás visto para la industria del motor en la Comunitat Valenciana. La inundación dejó inservibles decenas de miles de coches p ...",
+     "fecha": "2026-12-18T22:00:00+01:00",
+     "fecha_txt": "18 dic"
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
@@ -184,38 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-17T13:28:00+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Jorge Rey, \"el niño meteorólogo\", alerta mediante sus cabañuelas de un nuevo frente con nieve, lluvias y viento por toda España: \"Habrá una masa de aire frío polar\"",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRmdJaXpFanVxWTEtb2lMRXZHc1NyRjVyZVhwQ2F5WmpNaHU5WkhTMHRpYktfa0twaWhfYk5MMUZQNk51NXhuZTFpYVRxR3I1bXdnZWpYV3c1c3RmWF9odC1SdGMzQmNhN002MkVDcE1GeFVCbmJPR0lhejllOU9PRnpyaDZ6c0otRk9fX2ZBdlptQlNRMElpWDZ6aExnd1k1VWFLbjFucGI5dU1fT2c5LUJSeV9nNWQ3SHpHTHNHcWtmM1JTY1k5c3RSR3pzZTUtUGJzdk9FVHJMMUZYOEJjVUVjOTJBYXd2Ull6VVpfdVROU21YeGxycWI1Y0tGVm4tTzhqOG12bDN2UVAtcFppTHI4Y2hhN1FiUkh1MDhWVlZleTTSAbcCQVVfeXFMTjhkRlFQNURvVTV5bERHY21USHUzdklHc080ZXVWTlk1QXNzeG1ZMEItU1dabHVRbEJRM1lVR2xiWXhEaEtEemVQNGlhU0xwYjdibGZRR2IyNTFEYWRId296Vno1RzE4X3I0NWQ3X3RjalNrUWwxbWFmeVlQOEFoTEp6bTdCQl82eHZCUEstSU4wTnRGRnNYUU5ZaHQ2d0pRajB0RE16b183Tmwtc1ZMZzVrQkZIdWVScXpBQThmVG9jOXdYS3NZaW1ZRURWLVhNMTJjVzJmMjRaMEo3dm8zeVZjTG1Ea3NBWDB6aUlVRFBwNDJkMGF3VlBkdjNpT2xBUHQ2MU9aLWZPN0tDWHFocEJwZ3VVVk9HdWFNTU04RFNLc3ZublVaOUZ2UF9CODdOOVp1OEw5MzQ?oc=5",
-     "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-17T10:51:53+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemtwYkpBMFVxWm1ucUJoQm84VFpkRmtpbVctZVFNVXZFcnNDUE9tUVRieGNycDgzN1N3LVdPSXRRdGhFeWl4WXlVMHo2QVFPZGtFTDBodE13TDJIeHhfTmNJWGlFeXFjMXlnOUowcmdTd2dnUjRfNXZaN2pPdmtpb0hxbV91OHRxQkdrYTBpNGctM0pCenhxWU1Lc1pONGZ0b2xWaWxrWXhhRlFHYjVSRjJjR3hyVTh3Q3hYV0hYa2ZiMEFpdWlGbTJ5SENkY1FSS2ttdERPWdIB8gFBVV95cUxQOGtVSEVxcGpSelFJV0l2MjlQMmV2NlE3UW1IRE1nOWVydThBUHVyQ1RJNzFNRlYxYllQSUhLWnNZcDBaQVh4a1kxQnpiMEphN3ZWbFpiR25qT0huSkxFbnMxQnYzaVhuN1JWNXNYZ3hQOFVJUUNxWGdxQVkySnc1VTNSRGVSZncwOU4xTExpekJIT1dYUm5qMVN1V0pNdDFzSE5HXzhrdDJ6NXFHeThFWDYxUVBwTWt2a0M4eEc3QmRXbjF2Rm8zUEdiMF9aMy1nc0d0d3ZwTmZ0WWEyOHVJUXY5S0dpS3Z2azBQMEw5aGJRdw?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-17T09:46:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
-     "fuente": "eComercio Agrario",
-     "resumen": "",
-     "fecha": "2026-12-16T09:22:05+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Asturias necesita 3.139 millones para blindarse frente a sequías e inundaciones, según los expertos en infraestructuras",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVR4SHl4cjY1ZTNUdFVzdUJmWFRsV1pXcXlYY1Y1TTdCTEVBVGFxdnk4VHRGdkptOEZiaTVVTTdqdktEX0twTEVmeFRBZmJ2eFpDTWwxWEFuLUhKbG9POXdKaDhvR0pkZ2RnN2YxSlpIb3BHUDQ5SkhPdU1TeVZDVGFCT2VqX0pPRWJzRnlTQdIBlAFBVV95cUxOdTZ4clVwQktwaUdvUm5adjdMZWFFUXg0eTZpTXlfUS01UWw4bk4zWklNcktFemNJVFppb2hFNkhqZUVTc2Q1N0RSS0xzeWlJbVl0bGNvalBFWUdkQ21SQ0xCZ3FSTkxadWw3QWxGdENpUGNLSm5XbHJaNFhuZXBuVHZyTkN4dFhWd0ozZ2t4dVRDY21s?oc=5",
-     "fuente": "La Nueva España",
-     "resumen": "",
-     "fecha": "2026-12-15T13:03:18+01:00",
-     "fecha_txt": "15 dic"
     }
    ]
   },
@@ -225,20 +225,20 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "La sigilosa salida en Red Eléctrica tras el apagón: cae su jefe de programación de energía",
+     "url": "https://theobjective.com/economia/energia/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "Todas las noticias sobre Energía publicadas en THE OBJECTIVE. Información, novedades y última hora de hoy sobre toda la actualidad.",
+     "fecha": "2026-12-19T21:25:00+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
      "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2HSAboBQVVfeXFMT3JJMlFWT0Zfc0VBTkc5c19SdHo4ZnFZUlBPd2N2cTNLbFlSdXdxRlhvVFY1VXVTNkVMc0JuZGdXdHpnOGlDNGlERm0tQ3p6UFdrSzk5TUtBdHVaRDVhTjJsUW9Wb2wtXzdVY1B6R2VqX2VjalNYNmF5LTY0QTBqak11VW9HYS1qSUVFbExzSU9Tc2JnUTFSRG1JM0Z2cjl3MW5IZGk3akpCb0dSSy0xOW5SRDBRWjdmZWpB?oc=5",
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2026-12-19T12:13:15+01:00",
      "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "Mientras España estrena el 4K en la TDT, las cadenas portuguesas quieren un apagón a lo bestia: solo televisión gratis por Internet",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNF9sSDlYU2VTek1FYTlkbmJwNHVmMnltRHRZaDQ3dTFsWXQ2N1FQbmVPblI2R2JjVnFxRWdVazRHTURYZkgzaHYtX3NKWHl1QWNXTUJLVEUzc3hIUUI0NUsxTDJMRjVTVmIxSV9yVzduVFdhQVJCWm11UFJ3MTAzRlV1ZjR0aWtkbnJ3eUpIazRldlZQZXJtWDI2cUdqc2Z6NkFDOXM2dEpabUIycElQRW5JMUVaZFp4VkFKOWZaUFRYV1lqSGNzSjA2WXhzbm4yTE9JNkpiMzZsbHpGSlI40gHkAUFVX3lxTE9kVkYyLUtWeklXNjNYaHV4eGdzcm14cEdvZGplYkpmanQ2di10V1RaT1VfZG9icFgycWgwRWY4ZjlzZXdZREMxeE9jNTBYcDFSRi1xMjlTT0I4Q0pfS0NIZUtNSHZWV2s2VVFSR2o5T28xUkFGamVTM0tMbkhWblBPalRBRHFDWmlNMmY0eXdjUWRBNkkzR3ROcDVHRklib05nM0JZSjZLTnJVNGVhaXpYWkNhLU9NSEtucXVWNnFHVk8tSkhNbkd3VnFaNHBKNmk0SnhEM3JkdVJUZHE0UlZwRU5FeA?oc=5",
-     "fuente": "Xataka Smart Home",
-     "resumen": "",
-     "fecha": "2026-12-18T08:57:43+01:00",
-     "fecha_txt": "18 dic"
     },
     {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
