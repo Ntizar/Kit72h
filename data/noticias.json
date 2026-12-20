@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-20T16:11:26+01:00",
+  "actualizado": "2026-12-20T19:11:18+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -60,19 +60,19 @@
      "fecha_txt": "11 dic"
     },
     {
+     "titulo": "El Hierro aprueba un plan a seis meses para «blindar» su imagen turística ante la llegada de cayucos",
+     "url": "https://www.abc.es/espana/canarias/hierro-aprueba-plan-seis-meses-blindar-imagen-20261210193930-nt.html",
+     "fuente": "ABC",
+     "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
+     "fecha": "2026-12-10T11:39:00+01:00",
+     "fecha_txt": "10 dic"
+    },
+    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
     }
    ]
@@ -88,6 +88,14 @@
      "fuente": "El Faro de Melilla",
      "resumen": "",
      "fecha": "2026-12-20T11:48:56+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYVg4b0hESUNzTzJfa0QxZmc5RVJUNmROSXdIdjhRbGE2elB1aGtXU3hiQ3BTWGRzVTFHSHZMX0l1OXdYLXlFdlNXU0pMU3dWYXZnUmRmMktZQ2UyVW4xRzlOUVpYU1U1Q05GLVk3TnJieS1ZMGFyM29R0gF6QVVfeXFMTXI4V0hTNThkYW5SdUNyeE5Bd1l6cVZodURRVzlBaDFUUms2S1JzcUN5WG40N3RaS2JKVXI5NkMyQ2F0Sy1IbGNISnd6S1NzbEFKb3pRZ25jYnR4MllyWV92d0pZejFjRlNwRjhZN19sQ2dzRjNqRzViTWc?oc=5",
+     "fuente": "El Mundo",
+     "resumen": "",
+     "fecha": "2026-12-20T10:05:11+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -137,14 +145,6 @@
      "resumen": "El Cuerpo de Bomberos de Málaga ha extinguido este sábado un incendio en el interior de una vivienda en la Avenida de la Rosaleda, en el centro de la ciudad. Los efectivos, pertenecientes a la dotació ...",
      "fecha": "2026-12-19T06:17:00+01:00",
      "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
-     "fuente": "ILEON",
-     "resumen": "",
-     "fecha": "2026-12-17T13:26:56+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -154,11 +154,11 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "\"Diane\" azota España con nieve, lluvias y un temporal marítimo que deja olas de hasta 26 metros de altura",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSTBBRHh5aExMMFhudDk2a1dQS2E2bU1ndlBTay1BVkVUcGNCRzdyS2VYX0h3a1dNWkJyM1pBQU56MDVfenk5VF9vV25qU01KR0kxS29ScmQtNkhDeG1WT2JkTVZLbENfNEZON2wxX25rTXJNbmRNaGFTMTM0QVBqWFJkOXFqcEwtQUlBOFZVR3JvSUp2RmpoN3dQcmtjeGpqVE9aYVljOHBHdG9IdTFSQVM3X1QzY1gzQkZvRDBkdEVTVFZWNkVUVTFibUl6UHdHQjdTWXl2SlNabFBCaTIxU3VNRFczX1F4VHJEbFRyM0lfcUIy0gH0AUFVX3lxTFBZR3ZfTkIxRUxTYWNyZ1U4cFBRNkpuZXItZV9jeW45c1kya2pXUW1uQUhyZmRia2h4cklRZzUxRVVQdHR6RjR5VGlUbWlJSUZsZjFfQzkzNjJidFZ6WkEyN1o0eXBwZTlOOVFQUlVFWGpkelpoc0w4VkIwZWpEUG9NTlI1QVdDdjJiaENzNFZfTmZmRWN5MjNiLVlHZS00R3JBVWxMLVNxUndUbk1wSC1sTU4zWm9WT1gwdzNIYXNiNGZqZlFfYVFFWVFGMmhBcWdUWWZzSmtZWmljSW5RVHR5bXJiR3l1NnNSX2ktT0Y5T0xUNFE?oc=5",
-     "fuente": "LaSexta",
+     "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYzV5OHA1aW9BWU1zaHpJYkhXS0FWUEFVQTA3emdpcTlWSmdUQ0RnV08xbTdZNEtibklpdWZwRVo0cXRlYjEzN05sX3U5TFhZWVc5dV9vMDZ3SVh5Xy05bjNxUTc3WGZBQUdQWDJfRlBhVlR6bkk4REFoR0VjLWJTVjB4OE9WLV9XZlpnbVBVR3ZYT0lIU2NjbVBLeUNoVkJpWHY3aHl5MDUwTVIxWVZVLURMam1BMHlrMldRNV9WUC1BdWM2R0t4SDNRc3RkNFB3dDJlaVBBdEphRW5JVDRjSnFzdW9FSGl4bERYNTZaQUFqZk3SAfgBQVVfeXFMTlRIYkZWY3h3TVllSlhkSkJ2Q3FndFhVTkV5QjVvREZuSmZnU0ZsczVxRVgtamZoSVFjbW9RbmxoVC1oTVloaC0yUXdnLVFhc3RyR2lreWY5T3ExejVXeUtHRVZteEtoNEotaHRNdlJONi1KRWlTRVZITVc4YjhMamhDeXlrMW4xcnVkYmFGa0F6RU0wYnIxVlZoMFAzSGJBS1NPVG5Bd3J0dHkybTR5QnBzZTgyN3BnRXJxRG5mYUpoWm1aT0JPNUZ1elVZQ241WVlwVzVqNnFTNWxOWnRQcUE2Qmp5ZmRGRmxhTFhoa1ZNTFNqdjR1NkY?oc=5",
+     "fuente": "La República",
      "resumen": "",
-     "fecha": "2026-12-20T10:25:31+01:00",
+     "fecha": "2026-12-20T17:21:53+01:00",
      "fecha_txt": "20 dic"
     },
     {
