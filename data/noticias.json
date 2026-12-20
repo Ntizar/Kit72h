@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-20T04:11:18+01:00",
+  "actualizado": "2026-12-20T07:11:16+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -16,7 +16,7 @@
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
      "fuente": "El Sol de México",
      "resumen": "",
-     "fecha": "2026-12-19T08:08:57+01:00",
+     "fecha": "2026-12-19T00:55:44+01:00",
      "fecha_txt": "19 dic"
     },
     {
@@ -131,19 +131,19 @@
      "fecha_txt": "17 dic"
     },
     {
-     "titulo": "Monitorización de grandes incendios desde el espacio: un método rápido que acierta en el mapa, pero limitado por las nubes y el humo",
-     "url": "https://www.elperiodic.com/valencia/monitorizacion-grandes-incendios-desde-espacio-metodo-rapido-acierta-mapa-pero-limitado-nubes-humo_1108018",
-     "fuente": "El Periódico de Alicante",
-     "resumen": "Un estudio de la Universitat de València (UV) analiza seiscientos grandes incendios forestales ocurridos entre 2016 y 2025 en España, Portugal, Francia e Italia mediante imágenes del satélite Sentinel ...",
-     "fecha": "2026-12-17T10:20:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "Mínimo mundial de emisiones por incendios en 2026, aunque España registra su segundo valor más alto",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUldDZThUQW5hb2lSX3QwZkFrX1hsZjhsZUhhYTQ0c1ZOY0JNbUhNaHp4RnBURVBjcFJxRnNEdGpxQS1WYVJIWWRFd3Nqa3dsdWVXNDR2U1VyQnZUajJsWS1pMTNRczJpbUs4YnhRUFZxSFA3LTJ0YlJiczNKdTlwUnlOdDFocXI0alBUYVpjTUdDaHkycXlSclJxS1g3czhFRE50SlpleVA2TnhBd1HSAbMBQVVfeXFMTU52WElXcU5kMTRURjFydXlJTUFEWU43SUZHcHVzTHZIZFVObTVoTnVQbFF0dGMwQWJ0Skc0cUlGWWl0UmtLYTN4dF9zRl85VFhDYm1oQ0t2OFAwNS1FUFpyb2J1bGkyOU03SEFoa2VFbG55Y1BnR1BIMGxaMm4zclU0SFJ4OXBNVFFpZ2t3VWNGcVJLOUdRcjdSWlZDMy1sVXJLZzRBUXBrSlFNdGpVSU5QTDQ?oc=5",
      "fuente": "EcoAvant.com",
      "resumen": "",
      "fecha": "2026-12-17T10:10:36+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
+     "url": "https://ileon.eldiario.es/actualidad/gobierno-espana-plantara-27-000-arboles-arbustos-zonas-leon-arrasadas-incendios-2025_1_13743633.html",
+     "fuente": "ILEON",
+     "resumen": "Los trabajos de CHD comenzarán durante la próxima primavera, casi dos años después del comienzo de la oleada de incendios forestales más grave de la historia leonesa ...",
+     "fecha": "2026-12-17T05:26:00+01:00",
      "fecha_txt": "17 dic"
     }
    ]
@@ -241,6 +241,22 @@
      "fecha_txt": "18 dic"
     },
     {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
+     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
+     "fuente": "Última Hora",
+     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
+     "fecha": "2026-12-17T04:07:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
      "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
      "fuente": "Vozpópuli",
@@ -257,36 +273,20 @@
      "fecha_txt": "16 dic"
     },
     {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
      "fuente": "lavozdelsur.es",
      "resumen": "",
      "fecha": "2026-12-15T16:43:32+01:00",
      "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
-     "fuente": "101TV",
-     "resumen": "",
-     "fecha": "2026-12-14T08:11:00+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-14T05:45:14+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
     }
    ]
   }
