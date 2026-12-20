@@ -117,3 +117,5 @@
 | 2026-12-18 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (1470 pal) y el revamp no cabe (>800); sin ejecutable >=55, mapa agotado 4o dia |
 | 2026-12-19 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); revamp inviable (blog minimo 1016 pal > 800); sin ejecutable >=55, 5o dia |
 | 2026-12-19 | mapa-keywords-solo-cluster-frio | incidencia | propuesto | 4 candidatos, 3 ejecutables, todos duplicados; las 3 comparativas P1 de ticket alto del mapa (power station, generador inverter, kit solar) siguen sin articulo  |
+| 2026-12-20 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (200, 1691 pal); sin ejecutable >=55; mapa desactualizado (3 filas pendiente ya cubiertas) |
+| 2026-12-20 | mapa-keywords-sin-sanear | incidencia | propuesto | 6o dia sin publicable; filas 96/98/102 del mapa pendientes pero ya cubiertas; briefing solo mira cluster frio; nieva ya 200 y publicador enabled=True |
