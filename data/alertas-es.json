@@ -2,13 +2,13 @@
  "meta": {
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-  "elaborado": "20261219230833",
-  "actualizado": "2026-12-20T07:11:30+01:00",
+  "elaborado": "20261220080045",
+  "actualizado": "2026-12-20T10:11:33+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20261219230833_can_20261220WET_1797746400.geojson",
-   "r_D+0_20261219230833_penbal_20261220CET_1797746400.geojson"
+   "r_D+0_20261220080045_penbal_20261220CET_1797757200.geojson",
+   "r_D+0_20261220080045_can_20261220WET_1797757200.geojson"
   ]
  },
  "resumen": {
@@ -63,28 +63,6 @@
    "nivel_txt": "Amarillo",
    "zonas": [
     {
-     "nombre": "Poniente y Almería Capital - Costa",
-     "nivel": 3,
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del oeste y noroeste de 50 a 60 km/h (fuerza 7) con olas de 3 m.",
-       "desde": "2026-12-20T10:00:00+01:00",
-       "hasta": "2026-12-20T23:59:59+01:00",
-       "probabilidad": "40%-70%"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
-       "desde": "2026-12-20T00:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
-       "probabilidad": "40%-70%"
-      }
-     ]
-    },
-    {
      "nombre": "Levante almeriense - Costa",
      "nivel": 3,
      "avisos": [
@@ -94,6 +72,20 @@
        "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m. Olas del Oeste de 3 a 4 m al sur.",
        "desde": "2026-12-19T09:00:00+01:00",
        "hasta": "2026-12-20T14:59:59+01:00",
+       "probabilidad": "40%-70%"
+      }
+     ]
+    },
+    {
+     "nombre": "Poniente y Almería Capital - Costa",
+     "nivel": 3,
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "descripcion": "Viento del oeste y noroeste de 50 a 60 km/h (fuerza 7) con olas de 3 m.",
+       "desde": "2026-12-20T10:00:00+01:00",
+       "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -179,9 +171,17 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo), alcanzando ocasionalmente los 5 m.",
-       "desde": "2026-12-20T13:00:00+00:00",
+       "descripcion": "Mar combinada del norte de 5 a 6 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
        "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "40%-70%"
+      },
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo), alcanzando ocasionalmente los 5 m.",
+       "desde": "2026-12-20T12:00:00+00:00",
+       "hasta": "2026-12-20T14:59:59+00:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -276,14 +276,6 @@
        "descripcion": "Viento del oeste y noroeste de 50 a 60 km/h (fuerza 7) con olas de 3 m.",
        "desde": "2026-12-20T10:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
-       "probabilidad": "40%-70%"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
-       "desde": "2026-12-20T00:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -659,8 +651,8 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
-       "desde": "2026-12-19T12:00:00+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del noroeste de 62 a 74 km/h (fuerza 8), puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
        "hasta": "2026-12-20T15:59:59+01:00",
        "probabilidad": "40%-70%"
       }
@@ -674,16 +666,16 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T10:00:00+01:00",
+       "desde": "2026-12-20T13:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%"
       },
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T12:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -703,8 +695,8 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
-       "desde": "2026-12-19T12:00:00+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del noroeste de 62 a 74 km/h (fuerza 8), puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
        "hasta": "2026-12-20T15:59:59+01:00",
        "probabilidad": "40%-70%"
       }
@@ -868,16 +860,16 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T11:00:00+01:00",
+       "desde": "2026-12-20T14:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%"
       },
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T10:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8), puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T13:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -919,16 +911,16 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T12:59:59+01:00",
        "probabilidad": "40%-70%"
       },
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T10:00:00+01:00",
+       "desde": "2026-12-20T13:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
@@ -942,16 +934,16 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T10:00:00+01:00",
+       "desde": "2026-12-20T13:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%"
       },
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T12:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -1259,2801 +1251,10 @@
    {
     "type": "Feature",
     "properties": {
-     "zona": "Lanzarote - Costa",
-     "provincia": "Lanzarote",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 2,
-       "severidad": "Naranja",
-       "descripcion": "Mar combinada del norte de 5 a 6 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T14:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T11:00:00+00:00",
-       "hasta": "2026-12-20T13:59:59+00:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -13.4566,
-        28.647
-       ],
-       [
-        -13.5335,
-        28.7052
-       ],
-       [
-        -13.5627,
-        28.7219
-       ],
-       [
-        -13.6488,
-        28.7569
-       ],
-       [
-        -13.7802,
-        28.7948
-       ],
-       [
-        -13.8336,
-        28.8037
-       ],
-       [
-        -13.9037,
-        28.8046
-       ],
-       [
-        -13.9873,
-        28.8153
-       ],
-       [
-        -14.1766,
-        28.9161
-       ],
-       [
-        -14.2594,
-        28.9611
-       ],
-       [
-        -14.2122,
-        28.9922
-       ],
-       [
-        -14.1457,
-        29.16
-       ],
-       [
-        -14.1084,
-        29.2278
-       ],
-       [
-        -14.0544,
-        29.2864
-       ],
-       [
-        -13.9866,
-        29.3327
-       ],
-       [
-        -13.9029,
-        29.3774
-       ],
-       [
-        -13.8897,
-        29.4783
-       ],
-       [
-        -13.8668,
-        29.5418
-       ],
-       [
-        -13.8299,
-        29.5999
-       ],
-       [
-        -13.7803,
-        29.6503
-       ],
-       [
-        -13.72,
-        29.6911
-       ],
-       [
-        -13.6516,
-        29.7204
-       ],
-       [
-        -13.5778,
-        29.7371
-       ],
-       [
-        -13.5016,
-        29.7405
-       ],
-       [
-        -13.4263,
-        29.7304
-       ],
-       [
-        -13.3909,
-        29.7224
-       ],
-       [
-        -13.3185,
-        29.6989
-       ],
-       [
-        -13.2531,
-        29.663
-       ],
-       [
-        -13.1974,
-        29.6161
-       ],
-       [
-        -13.1539,
-        29.5604
-       ],
-       [
-        -13.1243,
-        29.498
-       ],
-       [
-        -13.1099,
-        29.4317
-       ],
-       [
-        -13.1107,
-        29.3914
-       ],
-       [
-        -13.0984,
-        29.3768
-       ],
-       [
-        -13.0669,
-        29.3178
-       ],
-       [
-        -13.0493,
-        29.2546
-       ],
-       [
-        -13.0462,
-        29.1896
-       ],
-       [
-        -13.0577,
-        29.1253
-       ],
-       [
-        -13.1216,
-        28.909
-       ],
-       [
-        -13.1458,
-        28.8502
-       ],
-       [
-        -13.1823,
-        28.7965
-       ],
-       [
-        -13.2295,
-        28.7499
-       ],
-       [
-        -13.2858,
-        28.7118
-       ],
-       [
-        -13.3492,
-        28.6838
-       ],
-       [
-        -13.4566,
-        28.647
-       ]
-      ],
-      [
-       [
-        -13.8704,
-        28.8538
-       ],
-       [
-        -13.861,
-        28.8598
-       ],
-       [
-        -13.8271,
-        28.8617
-       ],
-       [
-        -13.8005,
-        28.8582
-       ],
-       [
-        -13.7823,
-        28.8419
-       ],
-       [
-        -13.7525,
-        28.8725
-       ],
-       [
-        -13.7379,
-        28.9031
-       ],
-       [
-        -13.7092,
-        28.9146
-       ],
-       [
-        -13.6744,
-        28.9204
-       ],
-       [
-        -13.6417,
-        28.9183
-       ],
-       [
-        -13.6081,
-        28.9333
-       ],
-       [
-        -13.5958,
-        28.9476
-       ],
-       [
-        -13.5461,
-        28.9569
-       ],
-       [
-        -13.5297,
-        28.9725
-       ],
-       [
-        -13.4751,
-        29.0046
-       ],
-       [
-        -13.4622,
-        29.0236
-       ],
-       [
-        -13.4677,
-        29.0327
-       ],
-       [
-        -13.446,
-        29.0906
-       ],
-       [
-        -13.4623,
-        29.1146
-       ],
-       [
-        -13.4625,
-        29.1285
-       ],
-       [
-        -13.4433,
-        29.1469
-       ],
-       [
-        -13.4266,
-        29.1541
-       ],
-       [
-        -13.4179,
-        29.2006
-       ],
-       [
-        -13.4527,
-        29.2256
-       ],
-       [
-        -13.4763,
-        29.2273
-       ],
-       [
-        -13.4948,
-        29.2178
-       ],
-       [
-        -13.5119,
-        29.1775
-       ],
-       [
-        -13.5202,
-        29.168
-       ],
-       [
-        -13.5231,
-        29.1406
-       ],
-       [
-        -13.5396,
-        29.1218
-       ],
-       [
-        -13.5567,
-        29.1149
-       ],
-       [
-        -13.5819,
-        29.1322
-       ],
-       [
-        -13.6001,
-        29.1352
-       ],
-       [
-        -13.6274,
-        29.1174
-       ],
-       [
-        -13.6567,
-        29.1227
-       ],
-       [
-        -13.6601,
-        29.112
-       ],
-       [
-        -13.6861,
-        29.091
-       ],
-       [
-        -13.7175,
-        29.0813
-       ],
-       [
-        -13.7545,
-        29.0765
-       ],
-       [
-        -13.7611,
-        29.0655
-       ],
-       [
-        -13.7914,
-        29.051
-       ],
-       [
-        -13.8136,
-        29.0325
-       ],
-       [
-        -13.8277,
-        29.0076
-       ],
-       [
-        -13.8274,
-        28.9751
-       ],
-       [
-        -13.8319,
-        28.9376
-       ],
-       [
-        -13.828,
-        28.9276
-       ],
-       [
-        -13.8456,
-        28.9145
-       ],
-       [
-        -13.8582,
-        28.8948
-       ],
-       [
-        -13.8803,
-        28.8854
-       ],
-       [
-        -13.8704,
-        28.8538
-       ]
-      ],
-      [
-       [
-        -13.5341,
-        29.2155
-       ],
-       [
-        -13.4951,
-        29.2328
-       ],
-       [
-        -13.4853,
-        29.255
-       ],
-       [
-        -13.4708,
-        29.2634
-       ],
-       [
-        -13.4795,
-        29.2775
-       ],
-       [
-        -13.5062,
-        29.2901
-       ],
-       [
-        -13.5205,
-        29.269
-       ],
-       [
-        -13.5248,
-        29.2419
-       ],
-       [
-        -13.5438,
-        29.2312
-       ],
-       [
-        -13.5341,
-        29.2155
-       ]
-      ],
-      [
-       [
-        -13.521,
-        29.3819
-       ],
-       [
-        -13.5047,
-        29.3841
-       ],
-       [
-        -13.4882,
-        29.4025
-       ],
-       [
-        -13.497,
-        29.4123
-       ],
-       [
-        -13.5208,
-        29.4108
-       ],
-       [
-        -13.5304,
-        29.3962
-       ],
-       [
-        -13.521,
-        29.3819
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Fuerteventura - Costa",
-     "provincia": "Fuerteventura",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo), alcanzando ocasionalmente los 5 m.",
-       "desde": "2026-12-20T13:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -14.2594,
-        28.9611
-       ],
-       [
-        -14.1766,
-        28.9161
-       ],
-       [
-        -13.9873,
-        28.8153
-       ],
-       [
-        -13.9037,
-        28.8046
-       ],
-       [
-        -13.8336,
-        28.8037
-       ],
-       [
-        -13.7802,
-        28.7948
-       ],
-       [
-        -13.6488,
-        28.7569
-       ],
-       [
-        -13.5627,
-        28.7219
-       ],
-       [
-        -13.5335,
-        28.7052
-       ],
-       [
-        -13.4566,
-        28.647
-       ],
-       [
-        -13.4608,
-        28.6354
-       ],
-       [
-        -13.4558,
-        28.6104
-       ],
-       [
-        -13.4505,
-        28.538
-       ],
-       [
-        -13.4633,
-        28.4664
-       ],
-       [
-        -13.5564,
-        28.1647
-       ],
-       [
-        -13.5828,
-        28.1035
-       ],
-       [
-        -13.6223,
-        28.0482
-       ],
-       [
-        -13.6732,
-        28.0009
-       ],
-       [
-        -13.7337,
-        27.9635
-       ],
-       [
-        -13.8012,
-        27.9373
-       ],
-       [
-        -14.0005,
-        27.8801
-       ],
-       [
-        -14.0438,
-        27.8335
-       ],
-       [
-        -14.0975,
-        27.7865
-       ],
-       [
-        -14.1607,
-        27.75
-       ],
-       [
-        -14.2308,
-        27.7257
-       ],
-       [
-        -14.305,
-        27.7145
-       ],
-       [
-        -14.3802,
-        27.7168
-       ],
-       [
-        -14.5554,
-        27.738
-       ],
-       [
-        -14.6249,
-        27.7525
-       ],
-       [
-        -14.69,
-        27.7786
-       ],
-       [
-        -14.7482,
-        27.8153
-       ],
-       [
-        -14.7975,
-        27.8613
-       ],
-       [
-        -14.836,
-        27.9147
-       ],
-       [
-        -14.8622,
-        27.9737
-       ],
-       [
-        -14.8753,
-        28.0361
-       ],
-       [
-        -14.8746,
-        28.0996
-       ],
-       [
-        -14.8601,
-        28.1617
-       ],
-       [
-        -14.8443,
-        28.2072
-       ],
-       [
-        -14.8165,
-        28.2659
-       ],
-       [
-        -14.7765,
-        28.3188
-       ],
-       [
-        -14.7256,
-        28.3638
-       ],
-       [
-        -14.6659,
-        28.3994
-       ],
-       [
-        -14.5995,
-        28.424
-       ],
-       [
-        -14.5257,
-        28.4372
-       ],
-       [
-        -14.3663,
-        28.8264
-       ],
-       [
-        -14.3339,
-        28.8859
-       ],
-       [
-        -14.2886,
-        28.9385
-       ],
-       [
-        -14.2594,
-        28.9611
-       ]
-      ],
-      [
-       [
-        -13.8177,
-        28.7347
-       ],
-       [
-        -13.8109,
-        28.7635
-       ],
-       [
-        -13.8339,
-        28.7505
-       ],
-       [
-        -13.8177,
-        28.7347
-       ]
-      ],
-      [
-       [
-        -14.5058,
-        28.0641
-       ],
-       [
-        -14.4757,
-        28.0766
-       ],
-       [
-        -14.4507,
-        28.0726
-       ],
-       [
-        -14.4077,
-        28.0572
-       ],
-       [
-        -14.3671,
-        28.053
-       ],
-       [
-        -14.335,
-        28.0427
-       ],
-       [
-        -14.3197,
-        28.0489
-       ],
-       [
-        -14.3005,
-        28.0722
-       ],
-       [
-        -14.2844,
-        28.0837
-       ],
-       [
-        -14.2601,
-        28.1106
-       ],
-       [
-        -14.2456,
-        28.1342
-       ],
-       [
-        -14.2182,
-        28.1636
-       ],
-       [
-        -14.1968,
-        28.1727
-       ],
-       [
-        -14.1661,
-        28.1728
-       ],
-       [
-        -14.1215,
-        28.19
-       ],
-       [
-        -14.1085,
-        28.1874
-       ],
-       [
-        -14.0598,
-        28.201
-       ],
-       [
-        -14.0405,
-        28.2013
-       ],
-       [
-        -13.9935,
-        28.2172
-       ],
-       [
-        -13.9856,
-        28.2272
-       ],
-       [
-        -13.9552,
-        28.2262
-       ],
-       [
-        -13.9342,
-        28.233
-       ],
-       [
-        -13.9157,
-        28.251
-       ],
-       [
-        -13.8964,
-        28.2821
-       ],
-       [
-        -13.9013,
-        28.2962
-       ],
-       [
-        -13.8933,
-        28.3233
-       ],
-       [
-        -13.8843,
-        28.3243
-       ],
-       [
-        -13.8617,
-        28.3838
-       ],
-       [
-        -13.8469,
-        28.4093
-       ],
-       [
-        -13.861,
-        28.4378
-       ],
-       [
-        -13.8552,
-        28.459
-       ],
-       [
-        -13.8659,
-        28.4797
-       ],
-       [
-        -13.8611,
-        28.4924
-       ],
-       [
-        -13.8414,
-        28.5031
-       ],
-       [
-        -13.8331,
-        28.5245
-       ],
-       [
-        -13.8357,
-        28.5409
-       ],
-       [
-        -13.828,
-        28.5584
-       ],
-       [
-        -13.8215,
-        28.6098
-       ],
-       [
-        -13.828,
-        28.6339
-       ],
-       [
-        -13.8292,
-        28.6927
-       ],
-       [
-        -13.844,
-        28.7265
-       ],
-       [
-        -13.8618,
-        28.7303
-       ],
-       [
-        -13.8849,
-        28.7557
-       ],
-       [
-        -13.9137,
-        28.7438
-       ],
-       [
-        -13.9239,
-        28.7508
-       ],
-       [
-        -13.961,
-        28.7326
-       ],
-       [
-        -13.9756,
-        28.7332
-       ],
-       [
-        -14.0172,
-        28.7063
-       ],
-       [
-        -14.0072,
-        28.6764
-       ],
-       [
-        -14.0239,
-        28.6344
-       ],
-       [
-        -14.0371,
-        28.6144
-       ],
-       [
-        -14.0318,
-        28.5926
-       ],
-       [
-        -14.0649,
-        28.5494
-       ],
-       [
-        -14.0723,
-        28.5229
-       ],
-       [
-        -14.0856,
-        28.505
-       ],
-       [
-        -14.0991,
-        28.4743
-       ],
-       [
-        -14.1264,
-        28.4549
-       ],
-       [
-        -14.1493,
-        28.4293
-       ],
-       [
-        -14.1605,
-        28.3908
-       ],
-       [
-        -14.1608,
-        28.368
-       ],
-       [
-        -14.1761,
-        28.3448
-       ],
-       [
-        -14.1981,
-        28.3322
-       ],
-       [
-        -14.2118,
-        28.2871
-       ],
-       [
-        -14.2068,
-        28.259
-       ],
-       [
-        -14.2142,
-        28.2243
-       ],
-       [
-        -14.2461,
-        28.1916
-       ],
-       [
-        -14.3291,
-        28.1347
-       ],
-       [
-        -14.3838,
-        28.1119
-       ],
-       [
-        -14.4493,
-        28.0994
-       ],
-       [
-        -14.4923,
-        28.1028
-       ],
-       [
-        -14.491,
-        28.0826
-       ],
-       [
-        -14.5058,
-        28.0641
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Este, sur y oeste de Gran Canaria - Costa",
-     "provincia": "Gran Canaria",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T15:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -16.1765,
-        27.9016
-       ],
-       [
-        -16.1462,
-        28.0155
-       ],
-       [
-        -16.1142,
-        28.0794
-       ],
-       [
-        -16.0532,
-        28.2066
-       ],
-       [
-        -16.0021,
-        28.2682
-       ],
-       [
-        -15.9905,
-        28.2787
-       ],
-       [
-        -15.7442,
-        28.0498
-       ],
-       [
-        -15.7904,
-        28.0177
-       ],
-       [
-        -15.8124,
-        28.0165
-       ],
-       [
-        -15.821,
-        27.9882
-       ],
-       [
-        -15.8316,
-        27.9736
-       ],
-       [
-        -15.8261,
-        27.9457
-       ],
-       [
-        -15.8313,
-        27.9086
-       ],
-       [
-        -15.8161,
-        27.8921
-       ],
-       [
-        -15.7863,
-        27.8342
-       ],
-       [
-        -15.7668,
-        27.8171
-       ],
-       [
-        -15.7514,
-        27.8132
-       ],
-       [
-        -15.7363,
-        27.7972
-       ],
-       [
-        -15.6989,
-        27.7738
-       ],
-       [
-        -15.6708,
-        27.7476
-       ],
-       [
-        -15.6582,
-        27.7559
-       ],
-       [
-        -15.6288,
-        27.7442
-       ],
-       [
-        -15.6196,
-        27.7481
-       ],
-       [
-        -15.5984,
-        27.7339
-       ],
-       [
-        -15.5684,
-        27.7365
-       ],
-       [
-        -15.5638,
-        27.7567
-       ],
-       [
-        -15.5069,
-        27.7794
-       ],
-       [
-        -15.4876,
-        27.7917
-       ],
-       [
-        -15.4372,
-        27.7993
-       ],
-       [
-        -15.4228,
-        27.8068
-       ],
-       [
-        -15.4199,
-        27.8315
-       ],
-       [
-        -15.411,
-        27.8464
-       ],
-       [
-        -15.3846,
-        27.8696
-       ],
-       [
-        -15.3921,
-        27.8895
-       ],
-       [
-        -15.3848,
-        27.9012
-       ],
-       [
-        -15.3791,
-        27.95
-       ],
-       [
-        -15.3815,
-        27.9716
-       ],
-       [
-        -15.3654,
-        27.9909
-       ],
-       [
-        -15.3937,
-        28.0313
-       ],
-       [
-        -15.4076,
-        28.0393
-       ],
-       [
-        -15.3937,
-        28.0313
-       ],
-       [
-        -15.0722,
-        28.3175
-       ],
-       [
-        -15.0598,
-        28.2959
-       ],
-       [
-        -15.0402,
-        28.2336
-       ],
-       [
-        -14.9923,
-        27.9895
-       ],
-       [
-        -14.9871,
-        27.9229
-       ],
-       [
-        -14.9971,
-        27.8568
-       ],
-       [
-        -15.0219,
-        27.7939
-       ],
-       [
-        -15.0883,
-        27.6679
-       ],
-       [
-        -15.1207,
-        27.6182
-       ],
-       [
-        -15.1622,
-        27.5743
-       ],
-       [
-        -15.2116,
-        27.5376
-       ],
-       [
-        -15.2674,
-        27.509
-       ],
-       [
-        -15.4428,
-        27.4364
-       ],
-       [
-        -15.5157,
-        27.4141
-       ],
-       [
-        -15.5922,
-        27.4058
-       ],
-       [
-        -15.6689,
-        27.4119
-       ],
-       [
-        -15.7425,
-        27.4321
-       ],
-       [
-        -15.8098,
-        27.4654
-       ],
-       [
-        -16.0084,
-        27.5892
-       ],
-       [
-        -16.0657,
-        27.6333
-       ],
-       [
-        -16.1117,
-        27.6869
-       ],
-       [
-        -16.1445,
-        27.7477
-       ],
-       [
-        -16.1626,
-        27.8132
-       ],
-       [
-        -16.1765,
-        27.9016
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "La Gomera - Costa",
-     "provincia": "La Gomera",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T15:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -17.7049,
-        28.1162
-       ],
-       [
-        -17.7069,
-        28.1495
-       ],
-       [
-        -17.5111,
-        28.4005
-       ],
-       [
-        -17.4256,
-        28.5068
-       ],
-       [
-        -17.3712,
-        28.5279
-       ],
-       [
-        -17.2974,
-        28.5417
-       ],
-       [
-        -17.214,
-        28.5405
-       ],
-       [
-        -17.176,
-        28.4489
-       ],
-       [
-        -17.1603,
-        28.4158
-       ],
-       [
-        -17.1219,
-        28.357
-       ],
-       [
-        -17.0312,
-        28.2484
-       ],
-       [
-        -16.9768,
-        28.1568
-       ],
-       [
-        -16.9523,
-        28.0995
-       ],
-       [
-        -16.9422,
-        27.9973
-       ],
-       [
-        -16.9399,
-        27.8842
-       ],
-       [
-        -16.9739,
-        27.7846
-       ],
-       [
-        -17.1204,
-        27.7267
-       ],
-       [
-        -17.1873,
-        27.7068
-       ],
-       [
-        -17.2573,
-        27.6986
-       ],
-       [
-        -17.3277,
-        27.7025
-       ],
-       [
-        -17.3959,
-        27.7183
-       ],
-       [
-        -17.4596,
-        27.7454
-       ],
-       [
-        -17.5162,
-        27.7827
-       ],
-       [
-        -17.5372,
-        27.8031
-       ],
-       [
-        -17.5734,
-        27.8817
-       ],
-       [
-        -17.6409,
-        27.9965
-       ],
-       [
-        -17.7049,
-        28.1162
-       ]
-      ],
-      [
-       [
-        -17.3405,
-        28.1538
-       ],
-       [
-        -17.3459,
-        28.101
-       ],
-       [
-        -17.3367,
-        28.0838
-       ],
-       [
-        -17.323,
-        28.0792
-       ],
-       [
-        -17.3097,
-        28.0514
-       ],
-       [
-        -17.2437,
-        28.0189
-       ],
-       [
-        -17.2267,
-        28.0255
-       ],
-       [
-        -17.1845,
-        28.0281
-       ],
-       [
-        -17.1622,
-        28.0407
-       ],
-       [
-        -17.1409,
-        28.0619
-       ],
-       [
-        -17.1122,
-        28.079
-       ],
-       [
-        -17.0974,
-        28.0933
-       ],
-       [
-        -17.1171,
-        28.1514
-       ],
-       [
-        -17.1746,
-        28.1764
-       ],
-       [
-        -17.1938,
-        28.1989
-       ],
-       [
-        -17.2426,
-        28.1999
-       ],
-       [
-        -17.2732,
-        28.2174
-       ],
-       [
-        -17.2918,
-        28.2064
-       ],
-       [
-        -17.3137,
-        28.2043
-       ],
-       [
-        -17.3405,
-        28.1538
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Norte de Gran Canaria - Costa",
-     "provincia": "Gran Canaria",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T15:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -15.7442,
-        28.0498
-       ],
-       [
-        -15.9905,
-        28.2787
-       ],
-       [
-        -15.8987,
-        28.3606
-       ],
-       [
-        -15.7581,
-        28.4878
-       ],
-       [
-        -15.7155,
-        28.4926
-       ],
-       [
-        -15.6392,
-        28.4871
-       ],
-       [
-        -15.5595,
-        28.4738
-       ],
-       [
-        -15.5422,
-        28.4818
-       ],
-       [
-        -15.472,
-        28.4996
-       ],
-       [
-        -15.3992,
-        28.5049
-       ],
-       [
-        -15.3267,
-        28.4975
-       ],
-       [
-        -15.2572,
-        28.4777
-       ],
-       [
-        -15.1934,
-        28.4462
-       ],
-       [
-        -15.1379,
-        28.4042
-       ],
-       [
-        -15.0928,
-        28.3535
-       ],
-       [
-        -15.0722,
-        28.3175
-       ],
-       [
-        -15.3937,
-        28.0313
-       ],
-       [
-        -15.4076,
-        28.0393
-       ],
-       [
-        -15.418,
-        28.0604
-       ],
-       [
-        -15.4104,
-        28.1028
-       ],
-       [
-        -15.4278,
-        28.1281
-       ],
-       [
-        -15.4051,
-        28.1589
-       ],
-       [
-        -15.4054,
-        28.1767
-       ],
-       [
-        -15.4211,
-        28.1791
-       ],
-       [
-        -15.4389,
-        28.1658
-       ],
-       [
-        -15.4295,
-        28.1449
-       ],
-       [
-        -15.4443,
-        28.1298
-       ],
-       [
-        -15.4663,
-        28.1243
-       ],
-       [
-        -15.4757,
-        28.135
-       ],
-       [
-        -15.5249,
-        28.154
-       ],
-       [
-        -15.5448,
-        28.1448
-       ],
-       [
-        -15.5736,
-        28.1425
-       ],
-       [
-        -15.6121,
-        28.1464
-       ],
-       [
-        -15.6293,
-        28.1689
-       ],
-       [
-        -15.6654,
-        28.1572
-       ],
-       [
-        -15.6888,
-        28.1687
-       ],
-       [
-        -15.6983,
-        28.1302
-       ],
-       [
-        -15.711,
-        28.1016
-       ],
-       [
-        -15.7059,
-        28.0877
-       ],
-       [
-        -15.7187,
-        28.0696
-       ],
-       [
-        -15.7442,
-        28.0498
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Este de La Palma - Costa",
-     "provincia": "La Palma",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T12:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -17.8171,
-        29.1738
-       ],
-       [
-        -17.7225,
-        29.1619
-       ],
-       [
-        -17.652,
-        29.1466
-       ],
-       [
-        -17.5862,
-        29.1196
-       ],
-       [
-        -17.5277,
-        29.0817
-       ],
-       [
-        -17.4788,
-        29.0346
-       ],
-       [
-        -17.4413,
-        28.9799
-       ],
-       [
-        -17.3882,
-        28.8818
-       ],
-       [
-        -17.3635,
-        28.8212
-       ],
-       [
-        -17.3528,
-        28.7574
-       ],
-       [
-        -17.3566,
-        28.6931
-       ],
-       [
-        -17.3747,
-        28.6306
-       ],
-       [
-        -17.4256,
-        28.5068
-       ],
-       [
-        -17.5111,
-        28.4005
-       ],
-       [
-        -17.795,
-        28.5171
-       ],
-       [
-        -17.7861,
-        28.5407
-       ],
-       [
-        -17.7641,
-        28.5649
-       ],
-       [
-        -17.7533,
-        28.5856
-       ],
-       [
-        -17.7547,
-        28.6102
-       ],
-       [
-        -17.7484,
-        28.6249
-       ],
-       [
-        -17.7685,
-        28.675
-       ],
-       [
-        -17.7575,
-        28.6959
-       ],
-       [
-        -17.7308,
-        28.7199
-       ],
-       [
-        -17.7241,
-        28.7333
-       ],
-       [
-        -17.7335,
-        28.7575
-       ],
-       [
-        -17.7566,
-        28.787
-       ],
-       [
-        -17.7576,
-        28.8029
-       ],
-       [
-        -17.7734,
-        28.8253
-       ],
-       [
-        -17.7756,
-        28.8394
-       ],
-       [
-        -17.8056,
-        28.8423
-       ],
-       [
-        -17.8464,
-        28.8341
-       ],
-       [
-        -17.8232,
-        29.0932
-       ],
-       [
-        -17.8171,
-        29.1738
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Área metropolitana de Tenerife - Costa",
-     "provincia": "Tenerife",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T15:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -16.3647,
-        28.3386
-       ],
-       [
-        -16.3676,
-        28.3562
-       ],
-       [
-        -16.3589,
-        28.3784
-       ],
-       [
-        -16.3289,
-        28.4009
-       ],
-       [
-        -16.3192,
-        28.3993
-       ],
-       [
-        -16.2924,
-        28.4198
-       ],
-       [
-        -16.2679,
-        28.4469
-       ],
-       [
-        -16.2476,
-        28.4542
-       ],
-       [
-        -16.2345,
-        28.4848
-       ],
-       [
-        -16.2013,
-        28.4973
-       ],
-       [
-        -16.1547,
-        28.5215
-       ],
-       [
-        -16.1416,
-        28.5197
-       ],
-       [
-        -16.1184,
-        28.5517
-       ],
-       [
-        -16.1338,
-        28.5777
-       ],
-       [
-        -16.1564,
-        28.5876
-       ],
-       [
-        -16.1831,
-        28.5756
-       ],
-       [
-        -16.2223,
-        28.5642
-       ],
-       [
-        -16.2707,
-        28.5732
-       ],
-       [
-        -16.2957,
-        28.5681
-       ],
-       [
-        -16.3178,
-        28.5771
-       ],
-       [
-        -16.332,
-        28.5568
-       ],
-       [
-        -16.3535,
-        28.5486
-       ],
-       [
-        -16.3815,
-        28.546
-       ],
-       [
-        -16.4195,
-        28.5168
-       ],
-       [
-        -16.4289,
-        28.4863
-       ],
-       [
-        -16.5983,
-        28.6828
-       ],
-       [
-        -16.6543,
-        28.7514
-       ],
-       [
-        -16.586,
-        28.8102
-       ],
-       [
-        -16.5229,
-        28.8538
-       ],
-       [
-        -16.4507,
-        28.8844
-       ],
-       [
-        -16.3725,
-        28.9006
-       ],
-       [
-        -16.2829,
-        28.9009
-       ],
-       [
-        -16.2247,
-        28.9156
-       ],
-       [
-        -16.1537,
-        28.921
-       ],
-       [
-        -16.0828,
-        28.9144
-       ],
-       [
-        -16.0147,
-        28.8959
-       ],
-       [
-        -15.9518,
-        28.8664
-       ],
-       [
-        -15.8965,
-        28.8268
-       ],
-       [
-        -15.8752,
-        28.8043
-       ],
-       [
-        -15.833,
-        28.7674
-       ],
-       [
-        -15.7924,
-        28.7145
-       ],
-       [
-        -15.7643,
-        28.6556
-       ],
-       [
-        -15.7497,
-        28.5929
-       ],
-       [
-        -15.7492,
-        28.529
-       ],
-       [
-        -15.7581,
-        28.4878
-       ],
-       [
-        -15.8987,
-        28.3606
-       ],
-       [
-        -16.0021,
-        28.2682
-       ],
-       [
-        -16.0532,
-        28.2066
-       ],
-       [
-        -16.1122,
-        28.2306
-       ],
-       [
-        -16.3647,
-        28.3386
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Oeste de La Palma - Costa",
-     "provincia": "La Palma",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T12:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -17.8171,
-        29.1738
-       ],
-       [
-        -17.8232,
-        29.0932
-       ],
-       [
-        -17.8464,
-        28.8341
-       ],
-       [
-        -17.8889,
-        28.8394
-       ],
-       [
-        -17.9181,
-        28.8563
-       ],
-       [
-        -17.9247,
-        28.8457
-       ],
-       [
-        -17.9619,
-        28.826
-       ],
-       [
-        -17.9768,
-        28.8046
-       ],
-       [
-        -18.0044,
-        28.7834
-       ],
-       [
-        -18.0059,
-        28.7568
-       ],
-       [
-        -17.9802,
-        28.7274
-       ],
-       [
-        -17.9613,
-        28.6746
-       ],
-       [
-        -17.9624,
-        28.6662
-       ],
-       [
-        -17.9408,
-        28.6448
-       ],
-       [
-        -17.909,
-        28.5852
-       ],
-       [
-        -17.883,
-        28.5476
-       ],
-       [
-        -17.8735,
-        28.5201
-       ],
-       [
-        -17.8747,
-        28.4939
-       ],
-       [
-        -17.8672,
-        28.4722
-       ],
-       [
-        -17.8542,
-        28.4579
-       ],
-       [
-        -17.8311,
-        28.456
-       ],
-       [
-        -17.8155,
-        28.4944
-       ],
-       [
-        -17.795,
-        28.5171
-       ],
-       [
-        -17.5111,
-        28.4005
-       ],
-       [
-        -17.7069,
-        28.1495
-       ],
-       [
-        -17.7495,
-        28.1363
-       ],
-       [
-        -17.99,
-        28.1557
-       ],
-       [
-        -18.032,
-        28.1736
-       ],
-       [
-        -18.0898,
-        28.2121
-       ],
-       [
-        -18.1379,
-        28.2599
-       ],
-       [
-        -18.1746,
-        28.315
-       ],
-       [
-        -18.3256,
-        28.6019
-       ],
-       [
-        -18.3493,
-        28.6609
-       ],
-       [
-        -18.3598,
-        28.7227
-       ],
-       [
-        -18.3566,
-        28.7852
-       ],
-       [
-        -18.34,
-        28.8461
-       ],
-       [
-        -18.3104,
-        28.903
-       ],
-       [
-        -18.2327,
-        29.0207
-       ],
-       [
-        -18.19,
-        29.0727
-       ],
-       [
-        -18.1365,
-        29.1164
-       ],
-       [
-        -18.0742,
-        29.1499
-       ],
-       [
-        -18.0057,
-        29.1721
-       ],
-       [
-        -17.9334,
-        29.182
-       ],
-       [
-        -17.8604,
-        29.1793
-       ],
-       [
-        -17.8171,
-        29.1738
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "El Hierro - Costa",
-     "provincia": "El Hierro",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T15:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -17.99,
-        28.1557
-       ],
-       [
-        -17.7495,
-        28.1363
-       ],
-       [
-        -17.7049,
-        28.1162
-       ],
-       [
-        -17.6409,
-        27.9965
-       ],
-       [
-        -17.5734,
-        27.8817
-       ],
-       [
-        -17.5372,
-        27.8031
-       ],
-       [
-        -17.5533,
-        27.7375
-       ],
-       [
-        -17.6297,
-        27.5354
-       ],
-       [
-        -17.6582,
-        27.4784
-       ],
-       [
-        -17.6984,
-        27.4274
-       ],
-       [
-        -17.7487,
-        27.3842
-       ],
-       [
-        -17.8072,
-        27.3502
-       ],
-       [
-        -17.8719,
-        27.3269
-       ],
-       [
-        -17.9403,
-        27.3149
-       ],
-       [
-        -18.01,
-        27.3147
-       ],
-       [
-        -18.0785,
-        27.3264
-       ],
-       [
-        -18.1432,
-        27.3495
-       ],
-       [
-        -18.209,
-        27.3881
-       ],
-       [
-        -18.2911,
-        27.4082
-       ],
-       [
-        -18.3518,
-        27.4359
-       ],
-       [
-        -18.4057,
-        27.4732
-       ],
-       [
-        -18.4509,
-        27.5188
-       ],
-       [
-        -18.4858,
-        27.5711
-       ],
-       [
-        -18.5092,
-        27.6282
-       ],
-       [
-        -18.5202,
-        27.6882
-       ],
-       [
-        -18.5186,
-        27.749
-       ],
-       [
-        -18.512,
-        27.7984
-       ],
-       [
-        -18.4957,
-        27.8632
-       ],
-       [
-        -18.4648,
-        27.9237
-       ],
-       [
-        -18.4208,
-        27.9774
-       ],
-       [
-        -18.3653,
-        28.022
-       ],
-       [
-        -18.3007,
-        28.0556
-       ],
-       [
-        -18.2202,
-        28.0803
-       ],
-       [
-        -18.1606,
-        28.1141
-       ],
-       [
-        -18.0947,
-        28.1372
-       ],
-       [
-        -17.99,
-        28.1557
-       ]
-      ],
-      [
-       [
-        -18.0526,
-        27.6923
-       ],
-       [
-        -18.0264,
-        27.676
-       ],
-       [
-        -18.0089,
-        27.6489
-       ],
-       [
-        -17.9862,
-        27.637
-       ],
-       [
-        -17.969,
-        27.647
-       ],
-       [
-        -17.9706,
-        27.6715
-       ],
-       [
-        -17.9568,
-        27.6946
-       ],
-       [
-        -17.9555,
-        27.7194
-       ],
-       [
-        -17.9306,
-        27.7273
-       ],
-       [
-        -17.902,
-        27.7839
-       ],
-       [
-        -17.8827,
-        27.801
-       ],
-       [
-        -17.8927,
-        27.8311
-       ],
-       [
-        -17.9155,
-        27.8473
-       ],
-       [
-        -17.9571,
-        27.8406
-       ],
-       [
-        -17.9883,
-        27.8179
-       ],
-       [
-        -17.987,
-        27.7994
-       ],
-       [
-        -18.0349,
-        27.7612
-       ],
-       [
-        -18.0715,
-        27.752
-       ],
-       [
-        -18.1093,
-        27.7576
-       ],
-       [
-        -18.132,
-        27.7697
-       ],
-       [
-        -18.1522,
-        27.7547
-       ],
-       [
-        -18.1504,
-        27.7315
-       ],
-       [
-        -18.1559,
-        27.7102
-       ],
-       [
-        -18.1431,
-        27.7025
-       ],
-       [
-        -18.1225,
-        27.7037
-       ],
-       [
-        -18.0526,
-        27.6923
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Norte de Tenerife - Costa",
-     "provincia": "Tenerife",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
-       "desde": "2026-12-20T15:00:00+00:00",
-       "hasta": "2026-12-20T23:59:59+00:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -17.214,
-        28.5405
-       ],
-       [
-        -17.2066,
-        28.5502
-       ],
-       [
-        -17.1524,
-        28.5968
-       ],
-       [
-        -17.1122,
-        28.6249
-       ],
-       [
-        -17.0595,
-        28.6555
-       ],
-       [
-        -17.0017,
-        28.6779
-       ],
-       [
-        -16.9404,
-        28.6912
-       ],
-       [
-        -16.6831,
-        28.7266
-       ],
-       [
-        -16.6543,
-        28.7514
-       ],
-       [
-        -16.5983,
-        28.6828
-       ],
-       [
-        -16.4289,
-        28.4863
-       ],
-       [
-        -16.4546,
-        28.4687
-       ],
-       [
-        -16.4731,
-        28.4422
-       ],
-       [
-        -16.4921,
-        28.4395
-       ],
-       [
-        -16.5015,
-        28.4241
-       ],
-       [
-        -16.5215,
-        28.4165
-       ],
-       [
-        -16.5493,
-        28.4183
-       ],
-       [
-        -16.5862,
-        28.3973
-       ],
-       [
-        -16.6014,
-        28.3932
-       ],
-       [
-        -16.6508,
-        28.3946
-       ],
-       [
-        -16.6724,
-        28.401
-       ],
-       [
-        -16.6787,
-        28.3899
-       ],
-       [
-        -16.6997,
-        28.3829
-       ],
-       [
-        -16.7624,
-        28.3748
-       ],
-       [
-        -16.808,
-        28.3759
-       ],
-       [
-        -16.8309,
-        28.3919
-       ],
-       [
-        -16.8586,
-        28.3748
-       ],
-       [
-        -16.8955,
-        28.3619
-       ],
-       [
-        -16.9163,
-        28.3598
-       ],
-       [
-        -16.9193,
-        28.3418
-       ],
-       [
-        -16.9055,
-        28.3382
-       ],
-       [
-        -16.8783,
-        28.3015
-       ],
-       [
-        -16.8693,
-        28.2981
-       ],
-       [
-        -16.8509,
-        28.2721
-       ],
-       [
-        -17.011,
-        28.2144
-       ],
-       [
-        -17.0312,
-        28.2484
-       ],
-       [
-        -17.1219,
-        28.357
-       ],
-       [
-        -17.1603,
-        28.4158
-       ],
-       [
-        -17.176,
-        28.4489
-       ],
-       [
-        -17.214,
-        28.5405
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
      "zona": "Valle del Almanzora y Los Vélez",
      "provincia": "",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
      "avisos": []
     },
     "geometry": {
@@ -4834,8 +2035,8 @@
     "properties": {
      "zona": "Nacimiento y Campo de Tabernas",
      "provincia": "",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
      "avisos": []
     },
     "geometry": {
@@ -9470,6 +6671,555 @@
        [
         -3.4412,
         40.8842
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Prelitoral de Barcelona",
+     "provincia": "",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": []
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        1.4201,
+        41.6767
+       ],
+       [
+        1.442,
+        41.6701
+       ],
+       [
+        1.4508,
+        41.6948
+       ],
+       [
+        1.5251,
+        41.6938
+       ],
+       [
+        1.5711,
+        41.6809
+       ],
+       [
+        1.6167,
+        41.6966
+       ],
+       [
+        1.6323,
+        41.6544
+       ],
+       [
+        1.6564,
+        41.657
+       ],
+       [
+        1.6824,
+        41.62
+       ],
+       [
+        1.7029,
+        41.6191
+       ],
+       [
+        1.7303,
+        41.6465
+       ],
+       [
+        1.7662,
+        41.6461
+       ],
+       [
+        1.7917,
+        41.6394
+       ],
+       [
+        1.7862,
+        41.6183
+       ],
+       [
+        1.8264,
+        41.5935
+       ],
+       [
+        1.8645,
+        41.5926
+       ],
+       [
+        1.8621,
+        41.6074
+       ],
+       [
+        1.8908,
+        41.6151
+       ],
+       [
+        1.9099,
+        41.6305
+       ],
+       [
+        1.943,
+        41.6247
+       ],
+       [
+        1.9567,
+        41.6437
+       ],
+       [
+        1.9909,
+        41.6546
+       ],
+       [
+        2.0064,
+        41.655
+       ],
+       [
+        2.0142,
+        41.6808
+       ],
+       [
+        2.0102,
+        41.6915
+       ],
+       [
+        2.0395,
+        41.7173
+       ],
+       [
+        2.0882,
+        41.7081
+       ],
+       [
+        2.1115,
+        41.7175
+       ],
+       [
+        2.1261,
+        41.7129
+       ],
+       [
+        2.1326,
+        41.7317
+       ],
+       [
+        2.156,
+        41.7337
+       ],
+       [
+        2.1899,
+        41.7754
+       ],
+       [
+        2.2225,
+        41.7784
+       ],
+       [
+        2.2343,
+        41.7626
+       ],
+       [
+        2.2755,
+        41.7717
+       ],
+       [
+        2.2922,
+        41.7934
+       ],
+       [
+        2.3044,
+        41.7989
+       ],
+       [
+        2.3291,
+        41.7863
+       ],
+       [
+        2.3352,
+        41.7641
+       ],
+       [
+        2.3666,
+        41.77
+       ],
+       [
+        2.3727,
+        41.7947
+       ],
+       [
+        2.3838,
+        41.809
+       ],
+       [
+        2.4058,
+        41.802
+       ],
+       [
+        2.4377,
+        41.8032
+       ],
+       [
+        2.4449,
+        41.7895
+       ],
+       [
+        2.491,
+        41.7658
+       ],
+       [
+        2.5171,
+        41.7622
+       ],
+       [
+        2.5168,
+        41.749
+       ],
+       [
+        2.5324,
+        41.7393
+       ],
+       [
+        2.5387,
+        41.722
+       ],
+       [
+        2.638,
+        41.7336
+       ],
+       [
+        2.6405,
+        41.7432
+       ],
+       [
+        2.6706,
+        41.7457
+       ],
+       [
+        2.6823,
+        41.7399
+       ],
+       [
+        2.7259,
+        41.7446
+       ],
+       [
+        2.7038,
+        41.7285
+       ],
+       [
+        2.6716,
+        41.7147
+       ],
+       [
+        2.6524,
+        41.7224
+       ],
+       [
+        2.6274,
+        41.6888
+       ],
+       [
+        2.6011,
+        41.6838
+       ],
+       [
+        2.5948,
+        41.6593
+       ],
+       [
+        2.5473,
+        41.6579
+       ],
+       [
+        2.5244,
+        41.6258
+       ],
+       [
+        2.4973,
+        41.6245
+       ],
+       [
+        2.4789,
+        41.6315
+       ],
+       [
+        2.4516,
+        41.6266
+       ],
+       [
+        2.4227,
+        41.6308
+       ],
+       [
+        2.3953,
+        41.6089
+       ],
+       [
+        2.3434,
+        41.5614
+       ],
+       [
+        2.3364,
+        41.5441
+       ],
+       [
+        2.3174,
+        41.5335
+       ],
+       [
+        2.2853,
+        41.545
+       ],
+       [
+        2.2737,
+        41.5237
+       ],
+       [
+        2.283,
+        41.5142
+       ],
+       [
+        2.2481,
+        41.489
+       ],
+       [
+        2.226,
+        41.4925
+       ],
+       [
+        2.2125,
+        41.4714
+       ],
+       [
+        2.1798,
+        41.4682
+       ],
+       [
+        2.1654,
+        41.4502
+       ],
+       [
+        2.1357,
+        41.4478
+       ],
+       [
+        2.1219,
+        41.4261
+       ],
+       [
+        2.0893,
+        41.4285
+       ],
+       [
+        2.0625,
+        41.4453
+       ],
+       [
+        2.0339,
+        41.442
+       ],
+       [
+        2.0167,
+        41.4591
+       ],
+       [
+        2.0021,
+        41.4564
+       ],
+       [
+        1.9801,
+        41.4412
+       ],
+       [
+        1.9661,
+        41.4432
+       ],
+       [
+        1.9241,
+        41.4315
+       ],
+       [
+        1.8986,
+        41.4287
+       ],
+       [
+        1.8822,
+        41.4121
+       ],
+       [
+        1.8717,
+        41.381
+       ],
+       [
+        1.8896,
+        41.3707
+       ],
+       [
+        1.8991,
+        41.3551
+       ],
+       [
+        1.8622,
+        41.3341
+       ],
+       [
+        1.8418,
+        41.3162
+       ],
+       [
+        1.8094,
+        41.3238
+       ],
+       [
+        1.7909,
+        41.3231
+       ],
+       [
+        1.7644,
+        41.3398
+       ],
+       [
+        1.7392,
+        41.349
+       ],
+       [
+        1.7037,
+        41.3245
+       ],
+       [
+        1.6852,
+        41.2888
+       ],
+       [
+        1.6719,
+        41.2852
+       ],
+       [
+        1.6465,
+        41.2956
+       ],
+       [
+        1.6433,
+        41.3124
+       ],
+       [
+        1.6344,
+        41.3138
+       ],
+       [
+        1.5961,
+        41.3097
+       ],
+       [
+        1.5794,
+        41.3162
+       ],
+       [
+        1.5598,
+        41.3435
+       ],
+       [
+        1.5748,
+        41.3557
+       ],
+       [
+        1.5705,
+        41.3687
+       ],
+       [
+        1.5533,
+        41.3684
+       ],
+       [
+        1.5469,
+        41.3796
+       ],
+       [
+        1.513,
+        41.3946
+       ],
+       [
+        1.4953,
+        41.39
+       ],
+       [
+        1.4697,
+        41.4443
+       ],
+       [
+        1.4843,
+        41.4581
+       ],
+       [
+        1.4857,
+        41.4752
+       ],
+       [
+        1.4382,
+        41.4986
+       ],
+       [
+        1.4058,
+        41.5069
+       ],
+       [
+        1.4007,
+        41.5288
+       ],
+       [
+        1.4268,
+        41.5322
+       ],
+       [
+        1.4479,
+        41.5527
+       ],
+       [
+        1.4486,
+        41.5741
+       ],
+       [
+        1.4209,
+        41.5829
+       ],
+       [
+        1.394,
+        41.5754
+       ],
+       [
+        1.3945,
+        41.5998
+       ],
+       [
+        1.3698,
+        41.6106
+       ],
+       [
+        1.3704,
+        41.6216
+       ],
+       [
+        1.3929,
+        41.6344
+       ],
+       [
+        1.4495,
+        41.6364
+       ],
+       [
+        1.4343,
+        41.6516
+       ],
+       [
+        1.4201,
+        41.6767
        ]
       ]
      ]
@@ -17461,8 +15211,8 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 1,
        "severidad": "Rojo",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
-       "desde": "2026-12-19T12:00:00+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del noroeste de 62 a 74 km/h (fuerza 8), puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
        "hasta": "2026-12-20T15:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
@@ -18070,9 +15820,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 1,
        "severidad": "Rojo",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T12:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       },
@@ -18082,7 +15832,7 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T10:00:00+01:00",
+       "desde": "2026-12-20T13:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
@@ -19550,295 +17300,251 @@
    {
     "type": "Feature",
     "properties": {
-     "zona": "Gipuzkoa interior",
-     "provincia": "",
+     "zona": "Levante almeriense - Costa",
+     "provincia": "Almería",
      "nivel": 3,
      "nivel_txt": "Amarillo",
-     "avisos": []
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m. Olas del Oeste de 3 a 4 m al sur.",
+       "desde": "2026-12-19T09:00:00+01:00",
+       "hasta": "2026-12-20T14:59:59+01:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      }
+     ]
     },
     "geometry": {
      "type": "Polygon",
      "coordinates": [
       [
        [
-        -2.5454,
-        43.0885
+        -2.2011,
+        36.7309
        ],
        [
-        -2.5039,
-        43.0973
+        -2.1919,
+        36.7216
        ],
        [
-        -2.4949,
-        43.1237
+        -2.1506,
+        36.7315
        ],
        [
-        -2.5066,
-        43.1662
+        -2.1231,
+        36.7323
        ],
        [
-        -2.4912,
-        43.181
+        -2.1084,
+        36.7561
        ],
        [
-        -2.4856,
-        43.2017
+        -2.1049,
+        36.7631
        ],
        [
-        -2.498,
-        43.2122
+        -2.0894,
+        36.7633
        ],
        [
-        -2.4928,
-        43.226
+        -2.0624,
+        36.7761
        ],
        [
-        -2.462,
-        43.2237
+        -2.0587,
+        36.8103
        ],
        [
-        -2.4355,
-        43.2438
+        -2.0238,
+        36.8355
        ],
        [
-        -2.4377,
-        43.2521
+        -2.0078,
+        36.8347
        ],
        [
-        -2.4168,
-        43.2679
+        -1.9944,
+        36.8508
        ],
        [
-        -2.3746,
-        43.2708
+        -2.0048,
+        36.8612
        ],
        [
-        -2.3477,
-        43.248
+        -2.0024,
+        36.882
        ],
        [
-        -2.3462,
-        43.2396
+        -1.991,
+        36.8941
        ],
        [
-        -2.2995,
-        43.2136
+        -1.9808,
+        36.9029
        ],
        [
-        -2.2773,
-        43.216
+        -1.9659,
+        36.8994
        ],
        [
-        -2.2564,
-        43.2252
+        -1.9451,
+        36.9331
        ],
        [
-        -2.2309,
-        43.2063
+        -1.934,
+        36.939
        ],
        [
-        -2.1932,
-        43.1979
+        -1.9055,
+        36.9365
        ],
        [
-        -2.1801,
-        43.2075
+        -1.9024,
+        36.9376
        ],
        [
-        -2.1574,
-        43.1953
+        -1.8971,
+        36.9533
        ],
        [
-        -2.127,
-        43.2239
+        -1.899,
+        36.9889
        ],
        [
-        -2.0985,
-        43.2307
+        -1.8866,
+        37.008
        ],
        [
-        -2.0808,
-        43.2431
+        -1.882,
+        37.0093
        ],
        [
-        -2.0542,
-        43.2307
+        -1.8728,
+        37.0388
        ],
        [
-        -2.0423,
-        43.21
+        -1.8484,
+        37.0688
        ],
        [
-        -2.0005,
-        43.186
+        -1.8488,
+        37.0918
        ],
        [
-        -1.9649,
-        43.1953
+        -1.8319,
+        37.1194
        ],
        [
-        -1.9466,
-        43.1823
+        -1.8217,
+        37.1522
        ],
        [
-        -1.9196,
-        43.1728
+        -1.8223,
+        37.17
        ],
        [
-        -1.9151,
-        43.1283
+        -1.8054,
+        37.2145
        ],
        [
-        -1.9463,
-        43.0978
+        -1.7951,
+        37.2298
        ],
        [
-        -1.9637,
-        43.0957
+        -1.7736,
+        37.2394
        ],
        [
-        -1.9775,
-        43.082
+        -1.7576,
+        37.2633
        ],
        [
-        -2.0111,
-        43.0734
+        -1.7064,
+        37.3047
        ],
        [
-        -2.0215,
-        43.0655
+        -1.6899,
+        37.3358
        ],
        [
-        -2.0192,
-        43.047
+        -1.6718,
+        37.3564
        ],
        [
-        -2.0401,
-        43.03
+        -1.6521,
+        37.3548
        ],
        [
-        -2.027,
-        42.9991
+        -1.6434,
+        37.3719
        ],
        [
-        -2.0371,
-        42.9813
+        -1.6289,
+        37.3756
        ],
        [
-        -2.094,
-        42.9728
+        -1.6278,
+        37.3742
        ],
        [
-        -2.0973,
-        42.9602
+        -1.4182,
+        37.1722
        ],
        [
-        -2.1164,
-        42.9425
+        -1.3487,
+        37.1063
        ],
        [
-        -2.1558,
-        42.9426
+        -1.4034,
+        37.0868
        ],
        [
-        -2.1787,
-        42.9382
+        -1.4255,
+        37.0634
        ],
        [
-        -2.193,
-        42.9501
+        -1.5024,
+        36.8469
        ],
        [
-        -2.209,
-        42.9502
+        -1.5369,
+        36.7789
        ],
        [
-        -2.219,
-        42.9335
+        -1.589,
+        36.7186
        ],
        [
-        -2.2365,
-        42.9217
+        -1.8099,
+        36.5139
        ],
        [
-        -2.2365,
-        42.8963
+        -1.8773,
+        36.4636
        ],
        [
-        -2.2495,
-        42.896
+        -1.9568,
+        36.4266
        ],
        [
-        -2.2883,
-        42.9026
+        -2.0444,
+        36.4045
        ],
        [
-        -2.301,
-        42.9262
+        -2.1128,
+        36.3938
        ],
        [
-        -2.313,
-        42.927
+        -2.1466,
+        36.391
        ],
        [
-        -2.3622,
-        42.9471
-       ],
-       [
-        -2.4086,
-        42.9598
-       ],
-       [
-        -2.4528,
-        42.9571
-       ],
-       [
-        -2.4777,
-        42.9662
-       ],
-       [
-        -2.5055,
-        42.9614
-       ],
-       [
-        -2.534,
-        42.9737
-       ],
-       [
-        -2.5499,
-        42.9589
-       ],
-       [
-        -2.5797,
-        42.9645
-       ],
-       [
-        -2.5955,
-        42.9763
-       ],
-       [
-        -2.5997,
-        43.0016
-       ],
-       [
-        -2.5621,
-        43.0189
-       ],
-       [
-        -2.5483,
-        43.0201
-       ],
-       [
-        -2.5289,
-        43.0451
-       ],
-       [
-        -2.5396,
-        43.0635
-       ],
-       [
-        -2.5454,
-        43.0885
+        -2.2011,
+        36.7309
        ]
       ]
      ]
@@ -27011,7 +24717,7 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T10:00:00+01:00",
+       "desde": "2026-12-20T13:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
@@ -27021,9 +24727,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 1,
        "severidad": "Rojo",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T12:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -27893,7 +25599,7 @@
    {
     "type": "Feature",
     "properties": {
-     "zona": "A Mariña",
+     "zona": "Gipuzkoa interior",
      "provincia": "",
      "nivel": 3,
      "nivel_txt": "Amarillo",
@@ -27904,364 +25610,284 @@
      "coordinates": [
       [
        [
-        -7.7491,
-        43.5572
+        -2.5454,
+        43.0885
        ],
        [
-        -7.738,
-        43.5798
+        -2.5039,
+        43.0973
        ],
        [
-        -7.7164,
-        43.5837
+        -2.4949,
+        43.1237
        ],
        [
-        -7.7233,
-        43.6133
+        -2.5066,
+        43.1662
        ],
        [
-        -7.7141,
-        43.6395
+        -2.4912,
+        43.181
        ],
        [
-        -7.6928,
-        43.6489
+        -2.4856,
+        43.2017
        ],
        [
-        -7.691,
-        43.6589
+        -2.498,
+        43.2122
        ],
        [
-        -7.708,
-        43.6749
+        -2.4928,
+        43.226
        ],
        [
-        -7.7011,
-        43.6866
+        -2.462,
+        43.2237
        ],
        [
-        -7.7048,
-        43.7086
+        -2.4355,
+        43.2438
        ],
        [
-        -7.6983,
-        43.7355
+        -2.4377,
+        43.2521
        ],
        [
-        -7.6797,
-        43.7308
+        -2.4168,
+        43.2679
        ],
        [
-        -7.6666,
-        43.7486
+        -2.3746,
+        43.2708
        ],
        [
-        -7.6482,
-        43.7443
+        -2.3477,
+        43.248
        ],
        [
-        -7.6337,
-        43.7534
+        -2.3462,
+        43.2396
        ],
        [
-        -7.6298,
-        43.7292
+        -2.2995,
+        43.2136
        ],
        [
-        -7.6058,
-        43.6919
+        -2.2773,
+        43.216
        ],
        [
-        -7.581,
-        43.689
+        -2.2564,
+        43.2252
        ],
        [
-        -7.5818,
-        43.7126
+        -2.2309,
+        43.2063
        ],
        [
-        -7.5584,
-        43.7108
+        -2.1932,
+        43.1979
        ],
        [
-        -7.544,
-        43.7325
+        -2.1801,
+        43.2075
        ],
        [
-        -7.5232,
-        43.7363
+        -2.1574,
+        43.1953
        ],
        [
-        -7.5023,
-        43.723
+        -2.127,
+        43.2239
        ],
        [
-        -7.4793,
-        43.7238
+        -2.0985,
+        43.2307
        ],
        [
-        -7.4672,
-        43.7032
+        -2.0808,
+        43.2431
        ],
        [
-        -7.4376,
-        43.6987
+        -2.0542,
+        43.2307
        ],
        [
-        -7.3931,
-        43.6798
+        -2.0423,
+        43.21
        ],
        [
-        -7.3558,
-        43.672
+        -2.0005,
+        43.186
        ],
        [
-        -7.3536,
-        43.6567
+        -1.9649,
+        43.1953
        ],
        [
-        -7.3317,
-        43.6284
+        -1.9466,
+        43.1823
        ],
        [
-        -7.3089,
-        43.6175
+        -1.9196,
+        43.1728
        ],
        [
-        -7.2916,
-        43.5956
+        -1.9151,
+        43.1283
        ],
        [
-        -7.2217,
-        43.5639
+        -1.9463,
+        43.0978
        ],
        [
-        -7.1551,
-        43.554
+        -1.9637,
+        43.0957
        ],
        [
-        -7.1134,
-        43.5625
+        -1.9775,
+        43.082
        ],
        [
-        -7.0744,
-        43.5538
+        -2.0111,
+        43.0734
        ],
        [
-        -7.0554,
-        43.5591
+        -2.0215,
+        43.0655
        ],
        [
-        -7.0347,
-        43.5455
+        -2.0192,
+        43.047
        ],
        [
-        -7.0304,
-        43.5448
+        -2.0401,
+        43.03
        ],
        [
-        -7.0461,
-        43.5076
+        -2.027,
+        42.9991
        ],
        [
-        -7.0462,
-        43.4782
+        -2.0371,
+        42.9813
        ],
        [
-        -7.0545,
-        43.4727
+        -2.094,
+        42.9728
        ],
        [
-        -7.0888,
-        43.4542
+        -2.0973,
+        42.9602
        ],
        [
-        -7.0956,
-        43.4332
+        -2.1164,
+        42.9425
        ],
        [
-        -7.128,
-        43.424
+        -2.1558,
+        42.9426
        ],
        [
-        -7.1605,
-        43.4323
+        -2.1787,
+        42.9382
        ],
        [
-        -7.1753,
-        43.4149
+        -2.193,
+        42.9501
        ],
        [
-        -7.1788,
-        43.3965
+        -2.209,
+        42.9502
        ],
        [
-        -7.1581,
-        43.375
+        -2.219,
+        42.9335
        ],
        [
-        -7.1375,
-        43.3836
+        -2.2365,
+        42.9217
        ],
        [
-        -7.126,
-        43.3729
+        -2.2365,
+        42.8963
        ],
        [
-        -7.1313,
-        43.348
+        -2.2495,
+        42.896
        ],
        [
-        -7.0995,
-        43.3041
+        -2.2883,
+        42.9026
        ],
        [
-        -7.0851,
-        43.3006
+        -2.301,
+        42.9262
        ],
        [
-        -7.1167,
-        43.2862
+        -2.313,
+        42.927
        ],
        [
-        -7.1346,
-        43.2559
+        -2.3622,
+        42.9471
        ],
        [
-        -7.1585,
-        43.265
+        -2.4086,
+        42.9598
        ],
        [
-        -7.2028,
-        43.2565
+        -2.4528,
+        42.9571
        ],
        [
-        -7.2025,
-        43.2901
+        -2.4777,
+        42.9662
        ],
        [
-        -7.2218,
-        43.2869
+        -2.5055,
+        42.9614
        ],
        [
-        -7.2562,
-        43.2909
+        -2.534,
+        42.9737
        ],
        [
-        -7.2513,
-        43.3049
+        -2.5499,
+        42.9589
        ],
        [
-        -7.2574,
-        43.3314
+        -2.5797,
+        42.9645
        ],
        [
-        -7.2473,
-        43.3426
+        -2.5955,
+        42.9763
        ],
        [
-        -7.2468,
-        43.3896
+        -2.5997,
+        43.0016
        ],
        [
-        -7.2882,
-        43.3931
+        -2.5621,
+        43.0189
        ],
        [
-        -7.3137,
-        43.3803
+        -2.5483,
+        43.0201
        ],
        [
-        -7.3761,
-        43.3827
+        -2.5289,
+        43.0451
        ],
        [
-        -7.3902,
-        43.392
+        -2.5396,
+        43.0635
        ],
        [
-        -7.4113,
-        43.3822
-       ],
-       [
-        -7.427,
-        43.3839
-       ],
-       [
-        -7.4479,
-        43.4208
-       ],
-       [
-        -7.4469,
-        43.4579
-       ],
-       [
-        -7.4757,
-        43.453
-       ],
-       [
-        -7.5195,
-        43.4515
-       ],
-       [
-        -7.5677,
-        43.4679
-       ],
-       [
-        -7.5704,
-        43.4808
-       ],
-       [
-        -7.5494,
-        43.4997
-       ],
-       [
-        -7.5425,
-        43.5203
-       ],
-       [
-        -7.5709,
-        43.5364
-       ],
-       [
-        -7.5895,
-        43.5406
-       ],
-       [
-        -7.6008,
-        43.5233
-       ],
-       [
-        -7.618,
-        43.5257
-       ],
-       [
-        -7.6262,
-        43.4977
-       ],
-       [
-        -7.653,
-        43.4945
-       ],
-       [
-        -7.658,
-        43.5237
-       ],
-       [
-        -7.6986,
-        43.524
-       ],
-       [
-        -7.7081,
-        43.5357
-       ],
-       [
-        -7.7458,
-        43.5487
-       ],
-       [
-        -7.7491,
-        43.5572
+        -2.5454,
+        43.0885
        ]
       ]
      ]
@@ -29840,7 +27466,7 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T10:00:00+01:00",
+       "desde": "2026-12-20T13:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
@@ -29850,9 +27476,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 1,
        "severidad": "Rojo",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T12:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -30329,291 +27955,107 @@
    {
     "type": "Feature",
     "properties": {
-     "zona": "Bizkaia litoral",
-     "provincia": "",
-     "nivel": 2,
-     "nivel_txt": "Naranja",
-     "avisos": []
+     "zona": "Litoral norte de Castellón - Costa",
+     "provincia": "Castelló/Castellón",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
+       "desde": "2026-12-20T20:00:00+01:00",
+       "hasta": "2026-12-20T23:59:59+01:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      }
+     ]
     },
     "geometry": {
      "type": "Polygon",
      "coordinates": [
       [
        [
-        -3.1502,
-        43.3071
+        0.5163,
+        40.5233
        ],
        [
-        -3.152,
-        43.3535
+        0.5504,
+        40.5159
        ],
        [
-        -3.1121,
-        43.3521
+        0.9103,
+        40.3832
        ],
        [
-        -3.1121,
-        43.3591
+        1.0105,
+        40.3457
        ],
        [
-        -3.0922,
-        43.3632
+        0.9728,
+        40.3156
        ],
        [
-        -3.0684,
-        43.3473
+        0.8885,
+        40.2735
        ],
        [
-        -3.0328,
-        43.3379
+        0.8315,
+        40.253
        ],
        [
-        -3.0232,
-        43.3272
+        0.7909,
+        40.1969
        ],
        [
-        -3.0092,
-        43.3381
+        0.7398,
+        40.1406
        ],
        [
-        -3.018,
-        43.3586
+        0.6861,
+        40.0928
        ],
        [
-        -3.0335,
-        43.3693
+        0.6031,
+        40.1336
        ],
        [
-        -2.9896,
-        43.3919
+        0.3235,
+        40.2747
        ],
        [
-        -2.9589,
-        43.4163
+        0.3553,
+        40.3125
        ],
        [
-        -2.9441,
-        43.4359
+        0.3876,
+        40.3405
        ],
        [
-        -2.9173,
-        43.4392
+        0.4047,
+        40.3637
        ],
        [
-        -2.8496,
-        43.4303
+        0.4184,
+        40.3999
        ],
        [
-        -2.8056,
-        43.431
+        0.4374,
+        40.4173
        ],
        [
-        -2.7946,
-        43.4398
+        0.4483,
+        40.4381
        ],
        [
-        -2.7523,
-        43.4575
+        0.4868,
+        40.477
        ],
        [
-        -2.7366,
-        43.4295
-       ],
-       [
-        -2.7171,
-        43.4202
-       ],
-       [
-        -2.7171,
-        43.4188
-       ],
-       [
-        -2.6772,
-        43.4125
-       ],
-       [
-        -2.6444,
-        43.4162
-       ],
-       [
-        -2.6368,
-        43.4035
-       ],
-       [
-        -2.6175,
-        43.3921
-       ],
-       [
-        -2.6002,
-        43.3948
-       ],
-       [
-        -2.5806,
-        43.3864
-       ],
-       [
-        -2.5614,
-        43.3912
-       ],
-       [
-        -2.5423,
-        43.3735
-       ],
-       [
-        -2.5083,
-        43.3779
-       ],
-       [
-        -2.4946,
-        43.3653
-       ],
-       [
-        -2.469,
-        43.3505
-       ],
-       [
-        -2.4627,
-        43.339
-       ],
-       [
-        -2.4313,
-        43.3339
-       ],
-       [
-        -2.4198,
-        43.3293
-       ],
-       [
-        -2.4115,
-        43.3214
-       ],
-       [
-        -2.4361,
-        43.2991
-       ],
-       [
-        -2.4388,
-        43.2884
-       ],
-       [
-        -2.4168,
-        43.2679
-       ],
-       [
-        -2.4377,
-        43.2521
-       ],
-       [
-        -2.4355,
-        43.2438
-       ],
-       [
-        -2.462,
-        43.2237
-       ],
-       [
-        -2.4928,
-        43.226
-       ],
-       [
-        -2.498,
-        43.2122
-       ],
-       [
-        -2.5229,
-        43.2252
-       ],
-       [
-        -2.553,
-        43.2316
-       ],
-       [
-        -2.5769,
-        43.2175
-       ],
-       [
-        -2.6007,
-        43.2304
-       ],
-       [
-        -2.6235,
-        43.2226
-       ],
-       [
-        -2.6574,
-        43.221
-       ],
-       [
-        -2.703,
-        43.2349
-       ],
-       [
-        -2.7177,
-        43.2437
-       ],
-       [
-        -2.7248,
-        43.2648
-       ],
-       [
-        -2.7452,
-        43.2657
-       ],
-       [
-        -2.7744,
-        43.2439
-       ],
-       [
-        -2.8398,
-        43.2554
-       ],
-       [
-        -2.9434,
-        43.2802
-       ],
-       [
-        -2.9485,
-        43.2894
-       ],
-       [
-        -2.9714,
-        43.2925
-       ],
-       [
-        -2.9879,
-        43.3054
-       ],
-       [
-        -3.0035,
-        43.2976
-       ],
-       [
-        -3.0372,
-        43.3164
-       ],
-       [
-        -3.053,
-        43.3192
-       ],
-       [
-        -3.0805,
-        43.3378
-       ],
-       [
-        -3.1094,
-        43.3203
-       ],
-       [
-        -3.1163,
-        43.2947
-       ],
-       [
-        -3.142,
-        43.2992
-       ],
-       [
-        -3.1502,
-        43.3071
+        0.5163,
+        40.5233
        ]
       ]
      ]
@@ -31106,7 +28548,7 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 6 a 8 m.",
-       "desde": "2026-12-20T11:00:00+01:00",
+       "desde": "2026-12-20T14:00:00+01:00",
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
@@ -31116,9 +28558,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 1,
        "severidad": "Rojo",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
-       "desde": "2026-12-19T15:00:00+01:00",
-       "hasta": "2026-12-20T10:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m. Viento del noroeste de 62 a 74 km/h (fuerza 8), puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje muy alta o extraordinaria, puede superar los 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
+       "hasta": "2026-12-20T13:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -31990,8 +29432,8 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 1,
        "severidad": "Rojo",
-       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del oeste de 62 a 74 km/h (fuerza 8) rolando a noroeste, puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
-       "desde": "2026-12-19T12:00:00+01:00",
+       "descripcion": "Mar combinada del noroeste de 9 a 12 m, pudiendo superar los 12 m mar adentro. Viento del noroeste de 62 a 74 km/h (fuerza 8), puntualmente de 75 a 88 km/h (fuerza 9). Potencia del oleaje extraordinaria, puede superar 1000 kW/m.",
+       "desde": "2026-12-20T08:00:00+01:00",
        "hasta": "2026-12-20T15:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
@@ -33998,17 +31440,6 @@
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 2,
-       "severidad": "Naranja",
-       "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
-       "desde": "2026-12-20T00:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
       }
      ]
     },
@@ -35101,259 +32532,6 @@
        [
         -6.8637,
         40.271
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Levante almeriense - Costa",
-     "provincia": "Almería",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 m. Olas del Oeste de 3 a 4 m al sur.",
-       "desde": "2026-12-19T09:00:00+01:00",
-       "hasta": "2026-12-20T14:59:59+01:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -2.2011,
-        36.7309
-       ],
-       [
-        -2.1919,
-        36.7216
-       ],
-       [
-        -2.1506,
-        36.7315
-       ],
-       [
-        -2.1231,
-        36.7323
-       ],
-       [
-        -2.1084,
-        36.7561
-       ],
-       [
-        -2.1049,
-        36.7631
-       ],
-       [
-        -2.0894,
-        36.7633
-       ],
-       [
-        -2.0624,
-        36.7761
-       ],
-       [
-        -2.0587,
-        36.8103
-       ],
-       [
-        -2.0238,
-        36.8355
-       ],
-       [
-        -2.0078,
-        36.8347
-       ],
-       [
-        -1.9944,
-        36.8508
-       ],
-       [
-        -2.0048,
-        36.8612
-       ],
-       [
-        -2.0024,
-        36.882
-       ],
-       [
-        -1.991,
-        36.8941
-       ],
-       [
-        -1.9808,
-        36.9029
-       ],
-       [
-        -1.9659,
-        36.8994
-       ],
-       [
-        -1.9451,
-        36.9331
-       ],
-       [
-        -1.934,
-        36.939
-       ],
-       [
-        -1.9055,
-        36.9365
-       ],
-       [
-        -1.9024,
-        36.9376
-       ],
-       [
-        -1.8971,
-        36.9533
-       ],
-       [
-        -1.899,
-        36.9889
-       ],
-       [
-        -1.8866,
-        37.008
-       ],
-       [
-        -1.882,
-        37.0093
-       ],
-       [
-        -1.8728,
-        37.0388
-       ],
-       [
-        -1.8484,
-        37.0688
-       ],
-       [
-        -1.8488,
-        37.0918
-       ],
-       [
-        -1.8319,
-        37.1194
-       ],
-       [
-        -1.8217,
-        37.1522
-       ],
-       [
-        -1.8223,
-        37.17
-       ],
-       [
-        -1.8054,
-        37.2145
-       ],
-       [
-        -1.7951,
-        37.2298
-       ],
-       [
-        -1.7736,
-        37.2394
-       ],
-       [
-        -1.7576,
-        37.2633
-       ],
-       [
-        -1.7064,
-        37.3047
-       ],
-       [
-        -1.6899,
-        37.3358
-       ],
-       [
-        -1.6718,
-        37.3564
-       ],
-       [
-        -1.6521,
-        37.3548
-       ],
-       [
-        -1.6434,
-        37.3719
-       ],
-       [
-        -1.6289,
-        37.3756
-       ],
-       [
-        -1.6278,
-        37.3742
-       ],
-       [
-        -1.4182,
-        37.1722
-       ],
-       [
-        -1.3487,
-        37.1063
-       ],
-       [
-        -1.4034,
-        37.0868
-       ],
-       [
-        -1.4255,
-        37.0634
-       ],
-       [
-        -1.5024,
-        36.8469
-       ],
-       [
-        -1.5369,
-        36.7789
-       ],
-       [
-        -1.589,
-        36.7186
-       ],
-       [
-        -1.8099,
-        36.5139
-       ],
-       [
-        -1.8773,
-        36.4636
-       ],
-       [
-        -1.9568,
-        36.4266
-       ],
-       [
-        -2.0444,
-        36.4045
-       ],
-       [
-        -2.1128,
-        36.3938
-       ],
-       [
-        -2.1466,
-        36.391
-       ],
-       [
-        -2.2011,
-        36.7309
        ]
       ]
      ]
@@ -40042,17 +37220,6 @@
        "hasta": "2026-12-20T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 2,
-       "severidad": "Naranja",
-       "descripcion": "Viento del oeste de 60 a 70 km/h (fuerza 8) con olas de 3 a 4 m.",
-       "desde": "2026-12-20T00:00:00+01:00",
-       "hasta": "2026-12-20T09:59:59+01:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
       }
      ]
     },
@@ -40211,107 +37378,291 @@
    {
     "type": "Feature",
     "properties": {
-     "zona": "Litoral norte de Castellón - Costa",
-     "provincia": "Castelló/Castellón",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Viento del noroeste de 50 a 60 km/h (fuerza 7).",
-       "desde": "2026-12-20T20:00:00+01:00",
-       "hasta": "2026-12-20T23:59:59+01:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      }
-     ]
+     "zona": "Bizkaia litoral",
+     "provincia": "",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
+     "avisos": []
     },
     "geometry": {
      "type": "Polygon",
      "coordinates": [
       [
        [
-        0.5163,
-        40.5233
+        -3.1502,
+        43.3071
        ],
        [
-        0.5504,
-        40.5159
+        -3.152,
+        43.3535
        ],
        [
-        0.9103,
-        40.3832
+        -3.1121,
+        43.3521
        ],
        [
-        1.0105,
-        40.3457
+        -3.1121,
+        43.3591
        ],
        [
-        0.9728,
-        40.3156
+        -3.0922,
+        43.3632
        ],
        [
-        0.8885,
-        40.2735
+        -3.0684,
+        43.3473
        ],
        [
-        0.8315,
-        40.253
+        -3.0328,
+        43.3379
        ],
        [
-        0.7909,
-        40.1969
+        -3.0232,
+        43.3272
        ],
        [
-        0.7398,
-        40.1406
+        -3.0092,
+        43.3381
        ],
        [
-        0.6861,
-        40.0928
+        -3.018,
+        43.3586
        ],
        [
-        0.6031,
-        40.1336
+        -3.0335,
+        43.3693
        ],
        [
-        0.3235,
-        40.2747
+        -2.9896,
+        43.3919
        ],
        [
-        0.3553,
-        40.3125
+        -2.9589,
+        43.4163
        ],
        [
-        0.3876,
-        40.3405
+        -2.9441,
+        43.4359
        ],
        [
-        0.4047,
-        40.3637
+        -2.9173,
+        43.4392
        ],
        [
-        0.4184,
-        40.3999
+        -2.8496,
+        43.4303
        ],
        [
-        0.4374,
-        40.4173
+        -2.8056,
+        43.431
        ],
        [
-        0.4483,
-        40.4381
+        -2.7946,
+        43.4398
        ],
        [
-        0.4868,
-        40.477
+        -2.7523,
+        43.4575
        ],
        [
-        0.5163,
-        40.5233
+        -2.7366,
+        43.4295
+       ],
+       [
+        -2.7171,
+        43.4202
+       ],
+       [
+        -2.7171,
+        43.4188
+       ],
+       [
+        -2.6772,
+        43.4125
+       ],
+       [
+        -2.6444,
+        43.4162
+       ],
+       [
+        -2.6368,
+        43.4035
+       ],
+       [
+        -2.6175,
+        43.3921
+       ],
+       [
+        -2.6002,
+        43.3948
+       ],
+       [
+        -2.5806,
+        43.3864
+       ],
+       [
+        -2.5614,
+        43.3912
+       ],
+       [
+        -2.5423,
+        43.3735
+       ],
+       [
+        -2.5083,
+        43.3779
+       ],
+       [
+        -2.4946,
+        43.3653
+       ],
+       [
+        -2.469,
+        43.3505
+       ],
+       [
+        -2.4627,
+        43.339
+       ],
+       [
+        -2.4313,
+        43.3339
+       ],
+       [
+        -2.4198,
+        43.3293
+       ],
+       [
+        -2.4115,
+        43.3214
+       ],
+       [
+        -2.4361,
+        43.2991
+       ],
+       [
+        -2.4388,
+        43.2884
+       ],
+       [
+        -2.4168,
+        43.2679
+       ],
+       [
+        -2.4377,
+        43.2521
+       ],
+       [
+        -2.4355,
+        43.2438
+       ],
+       [
+        -2.462,
+        43.2237
+       ],
+       [
+        -2.4928,
+        43.226
+       ],
+       [
+        -2.498,
+        43.2122
+       ],
+       [
+        -2.5229,
+        43.2252
+       ],
+       [
+        -2.553,
+        43.2316
+       ],
+       [
+        -2.5769,
+        43.2175
+       ],
+       [
+        -2.6007,
+        43.2304
+       ],
+       [
+        -2.6235,
+        43.2226
+       ],
+       [
+        -2.6574,
+        43.221
+       ],
+       [
+        -2.703,
+        43.2349
+       ],
+       [
+        -2.7177,
+        43.2437
+       ],
+       [
+        -2.7248,
+        43.2648
+       ],
+       [
+        -2.7452,
+        43.2657
+       ],
+       [
+        -2.7744,
+        43.2439
+       ],
+       [
+        -2.8398,
+        43.2554
+       ],
+       [
+        -2.9434,
+        43.2802
+       ],
+       [
+        -2.9485,
+        43.2894
+       ],
+       [
+        -2.9714,
+        43.2925
+       ],
+       [
+        -2.9879,
+        43.3054
+       ],
+       [
+        -3.0035,
+        43.2976
+       ],
+       [
+        -3.0372,
+        43.3164
+       ],
+       [
+        -3.053,
+        43.3192
+       ],
+       [
+        -3.0805,
+        43.3378
+       ],
+       [
+        -3.1094,
+        43.3203
+       ],
+       [
+        -3.1163,
+        43.2947
+       ],
+       [
+        -3.142,
+        43.2992
+       ],
+       [
+        -3.1502,
+        43.3071
        ]
       ]
      ]
@@ -45307,6 +42658,2808 @@
        [
         -0.6927,
         41.1126
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Lanzarote - Costa",
+     "provincia": "Lanzarote",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 2,
+       "severidad": "Naranja",
+       "descripcion": "Mar combinada del norte de 5 a 6 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T14:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      },
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T11:00:00+00:00",
+       "hasta": "2026-12-20T13:59:59+00:00",
+       "probabilidad": "mayor 70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -13.4566,
+        28.647
+       ],
+       [
+        -13.5335,
+        28.7052
+       ],
+       [
+        -13.5627,
+        28.7219
+       ],
+       [
+        -13.6488,
+        28.7569
+       ],
+       [
+        -13.7802,
+        28.7948
+       ],
+       [
+        -13.8336,
+        28.8037
+       ],
+       [
+        -13.9037,
+        28.8046
+       ],
+       [
+        -13.9873,
+        28.8153
+       ],
+       [
+        -14.1766,
+        28.9161
+       ],
+       [
+        -14.2594,
+        28.9611
+       ],
+       [
+        -14.2122,
+        28.9922
+       ],
+       [
+        -14.1457,
+        29.16
+       ],
+       [
+        -14.1084,
+        29.2278
+       ],
+       [
+        -14.0544,
+        29.2864
+       ],
+       [
+        -13.9866,
+        29.3327
+       ],
+       [
+        -13.9029,
+        29.3774
+       ],
+       [
+        -13.8897,
+        29.4783
+       ],
+       [
+        -13.8668,
+        29.5418
+       ],
+       [
+        -13.8299,
+        29.5999
+       ],
+       [
+        -13.7803,
+        29.6503
+       ],
+       [
+        -13.72,
+        29.6911
+       ],
+       [
+        -13.6516,
+        29.7204
+       ],
+       [
+        -13.5778,
+        29.7371
+       ],
+       [
+        -13.5016,
+        29.7405
+       ],
+       [
+        -13.4263,
+        29.7304
+       ],
+       [
+        -13.3909,
+        29.7224
+       ],
+       [
+        -13.3185,
+        29.6989
+       ],
+       [
+        -13.2531,
+        29.663
+       ],
+       [
+        -13.1974,
+        29.6161
+       ],
+       [
+        -13.1539,
+        29.5604
+       ],
+       [
+        -13.1243,
+        29.498
+       ],
+       [
+        -13.1099,
+        29.4317
+       ],
+       [
+        -13.1107,
+        29.3914
+       ],
+       [
+        -13.0984,
+        29.3768
+       ],
+       [
+        -13.0669,
+        29.3178
+       ],
+       [
+        -13.0493,
+        29.2546
+       ],
+       [
+        -13.0462,
+        29.1896
+       ],
+       [
+        -13.0577,
+        29.1253
+       ],
+       [
+        -13.1216,
+        28.909
+       ],
+       [
+        -13.1458,
+        28.8502
+       ],
+       [
+        -13.1823,
+        28.7965
+       ],
+       [
+        -13.2295,
+        28.7499
+       ],
+       [
+        -13.2858,
+        28.7118
+       ],
+       [
+        -13.3492,
+        28.6838
+       ],
+       [
+        -13.4566,
+        28.647
+       ]
+      ],
+      [
+       [
+        -13.8704,
+        28.8538
+       ],
+       [
+        -13.861,
+        28.8598
+       ],
+       [
+        -13.8271,
+        28.8617
+       ],
+       [
+        -13.8005,
+        28.8582
+       ],
+       [
+        -13.7823,
+        28.8419
+       ],
+       [
+        -13.7525,
+        28.8725
+       ],
+       [
+        -13.7379,
+        28.9031
+       ],
+       [
+        -13.7092,
+        28.9146
+       ],
+       [
+        -13.6744,
+        28.9204
+       ],
+       [
+        -13.6417,
+        28.9183
+       ],
+       [
+        -13.6081,
+        28.9333
+       ],
+       [
+        -13.5958,
+        28.9476
+       ],
+       [
+        -13.5461,
+        28.9569
+       ],
+       [
+        -13.5297,
+        28.9725
+       ],
+       [
+        -13.4751,
+        29.0046
+       ],
+       [
+        -13.4622,
+        29.0236
+       ],
+       [
+        -13.4677,
+        29.0327
+       ],
+       [
+        -13.446,
+        29.0906
+       ],
+       [
+        -13.4623,
+        29.1146
+       ],
+       [
+        -13.4625,
+        29.1285
+       ],
+       [
+        -13.4433,
+        29.1469
+       ],
+       [
+        -13.4266,
+        29.1541
+       ],
+       [
+        -13.4179,
+        29.2006
+       ],
+       [
+        -13.4527,
+        29.2256
+       ],
+       [
+        -13.4763,
+        29.2273
+       ],
+       [
+        -13.4948,
+        29.2178
+       ],
+       [
+        -13.5119,
+        29.1775
+       ],
+       [
+        -13.5202,
+        29.168
+       ],
+       [
+        -13.5231,
+        29.1406
+       ],
+       [
+        -13.5396,
+        29.1218
+       ],
+       [
+        -13.5567,
+        29.1149
+       ],
+       [
+        -13.5819,
+        29.1322
+       ],
+       [
+        -13.6001,
+        29.1352
+       ],
+       [
+        -13.6274,
+        29.1174
+       ],
+       [
+        -13.6567,
+        29.1227
+       ],
+       [
+        -13.6601,
+        29.112
+       ],
+       [
+        -13.6861,
+        29.091
+       ],
+       [
+        -13.7175,
+        29.0813
+       ],
+       [
+        -13.7545,
+        29.0765
+       ],
+       [
+        -13.7611,
+        29.0655
+       ],
+       [
+        -13.7914,
+        29.051
+       ],
+       [
+        -13.8136,
+        29.0325
+       ],
+       [
+        -13.8277,
+        29.0076
+       ],
+       [
+        -13.8274,
+        28.9751
+       ],
+       [
+        -13.8319,
+        28.9376
+       ],
+       [
+        -13.828,
+        28.9276
+       ],
+       [
+        -13.8456,
+        28.9145
+       ],
+       [
+        -13.8582,
+        28.8948
+       ],
+       [
+        -13.8803,
+        28.8854
+       ],
+       [
+        -13.8704,
+        28.8538
+       ]
+      ],
+      [
+       [
+        -13.5341,
+        29.2155
+       ],
+       [
+        -13.4951,
+        29.2328
+       ],
+       [
+        -13.4853,
+        29.255
+       ],
+       [
+        -13.4708,
+        29.2634
+       ],
+       [
+        -13.4795,
+        29.2775
+       ],
+       [
+        -13.5062,
+        29.2901
+       ],
+       [
+        -13.5205,
+        29.269
+       ],
+       [
+        -13.5248,
+        29.2419
+       ],
+       [
+        -13.5438,
+        29.2312
+       ],
+       [
+        -13.5341,
+        29.2155
+       ]
+      ],
+      [
+       [
+        -13.521,
+        29.3819
+       ],
+       [
+        -13.5047,
+        29.3841
+       ],
+       [
+        -13.4882,
+        29.4025
+       ],
+       [
+        -13.497,
+        29.4123
+       ],
+       [
+        -13.5208,
+        29.4108
+       ],
+       [
+        -13.5304,
+        29.3962
+       ],
+       [
+        -13.521,
+        29.3819
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Fuerteventura - Costa",
+     "provincia": "Fuerteventura",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 2,
+       "severidad": "Naranja",
+       "descripcion": "Mar combinada del norte de 5 a 6 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      },
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo), alcanzando ocasionalmente los 5 m.",
+       "desde": "2026-12-20T12:00:00+00:00",
+       "hasta": "2026-12-20T14:59:59+00:00",
+       "probabilidad": "mayor 70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -14.2594,
+        28.9611
+       ],
+       [
+        -14.1766,
+        28.9161
+       ],
+       [
+        -13.9873,
+        28.8153
+       ],
+       [
+        -13.9037,
+        28.8046
+       ],
+       [
+        -13.8336,
+        28.8037
+       ],
+       [
+        -13.7802,
+        28.7948
+       ],
+       [
+        -13.6488,
+        28.7569
+       ],
+       [
+        -13.5627,
+        28.7219
+       ],
+       [
+        -13.5335,
+        28.7052
+       ],
+       [
+        -13.4566,
+        28.647
+       ],
+       [
+        -13.4608,
+        28.6354
+       ],
+       [
+        -13.4558,
+        28.6104
+       ],
+       [
+        -13.4505,
+        28.538
+       ],
+       [
+        -13.4633,
+        28.4664
+       ],
+       [
+        -13.5564,
+        28.1647
+       ],
+       [
+        -13.5828,
+        28.1035
+       ],
+       [
+        -13.6223,
+        28.0482
+       ],
+       [
+        -13.6732,
+        28.0009
+       ],
+       [
+        -13.7337,
+        27.9635
+       ],
+       [
+        -13.8012,
+        27.9373
+       ],
+       [
+        -14.0005,
+        27.8801
+       ],
+       [
+        -14.0438,
+        27.8335
+       ],
+       [
+        -14.0975,
+        27.7865
+       ],
+       [
+        -14.1607,
+        27.75
+       ],
+       [
+        -14.2308,
+        27.7257
+       ],
+       [
+        -14.305,
+        27.7145
+       ],
+       [
+        -14.3802,
+        27.7168
+       ],
+       [
+        -14.5554,
+        27.738
+       ],
+       [
+        -14.6249,
+        27.7525
+       ],
+       [
+        -14.69,
+        27.7786
+       ],
+       [
+        -14.7482,
+        27.8153
+       ],
+       [
+        -14.7975,
+        27.8613
+       ],
+       [
+        -14.836,
+        27.9147
+       ],
+       [
+        -14.8622,
+        27.9737
+       ],
+       [
+        -14.8753,
+        28.0361
+       ],
+       [
+        -14.8746,
+        28.0996
+       ],
+       [
+        -14.8601,
+        28.1617
+       ],
+       [
+        -14.8443,
+        28.2072
+       ],
+       [
+        -14.8165,
+        28.2659
+       ],
+       [
+        -14.7765,
+        28.3188
+       ],
+       [
+        -14.7256,
+        28.3638
+       ],
+       [
+        -14.6659,
+        28.3994
+       ],
+       [
+        -14.5995,
+        28.424
+       ],
+       [
+        -14.5257,
+        28.4372
+       ],
+       [
+        -14.3663,
+        28.8264
+       ],
+       [
+        -14.3339,
+        28.8859
+       ],
+       [
+        -14.2886,
+        28.9385
+       ],
+       [
+        -14.2594,
+        28.9611
+       ]
+      ],
+      [
+       [
+        -13.8177,
+        28.7347
+       ],
+       [
+        -13.8109,
+        28.7635
+       ],
+       [
+        -13.8339,
+        28.7505
+       ],
+       [
+        -13.8177,
+        28.7347
+       ]
+      ],
+      [
+       [
+        -14.5058,
+        28.0641
+       ],
+       [
+        -14.4757,
+        28.0766
+       ],
+       [
+        -14.4507,
+        28.0726
+       ],
+       [
+        -14.4077,
+        28.0572
+       ],
+       [
+        -14.3671,
+        28.053
+       ],
+       [
+        -14.335,
+        28.0427
+       ],
+       [
+        -14.3197,
+        28.0489
+       ],
+       [
+        -14.3005,
+        28.0722
+       ],
+       [
+        -14.2844,
+        28.0837
+       ],
+       [
+        -14.2601,
+        28.1106
+       ],
+       [
+        -14.2456,
+        28.1342
+       ],
+       [
+        -14.2182,
+        28.1636
+       ],
+       [
+        -14.1968,
+        28.1727
+       ],
+       [
+        -14.1661,
+        28.1728
+       ],
+       [
+        -14.1215,
+        28.19
+       ],
+       [
+        -14.1085,
+        28.1874
+       ],
+       [
+        -14.0598,
+        28.201
+       ],
+       [
+        -14.0405,
+        28.2013
+       ],
+       [
+        -13.9935,
+        28.2172
+       ],
+       [
+        -13.9856,
+        28.2272
+       ],
+       [
+        -13.9552,
+        28.2262
+       ],
+       [
+        -13.9342,
+        28.233
+       ],
+       [
+        -13.9157,
+        28.251
+       ],
+       [
+        -13.8964,
+        28.2821
+       ],
+       [
+        -13.9013,
+        28.2962
+       ],
+       [
+        -13.8933,
+        28.3233
+       ],
+       [
+        -13.8843,
+        28.3243
+       ],
+       [
+        -13.8617,
+        28.3838
+       ],
+       [
+        -13.8469,
+        28.4093
+       ],
+       [
+        -13.861,
+        28.4378
+       ],
+       [
+        -13.8552,
+        28.459
+       ],
+       [
+        -13.8659,
+        28.4797
+       ],
+       [
+        -13.8611,
+        28.4924
+       ],
+       [
+        -13.8414,
+        28.5031
+       ],
+       [
+        -13.8331,
+        28.5245
+       ],
+       [
+        -13.8357,
+        28.5409
+       ],
+       [
+        -13.828,
+        28.5584
+       ],
+       [
+        -13.8215,
+        28.6098
+       ],
+       [
+        -13.828,
+        28.6339
+       ],
+       [
+        -13.8292,
+        28.6927
+       ],
+       [
+        -13.844,
+        28.7265
+       ],
+       [
+        -13.8618,
+        28.7303
+       ],
+       [
+        -13.8849,
+        28.7557
+       ],
+       [
+        -13.9137,
+        28.7438
+       ],
+       [
+        -13.9239,
+        28.7508
+       ],
+       [
+        -13.961,
+        28.7326
+       ],
+       [
+        -13.9756,
+        28.7332
+       ],
+       [
+        -14.0172,
+        28.7063
+       ],
+       [
+        -14.0072,
+        28.6764
+       ],
+       [
+        -14.0239,
+        28.6344
+       ],
+       [
+        -14.0371,
+        28.6144
+       ],
+       [
+        -14.0318,
+        28.5926
+       ],
+       [
+        -14.0649,
+        28.5494
+       ],
+       [
+        -14.0723,
+        28.5229
+       ],
+       [
+        -14.0856,
+        28.505
+       ],
+       [
+        -14.0991,
+        28.4743
+       ],
+       [
+        -14.1264,
+        28.4549
+       ],
+       [
+        -14.1493,
+        28.4293
+       ],
+       [
+        -14.1605,
+        28.3908
+       ],
+       [
+        -14.1608,
+        28.368
+       ],
+       [
+        -14.1761,
+        28.3448
+       ],
+       [
+        -14.1981,
+        28.3322
+       ],
+       [
+        -14.2118,
+        28.2871
+       ],
+       [
+        -14.2068,
+        28.259
+       ],
+       [
+        -14.2142,
+        28.2243
+       ],
+       [
+        -14.2461,
+        28.1916
+       ],
+       [
+        -14.3291,
+        28.1347
+       ],
+       [
+        -14.3838,
+        28.1119
+       ],
+       [
+        -14.4493,
+        28.0994
+       ],
+       [
+        -14.4923,
+        28.1028
+       ],
+       [
+        -14.491,
+        28.0826
+       ],
+       [
+        -14.5058,
+        28.0641
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Este, sur y oeste de Gran Canaria - Costa",
+     "provincia": "Gran Canaria",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -16.1765,
+        27.9016
+       ],
+       [
+        -16.1462,
+        28.0155
+       ],
+       [
+        -16.1142,
+        28.0794
+       ],
+       [
+        -16.0532,
+        28.2066
+       ],
+       [
+        -16.0021,
+        28.2682
+       ],
+       [
+        -15.9905,
+        28.2787
+       ],
+       [
+        -15.7442,
+        28.0498
+       ],
+       [
+        -15.7904,
+        28.0177
+       ],
+       [
+        -15.8124,
+        28.0165
+       ],
+       [
+        -15.821,
+        27.9882
+       ],
+       [
+        -15.8316,
+        27.9736
+       ],
+       [
+        -15.8261,
+        27.9457
+       ],
+       [
+        -15.8313,
+        27.9086
+       ],
+       [
+        -15.8161,
+        27.8921
+       ],
+       [
+        -15.7863,
+        27.8342
+       ],
+       [
+        -15.7668,
+        27.8171
+       ],
+       [
+        -15.7514,
+        27.8132
+       ],
+       [
+        -15.7363,
+        27.7972
+       ],
+       [
+        -15.6989,
+        27.7738
+       ],
+       [
+        -15.6708,
+        27.7476
+       ],
+       [
+        -15.6582,
+        27.7559
+       ],
+       [
+        -15.6288,
+        27.7442
+       ],
+       [
+        -15.6196,
+        27.7481
+       ],
+       [
+        -15.5984,
+        27.7339
+       ],
+       [
+        -15.5684,
+        27.7365
+       ],
+       [
+        -15.5638,
+        27.7567
+       ],
+       [
+        -15.5069,
+        27.7794
+       ],
+       [
+        -15.4876,
+        27.7917
+       ],
+       [
+        -15.4372,
+        27.7993
+       ],
+       [
+        -15.4228,
+        27.8068
+       ],
+       [
+        -15.4199,
+        27.8315
+       ],
+       [
+        -15.411,
+        27.8464
+       ],
+       [
+        -15.3846,
+        27.8696
+       ],
+       [
+        -15.3921,
+        27.8895
+       ],
+       [
+        -15.3848,
+        27.9012
+       ],
+       [
+        -15.3791,
+        27.95
+       ],
+       [
+        -15.3815,
+        27.9716
+       ],
+       [
+        -15.3654,
+        27.9909
+       ],
+       [
+        -15.3937,
+        28.0313
+       ],
+       [
+        -15.4076,
+        28.0393
+       ],
+       [
+        -15.3937,
+        28.0313
+       ],
+       [
+        -15.0722,
+        28.3175
+       ],
+       [
+        -15.0598,
+        28.2959
+       ],
+       [
+        -15.0402,
+        28.2336
+       ],
+       [
+        -14.9923,
+        27.9895
+       ],
+       [
+        -14.9871,
+        27.9229
+       ],
+       [
+        -14.9971,
+        27.8568
+       ],
+       [
+        -15.0219,
+        27.7939
+       ],
+       [
+        -15.0883,
+        27.6679
+       ],
+       [
+        -15.1207,
+        27.6182
+       ],
+       [
+        -15.1622,
+        27.5743
+       ],
+       [
+        -15.2116,
+        27.5376
+       ],
+       [
+        -15.2674,
+        27.509
+       ],
+       [
+        -15.4428,
+        27.4364
+       ],
+       [
+        -15.5157,
+        27.4141
+       ],
+       [
+        -15.5922,
+        27.4058
+       ],
+       [
+        -15.6689,
+        27.4119
+       ],
+       [
+        -15.7425,
+        27.4321
+       ],
+       [
+        -15.8098,
+        27.4654
+       ],
+       [
+        -16.0084,
+        27.5892
+       ],
+       [
+        -16.0657,
+        27.6333
+       ],
+       [
+        -16.1117,
+        27.6869
+       ],
+       [
+        -16.1445,
+        27.7477
+       ],
+       [
+        -16.1626,
+        27.8132
+       ],
+       [
+        -16.1765,
+        27.9016
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "La Gomera - Costa",
+     "provincia": "La Gomera",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -17.7049,
+        28.1162
+       ],
+       [
+        -17.7069,
+        28.1495
+       ],
+       [
+        -17.5111,
+        28.4005
+       ],
+       [
+        -17.4256,
+        28.5068
+       ],
+       [
+        -17.3712,
+        28.5279
+       ],
+       [
+        -17.2974,
+        28.5417
+       ],
+       [
+        -17.214,
+        28.5405
+       ],
+       [
+        -17.176,
+        28.4489
+       ],
+       [
+        -17.1603,
+        28.4158
+       ],
+       [
+        -17.1219,
+        28.357
+       ],
+       [
+        -17.0312,
+        28.2484
+       ],
+       [
+        -16.9768,
+        28.1568
+       ],
+       [
+        -16.9523,
+        28.0995
+       ],
+       [
+        -16.9422,
+        27.9973
+       ],
+       [
+        -16.9399,
+        27.8842
+       ],
+       [
+        -16.9739,
+        27.7846
+       ],
+       [
+        -17.1204,
+        27.7267
+       ],
+       [
+        -17.1873,
+        27.7068
+       ],
+       [
+        -17.2573,
+        27.6986
+       ],
+       [
+        -17.3277,
+        27.7025
+       ],
+       [
+        -17.3959,
+        27.7183
+       ],
+       [
+        -17.4596,
+        27.7454
+       ],
+       [
+        -17.5162,
+        27.7827
+       ],
+       [
+        -17.5372,
+        27.8031
+       ],
+       [
+        -17.5734,
+        27.8817
+       ],
+       [
+        -17.6409,
+        27.9965
+       ],
+       [
+        -17.7049,
+        28.1162
+       ]
+      ],
+      [
+       [
+        -17.3405,
+        28.1538
+       ],
+       [
+        -17.3459,
+        28.101
+       ],
+       [
+        -17.3367,
+        28.0838
+       ],
+       [
+        -17.323,
+        28.0792
+       ],
+       [
+        -17.3097,
+        28.0514
+       ],
+       [
+        -17.2437,
+        28.0189
+       ],
+       [
+        -17.2267,
+        28.0255
+       ],
+       [
+        -17.1845,
+        28.0281
+       ],
+       [
+        -17.1622,
+        28.0407
+       ],
+       [
+        -17.1409,
+        28.0619
+       ],
+       [
+        -17.1122,
+        28.079
+       ],
+       [
+        -17.0974,
+        28.0933
+       ],
+       [
+        -17.1171,
+        28.1514
+       ],
+       [
+        -17.1746,
+        28.1764
+       ],
+       [
+        -17.1938,
+        28.1989
+       ],
+       [
+        -17.2426,
+        28.1999
+       ],
+       [
+        -17.2732,
+        28.2174
+       ],
+       [
+        -17.2918,
+        28.2064
+       ],
+       [
+        -17.3137,
+        28.2043
+       ],
+       [
+        -17.3405,
+        28.1538
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Norte de Gran Canaria - Costa",
+     "provincia": "Gran Canaria",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "mayor 70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -15.7442,
+        28.0498
+       ],
+       [
+        -15.9905,
+        28.2787
+       ],
+       [
+        -15.8987,
+        28.3606
+       ],
+       [
+        -15.7581,
+        28.4878
+       ],
+       [
+        -15.7155,
+        28.4926
+       ],
+       [
+        -15.6392,
+        28.4871
+       ],
+       [
+        -15.5595,
+        28.4738
+       ],
+       [
+        -15.5422,
+        28.4818
+       ],
+       [
+        -15.472,
+        28.4996
+       ],
+       [
+        -15.3992,
+        28.5049
+       ],
+       [
+        -15.3267,
+        28.4975
+       ],
+       [
+        -15.2572,
+        28.4777
+       ],
+       [
+        -15.1934,
+        28.4462
+       ],
+       [
+        -15.1379,
+        28.4042
+       ],
+       [
+        -15.0928,
+        28.3535
+       ],
+       [
+        -15.0722,
+        28.3175
+       ],
+       [
+        -15.3937,
+        28.0313
+       ],
+       [
+        -15.4076,
+        28.0393
+       ],
+       [
+        -15.418,
+        28.0604
+       ],
+       [
+        -15.4104,
+        28.1028
+       ],
+       [
+        -15.4278,
+        28.1281
+       ],
+       [
+        -15.4051,
+        28.1589
+       ],
+       [
+        -15.4054,
+        28.1767
+       ],
+       [
+        -15.4211,
+        28.1791
+       ],
+       [
+        -15.4389,
+        28.1658
+       ],
+       [
+        -15.4295,
+        28.1449
+       ],
+       [
+        -15.4443,
+        28.1298
+       ],
+       [
+        -15.4663,
+        28.1243
+       ],
+       [
+        -15.4757,
+        28.135
+       ],
+       [
+        -15.5249,
+        28.154
+       ],
+       [
+        -15.5448,
+        28.1448
+       ],
+       [
+        -15.5736,
+        28.1425
+       ],
+       [
+        -15.6121,
+        28.1464
+       ],
+       [
+        -15.6293,
+        28.1689
+       ],
+       [
+        -15.6654,
+        28.1572
+       ],
+       [
+        -15.6888,
+        28.1687
+       ],
+       [
+        -15.6983,
+        28.1302
+       ],
+       [
+        -15.711,
+        28.1016
+       ],
+       [
+        -15.7059,
+        28.0877
+       ],
+       [
+        -15.7187,
+        28.0696
+       ],
+       [
+        -15.7442,
+        28.0498
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Este de La Palma - Costa",
+     "provincia": "La Palma",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T12:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "mayor 70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -17.8171,
+        29.1738
+       ],
+       [
+        -17.7225,
+        29.1619
+       ],
+       [
+        -17.652,
+        29.1466
+       ],
+       [
+        -17.5862,
+        29.1196
+       ],
+       [
+        -17.5277,
+        29.0817
+       ],
+       [
+        -17.4788,
+        29.0346
+       ],
+       [
+        -17.4413,
+        28.9799
+       ],
+       [
+        -17.3882,
+        28.8818
+       ],
+       [
+        -17.3635,
+        28.8212
+       ],
+       [
+        -17.3528,
+        28.7574
+       ],
+       [
+        -17.3566,
+        28.6931
+       ],
+       [
+        -17.3747,
+        28.6306
+       ],
+       [
+        -17.4256,
+        28.5068
+       ],
+       [
+        -17.5111,
+        28.4005
+       ],
+       [
+        -17.795,
+        28.5171
+       ],
+       [
+        -17.7861,
+        28.5407
+       ],
+       [
+        -17.7641,
+        28.5649
+       ],
+       [
+        -17.7533,
+        28.5856
+       ],
+       [
+        -17.7547,
+        28.6102
+       ],
+       [
+        -17.7484,
+        28.6249
+       ],
+       [
+        -17.7685,
+        28.675
+       ],
+       [
+        -17.7575,
+        28.6959
+       ],
+       [
+        -17.7308,
+        28.7199
+       ],
+       [
+        -17.7241,
+        28.7333
+       ],
+       [
+        -17.7335,
+        28.7575
+       ],
+       [
+        -17.7566,
+        28.787
+       ],
+       [
+        -17.7576,
+        28.8029
+       ],
+       [
+        -17.7734,
+        28.8253
+       ],
+       [
+        -17.7756,
+        28.8394
+       ],
+       [
+        -17.8056,
+        28.8423
+       ],
+       [
+        -17.8464,
+        28.8341
+       ],
+       [
+        -17.8232,
+        29.0932
+       ],
+       [
+        -17.8171,
+        29.1738
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Área metropolitana de Tenerife - Costa",
+     "provincia": "Tenerife",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "mayor 70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -16.3647,
+        28.3386
+       ],
+       [
+        -16.3676,
+        28.3562
+       ],
+       [
+        -16.3589,
+        28.3784
+       ],
+       [
+        -16.3289,
+        28.4009
+       ],
+       [
+        -16.3192,
+        28.3993
+       ],
+       [
+        -16.2924,
+        28.4198
+       ],
+       [
+        -16.2679,
+        28.4469
+       ],
+       [
+        -16.2476,
+        28.4542
+       ],
+       [
+        -16.2345,
+        28.4848
+       ],
+       [
+        -16.2013,
+        28.4973
+       ],
+       [
+        -16.1547,
+        28.5215
+       ],
+       [
+        -16.1416,
+        28.5197
+       ],
+       [
+        -16.1184,
+        28.5517
+       ],
+       [
+        -16.1338,
+        28.5777
+       ],
+       [
+        -16.1564,
+        28.5876
+       ],
+       [
+        -16.1831,
+        28.5756
+       ],
+       [
+        -16.2223,
+        28.5642
+       ],
+       [
+        -16.2707,
+        28.5732
+       ],
+       [
+        -16.2957,
+        28.5681
+       ],
+       [
+        -16.3178,
+        28.5771
+       ],
+       [
+        -16.332,
+        28.5568
+       ],
+       [
+        -16.3535,
+        28.5486
+       ],
+       [
+        -16.3815,
+        28.546
+       ],
+       [
+        -16.4195,
+        28.5168
+       ],
+       [
+        -16.4289,
+        28.4863
+       ],
+       [
+        -16.5983,
+        28.6828
+       ],
+       [
+        -16.6543,
+        28.7514
+       ],
+       [
+        -16.586,
+        28.8102
+       ],
+       [
+        -16.5229,
+        28.8538
+       ],
+       [
+        -16.4507,
+        28.8844
+       ],
+       [
+        -16.3725,
+        28.9006
+       ],
+       [
+        -16.2829,
+        28.9009
+       ],
+       [
+        -16.2247,
+        28.9156
+       ],
+       [
+        -16.1537,
+        28.921
+       ],
+       [
+        -16.0828,
+        28.9144
+       ],
+       [
+        -16.0147,
+        28.8959
+       ],
+       [
+        -15.9518,
+        28.8664
+       ],
+       [
+        -15.8965,
+        28.8268
+       ],
+       [
+        -15.8752,
+        28.8043
+       ],
+       [
+        -15.833,
+        28.7674
+       ],
+       [
+        -15.7924,
+        28.7145
+       ],
+       [
+        -15.7643,
+        28.6556
+       ],
+       [
+        -15.7497,
+        28.5929
+       ],
+       [
+        -15.7492,
+        28.529
+       ],
+       [
+        -15.7581,
+        28.4878
+       ],
+       [
+        -15.8987,
+        28.3606
+       ],
+       [
+        -16.0021,
+        28.2682
+       ],
+       [
+        -16.0532,
+        28.2066
+       ],
+       [
+        -16.1122,
+        28.2306
+       ],
+       [
+        -16.3647,
+        28.3386
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Oeste de La Palma - Costa",
+     "provincia": "La Palma",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T12:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "mayor 70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -17.8171,
+        29.1738
+       ],
+       [
+        -17.8232,
+        29.0932
+       ],
+       [
+        -17.8464,
+        28.8341
+       ],
+       [
+        -17.8889,
+        28.8394
+       ],
+       [
+        -17.9181,
+        28.8563
+       ],
+       [
+        -17.9247,
+        28.8457
+       ],
+       [
+        -17.9619,
+        28.826
+       ],
+       [
+        -17.9768,
+        28.8046
+       ],
+       [
+        -18.0044,
+        28.7834
+       ],
+       [
+        -18.0059,
+        28.7568
+       ],
+       [
+        -17.9802,
+        28.7274
+       ],
+       [
+        -17.9613,
+        28.6746
+       ],
+       [
+        -17.9624,
+        28.6662
+       ],
+       [
+        -17.9408,
+        28.6448
+       ],
+       [
+        -17.909,
+        28.5852
+       ],
+       [
+        -17.883,
+        28.5476
+       ],
+       [
+        -17.8735,
+        28.5201
+       ],
+       [
+        -17.8747,
+        28.4939
+       ],
+       [
+        -17.8672,
+        28.4722
+       ],
+       [
+        -17.8542,
+        28.4579
+       ],
+       [
+        -17.8311,
+        28.456
+       ],
+       [
+        -17.8155,
+        28.4944
+       ],
+       [
+        -17.795,
+        28.5171
+       ],
+       [
+        -17.5111,
+        28.4005
+       ],
+       [
+        -17.7069,
+        28.1495
+       ],
+       [
+        -17.7495,
+        28.1363
+       ],
+       [
+        -17.99,
+        28.1557
+       ],
+       [
+        -18.032,
+        28.1736
+       ],
+       [
+        -18.0898,
+        28.2121
+       ],
+       [
+        -18.1379,
+        28.2599
+       ],
+       [
+        -18.1746,
+        28.315
+       ],
+       [
+        -18.3256,
+        28.6019
+       ],
+       [
+        -18.3493,
+        28.6609
+       ],
+       [
+        -18.3598,
+        28.7227
+       ],
+       [
+        -18.3566,
+        28.7852
+       ],
+       [
+        -18.34,
+        28.8461
+       ],
+       [
+        -18.3104,
+        28.903
+       ],
+       [
+        -18.2327,
+        29.0207
+       ],
+       [
+        -18.19,
+        29.0727
+       ],
+       [
+        -18.1365,
+        29.1164
+       ],
+       [
+        -18.0742,
+        29.1499
+       ],
+       [
+        -18.0057,
+        29.1721
+       ],
+       [
+        -17.9334,
+        29.182
+       ],
+       [
+        -17.8604,
+        29.1793
+       ],
+       [
+        -17.8171,
+        29.1738
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "El Hierro - Costa",
+     "provincia": "El Hierro",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -17.99,
+        28.1557
+       ],
+       [
+        -17.7495,
+        28.1363
+       ],
+       [
+        -17.7049,
+        28.1162
+       ],
+       [
+        -17.6409,
+        27.9965
+       ],
+       [
+        -17.5734,
+        27.8817
+       ],
+       [
+        -17.5372,
+        27.8031
+       ],
+       [
+        -17.5533,
+        27.7375
+       ],
+       [
+        -17.6297,
+        27.5354
+       ],
+       [
+        -17.6582,
+        27.4784
+       ],
+       [
+        -17.6984,
+        27.4274
+       ],
+       [
+        -17.7487,
+        27.3842
+       ],
+       [
+        -17.8072,
+        27.3502
+       ],
+       [
+        -17.8719,
+        27.3269
+       ],
+       [
+        -17.9403,
+        27.3149
+       ],
+       [
+        -18.01,
+        27.3147
+       ],
+       [
+        -18.0785,
+        27.3264
+       ],
+       [
+        -18.1432,
+        27.3495
+       ],
+       [
+        -18.209,
+        27.3881
+       ],
+       [
+        -18.2911,
+        27.4082
+       ],
+       [
+        -18.3518,
+        27.4359
+       ],
+       [
+        -18.4057,
+        27.4732
+       ],
+       [
+        -18.4509,
+        27.5188
+       ],
+       [
+        -18.4858,
+        27.5711
+       ],
+       [
+        -18.5092,
+        27.6282
+       ],
+       [
+        -18.5202,
+        27.6882
+       ],
+       [
+        -18.5186,
+        27.749
+       ],
+       [
+        -18.512,
+        27.7984
+       ],
+       [
+        -18.4957,
+        27.8632
+       ],
+       [
+        -18.4648,
+        27.9237
+       ],
+       [
+        -18.4208,
+        27.9774
+       ],
+       [
+        -18.3653,
+        28.022
+       ],
+       [
+        -18.3007,
+        28.0556
+       ],
+       [
+        -18.2202,
+        28.0803
+       ],
+       [
+        -18.1606,
+        28.1141
+       ],
+       [
+        -18.0947,
+        28.1372
+       ],
+       [
+        -17.99,
+        28.1557
+       ]
+      ],
+      [
+       [
+        -18.0526,
+        27.6923
+       ],
+       [
+        -18.0264,
+        27.676
+       ],
+       [
+        -18.0089,
+        27.6489
+       ],
+       [
+        -17.9862,
+        27.637
+       ],
+       [
+        -17.969,
+        27.647
+       ],
+       [
+        -17.9706,
+        27.6715
+       ],
+       [
+        -17.9568,
+        27.6946
+       ],
+       [
+        -17.9555,
+        27.7194
+       ],
+       [
+        -17.9306,
+        27.7273
+       ],
+       [
+        -17.902,
+        27.7839
+       ],
+       [
+        -17.8827,
+        27.801
+       ],
+       [
+        -17.8927,
+        27.8311
+       ],
+       [
+        -17.9155,
+        27.8473
+       ],
+       [
+        -17.9571,
+        27.8406
+       ],
+       [
+        -17.9883,
+        27.8179
+       ],
+       [
+        -17.987,
+        27.7994
+       ],
+       [
+        -18.0349,
+        27.7612
+       ],
+       [
+        -18.0715,
+        27.752
+       ],
+       [
+        -18.1093,
+        27.7576
+       ],
+       [
+        -18.132,
+        27.7697
+       ],
+       [
+        -18.1522,
+        27.7547
+       ],
+       [
+        -18.1504,
+        27.7315
+       ],
+       [
+        -18.1559,
+        27.7102
+       ],
+       [
+        -18.1431,
+        27.7025
+       ],
+       [
+        -18.1225,
+        27.7037
+       ],
+       [
+        -18.0526,
+        27.6923
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
+     "zona": "Norte de Tenerife - Costa",
+     "provincia": "Tenerife",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de 4 a 5 m (principalmente mar de fondo).",
+       "desde": "2026-12-20T15:00:00+00:00",
+       "hasta": "2026-12-20T23:59:59+00:00",
+       "probabilidad": "mayor 70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -17.214,
+        28.5405
+       ],
+       [
+        -17.2066,
+        28.5502
+       ],
+       [
+        -17.1524,
+        28.5968
+       ],
+       [
+        -17.1122,
+        28.6249
+       ],
+       [
+        -17.0595,
+        28.6555
+       ],
+       [
+        -17.0017,
+        28.6779
+       ],
+       [
+        -16.9404,
+        28.6912
+       ],
+       [
+        -16.6831,
+        28.7266
+       ],
+       [
+        -16.6543,
+        28.7514
+       ],
+       [
+        -16.5983,
+        28.6828
+       ],
+       [
+        -16.4289,
+        28.4863
+       ],
+       [
+        -16.4546,
+        28.4687
+       ],
+       [
+        -16.4731,
+        28.4422
+       ],
+       [
+        -16.4921,
+        28.4395
+       ],
+       [
+        -16.5015,
+        28.4241
+       ],
+       [
+        -16.5215,
+        28.4165
+       ],
+       [
+        -16.5493,
+        28.4183
+       ],
+       [
+        -16.5862,
+        28.3973
+       ],
+       [
+        -16.6014,
+        28.3932
+       ],
+       [
+        -16.6508,
+        28.3946
+       ],
+       [
+        -16.6724,
+        28.401
+       ],
+       [
+        -16.6787,
+        28.3899
+       ],
+       [
+        -16.6997,
+        28.3829
+       ],
+       [
+        -16.7624,
+        28.3748
+       ],
+       [
+        -16.808,
+        28.3759
+       ],
+       [
+        -16.8309,
+        28.3919
+       ],
+       [
+        -16.8586,
+        28.3748
+       ],
+       [
+        -16.8955,
+        28.3619
+       ],
+       [
+        -16.9163,
+        28.3598
+       ],
+       [
+        -16.9193,
+        28.3418
+       ],
+       [
+        -16.9055,
+        28.3382
+       ],
+       [
+        -16.8783,
+        28.3015
+       ],
+       [
+        -16.8693,
+        28.2981
+       ],
+       [
+        -16.8509,
+        28.2721
+       ],
+       [
+        -17.011,
+        28.2144
+       ],
+       [
+        -17.0312,
+        28.2484
+       ],
+       [
+        -17.1219,
+        28.357
+       ],
+       [
+        -17.1603,
+        28.4158
+       ],
+       [
+        -17.176,
+        28.4489
+       ],
+       [
+        -17.214,
+        28.5405
        ]
       ]
      ]
