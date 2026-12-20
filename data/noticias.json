@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-20T13:11:17+01:00",
+  "actualizado": "2026-12-20T16:11:26+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -36,14 +36,6 @@
      "fecha_txt": "17 dic"
     },
     {
-     "titulo": "La donación voluntaria permitió reforzar las reservas ante las emergencias de fin de año",
-     "url": "https://lavozdecataratas.com/2026/12/18/la-donacion-voluntaria-permitio-reforzar-las-reservas-ante-las-emergencias-de-fin-de-ano/",
-     "fuente": "La Voz de Cataratas",
-     "resumen": "Desde el Banco de Sangre Central destacaron el compromiso de los donantes y el trabajo conjunto de las instituciones para sostener las reservas. Además, remarcaron la importancia de la donación volunt ...",
-     "fecha": "2026-12-17T17:00:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "Habitantes de Reservas de San Fermín denuncian emergencia sanitaria por aguas negras: llevan 15 días esperando solución",
      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcUV0Sk1GLTFXekRTT3Racy03ejRGTXY4OW5SeVB5SC1UUS1BT3ItY2tGbU1NdW1VZTY5TG5SU0UtOG1UZGt1MjhyQWNwT2xxeUVDUFJ5Um0tamRCR3FHd0drRk5jNmpkc3ByVTlOU3dZRVVnY2xkaHE4MVpXb0k3SldyQ2k2dTV3dUhoTWJQdUw2cVV0Sl9yOHpoSlEwT1ZCSjVtQ1Rxai1SdDZocW1PNVg5d2FaQlJzWXNuUnQxZ1MwaWRWOGZj?oc=5",
      "fuente": "Ecos del Combeima",
@@ -68,12 +60,20 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
-     "fuente": "Tiempo de San Juan",
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "Debate",
      "resumen": "",
-     "fecha": "2026-12-08T09:00:00+01:00",
-     "fecha_txt": "8 dic"
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -154,6 +154,14 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "\"Diane\" azota España con nieve, lluvias y un temporal marítimo que deja olas de hasta 26 metros de altura",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSTBBRHh5aExMMFhudDk2a1dQS2E2bU1ndlBTay1BVkVUcGNCRzdyS2VYX0h3a1dNWkJyM1pBQU56MDVfenk5VF9vV25qU01KR0kxS29ScmQtNkhDeG1WT2JkTVZLbENfNEZON2wxX25rTXJNbmRNaGFTMTM0QVBqWFJkOXFqcEwtQUlBOFZVR3JvSUp2RmpoN3dQcmtjeGpqVE9aYVljOHBHdG9IdTFSQVM3X1QzY1gzQkZvRDBkdEVTVFZWNkVUVTFibUl6UHdHQjdTWXl2SlNabFBCaTIxU3VNRFczX1F4VHJEbFRyM0lfcUIy0gH0AUFVX3lxTFBZR3ZfTkIxRUxTYWNyZ1U4cFBRNkpuZXItZV9jeW45c1kya2pXUW1uQUhyZmRia2h4cklRZzUxRVVQdHR6RjR5VGlUbWlJSUZsZjFfQzkzNjJidFZ6WkEyN1o0eXBwZTlOOVFQUlVFWGpkelpoc0w4VkIwZWpEUG9NTlI1QVdDdjJiaENzNFZfTmZmRWN5MjNiLVlHZS00R3JBVWxMLVNxUndUbk1wSC1sTU4zWm9WT1gwdzNIYXNiNGZqZlFfYVFFWVFGMmhBcWdUWWZzSmtZWmljSW5RVHR5bXJiR3l1NnNSX2ktT0Y5T0xUNFE?oc=5",
+     "fuente": "LaSexta",
+     "resumen": "",
+     "fecha": "2026-12-20T10:25:31+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "Aparecen delfines muertos en medio del temporal y las inundaciones que golpean a las costas de Galicia",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ3JMTE1jSmtZOUdSenpXWHpRU21vMzZBWk1PZ2NoSzNuVmh4eEJyOUFWUWxJcGJrNklKSkQtQ012cmlnd3czSlB6VU5RdVc2RXFxSkpZbTZFUjhVZ2dyUHh5V19mOUEtSUZyMFZ2Z0h1RGpzOGpkbGI1NWFZQzg5YzhWb2lQY2ZvMl9SUzFHeWpUc01fV0ZTS2JmdnZEWU1ZLS1uQjJLSmp0bkY2VGdLcGYwSXpLd2pqU3hncnB0REpDdE1abzBOWGdxZTZhdFlUWERCQ3d4S2NkSG5ZZmRJcGZITdIB6AFBVV95cUxNRnBHRXF1MDZZcUVSTGNnU19YUkh0TWFwZ0c2M0J3R0ZnNGx2SDFCZjg0T1hmU3FwRjB5MEhNcklDcGRYT0FKd0FULWJvWEtaQnF2c3UxQWd0RjJIUEJsOFhEVGhoTFlhdDFMZlRiWFlPX1p1NWEyeHY3a3hKZmZRUUt2U0NrMHc4NGhad042Z0pSNkZqb2gwMlp6RU5nOHBkTDJRdUtYWnlqeVhYd3Y5S0NCT1R3TmdtU1p2b0RtdHpqVk9sZVB0X2RxcUhvLU83S3R2WGpDWXdJckxZUHJlMTNHS0pMWENx?oc=5",
      "fuente": "El Observador",
@@ -192,14 +200,6 @@
      "resumen": "",
      "fecha": "2026-12-17T09:46:00+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA",
-     "url": "https://www.moncloa.com/2026/12/16/supremo-consell-es-alert-dana-3488173/",
-     "fuente": "Moncloa",
-     "resumen": "El Supremo da 30 días al Consell de Pérez Llorca para entregar a Compromís los documentos del ES-Alert DANA y revoca el aval del TSJCV.",
-     "fecha": "2026-12-16T11:11:00+01:00",
-     "fecha_txt": "16 dic"
     },
     {
      "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
@@ -241,22 +241,6 @@
      "fecha_txt": "18 dic"
     },
     {
-     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
-     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
-     "fuente": "Perú.21",
-     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
-     "fecha": "2026-12-17T05:19:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
-     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
-     "fuente": "Última Hora",
-     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
-     "fecha": "2026-12-17T04:07:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
      "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
      "fuente": "Vozpópuli",
@@ -273,20 +257,36 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
-     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
-     "fuente": "WWWhat's new",
-     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
-     "fecha": "2026-12-16T02:00:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
      "fuente": "lavozdelsur.es",
      "resumen": "",
      "fecha": "2026-12-15T16:43:32+01:00",
      "fecha_txt": "15 dic"
+    },
+    {
+     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
+     "fuente": "101TV",
+     "resumen": "",
+     "fecha": "2026-12-14T08:11:00+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
+     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-14T05:45:14+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   }
