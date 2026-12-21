@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-21T07:11:15+01:00",
+  "actualizado": "2026-12-21T10:11:16+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendio forestal España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -83,11 +83,27 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Un incendio en el Puerto de El Musel (Gijón) daña más de 300 coches eléctricos debido al temporal Diane",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTZpOWtjLUw4SzlUMTY2UndTN1pfTE9Ud2t3Y3liNDNoSC16eG9PZkN6UG9oVmxHblFDTXNZUjN6ckltbkMzbG90eWpjSi10TWhxMDdUeTRrRjR0MVdBakxDdUlRUUotRVl5ZFlJc08xektmb2NycnBPQ3VBRk8zanF30gGCAUFVX3lxTE00QmdnNGJkdi0wRC11QVFLNzlEcU5ZaFhRd2RfLWpGX19qQ3ZwLXJENGUtVFBGV3RaRTVtRENnUktzYWpfQWhsdlFNTTJ4RnY3NzlQSk9kYlpuMkVNUTRMQ1Y1RUpqNFlJSXBPX1RkY1pzd050amtXYUItVmxRVU5PWGc?oc=5",
+     "fuente": "El Mundo",
+     "resumen": "",
+     "fecha": "2026-12-20T16:24:08+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "Melilla, sin grandes incendios forestales en un año negro para España - El Faro de Melilla",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0o5SUVfbDZHXzNIR1NHZDVVRHJTVWh6QVNhVDJpSnFpSmFiZDRhNWhpWGJ6bGtYbnRDSWR4UHlsYi1hVWF0WlRnX2Nwb2JTbjVRRXR2WnBrcUZycXJiWjdDN2lXaDc5d3AxVHIxUjF0N1JDX1kzM2dVdXM5dE93UnlsWEdQcXh3VVJQdmwyQVpfeldYZXRwejJabWzSAaIBQVVfeXFMUE5ueGltRmNDc0dRcjlIbWs1WXJ0ckp5c0JrRUkxN21PZWhnVi04dVBKUXUwclZVcGxYb3BKbVJLZk94VVJFSGcxeUZBaDVoczV6d1F2RnBRZGlxdVNHREtuM3JMTi1wZEc5eHg3d2Q1V2dfUGVuTnVLaGRDblJ0TDAxLW5jUVA1dHp6LWRrWkV5YUVnSTRNU2FRWnN2RFI3dldn?oc=5",
      "fuente": "El Faro de Melilla",
      "resumen": "",
      "fecha": "2026-12-20T11:48:56+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYVg4b0hESUNzTzJfa0QxZmc5RVJUNmROSXdIdjhRbGE2elB1aGtXU3hiQ3BTWGRzVTFHSHZMX0l1OXdYLXlFdlNXU0pMU3dWYXZnUmRmMktZQ2UyVW4xRzlOUVpYU1U1Q05GLVk3TnJieS1ZMGFyM29R0gF6QVVfeXFMTXI4V0hTNThkYW5SdUNyeE5Bd1l6cVZodURRVzlBaDFUUms2S1JzcUN5WG40N3RaS2JKVXI5NkMyQ2F0Sy1IbGNISnd6S1NzbEFKb3pRZ25jYnR4MllyWV92d0pZejFjRlNwRjhZN19sQ2dzRjNqRzViTWc?oc=5",
+     "fuente": "El Mundo",
+     "resumen": "",
+     "fecha": "2026-12-20T10:05:11+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -108,8 +124,8 @@
     },
     {
      "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
-     "fuente": "Tribuna de Salamanca.",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQjdGMWtUSmpuQ0gwZmtKamhOOFBUU0xaY0tPamVBRHhjdzlSZ0Z5V25ySWFxQVBITW43RDFPS1hoQUtBNjJNWkFmV1Q1eWFveklGUzdxRnJaOHBuNGl2OVR6czhpWF9vamhPQ2F2TW5WRjdNSF9MRTVVTkhseTRZa2ZhdjBkdFoxLVRsaXFnUExyTTlxSnJVSTY5R2MxUkt4SmFQTVB4aGFDd1FBaXpoT0c5TjFFZHVqXy1qNk03c2t0VVdFRHh4NEYxT2s0VE1tUVV5akdB?oc=5",
+     "fuente": "Tribuna de Segovia.",
      "resumen": "",
      "fecha": "2026-12-19T20:02:00+01:00",
      "fecha_txt": "19 dic"
@@ -123,28 +139,12 @@
      "fecha_txt": "19 dic"
     },
     {
-     "titulo": "España suma casi el 43 % de la superficie quemada en la UE en 2026, con 22 muertos y más de 300.000 hectáreas",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-19T10:04:54+01:00",
+     "titulo": "Extinguido un incendio en el interior de una vivienda de avenida de la Rosaleda de Málaga",
+     "url": "https://www.malagahoy.es/malaga/extinguido-incendio-interior-vivienda-avenida_0_2008777704.html",
+     "fuente": "Málaga Hoy",
+     "resumen": "El Cuerpo de Bomberos de Málaga ha extinguido este sábado un incendio en el interior de una vivienda en la Avenida de la Rosaleda, en el centro de la ciudad. Los efectivos, pertenecientes a la dotació ...",
+     "fecha": "2026-12-19T06:17:00+01:00",
      "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "España acumula 302.131 hectáreas quemadas, el 42,8% de la UE",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVRESnpvVG1SRHNUNXY1ZXU5cnNkWlNDRHQ1aTRHYTJNOU1yLUhycGswZmlpckQxdGdBZ3pBemhFeHJxWVVmbnRKU3hCemRIME1SN3c5WTVFaHRwV1hQSlZmLUdEclptOTVvbUh2LXNQZy1TWU51OHFYN29RdWdTTDFoWmdidVoyUlNrWdIBkgFBVV95cUxQLVRLV2M4OW9kZkhhUWtoaDlmeG9nOEtQNzRxRm9LMWs2UThJMGdjal8xQWpuMG5WVlEyZE1XUnhydEdXMllFZFp6TEh2SlY0U2VRTU9rZ29pQ0tLTC1DR21tUG1uekI3S0VUYzRvQTZidkIzbUFEN3NQa3N6a3NHU0ZTdkxoOE9uTzFDMFIxOW1xUQ?oc=5",
-     "fuente": "The Objective",
-     "resumen": "",
-     "fecha": "2026-12-17T12:03:02+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
-     "url": "https://ileon.eldiario.es/actualidad/gobierno-espana-plantara-27-000-arboles-arbustos-zonas-leon-arrasadas-incendios-2025_1_13743633.html",
-     "fuente": "ILEON",
-     "resumen": "Los trabajos de CHD comenzarán durante la próxima primavera, casi dos años después del comienzo de la oleada de incendios forestales más grave de la historia leonesa ...",
-     "fecha": "2026-12-17T05:26:00+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -225,6 +225,14 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
+     "fuente": "20 minutos on MSN",
+     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
+     "fecha": "2026-12-20T21:00:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2HSAboBQVVfeXFMT3JJMlFWT0Zfc0VBTkc5c19SdHo4ZnFZUlBPd2N2cTNLbFlSdXdxRlhvVFY1VXVTNkVMc0JuZGdXdHpnOGlDNGlERm0tQ3p6UFdrSzk5TUtBdHVaRDVhTjJsUW9Wb2wtXzdVY1B6R2VqX2VjalNYNmF5LTY0QTBqak11VW9HYS1qSUVFbExzSU9Tc2JnUTFSRG1JM0Z2cjl3MW5IZGk3akpCb0dSSy0xOW5SRDBRWjdmZWpB?oc=5",
      "fuente": "ABC",
@@ -255,14 +263,6 @@
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
-     "fuente": "lavozdelsur.es",
-     "resumen": "",
-     "fecha": "2026-12-15T16:43:32+01:00",
-     "fecha_txt": "15 dic"
     },
     {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
