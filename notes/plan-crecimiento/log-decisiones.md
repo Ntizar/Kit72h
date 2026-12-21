@@ -119,3 +119,5 @@
 | 2026-12-19 | mapa-keywords-solo-cluster-frio | incidencia | propuesto | 4 candidatos, 3 ejecutables, todos duplicados; las 3 comparativas P1 de ticket alto del mapa (power station, generador inverter, kit solar) siguen sin articulo  |
 | 2026-12-20 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (200, 1691 pal); sin ejecutable >=55; mapa desactualizado (3 filas pendiente ya cubiertas) |
 | 2026-12-20 | mapa-keywords-sin-sanear | incidencia | propuesto | 6o dia sin publicable; filas 96/98/102 del mapa pendientes pero ya cubiertas; briefing solo mira cluster frio; nieva ya 200 y publicador enabled=True |
+| 2026-12-21 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); sin ejecutable nuevo, no se encola |
+| 2026-12-21 | mapa-keywords-cluster-g-agotado | incidencia | propuesto | filas 96/98/102 marcadas cubiertas y anadido Cluster G-bis con 4 keywords sin medir; briefing desbloqueado manana |

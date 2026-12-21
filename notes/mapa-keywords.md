@@ -93,13 +93,25 @@
 ## Cluster G — frío e invierno: calentar y cocinar sin red (temporada nov-feb)
 | Keyword | Volumen ES | Intención | Destino | Estado | Prioridad |
 |---|---|---|---|---|---|
-| cómo calentar la casa sin electricidad | media (estacional) | info→compra | blog pendiente | pendiente | P1 |
+| cómo calentar la casa sin electricidad | media (estacional) | info→compra | blog pendiente | ✅ hecha (revamp inviable: 1470 pal, duplica calentar-casa-sin-electricidad-invierno) 2026-12-21 | P1 |
 | mejor estufa catalítica para casa | media (estacional) | compra | blog pendiente | ✅ hecha (2026-11-13) | P1 |
-| cómo cocinar sin electricidad ni gas | media (estacional) | info | blog pendiente | pendiente | P1 |
+| cómo cocinar sin electricidad ni gas | media (estacional) | info | blog pendiente | ✅ hecha (1714 pal, revamp inviable) 2026-12-21 | P1 |
 | mejor cocina portátil de gas para apagones | media | compra | /blog/mejor-cocina-portatil-gas-apagon/ | ✅ hecha (2026-11-12) | P1 |
 | mejor saco de dormir para dormir sin calefacción | media (estacional) | compra | blog pendiente | ✅ hecha (2026-11-19) | P2 |
 | qué llevar en el coche si nieva | media (estacional) | info | blog pendiente | ✅ hecha (2026-12-16) | P2 |
-| mejor manta térmica de emergencia | baja (estacional) | compra | blog pendiente | pendiente | P3 |
+| mejor manta térmica de emergencia | baja (estacional) | compra | blog pendiente | ✅ hecha (2026-12-08, 1379 pal) 2026-12-21 | P3 |
+
+
+### Cluster G-bis — candidatos nuevos propuestos por el consejero (2026-12-21, volumen SIN medir)
+El cluster G quedó agotado: sus 7 filas están cubiertas por artículos de >1200 palabras y ningún
+revamp pasa el gate (≤800 pal actuales). Para desbloquear el briefing se añaden estas filas; el
+volumen es una estimación del consejero y hay que validarlo con Search Console antes de P1.
+| Keyword | Volumen ES | Intención | Destino | Estado | Prioridad |
+|---|---|---|---|---|---|
+| qué comer en un apagón sin nevera | sin medir (estacional) | info | blog pendiente | pendiente | P2 |
+| cómo secar ropa sin secadora ni calefacción | sin medir (estacional) | info | blog pendiente | pendiente | P3 |
+| qué hacer si se va la luz con niños | sin medir (estacional) | info | blog pendiente | pendiente | P2 |
+| mejor chimenea de bioetanol interior | sin medir (estacional) | compra | blog pendiente | pendiente | P3 |
 
 ## Reglas de contenido (para los crons)
 - Cada página nueva CITa fuente oficial con enlace (DG ECHO, Protección Civil, DGT, AEMET, 112).
