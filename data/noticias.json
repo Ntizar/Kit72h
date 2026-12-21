@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-21T04:11:17+01:00",
+  "actualizado": "2026-12-21T07:11:15+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "incendios/google/incendio forestal España: HTTPError"
  },
  "temas": [
   {
@@ -91,14 +91,6 @@
      "fecha_txt": "20 dic"
     },
     {
-     "titulo": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYVg4b0hESUNzTzJfa0QxZmc5RVJUNmROSXdIdjhRbGE2elB1aGtXU3hiQ3BTWGRzVTFHSHZMX0l1OXdYLXlFdlNXU0pMU3dWYXZnUmRmMktZQ2UyVW4xRzlOUVpYU1U1Q05GLVk3TnJieS1ZMGFyM29R0gF6QVVfeXFMTXI4V0hTNThkYW5SdUNyeE5Bd1l6cVZodURRVzlBaDFUUms2S1JzcUN5WG40N3RaS2JKVXI5NkMyQ2F0Sy1IbGNISnd6S1NzbEFKb3pRZ25jYnR4MllyWV92d0pZejFjRlNwRjhZN19sQ2dzRjNqRzViTWc?oc=5",
-     "fuente": "El Mundo",
-     "resumen": "",
-     "fecha": "2026-12-20T10:05:11+01:00",
-     "fecha_txt": "20 dic"
-    },
-    {
      "titulo": "Melilla, sin grandes incendios forestales en un año negro para España",
      "url": "https://elfarodemelilla.es/melilla-sin-grandes-incendios-forestales-en-un-ano-negro-para-espana/",
      "fuente": "El Faro de Melilla",
@@ -139,11 +131,19 @@
      "fecha_txt": "19 dic"
     },
     {
-     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
-     "fuente": "ILEON",
+     "titulo": "España acumula 302.131 hectáreas quemadas, el 42,8% de la UE",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVRESnpvVG1SRHNUNXY1ZXU5cnNkWlNDRHQ1aTRHYTJNOU1yLUhycGswZmlpckQxdGdBZ3pBemhFeHJxWVVmbnRKU3hCemRIME1SN3c5WTVFaHRwV1hQSlZmLUdEclptOTVvbUh2LXNQZy1TWU51OHFYN29RdWdTTDFoWmdidVoyUlNrWdIBkgFBVV95cUxQLVRLV2M4OW9kZkhhUWtoaDlmeG9nOEtQNzRxRm9LMWs2UThJMGdjal8xQWpuMG5WVlEyZE1XUnhydEdXMllFZFp6TEh2SlY0U2VRTU9rZ29pQ0tLTC1DR21tUG1uekI3S0VUYzRvQTZidkIzbUFEN3NQa3N6a3NHU0ZTdkxoOE9uTzFDMFIxOW1xUQ?oc=5",
+     "fuente": "The Objective",
      "resumen": "",
-     "fecha": "2026-12-17T13:26:56+01:00",
+     "fecha": "2026-12-17T12:03:02+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
+     "url": "https://ileon.eldiario.es/actualidad/gobierno-espana-plantara-27-000-arboles-arbustos-zonas-leon-arrasadas-incendios-2025_1_13743633.html",
+     "fuente": "ILEON",
+     "resumen": "Los trabajos de CHD comenzarán durante la próxima primavera, casi dos años después del comienzo de la oleada de incendios forestales más grave de la historia leonesa ...",
+     "fecha": "2026-12-17T05:26:00+01:00",
      "fecha_txt": "17 dic"
     }
    ]
@@ -210,12 +210,12 @@
      "fecha_txt": "15 dic"
     },
     {
-     "titulo": "Los fenómenos climáticos extremos han costado a España 3.316 euros por habitante desde 1980, la segunda cifra más alta de la UE",
-     "url": "https://www.iagua.es/noticias/redaccion/los-fenomenos-climaticos-extremos-han-costado-a-espana-3-316-euros-por-habitante-desde-1980-la-segunda-cifra-mas-alta-de-la-ue",
-     "fuente": "iAgua",
-     "resumen": "Pérdidas por fenómenos climáticos extremos en España y la UE entre 1980 y 2025, parte asegurada que estima la EEA y pagos del Consorcio por inundaciones.",
-     "fecha": "2026-12-09T06:21:00+01:00",
-     "fecha_txt": "9 dic"
+     "titulo": "La DANA de Valencia expuso el peligro de dejar sin respuesta los bulos en plena emergencia",
+     "url": "https://www.ecoticias.com/medio-ambiente/dana-valencia-expuso-peligro-dejar-sin-respuesta-bulos",
+     "fuente": "Ecoticias",
+     "resumen": "En España hemos vivido, por desgracia, varios episodios consecutivos en los últimos años que ilustran esta realidad. Desde la pandemia de la covid-19 hasta la dana de Valencia de 2024 o los grandes ...",
+     "fecha": "2026-12-10T01:30:00+01:00",
+     "fecha_txt": "10 dic"
     }
    ]
   },
@@ -265,14 +265,6 @@
      "fecha_txt": "15 dic"
     },
     {
-     "titulo": "Apagón de madrugada en Meta: WhatsApp, Instagram y Facebook se caen más de dos horas en España",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjJzQy11aG5Ndy1keTNOZEN2MDhkMmlDbzZkYkJrV2huRGo1SEJhTGhvc2U1bzVfV3dHZXJ3UndUY0NpNENzWW1nald1UnNwR2NRMndzYm9FYWtVZnduSV9OdkpkNVdwV01RaHNKOXM0SkVPOWR3UFhXdDJ6d2tfOEV2eTVxOHlOeDRwS0Y2Mk1JczNSUWxfOU52YVdVdlExeU45dHV0eGpjUThlMk5kekNsb3F1V3BOcWFta3VqUEZhYnRSTmZR?oc=5",
-     "fuente": "101TV",
-     "resumen": "",
-     "fecha": "2026-12-14T08:11:00+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
      "fuente": "OkDiario",
@@ -286,6 +278,14 @@
      "fuente": "Estrella Digital",
      "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
      "fecha": "2026-12-09T10:30:00+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
+     "fuente": "Levante-EMV",
+     "resumen": "",
+     "fecha": "2026-12-09T09:00:00+01:00",
      "fecha_txt": "9 dic"
     }
    ]
