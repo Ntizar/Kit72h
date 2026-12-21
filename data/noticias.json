@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-21T19:11:31+01:00",
+  "actualizado": "2026-12-21T22:11:36+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Hospital Escuela reporta desabastecimiento de sangre O negativo y llama a la población a donar",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWJMWjdyaVJQdG5NTjhYV3RwdzlJa0Y1Zko4ZU8yZl9uNUtjVVFYSm1XUVhVZmdtQkRrRE85dDdlNWo3bm90NWJIM2JuVWluYXFMV1p6d2N1aUs3T0RjU2k5LVFwOUNYeGZob1VLTkpTWmV1TncwSFJxdkNZUklSN3NJZ2hXZEo5dFpDQWVhWDVKOXhUM2duQk1QWHRNOHBSSUJtRGJubzVnRTNZbkdaNHFwcGg?oc=5",
+     "fuente": "Proceso Digital",
+     "resumen": "",
+     "fecha": "2026-12-21T18:06:18+01:00",
+     "fecha_txt": "21 dic"
+    },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
@@ -52,14 +60,6 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
-     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
-     "fuente": "El Confidencial",
-     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
-     "fecha": "2026-12-15T09:12:00+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
      "titulo": "Mejor kit de emergencia para casa: guía de compra",
      "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
      "fuente": "El Pespunte",
@@ -83,19 +83,11 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Pelayo fue rescatado en los incendios de la Sierra Oeste y ahora busca familia: “No llevaba chip y nadie lo ha reclamado”",
-     "url": "https://www.infobae.com/espana/2026/12/21/pelayo-fue-rescatado-en-los-incendios-de-la-sierra-oeste-y-ahora-busca-familia-no-llevaba-chip-y-nadie-lo-ha-reclamado/",
-     "fuente": "Infobae",
-     "resumen": "El verano de 2026 estuvo marcado por los incendios de la Sierra Oeste de Madrid. El fuego se desplazó desde Burgohondo (Ávila) y arrasó con más de 27.000 hectáreas tan solo en la Comunidad de Madrid.",
-     "fecha": "2026-12-21T07:06:00+01:00",
-     "fecha_txt": "21 dic"
-    },
-    {
-     "titulo": "Melilla, sin grandes incendios forestales en un año negro para España - El Faro de Melilla",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0o5SUVfbDZHXzNIR1NHZDVVRHJTVWh6QVNhVDJpSnFpSmFiZDRhNWhpWGJ6bGtYbnRDSWR4UHlsYi1hVWF0WlRnX2Nwb2JTbjVRRXR2WnBrcUZycXJiWjdDN2lXaDc5d3AxVHIxUjF0N1JDX1kzM2dVdXM5dE93UnlsWEdQcXh3VVJQdmwyQVpfeldYZXRwejJabWzSAaIBQVVfeXFMUE5ueGltRmNDc0dRcjlIbWs1WXJ0ckp5c0JrRUkxN21PZWhnVi04dVBKUXUwclZVcGxYb3BKbVJLZk94VVJFSGcxeUZBaDVoczV6d1F2RnBRZGlxdVNHREtuM3JMTi1wZEc5eHg3d2Q1V2dfUGVuTnVLaGRDblJ0TDAxLW5jUVA1dHp6LWRrWkV5YUVnSTRNU2FRWnN2RFI3dldn?oc=5",
-     "fuente": "El Faro de Melilla",
+     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblFIS3g2QmFLNWk1bWRzSS1RcTVzX2NjbmUweGpXN216WFozcVQ0WFZqeElYcnViN2VSRlF1dENRYzhPUnU5cE05RWZWLUpwY1hYV1hEV1E4VUV5cGFGeHhPUHVVd1B5RkdNRlcxbFRoblJpcWxpUGZEWlRzTHVldEhiZkx4Z2xTOGNYNnRRUWRrVWRLbW01M2F0YmxROEU?oc=5",
+     "fuente": "EFE Verde",
      "resumen": "",
-     "fecha": "2026-12-20T11:48:56+01:00",
+     "fecha": "2026-12-20T11:00:59+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -112,14 +104,6 @@
      "fuente": "El Faro de Melilla",
      "resumen": "Melilla ha sido una de las regiones de España en las que no se ha registrado ningún gran incendio forestal durante 2026. La ciudad autónoma figura, junto a Ceuta y otros territorios, entre las zonas q ...",
      "fecha": "2026-12-20T03:47:00+01:00",
-     "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
-     "url": "https://efeverde.com/2026-fuego-desbordo-espana-con-22-muertos-y-mas-de-300000-hectareas-quemadas/",
-     "fuente": "EFEverde",
-     "resumen": "La primera declaración de una emergencia nacional por incendios forestales y más de 300.000 hectáreas arrasadas configuran el balance de un 2026 en el que el fuego ha vuelto a desbordar España.",
-     "fecha": "2026-12-20T03:00:00+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -145,6 +129,22 @@
      "resumen": "",
      "fecha": "2026-12-19T10:04:54+01:00",
      "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "Extinguido un incendio en el interior de una vivienda de avenida de la Rosaleda de Málaga",
+     "url": "https://www.malagahoy.es/malaga/extinguido-incendio-interior-vivienda-avenida_0_2008777704.html",
+     "fuente": "Málaga Hoy",
+     "resumen": "El Cuerpo de Bomberos de Málaga ha extinguido este sábado un incendio en el interior de una vivienda en la Avenida de la Rosaleda, en el centro de la ciudad. Los efectivos, pertenecientes a la dotació ...",
+     "fecha": "2026-12-19T06:17:00+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
+     "fuente": "ILEON",
+     "resumen": "",
+     "fecha": "2026-12-17T13:26:56+01:00",
+     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -153,6 +153,22 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "El expresidente valenciano que gobernaba durante graves inundaciones sufre una agresión",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjZpNG1NbHAtTE1WOFgzWHJseWhfUEVQN24xXzdnY3Z5YU53Tl9JYUFZZ18wU19zcjVfUjd3VHl4U28xUFJsaGpyRG5Nc3NXWDBzU3ZwLUtXUVBRSXI2TEl6cHdQSUpEMXVpUzhFVnJOSjc0bTZUZFpwTzY4SHJpM1VoN1JTSWdHd3RWd2c4VURLRDVSU1E2Zy03WjJCQjNheGNxQlVjekVmMi1nVWZuUDkwd1RhNXI0Q3ZuMEVfdXlYWWtOOWF5cEJpNFVuVEVITU1ITTVjMNIB8gFBVV95cUxNdlhxb3lfa2JVZWMxMTI4WWU3ZDhaUGdKTVczTENXZmNSTzg0SVlGV2ZBWHgxZndvdHBaanY3VHBHaVNPWXdpaGptdFZ6R0pWY1RmRHRjUkVlRnlIQXVZRF9CdW5PRXhpa2RKaEkwbFVXa2RmOVZCXzI4OHVMc25yaDhFd1A3cDhhVVhQZHZOYi1ydTBsX1V5RnJmY2NsR1NlTjkwUlVMZmY3dnRLa2RQdFZxRG82cndpdFdCNjI3ckM5VnJhMV8wSUctWkR0TDJGcEw0dTYyME5ueks5OGllNjNtSUcxTjd6aEFwMjN4djI2UQ?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-21T19:15:00+01:00",
+     "fecha_txt": "21 dic"
+    },
+    {
+     "titulo": "🌊 Las impactantes imágenes del Aquarium Finisterrae de A Coruña inundado por la borrasca Diane\n\n👉 Según ha informado el Ayuntamiento de A Coruña, el centro ha sufrido daños materiales y permanecerá cerrado al público hasta nuevo aviso.\n\n🎥 Europa Press\n\n#ACoruña #Galicia #BorrascaDiane #AquariumFinisterrae #Temporal",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQelgzTms1VngxOVFaNGhIX0lVdjBsWllqOE1MeExqSHFUekxyd0NqdjAzc2MzYThmMUFDdWJXRW45WVJ2bHIxYnc2UmdCdFdDenBFNW1kZ1dXbkRJXzIyN1RZNGVxaVByTXRFNXpQMEp6SkZlZ3YwS3J6OG1ZYmdFXzZ3WHQtVGhSeUhUZGxjUTgtbTQwQ1MzUFQ4emVNSjNGTC1qOXlpcDBVUUZWZVVwM0VRTVEzSm52WVkwVkdrdDRKODdzazA4MDVHcGVwT1cwUnpEc0NZQUJDWVlPNDlyZ3lYd28zdTdkVGc?oc=5",
+     "fuente": "Facebook",
+     "resumen": "",
+     "fecha": "2026-12-21T08:30:49+01:00",
+     "fecha_txt": "21 dic"
+    },
     {
      "titulo": "La Diputación de Albacete destina un millón de euros a Madrigueras para recuperar el municipio tras las inundaciones",
      "url": "https://www.larazon.es/castilla-la-mancha/diputacion-albacete-destina-millon-euros-madrigueras-recuperar-municipio-inundaciones_202612216b2937f8ca3ee244ee09085b.html",
@@ -200,22 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-17T13:28:00+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Jorge Rey, \"el niño meteorólogo\", alerta mediante sus cabañuelas de un nuevo frente con nieve, lluvias y viento por toda España: \"Habrá una masa de aire frío polar\"",
-     "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQRmdJaXpFanVxWTEtb2lMRXZHc1NyRjVyZVhwQ2F5WmpNaHU5WkhTMHRpYktfa0twaWhfYk5MMUZQNk51NXhuZTFpYVRxR3I1bXdnZWpYV3c1c3RmWF9odC1SdGMzQmNhN002MkVDcE1GeFVCbmJPR0lhejllOU9PRnpyaDZ6c0otRk9fX2ZBdlptQlNRMElpWDZ6aExnd1k1VWFLbjFucGI5dU1fT2c5LUJSeV9nNWQ3SHpHTHNHcWtmM1JTY1k5c3RSR3pzZTUtUGJzdk9FVHJMMUZYOEJjVUVjOTJBYXd2Ull6VVpfdVROU21YeGxycWI1Y0tGVm4tTzhqOG12bDN2UVAtcFppTHI4Y2hhN1FiUkh1MDhWVlZleTTSAbcCQVVfeXFMTjhkRlFQNURvVTV5bERHY21USHUzdklHc080ZXVWTlk1QXNzeG1ZMEItU1dabHVRbEJRM1lVR2xiWXhEaEtEemVQNGlhU0xwYjdibGZRR2IyNTFEYWRId296Vno1RzE4X3I0NWQ3X3RjalNrUWwxbWFmeVlQOEFoTEp6bTdCQl82eHZCUEstSU4wTnRGRnNYUU5ZaHQ2d0pRajB0RE16b183Tmwtc1ZMZzVrQkZIdWVScXpBQThmVG9jOXdYS3NZaW1ZRURWLVhNMTJjVzJmMjRaMEo3dm8zeVZjTG1Ea3NBWDB6aUlVRFBwNDJkMGF3VlBkdjNpT2xBUHQ2MU9aLWZPN0tDWHFocEJwZ3VVVk9HdWFNTU04RFNLc3ZublVaOUZ2UF9CODdOOVp1OEw5MzQ?oc=5",
-     "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-17T10:51:53+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
-     "fuente": "eComercio Agrario",
-     "resumen": "",
-     "fecha": "2026-12-16T09:22:05+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -224,6 +224,14 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "La CNMC avisa: la España rural no tendría cobertura móvil garantizada en un apagón",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUmRyOTNGQWFvV3BwR1VmSTJxNWRyelV0S1BHR3lJREhRSFY0ZFNrZ0FKUEVkRmUtYkpJZHktNXYxQ3VHVEFuc1ZfeUlSWmZ4dGdGeTNKYXZrbHJzR0xsTmRuUUFJcFFiam9tdGpycVMwLVVNM252T0Q2eGtteXNwM1BaWWloSzZOaXNvVmpidkJScjNob041dDdneUxoUzFsMUE?oc=5",
+     "fuente": "roams.es",
+     "resumen": "",
+     "fecha": "2026-12-21T14:09:10+01:00",
+     "fecha_txt": "21 dic"
+    },
     {
      "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
      "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
@@ -239,6 +247,22 @@
      "resumen": "",
      "fecha": "2026-12-19T12:13:15+01:00",
      "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "Nigeria sufre el segundo apagón nacional en esta semana tras colapsar su red eléctrica",
+     "url": "https://www.abc.com.py/internacionales/2026/12/17/nigeria-sufre-el-segundo-apagon-nacional-en-esta-semana-tras-colapsar-su-red-electrica/",
+     "fuente": "ABC Color",
+     "resumen": "Nairobi, 17 dic (EFE).- Nigeria, una de las principales economías de África, sufrió este jueves el segundo apagón esta semana en todo el país debido al colapso de su red eléctrica, según muestra la pá ...",
+     "fecha": "2026-12-17T13:25:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
+     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
+     "fuente": "Última Hora",
+     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
+     "fecha": "2026-12-17T04:07:00+01:00",
+     "fecha_txt": "17 dic"
     },
     {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
@@ -263,30 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
-     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
-     "fuente": "WWWhat's new",
-     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
-     "fecha": "2026-12-16T02:00:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
-     "fuente": "lavozdelsur.es",
-     "resumen": "",
-     "fecha": "2026-12-15T16:43:32+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-14T05:45:14+01:00",
-     "fecha_txt": "14 dic"
     }
    ]
   }
