@@ -1,10 +1,8 @@
 {
-  "generado": "2026-12-08T11:09:47+00:00",
+  "generado": "2026-12-20T04:54:06+00:00",
   "fuente": "OpenStreetMap (ODbL) vía Overpass",
   "capas": {
-    "farmacias": 34783,
-    "emergencias": 7391
+    "sanidad": 21929
   },
-  "total": 42174,
-  "nota": "sanidad/refugios pendientes (veto IP kumi)"
+  "total": 21929
 }

@@ -482,7 +482,9 @@ def _reexec_playwright_si_procede():
     # Si el chromium de Playwright no está (caché podada), no delegar: el CLI local
     # (~/.local/bin/google-chrome → chrome-headless-shell) es el plan B. 8-dic-2026.
     import glob as _glob
-    if not _glob.glob(os.path.expanduser("~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome")):
+    if not (_glob.glob(os.path.expanduser("~/.cache/ms-playwright/chromium-*/chrome-linux*/chrome"))
+            or _glob.glob(os.path.expanduser(
+                "~/.cache/ms-playwright/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell"))):
         print("prerender: sin chromium de Playwright → uso el CLI de Chrome local", flush=True)
         return
     print("prerender: el CLI cuelga en este VM → delegando en %s (Playwright)"
@@ -490,6 +492,10 @@ def _reexec_playwright_si_procede():
     # Ubuntu 24.04 sin root: el driver node de Playwright necesita libatomic.so.1, que no
     # viene en la imagen. Se extrajo a ~/.mastermind/lib; si está, se pasa al hijo.
     env = dict(os.environ, KIT72H_NO_REEXEC="1")
+    # Hermes exporta PLAYWRIGHT_BROWSERS_PATH=/opt/hermes/tools y ahí no están los
+    # navegadores: Playwright busca en la caché real del usuario. 21-dic-2026.
+    if not _glob.glob(os.path.join(env.get("PLAYWRIGHT_BROWSERS_PATH", ""), "chromium*")):
+        env.pop("PLAYWRIGHT_BROWSERS_PATH", None)
     lib = Path.home() / ".mastermind" / "lib"
     if (lib / "libatomic.so.1").exists():
         env["LD_LIBRARY_PATH"] = str(lib) + (

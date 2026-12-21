@@ -31,6 +31,13 @@ _actual = os.environ.get("LD_LIBRARY_PATH", "")
 if _extra not in _actual:
     os.environ["LD_LIBRARY_PATH"] = f"{_extra}:{_actual}" if _actual else _extra
 
+# PLAYWRIGHT_BROWSERS_PATH heredado de Hermes apunta a /opt/hermes/tools (sin
+# navegadores): si no hay chromium ahí, fuera para que use ~/.cache/ms-playwright.
+import glob as _glob
+_pb = os.environ.get("PLAYWRIGHT_BROWSERS_PATH")
+if _pb and not _glob.glob(os.path.join(_pb, "chromium*")):
+    os.environ.pop("PLAYWRIGHT_BROWSERS_PATH", None)
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import prerender as P  # noqa: E402
 
