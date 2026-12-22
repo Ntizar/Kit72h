@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-22T01:11:33+01:00",
+  "actualizado": "2026-12-22T04:11:30+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,22 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Hospital Escuela reporta desabastecimiento de sangre O negativo y llama a la población a donar",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWJMWjdyaVJQdG5NTjhYV3RwdzlJa0Y1Zko4ZU8yZl9uNUtjVVFYSm1XUVhVZmdtQkRrRE85dDdlNWo3bm90NWJIM2JuVWluYXFMV1p6d2N1aUs3T0RjU2k5LVFwOUNYeGZob1VLTkpTWmV1TncwSFJxdkNZUklSN3NJZ2hXZEo5dFpDQWVhWDVKOXhUM2duQk1QWHRNOHBSSUJtRGJubzVnRTNZbkdaNHFwcGg?oc=5",
+     "fuente": "Proceso Digital",
+     "resumen": "",
+     "fecha": "2026-12-21T18:06:18+01:00",
+     "fecha_txt": "21 dic"
+    },
+    {
+     "titulo": "INS necesita al menos 150 donantes de sangre para atender emergencias en Navidad",
+     "url": "https://delfino.cr/2026/12/ins-necesita-al-menos-150-donantes-de-sangre-para-atender-emergencias-en-navidad",
+     "fuente": "Delfino.cr",
+     "resumen": "El Hospital del Trauma requiere mantener sus reservas para atender principalmente a personas que sufren accidentes de tránsito y laborales.",
+     "fecha": "2026-12-21T09:53:00+01:00",
+     "fecha_txt": "21 dic"
+    },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
@@ -52,28 +68,12 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
-     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
-     "fuente": "El Confidencial",
-     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
-     "fecha": "2026-12-15T09:12:00+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
      "titulo": "Mejor kit de emergencia para casa: guía de compra",
      "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
      "fuente": "El Pespunte",
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "Kit de emergencia: los elementos esenciales que recomienda Senapred",
-     "url": "https://reportediario.cl/2026/12/10/kit-de-emergencia-los-elementos-esenciales-que-recomienda-senapred-ch-70dc2d17d811716a",
-     "fuente": "El Reporte Diario",
-     "resumen": "Ante eventuales emergencias, Senapred detalla los elementos básicos y provisiones que debe contener el kit familiar para subsistir entre 48 y 72 horas.",
-     "fecha": "2026-12-09T21:45:00+01:00",
-     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -131,19 +131,19 @@
      "fecha_txt": "19 dic"
     },
     {
-     "titulo": "Extinguido un incendio en el interior de una vivienda de avenida de la Rosaleda de Málaga",
-     "url": "https://www.malagahoy.es/malaga/extinguido-incendio-interior-vivienda-avenida_0_2008777704.html",
-     "fuente": "Málaga Hoy",
-     "resumen": "El Cuerpo de Bomberos de Málaga ha extinguido este sábado un incendio en el interior de una vivienda en la Avenida de la Rosaleda, en el centro de la ciudad. Los efectivos, pertenecientes a la dotació ...",
-     "fecha": "2026-12-19T06:17:00+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
      "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
      "fuente": "ILEON",
      "resumen": "",
      "fecha": "2026-12-17T13:26:56+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "España acumula 302.131 hectáreas quemadas, el 42,8% de la UE",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaVRESnpvVG1SRHNUNXY1ZXU5cnNkWlNDRHQ1aTRHYTJNOU1yLUhycGswZmlpckQxdGdBZ3pBemhFeHJxWVVmbnRKU3hCemRIME1SN3c5WTVFaHRwV1hQSlZmLUdEclptOTVvbUh2LXNQZy1TWU51OHFYN29RdWdTTDFoWmdidVoyUlNrWdIBkgFBVV95cUxQLVRLV2M4OW9kZkhhUWtoaDlmeG9nOEtQNzRxRm9LMWs2UThJMGdjal8xQWpuMG5WVlEyZE1XUnhydEdXMllFZFp6TEh2SlY0U2VRTU9rZ29pQ0tLTC1DR21tUG1uekI3S0VUYzRvQTZidkIzbUFEN3NQa3N6a3NHU0ZTdkxoOE9uTzFDMFIxOW1xUQ?oc=5",
+     "fuente": "The Objective",
+     "resumen": "",
+     "fecha": "2026-12-17T12:03:02+01:00",
      "fecha_txt": "17 dic"
     }
    ]
@@ -178,6 +178,14 @@
      "fecha_txt": "21 dic"
     },
     {
+     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
+     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
+     "fuente": "Motor16",
+     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
+     "fecha": "2026-12-21T04:20:00+01:00",
+     "fecha_txt": "21 dic"
+    },
+    {
      "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYzV5OHA1aW9BWU1zaHpJYkhXS0FWUEFVQTA3emdpcTlWSmdUQ0RnV08xbTdZNEtibklpdWZwRVo0cXRlYjEzN05sX3U5TFhZWVc5dV9vMDZ3SVh5Xy05bjNxUTc3WGZBQUdQWDJfRlBhVlR6bkk4REFoR0VjLWJTVjB4OE9WLV9XZlpnbVBVR3ZYT0lIU2NjbVBLeUNoVkJpWHY3aHl5MDUwTVIxWVZVLURMam1BMHlrMldRNV9WUC1BdWM2R0t4SDNRc3RkNFB3dDJlaVBBdEphRW5JVDRjSnFzdW9FSGl4bERYNTZaQUFqZk3SAfgBQVVfeXFMTlRIYkZWY3h3TVllSlhkSkJ2Q3FndFhVTkV5QjVvREZuSmZnU0ZsczVxRVgtamZoSVFjbW9RbmxoVC1oTVloaC0yUXdnLVFhc3RyR2lreWY5T3ExejVXeUtHRVZteEtoNEotaHRNdlJONi1KRWlTRVZITVc4YjhMamhDeXlrMW4xcnVkYmFGa0F6RU0wYnIxVlZoMFAzSGJBS1NPVG5Bd3J0dHkybTR5QnBzZTgyN3BnRXJxRG5mYUpoWm1aT0JPNUZ1elVZQ241WVlwVzVqNnFTNWxOWnRQcUE2Qmp5ZmRGRmxhTFhoa1ZNTFNqdjR1NkY?oc=5",
      "fuente": "La República",
@@ -194,28 +202,20 @@
      "fecha_txt": "20 dic"
     },
     {
+     "titulo": "Un temporal rompe el dique de El Musel y daña 320 coches en el hub de coches chinos de Gijón",
+     "url": "https://www.msn.com/es-es/motor/general/un-temporal-rompe-el-dique-de-el-musel-y-da%C3%B1a-320-coches-en-el-hub-de-coches-chinos-de-gij%C3%B3n/ar-AA2jZ5gF",
+     "fuente": "Merca2 on MSN",
+     "resumen": "El temporal arranca 60 metros del dique norte de El Musel y provoca un incendio que daña 320 coches en el hub de coches chinos de Gijón. La entrada Un temporal rompe el dique de El Musel y daña 320 co ...",
+     "fecha": "2026-12-20T05:41:37+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1neWZ3VEhZMGdyZklEWEZ1dFZ3TUFSSWUwRVdrWHh6OGZIUlVQNzZVbTVWT2hTTERBd3RxS21wdGxsQ2ZvWmtodHR0UDFNU2RC?oc=5",
      "fuente": "EFE Verde",
      "resumen": "",
      "fecha": "2026-12-19T11:09:44+01:00",
      "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T13:28:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
-     "fuente": "eComercio Agrario",
-     "resumen": "",
-     "fecha": "2026-12-16T09:22:05+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -239,14 +239,6 @@
      "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
      "fecha": "2026-12-20T21:00:00+01:00",
      "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2HSAboBQVVfeXFMT3JJMlFWT0Zfc0VBTkc5c19SdHo4ZnFZUlBPd2N2cTNLbFlSdXdxRlhvVFY1VXVTNkVMc0JuZGdXdHpnOGlDNGlERm0tQ3p6UFdrSzk5TUtBdHVaRDVhTjJsUW9Wb2wtXzdVY1B6R2VqX2VjalNYNmF5LTY0QTBqak11VW9HYS1qSUVFbExzSU9Tc2JnUTFSRG1JM0Z2cjl3MW5IZGk3akpCb0dSSy0xOW5SRDBRWjdmZWpB?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-19T12:13:15+01:00",
-     "fecha_txt": "19 dic"
     },
     {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
@@ -287,6 +279,14 @@
      "resumen": "",
      "fecha": "2026-12-15T16:43:32+01:00",
      "fecha_txt": "15 dic"
+    },
+    {
+     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-14T05:45:14+01:00",
+     "fecha_txt": "14 dic"
     }
    ]
   }
