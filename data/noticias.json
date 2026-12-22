@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-21T22:11:36+01:00",
+  "actualizado": "2026-12-22T01:11:33+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "Hospital Escuela reporta desabastecimiento de sangre O negativo y llama a la población a donar",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWJMWjdyaVJQdG5NTjhYV3RwdzlJa0Y1Zko4ZU8yZl9uNUtjVVFYSm1XUVhVZmdtQkRrRE85dDdlNWo3bm90NWJIM2JuVWluYXFMV1p6d2N1aUs3T0RjU2k5LVFwOUNYeGZob1VLTkpTWmV1TncwSFJxdkNZUklSN3NJZ2hXZEo5dFpDQWVhWDVKOXhUM2duQk1QWHRNOHBSSUJtRGJubzVnRTNZbkdaNHFwcGg?oc=5",
-     "fuente": "Proceso Digital",
-     "resumen": "",
-     "fecha": "2026-12-21T18:06:18+01:00",
-     "fecha_txt": "21 dic"
-    },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
@@ -60,6 +52,14 @@
      "fecha_txt": "16 dic"
     },
     {
+     "titulo": "Menos de la mitad de la población cree que España está preparada para responder a nuevas amenazas sanitarias",
+     "url": "https://www.elconfidencial.com/salud/2026-12-15/vacunas-preparacion-futuras-pandemias-espana-1tps_4484888/",
+     "fuente": "El Confidencial",
+     "resumen": "Un sondeo a 3.379 adultos refleja confianza en la inmunización, aunque reclama más prevención, investigación y capacidad nacional ante futuras crisis ...",
+     "fecha": "2026-12-15T09:12:00+01:00",
+     "fecha_txt": "15 dic"
+    },
+    {
      "titulo": "Mejor kit de emergencia para casa: guía de compra",
      "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
      "fuente": "El Pespunte",
@@ -68,12 +68,12 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
+     "titulo": "Kit de emergencia: los elementos esenciales que recomienda Senapred",
+     "url": "https://reportediario.cl/2026/12/10/kit-de-emergencia-los-elementos-esenciales-que-recomienda-senapred-ch-70dc2d17d811716a",
+     "fuente": "El Reporte Diario",
+     "resumen": "Ante eventuales emergencias, Senapred detalla los elementos básicos y provisiones que debe contener el kit familiar para subsistir entre 48 y 72 horas.",
+     "fecha": "2026-12-09T21:45:00+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -170,14 +170,6 @@
      "fecha_txt": "21 dic"
     },
     {
-     "titulo": "La Diputación de Albacete destina un millón de euros a Madrigueras para recuperar el municipio tras las inundaciones",
-     "url": "https://www.larazon.es/castilla-la-mancha/diputacion-albacete-destina-millon-euros-madrigueras-recuperar-municipio-inundaciones_202612216b2937f8ca3ee244ee09085b.html",
-     "fuente": "La Razón",
-     "resumen": "La institución provincial debe estar especialmente presente cuando la emergencia deja de ocupar los titulares y llega el momento de afrontar las reparaciones y los gastos acumulados.",
-     "fecha": "2026-12-21T08:30:00+01:00",
-     "fecha_txt": "21 dic"
-    },
-    {
      "titulo": "La borrasca 'Diane' provoca fuerte inundación en un acuario en España",
      "url": "https://www.primicias.ec/internacional/tormenta-borrasca-diane-espana-inundacion-acuario-coruna-galicia-139934/",
      "fuente": "Primicias",
@@ -216,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-12-17T13:28:00+01:00",
      "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-16T09:22:05+01:00",
+     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -249,22 +249,6 @@
      "fecha_txt": "19 dic"
     },
     {
-     "titulo": "Nigeria sufre el segundo apagón nacional en esta semana tras colapsar su red eléctrica",
-     "url": "https://www.abc.com.py/internacionales/2026/12/17/nigeria-sufre-el-segundo-apagon-nacional-en-esta-semana-tras-colapsar-su-red-electrica/",
-     "fuente": "ABC Color",
-     "resumen": "Nairobi, 17 dic (EFE).- Nigeria, una de las principales economías de África, sufrió este jueves el segundo apagón esta semana en todo el país debido al colapso de su red eléctrica, según muestra la pá ...",
-     "fecha": "2026-12-17T13:25:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
-     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
-     "fuente": "Última Hora",
-     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
-     "fecha": "2026-12-17T04:07:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
      "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
      "fuente": "Vozpópuli",
@@ -287,6 +271,22 @@
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
      "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
+     "fuente": "lavozdelsur.es",
+     "resumen": "",
+     "fecha": "2026-12-15T16:43:32+01:00",
+     "fecha_txt": "15 dic"
     }
    ]
   }
