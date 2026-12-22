@@ -159,7 +159,40 @@ const ui = {
     return `<svg class="bandera-ch${clase ? ' ' + clase : ''}" viewBox="0 0 32 32" role="img" aria-label="Bandera de Suiza"><rect width="32" height="32" fill="#DA291C"/><rect x="13" y="6" width="6" height="20" fill="#fff"/><rect x="6" y="13" width="20" height="6" fill="#fff"/></svg>`;
   },
 
+  compraRapida(compra) {
+    const kit = state.data.kits.find(k => k.id === 'basico-72h');
+    const items = kit ? kit.secciones.flatMap(s => s.items) : [];
+    const opciones = [
+      [/^Linterna frontal/i, 'Linterna frontal', 'Luz sin ocupar las manos'],
+      [/^Powerbank/i, 'Batería externa', 'Carga para el móvil'],
+      [/^Botiquín/i, 'Botiquín', 'Primeros auxilios']
+    ].map(([patron, titulo, detalle]) => {
+      const item = items.find(i => patron.test(i.producto));
+      const asin = item?.afiliado?.match(/\/dp\/(\w{10})/)?.[1];
+      const p = precios.porAsin(asin);
+      const ficha = asin && p?.disponible && precios.sinPrecio(asin) === null;
+      const href = ficha ? i18n.enlaceProducto(item, kit) : i18n.amazonBusqueda(titulo);
+      return `<a href="${href}" target="_blank" rel="sponsored nofollow noopener">
+        ${ficha && p.img ? `<img width="58" height="58" src="${p.img}" alt="">` : ''}
+        <span><strong>${titulo}</strong>${detalle}<b>${ficha ? 'Ver en Amazon' : 'Buscar en Amazon'} ↗</b></span></a>`;
+    }).join('');
+    return `<section class="compra72">
+      <div class="compra72-intro">
+        <h1>Kit de emergencia <em>72 horas</em></h1>
+        <p>Compara mochilas ya preparadas. Revisa para cuántas personas son y si incluyen agua y comida.</p>
+        <a class="compra72-cta" href="${compra}" target="_blank" rel="sponsored nofollow noopener">Ver kits en Amazon ↗</a>
+        <small>Enlaces de afiliado · Podemos recibir una comisión sin coste extra para ti.</small>
+      </div>
+      <div class="compra72-lista">
+        <h2>¿Qué te falta en casa?</h2>
+        ${opciones}
+        <a class="compra72-guia" href="#kits">Ver las listas por situación ↓</a>
+      </div>
+    </section>`;
+  },
+
   htmlHome() {
+    const directa = this.esEspana() && i18n.amazon.dominio === 'www.amazon.es';
     const T = (k, v) => this.T(k, v);
     const compra = i18n.amazonBusqueda(T('bloque.busqueda.q'));
     const bloques = [
@@ -251,6 +284,7 @@ const ui = {
         <details class="faq-item"><summary>${T('faq.q' + n)}</summary><p>${this.hrefs(T('faq.a' + n, { num: this.numEmergencias() }))}</p></details>`).join('');
 
     return `
+      ${directa ? this.compraRapida(compra) : `
       <div class="hero">
         ${arte}
         <div class="container">
@@ -278,6 +312,7 @@ const ui = {
           </div>
         </div>
       </div>
+      `}
       <div class="ticker" aria-hidden="true"><div class="ticker-track">${this.marquee(T('ticker'))}</div></div>
       <section class="sec phaenyx" id="phaenyx">
         <div class="container">
@@ -613,6 +648,7 @@ const ui = {
           <a class="volver" href="${this.url('/')}">${T('kit.todos')}</a>
           <h1><span class="icono-h1${kit.bandera ? ' icono-h1--bandera' : ''}">${kit.bandera === 'ch' ? this.banderaCH() : kit.icono}</span>${kit.titulo}</h1>
           <p class="resumen">${kit.resumen}</p>
+          ${esES && cartable ? `<a class="btn ambar" href="${buscarKit}" target="_blank" rel="sponsored nofollow noopener">Comparar kits en Amazon ↗</a>` : ''}
           ${banda}
           ${fuente}
         </div>

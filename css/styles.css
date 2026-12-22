@@ -1619,3 +1619,27 @@ html:not([data-mercado="es"]) .solo-es{display:none}
   .phaenyx-card{padding:18px}
   .phaenyx-lbl{margin-bottom:14px;font-size:10px;letter-spacing:2px}
 }
+
+/* Compra rápida, portada ES */
+.compra72{display:grid;grid-template-columns:1.15fr 1fr;gap:5%;padding:48px 4%;background:var(--negro);color:var(--crema);align-items:center;font:17px/1.45 system-ui,sans-serif}
+.compra72 h1,.compra72 h2{font:800 clamp(38px,5vw,68px)/1.02 system-ui,sans-serif;letter-spacing:-.045em;text-transform:none}
+.compra72 em{color:var(--ambar);font-style:normal;white-space:nowrap}
+.compra72 p{margin:18px 0}
+.compra72-cta{display:block;background:var(--ambar);color:var(--negro);text-align:center;text-decoration:none;padding:15px;font-size:20px;font-weight:800}
+.compra72 small{display:block;margin-top:10px;font-size:13px;color:#c9c1b6}
+.compra72 h2{font-size:26px;margin-bottom:15px}
+.compra72-lista a:not(.compra72-guia){display:flex;align-items:center;gap:14px;padding:12px;background:var(--crema);color:var(--tinta);margin-bottom:8px;text-decoration:none;font-size:14px}
+.compra72 img{object-fit:contain;background:white}
+.compra72 strong,.compra72 b{display:block}
+.compra72 strong{font-size:17px}
+.compra72 b{color:var(--rojo-txt)}
+.compra72-guia{display:inline-block;padding:10px 0;font-size:15px}
+.compra72 a:hover{ text-decoration:underline }
+.compra72 a:focus-visible{outline-offset:3px}
+@media(max-width:800px){
+ .compra72{grid-template-columns:1fr;gap:24px;padding:24px 0;font-size:16px}
+ .compra72 h1{font-size:clamp(32px,9vw,46px)}
+ .compra72 p{margin:12px 0}
+ .compra72 h2{font-size:22px}
+ .compra72-lista a:not(.compra72-guia){padding:8px;gap:10px}
+}
