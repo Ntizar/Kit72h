@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-22T16:11:18+01:00",
+  "actualizado": "2026-12-22T19:11:18+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -17,14 +17,6 @@
      "fuente": "Proceso Digital",
      "resumen": "",
      "fecha": "2026-12-21T18:06:18+01:00",
-     "fecha_txt": "21 dic"
-    },
-    {
-     "titulo": "INS necesita al menos 150 donantes de sangre para atender emergencias en Navidad",
-     "url": "https://delfino.cr/2026/12/ins-necesita-al-menos-150-donantes-de-sangre-para-atender-emergencias-en-navidad",
-     "fuente": "Delfino.cr",
-     "resumen": "El Hospital del Trauma requiere mantener sus reservas para atender principalmente a personas que sufren accidentes de tránsito y laborales.",
-     "fecha": "2026-12-21T09:53:00+01:00",
      "fecha_txt": "21 dic"
     },
     {
@@ -68,6 +60,14 @@
      "fecha_txt": "11 dic"
     },
     {
+     "titulo": "Una guía para preparar la mochila familiar de emergencia de 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQalItOFZKZGR2NjBFRW4xX04wUUZnejNnUzdpYVI3U0NwWHotb19iRlpxc181VV9TU1EyOW9VMDFORl9Fczd1MHVPYzVZRjE5MnJtQXFiLU5oblJLdjhaR2lpMHI1dWZtV2I5UUZFSjVJQ1FKc1d6c0Y3dEJBZkE4SExTdEhiSHNxUExVVjdIWEIyS2FyS3BkNzN3SFdwNVMwdzQ4emtWNHlodTc5NTJqanNrTDJITDY2RWJSUQ?oc=5",
+     "fuente": "Tiempo de San Juan",
+     "resumen": "",
+     "fecha": "2026-12-08T09:00:00+01:00",
+     "fecha_txt": "8 dic"
+    },
+    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
      "fuente": "Debate",
@@ -91,19 +91,27 @@
      "fecha_txt": "22 dic"
     },
     {
+     "titulo": "El incendio de Burgohondo, que afectó a Toledo, activa seis desembolsos para restaurar las zonas afectadas",
+     "url": "https://www.encastillalamancha.es/sucesos-cat/el-incendio-de-burgohondo-que-afecto-a-toledo-activa-seis-desembolsos-para-restaurar-las-zonas-afectadas/",
+     "fuente": "ENCLM",
+     "resumen": "Aprobado por el Consejo de Ministros como ayudas tras el incendio que afectó a Ávila, Toledo y la Comunidad de Madrid ...",
+     "fecha": "2026-12-22T07:30:00+01:00",
+     "fecha_txt": "22 dic"
+    },
+    {
+     "titulo": "Los ingenieros de montes respaldan el nuevo plan forestal de Asturias en plena polémica por la expansión del eucalipto y el riesgo de incendios",
+     "url": "https://www.ecoticias.com/medio-ambiente/plan-forestal-asturias-eucalipto-incendios-biodiversidad",
+     "fuente": "Ecoticias",
+     "resumen": "El plan forestal de Asturias 2027-2041 contempla 53 medidas para conservar los montes, prevenir incendios y mejorar la rentabilidad del medio rural.",
+     "fecha": "2026-12-22T06:40:00+01:00",
+     "fecha_txt": "22 dic"
+    },
+    {
      "titulo": "Muere a los 59 años Felipe Bru, el piloto de Segorbe que combatía incendios en España y Chile",
      "url": "https://www.elperiodic.com/segorbe/muere-anos-felipe-piloto-segorbe-combatia-incendios-espana-chile_1108495",
      "fuente": "El Periódico de Alicante",
      "resumen": "Este mismo verano todavía estaba a los mandos de un helicóptero, combatiendo el fuego junto a las brigadas de la Comunidad de Madrid.",
      "fecha": "2026-12-22T03:59:00+01:00",
-     "fecha_txt": "22 dic"
-    },
-    {
-     "titulo": "Quedan menos de diez carboneros en Gran Canaria: el oficio ancestral que ayuda a prevenir incendios",
-     "url": "https://www.cope.es/emisoras/canarias/las-palmas/gran-canaria/noticias/quedan-diez-carboneros-gran-canaria-oficio-ancestral-ayuda-prevenir-incendios-20261222_3497888.html",
-     "fuente": "COPE",
-     "resumen": "El Cabildo destina 35.448 euros a apoyar a estos artesanos, que limpian los montes de madera seca y mantienen viva una tradición en peligro ...",
-     "fecha": "2026-12-22T01:24:00+01:00",
      "fecha_txt": "22 dic"
     },
     {
@@ -123,27 +131,19 @@
      "fecha_txt": "20 dic"
     },
     {
+     "titulo": "Melilla, sin grandes incendios forestales en un año negro para España",
+     "url": "https://elfarodemelilla.es/melilla-sin-grandes-incendios-forestales-en-un-ano-negro-para-espana/",
+     "fuente": "El Faro de Melilla",
+     "resumen": "Melilla ha sido una de las regiones de España en las que no se ha registrado ningún gran incendio forestal durante 2026. La ciudad autónoma figura, junto a Ceuta y otros territorios, entre las zonas q ...",
+     "fecha": "2026-12-20T03:47:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
      "fuente": "Tribuna de Salamanca.",
      "resumen": "",
      "fecha": "2026-12-19T20:02:00+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "Incendios en España 2026: 22 muertos y 302.131 hectáreas quemadas",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOekt3cWh5ZXJSRk9jUzB5ekptT09mU2NYLVZnLTZSZ2dkdUgybG1yTGh1YXU3NjBwa21GUjNHbjV6cVhkUFV1SFdTbDFqcWs5MHRlc1ZIT0VHcnFKdmFXeHVMbkd0ZnRtR2tUQmtHeXFha2R1eGlqOFVRX1dXc1F6eGRiaEVkWFVpcGFvTW03V2NleFpfYUVrQzBNN29JOHBramtyX01ILWo1bjVwYVF4RXdycVTSAboBQVVfeXFMTlMxVzhtQmpFNXhRSzh2U3E1bmhEazcxemdmZDJMd0dackZQNlZGUDlacGMzWi1GNmRPNy1mVlFfbTROTnBrT295b3hSaERQRWx1eEFWZGxCVFk1V3JRaHFzTHl6cVRCRHlCTnlfaFdMQ1lWMTA1VlI5cjBGdjN2eENLMVJaNTlyUjJPMm51Vnc1NFhVT25YNUt3MFpDZjVRc3QwWlVEZ0s1Vl9zeE9WdjAyazUtUlN0V1hR?oc=5",
-     "fuente": "CLM24",
-     "resumen": "",
-     "fecha": "2026-12-19T12:42:51+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "España suma casi el 43 % de la superficie quemada en la UE en 2026, con 22 muertos y más de 300.000 hectáreas",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-19T10:04:54+01:00",
      "fecha_txt": "19 dic"
     }
    ]
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Los planes hidrológicos 2028-2033 movilizarán 29.000 millones, 14.500 estatales, para inundaciones en Júcar y Segura",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObklIQ213aDdNY2RTQmxaNVMwSjUya29kanA3S29IZDctaHVBVTdjc0xpZUljUnBDSkF2clNNdHFYV2VQYnQ5RllVTDZZSGFtUlFtSmRjRmRnaTVHaTdBZUFRZHcyWmhkbm16Wmp4RlA2VXA3ODRkcDh5S1FiQzVzdXZ4VU9NczVuZ3JaU2YyMA?oc=5",
+     "fuente": "MONCLOA.COM",
+     "resumen": "",
+     "fecha": "2026-12-22T19:02:38+01:00",
+     "fecha_txt": "22 dic"
+    },
     {
      "titulo": "El expresidente valenciano que gobernaba durante graves inundaciones sufre una agresión",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjZpNG1NbHAtTE1WOFgzWHJseWhfUEVQN24xXzdnY3Z5YU53Tl9JYUFZZ18wU19zcjVfUjd3VHl4U28xUFJsaGpyRG5Nc3NXWDBzU3ZwLUtXUVBRSXI2TEl6cHdQSUpEMXVpUzhFVnJOSjc0bTZUZFpwTzY4SHJpM1VoN1JTSWdHd3RWd2c4VURLRDVSU1E2Zy03WjJCQjNheGNxQlVjekVmMi1nVWZuUDkwd1RhNXI0Q3ZuMEVfdXlYWWtOOWF5cEJpNFVuVEVITU1ITTVjMNIB8gFBVV95cUxNdlhxb3lfa2JVZWMxMTI4WWU3ZDhaUGdKTVczTENXZmNSTzg0SVlGV2ZBWHgxZndvdHBaanY3VHBHaVNPWXdpaGptdFZ6R0pWY1RmRHRjUkVlRnlIQXVZRF9CdW5PRXhpa2RKaEkwbFVXa2RmOVZCXzI4OHVMc25yaDhFd1A3cDhhVVhQZHZOYi1ydTBsX1V5RnJmY2NsR1NlTjkwUlVMZmY3dnRLa2RQdFZxRG82cndpdFdCNjI3ckM5VnJhMV8wSUctWkR0TDJGcEw0dTYyME5ueks5OGllNjNtSUcxTjd6aEFwMjN4djI2UQ?oc=5",
@@ -208,14 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-17T13:28:00+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
-     "fuente": "eComercio Agrario",
-     "resumen": "",
-     "fecha": "2026-12-16T09:22:05+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -225,6 +225,30 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
+     "fuente": "20 minutos on MSN",
+     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
+     "fecha": "2026-12-20T21:00:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "Nigeria sufre el segundo apagón nacional en esta semana tras colapsar su red eléctrica",
+     "url": "https://www.abc.com.py/internacionales/2026/12/17/nigeria-sufre-el-segundo-apagon-nacional-en-esta-semana-tras-colapsar-su-red-electrica/",
+     "fuente": "ABC Color",
+     "resumen": "Nairobi, 17 dic (EFE).- Nigeria, una de las principales economías de África, sufrió este jueves el segundo apagón esta semana en todo el país debido al colapso de su red eléctrica, según muestra la pá ...",
+     "fecha": "2026-12-17T13:25:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
      "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
      "fuente": "Vozpópuli",
@@ -233,19 +257,19 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "El apagón 2G podría dejar inmovilizados millones de ascensores en Francia: ¿podría ocurrir lo mismo en España?",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclpaY25ZSjRPNjd0NGcyRGdjb0NkZEZ6R1FuOFY5SmNXaHFhM1hxbldBay1OdmRGN2oxcWl6aVhMcWc1d3kxODRSTEwwMmNHUjhrQWE2Ry1GaG1sRnNzTFdGZmUzZ3BLZDFwcnMyRF92VjZhQmhtdkk5MzBscnFRWkxEUV92VFRMcG0xOVRSWTN5YUd5UlI1dm5UNU96S0JuMUtaYmN1cjBXZldiTVBmWHNYZ0M0Zmo2Q2lHMXdPeU5WV25mUjlCWGVrT0tIWnFrTHNYTDZpeXU4cjZpYm5Hc3d3?oc=5",
-     "fuente": "Computer Hoy",
-     "resumen": "",
-     "fecha": "2026-12-16T06:55:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
      "fuente": "The Objective",
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
      "fecha_txt": "16 dic"
     },
     {
@@ -263,30 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-14T05:45:14+01:00",
      "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
-     "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGcyOEJ3Smh2blBpM3B4SXJoUU1XWGEyVkZ4Mkt0Xzc5UlBFcENGakllMEVCbjJuaG43bzVXTUhGYlE1Vko5eGFuRzA2ZjRTQWV1N2lVZ081UjhIRUpjeHN1b01lSDFIM0hXNzhadlpvak96VFNFZ1Qyd1JJT09WWUVjeVJXMnE1SmpDVHJVVTRjSTdWVjd2c0RiLWgtNUdxNFZLWVptR2FMRUZzLVZBS2t0TVh0OXh5Uk9FekE4QTh4YzdOdzFWRk11YnNhbHJIQXd4S3RqdV91TURLTHl1VlVnSzRhRFNwMFZCWlFqTmZwbU9pQkE?oc=5",
-     "fuente": "notiecuador",
-     "resumen": "",
-     "fecha": "2026-12-04T17:01:26+01:00",
-     "fecha_txt": "4 dic"
     }
    ]
   }
