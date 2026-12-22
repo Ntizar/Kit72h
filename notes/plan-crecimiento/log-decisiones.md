@@ -121,3 +121,5 @@
 | 2026-12-20 | mapa-keywords-sin-sanear | incidencia | propuesto | 6o dia sin publicable; filas 96/98/102 del mapa pendientes pero ya cubiertas; briefing solo mira cluster frio; nieva ya 200 y publicador enabled=True |
 | 2026-12-21 | cómo calentar la casa sin electricidad | guia | propuesto | 45,6 top pero duplica calentar-casa-sin-electricidad-invierno (1470 pal); sin ejecutable nuevo, no se encola |
 | 2026-12-21 | mapa-keywords-cluster-g-agotado | incidencia | propuesto | filas 96/98/102 marcadas cubiertas y anadido Cluster G-bis con 4 keywords sin medir; briefing desbloqueado manana |
+| 2026-12-22 | qué comer en un apagón sin nevera | guia | propuesto | top 40,5 pero ya cubierta por comer-sin-luz-menus-3-dias (1306 pal) y conservar-comida-sin-nevera-ni-frio (2760) |
+| 2026-12-22 | mejor chimenea de bioetanol interior | comparativa | encolado | unico ejecutable con tema nuevo; _entrada.json mejor-chimenea-bioetanol-interior-2026 (1055 pal, 3 fuentes); score 30,4 <55 |
