@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-22T10:11:48+01:00",
+  "actualizado": "2026-12-22T13:11:19+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/dana inundación España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -20,6 +20,22 @@
      "fecha_txt": "21 dic"
     },
     {
+     "titulo": "INS necesita al menos 150 donantes de sangre para atender emergencias en Navidad",
+     "url": "https://delfino.cr/2026/12/ins-necesita-al-menos-150-donantes-de-sangre-para-atender-emergencias-en-navidad",
+     "fuente": "Delfino.cr",
+     "resumen": "El Hospital del Trauma requiere mantener sus reservas para atender principalmente a personas que sufren accidentes de tránsito y laborales.",
+     "fecha": "2026-12-21T09:53:00+01:00",
+     "fecha_txt": "21 dic"
+    },
+    {
+     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
+     "fuente": "El Sol de México",
+     "resumen": "",
+     "fecha": "2026-12-19T00:55:44+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
      "titulo": "Habitantes de Reservas de San Fermín denuncian emergencia sanitaria por aguas negras: llevan 15 días esperando solución",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQnJvRnRVZjVkcVhSaUtia2MyeFlRWWtESDNzVVFjdVhHWmh3NmE1ajlkc3l3QmNaeUdGU3ByVDZZQWo3Y0dBTkhJX0tSUHJQVm55d3BmVzUwcjJVWFp0Vk1ROU1KR3FHSm9qNDVWNkZFYV84ck9tbnRCaWpaeUw5VjRUNi1xV1BzcmE2YXFVWGNMQkg4UDI2ejhvbTdTTTRON01na3R0Z2ptR3NETk44dEVSRHpkeThyZlVGcGV4UllfcTJrYTNZYkh1Z0x2bTBMZEJieQ?oc=5",
      "fuente": "Ecos del Combeima",
@@ -33,14 +49,6 @@
      "fuente": "Chic Magazine",
      "resumen": "",
      "fecha": "2026-12-17T19:10:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "La donación voluntaria permitió reforzar las reservas ante las emergencias de fin de año",
-     "url": "https://lavozdecataratas.com/2026/12/18/la-donacion-voluntaria-permitio-reforzar-las-reservas-ante-las-emergencias-de-fin-de-ano/",
-     "fuente": "La Voz de Cataratas",
-     "resumen": "Desde el Banco de Sangre Central destacaron el compromiso de los donantes y el trabajo conjunto de las instituciones para sostener las reservas. Además, remarcaron la importancia de la donación volunt ...",
-     "fecha": "2026-12-17T17:00:00+01:00",
      "fecha_txt": "17 dic"
     },
     {
@@ -60,20 +68,12 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
+     "titulo": "Kit de emergencia: los elementos esenciales que recomienda Senapred",
+     "url": "https://reportediario.cl/2026/12/10/kit-de-emergencia-los-elementos-esenciales-que-recomienda-senapred-ch-70dc2d17d811716a",
+     "fuente": "El Reporte Diario",
+     "resumen": "Ante eventuales emergencias, Senapred detalla los elementos básicos y provisiones que debe contener el kit familiar para subsistir entre 48 y 72 horas.",
+     "fecha": "2026-12-09T21:45:00+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   },
@@ -82,6 +82,22 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Muere a los 59 años Felipe Bru, piloto de helicóptero que luchó contra incendios en España y Chile",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXJ5aXZZdHNORGcwTVJrWkFGcjJiMzVQa0dMSGZQXzFLLWxzQW9EaWNOQjlnc2RkcDJod1FTV0t0TUw4NFo0bXd5OTM2aTBpVHJuTUUtdHNtUlBQd1QxY0Z0S0p0QnpCbGUwOVVIclAxekxIQy0zdW9oREl5MU9YOVlXNnN6VDAzZmU2RDJuTzFfdGdCMzBlZVVBWlk5X0NGSVlzaThFajJBQVJmQnFGS0h4U2VseWvSAbwBQVVfeXFMT3QxWFp2QXk2WlZvS2E5c1p2VzdfR2JjQWNfaExYbmt3eXAyaFJCV1RsZU14SzlGTUgtQkt1UU83Zk1tNzA2YkdjNFdYVkhnTWw0QVhuX3BISTZ6SzhtV0M2ZElIb0tlRUtWVXhtWjdmRThvZXlYSV9ob3lvdTJsdWJSVWlCRXoxLTA0ei1EaTVNTmVFN1E1REkwbk8wX0dHcmxVRVVQbmdlMi1EUV9HM1FLQ3RfaXF3eGU5VDc?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-12-22T12:37:12+01:00",
+     "fecha_txt": "22 dic"
+    },
+    {
+     "titulo": "Muere a los 59 años Felipe Bru, el piloto de Segorbe que combatía incendios en España y Chile",
+     "url": "https://www.elperiodic.com/segorbe/muere-anos-felipe-piloto-segorbe-combatia-incendios-espana-chile_1108495",
+     "fuente": "El Periódico de Alicante",
+     "resumen": "Este mismo verano todavía estaba a los mandos de un helicóptero, combatiendo el fuego junto a las brigadas de la Comunidad de Madrid.",
+     "fecha": "2026-12-22T03:59:00+01:00",
+     "fecha_txt": "22 dic"
+    },
     {
      "titulo": "Quedan menos de diez carboneros en Gran Canaria: el oficio ancestral que ayuda a prevenir incendios",
      "url": "https://www.cope.es/emisoras/canarias/las-palmas/gran-canaria/noticias/quedan-diez-carboneros-gran-canaria-oficio-ancestral-ayuda-prevenir-incendios-20261222_3497888.html",
@@ -128,22 +144,6 @@
      "fuente": "CLM24",
      "resumen": "",
      "fecha": "2026-12-19T12:42:51+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "España suma casi el 43 % de la superficie quemada en la UE en 2026, con 22 muertos y más de 300.000 hectáreas",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-19T10:04:54+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "Extinguido un incendio en el interior de una vivienda de avenida de la Rosaleda de Málaga",
-     "url": "https://www.malagahoy.es/malaga/extinguido-incendio-interior-vivienda-avenida_0_2008777704.html",
-     "fuente": "Málaga Hoy",
-     "resumen": "El Cuerpo de Bomberos de Málaga ha extinguido este sábado un incendio en el interior de una vivienda en la Avenida de la Rosaleda, en el centro de la ciudad. Los efectivos, pertenecientes a la dotació ...",
-     "fecha": "2026-12-19T06:17:00+01:00",
      "fecha_txt": "19 dic"
     }
    ]
