@@ -111,7 +111,7 @@ volumen es una estimación del consejero y hay que validarlo con Search Console 
 | qué comer en un apagón sin nevera | sin medir (estacional) | info | blog pendiente | pendiente | P2 |
 | cómo secar ropa sin secadora ni calefacción | sin medir (estacional) | info | blog pendiente | pendiente | P3 |
 | qué hacer si se va la luz con niños | sin medir (estacional) | info | blog pendiente | pendiente | P2 |
-| mejor chimenea de bioetanol interior | sin medir (estacional) | compra | blog pendiente | pendiente | P3 |
+| mejor chimenea de bioetanol interior | sin medir (estacional) | compra | blog pendiente | ✅ hecha (2026-12-22) | P3 |
 
 ## Reglas de contenido (para los crons)
 - Cada página nueva CITa fuente oficial con enlace (DG ECHO, Protección Civil, DGT, AEMET, 112).
