@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-22T07:11:29+01:00",
+  "actualizado": "2026-12-22T10:11:48+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "inundaciones/google/dana inundación España: HTTPError"
  },
  "temas": [
   {
@@ -18,14 +18,6 @@
      "resumen": "",
      "fecha": "2026-12-21T18:06:18+01:00",
      "fecha_txt": "21 dic"
-    },
-    {
-     "titulo": "Mochila de emergencia en Tijuana y qué llevar para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EVERRd1VLS2lfTEtaTFp3RGhWbExJd1NjeE1maVkwQ0VpTm45UlNtUHlpZUYwUU1ON3RpT0hVenRxOFdQeWNWMnRfcVpkd3pGcTJ0QmhpWmx4Q19sZHZwdzU3VTdNYVhzUWZ3bzFRLWJwbVNfempXVw?oc=5",
-     "fuente": "Garabato.info",
-     "resumen": "",
-     "fecha": "2026-12-18T22:38:02+01:00",
-     "fecha_txt": "18 dic"
     },
     {
      "titulo": "Habitantes de Reservas de San Fermín denuncian emergencia sanitaria por aguas negras: llevan 15 días esperando solución",
@@ -68,12 +60,20 @@
      "fecha_txt": "11 dic"
     },
     {
-     "titulo": "Kit de emergencia: los elementos esenciales que recomienda Senapred",
-     "url": "https://reportediario.cl/2026/12/10/kit-de-emergencia-los-elementos-esenciales-que-recomienda-senapred-ch-70dc2d17d811716a",
-     "fuente": "El Reporte Diario",
-     "resumen": "Ante eventuales emergencias, Senapred detalla los elementos básicos y provisiones que debe contener el kit familiar para subsistir entre 48 y 72 horas.",
-     "fecha": "2026-12-09T21:45:00+01:00",
-     "fecha_txt": "9 dic"
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Quedan menos de diez carboneros en Gran Canaria: el oficio ancestral que ayuda a prevenir incendios",
+     "url": "https://www.cope.es/emisoras/canarias/las-palmas/gran-canaria/noticias/quedan-diez-carboneros-gran-canaria-oficio-ancestral-ayuda-prevenir-incendios-20261222_3497888.html",
+     "fuente": "COPE",
+     "resumen": "El Cabildo destina 35.448 euros a apoyar a estos artesanos, que limpian los montes de madera seca y mantienen viva una tradición en peligro ...",
+     "fecha": "2026-12-22T01:24:00+01:00",
+     "fecha_txt": "22 dic"
+    },
     {
      "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblFIS3g2QmFLNWk1bWRzSS1RcTVzX2NjbmUweGpXN216WFozcVQ0WFZqeElYcnViN2VSRlF1dENRYzhPUnU5cE05RWZWLUpwY1hYV1hEV1E4VUV5cGFGeHhPUHVVd1B5RkdNRlcxbFRoblJpcWxpUGZEWlRzTHVldEhiZkx4Z2xTOGNYNnRRUWRrVWRLbW01M2F0YmxROEU?oc=5",
@@ -137,14 +145,6 @@
      "resumen": "El Cuerpo de Bomberos de Málaga ha extinguido este sábado un incendio en el interior de una vivienda en la Avenida de la Rosaleda, en el centro de la ciudad. Los efectivos, pertenecientes a la dotació ...",
      "fecha": "2026-12-19T06:17:00+01:00",
      "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "El Gobierno de España plantará 27.000 árboles y arbustos en las zonas de León arrasadas por los incendios de 2025",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3hHS1BmVzBtVWxhb2FXRWpMUUo5VFFFSGNvZ1U0X0ZLQVRBVE9oTG1MSDJvR1hPQk1fSTZFelp2MGpqZXp1aFFyQ0Q5SDV5UVRfM2lqOFgyLUpWVmRoTk9ZMFRtOXVQR21rOTk2ZnFDdjUyd0JQWVNkNk9NejlzSTJINDNSamlqQzYwdlJLR2RmUFdMTWFHcEpSMmlSTFJIWDJNcXR4TWpoS3QyY0hDbnltNlpJeE9kUnFJT1ZwcVRBME85QzFKX1RJV2R0M05XRi040gHYAUFVX3lxTE1OQXRlN0tKamFJZTM2d1BIRTZQVm44Q1hRMVNGUkdpS3JUaVRBOWRqenF2dG5ENHpLM1luR3JVQmFPcEFKTFNuY0l3VTdhN1VWeFZBcVk2bzdFdlQ2REdFdkZXQ1VBSzczU0RCNThCZVlPakdzVktCeVluX0JmN3JuNjhGM3cwc0p5a19HRUpVd19ZTkpPZXFiUENaMEhwWlZ0SjJNdEdmZ0tuVEcwNnk2dWZ5ME8tMnN2c1ZwUDFreEJXbmFqS3kySDkybUNxSTUxenFrbXRoSA?oc=5",
-     "fuente": "ILEON",
-     "resumen": "",
-     "fecha": "2026-12-17T13:26:56+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -153,14 +153,6 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
-    {
-     "titulo": "La salud mental, la otra herida de la dana en Oliva dos meses después de las inundaciones: \"Vendemos más pastillas para dormir\"",
-     "url": "https://www.levante-emv.com/safor/2026/12/22/salud-mental-herida-dana-oliva-137650720.html",
-     "fuente": "Levante-EMV",
-     "resumen": "Los problemas para dormir, la ansiedad y la preocupación por el futuro se suman a las consecuencias de las inundaciones, ya que muchos vecinos siguen esperando el peritaje o las indemnizaciones ...",
-     "fecha": "2026-12-21T23:00:00+01:00",
-     "fecha_txt": "21 dic"
-    },
     {
      "titulo": "El expresidente valenciano que gobernaba durante graves inundaciones sufre una agresión",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjZpNG1NbHAtTE1WOFgzWHJseWhfUEVQN24xXzdnY3Z5YU53Tl9JYUFZZ18wU19zcjVfUjd3VHl4U28xUFJsaGpyRG5Nc3NXWDBzU3ZwLUtXUVBRSXI2TEl6cHdQSUpEMXVpUzhFVnJOSjc0bTZUZFpwTzY4SHJpM1VoN1JTSWdHd3RWd2c4VURLRDVSU1E2Zy03WjJCQjNheGNxQlVjekVmMi1nVWZuUDkwd1RhNXI0Q3ZuMEVfdXlYWWtOOWF5cEJpNFVuVEVITU1ITTVjMNIB8gFBVV95cUxNdlhxb3lfa2JVZWMxMTI4WWU3ZDhaUGdKTVczTENXZmNSTzg0SVlGV2ZBWHgxZndvdHBaanY3VHBHaVNPWXdpaGptdFZ6R0pWY1RmRHRjUkVlRnlIQXVZRF9CdW5PRXhpa2RKaEkwbFVXa2RmOVZCXzI4OHVMc25yaDhFd1A3cDhhVVhQZHZOYi1ydTBsX1V5RnJmY2NsR1NlTjkwUlVMZmY3dnRLa2RQdFZxRG82cndpdFdCNjI3ckM5VnJhMV8wSUctWkR0TDJGcEw0dTYyME5ueks5OGllNjNtSUcxTjd6aEFwMjN4djI2UQ?oc=5",
@@ -186,6 +178,14 @@
      "fecha_txt": "21 dic"
     },
     {
+     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
+     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
+     "fuente": "Motor16",
+     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
+     "fecha": "2026-12-21T04:20:00+01:00",
+     "fecha_txt": "21 dic"
+    },
+    {
      "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYzV5OHA1aW9BWU1zaHpJYkhXS0FWUEFVQTA3emdpcTlWSmdUQ0RnV08xbTdZNEtibklpdWZwRVo0cXRlYjEzN05sX3U5TFhZWVc5dV9vMDZ3SVh5Xy05bjNxUTc3WGZBQUdQWDJfRlBhVlR6bkk4REFoR0VjLWJTVjB4OE9WLV9XZlpnbVBVR3ZYT0lIU2NjbVBLeUNoVkJpWHY3aHl5MDUwTVIxWVZVLURMam1BMHlrMldRNV9WUC1BdWM2R0t4SDNRc3RkNFB3dDJlaVBBdEphRW5JVDRjSnFzdW9FSGl4bERYNTZaQUFqZk3SAfgBQVVfeXFMTlRIYkZWY3h3TVllSlhkSkJ2Q3FndFhVTkV5QjVvREZuSmZnU0ZsczVxRVgtamZoSVFjbW9RbmxoVC1oTVloaC0yUXdnLVFhc3RyR2lreWY5T3ExejVXeUtHRVZteEtoNEotaHRNdlJONi1KRWlTRVZITVc4YjhMamhDeXlrMW4xcnVkYmFGa0F6RU0wYnIxVlZoMFAzSGJBS1NPVG5Bd3J0dHkybTR5QnBzZTgyN3BnRXJxRG5mYUpoWm1aT0JPNUZ1elVZQ241WVlwVzVqNnFTNWxOWnRQcUE2Qmp5ZmRGRmxhTFhoa1ZNTFNqdjR1NkY?oc=5",
      "fuente": "La República",
@@ -195,18 +195,10 @@
     },
     {
      "titulo": "Aparecen delfines muertos en medio del temporal y las inundaciones que golpean a las costas de Galicia",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZ3JMTE1jSmtZOUdSenpXWHpRU21vMzZBWk1PZ2NoSzNuVmh4eEJyOUFWUWxJcGJrNklKSkQtQ012cmlnd3czSlB6VU5RdVc2RXFxSkpZbTZFUjhVZ2dyUHh5V19mOUEtSUZyMFZ2Z0h1RGpzOGpkbGI1NWFZQzg5YzhWb2lQY2ZvMl9SUzFHeWpUc01fV0ZTS2JmdnZEWU1ZLS1uQjJLSmp0bkY2VGdLcGYwSXpLd2pqU3hncnB0REpDdE1abzBOWGdxZTZhdFlUWERCQ3d4S2NkSG5ZZmRJcGZITdIB6AFBVV95cUxNRnBHRXF1MDZZcUVSTGNnU19YUkh0TWFwZ0c2M0J3R0ZnNGx2SDFCZjg0T1hmU3FwRjB5MEhNcklDcGRYT0FKd0FULWJvWEtaQnF2c3UxQWd0RjJIUEJsOFhEVGhoTFlhdDFMZlRiWFlPX1p1NWEyeHY3a3hKZmZRUUt2U0NrMHc4NGhad042Z0pSNkZqb2gwMlp6RU5nOHBkTDJRdUtYWnlqeVhYd3Y5S0NCT1R3TmdtU1p2b0RtdHpqVk9sZVB0X2RxcUhvLU83S3R2WGpDWXdJckxZUHJlMTNHS0pMWENx?oc=5",
+     "url": "https://www.elobservador.com.uy/espana/sucede/aparecen-delfines-muertos-medio-del-temporal-y-las-inundaciones-que-golpean-las-costas-galicia-n6067790",
      "fuente": "El Observador",
-     "resumen": "",
-     "fecha": "2026-12-20T10:08:00+01:00",
-     "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "Un temporal rompe el dique de El Musel y daña 320 coches en el hub de coches chinos de Gijón",
-     "url": "https://www.msn.com/es-es/motor/general/un-temporal-rompe-el-dique-de-el-musel-y-da%C3%B1a-320-coches-en-el-hub-de-coches-chinos-de-gij%C3%B3n/ar-AA2jZ5gF",
-     "fuente": "Merca2 on MSN",
-     "resumen": "El temporal arranca 60 metros del dique norte de El Musel y provoca un incendio que daña 320 coches en el hub de coches chinos de Gijón. La entrada Un temporal rompe el dique de El Musel y daña 320 co ...",
-     "fecha": "2026-12-20T05:41:37+01:00",
+     "resumen": "En las rías de Vigo, en la costa gallega, aparecieron varios delfines varados y muertos. Todos presentan indicios de capturas y heridas. El temporal, con olas de hasta 12 metros, arrastra a los animal ...",
+     "fecha": "2026-12-20T02:09:00+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -216,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-12-19T11:09:44+01:00",
      "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-17T13:28:00+01:00",
+     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -241,38 +241,6 @@
      "fecha_txt": "20 dic"
     },
     {
-     "titulo": "Nigeria sufre el segundo apagón nacional en esta semana tras colapsar su red eléctrica",
-     "url": "https://www.abc.com.py/internacionales/2026/12/17/nigeria-sufre-el-segundo-apagon-nacional-en-esta-semana-tras-colapsar-su-red-electrica/",
-     "fuente": "ABC Color",
-     "resumen": "Nairobi, 17 dic (EFE).- Nigeria, una de las principales economías de África, sufrió este jueves el segundo apagón esta semana en todo el país debido al colapso de su red eléctrica, según muestra la pá ...",
-     "fecha": "2026-12-17T13:25:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
-     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
-     "fuente": "Perú.21",
-     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
-     "fecha": "2026-12-17T05:19:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
-     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
-     "fuente": "Última Hora",
-     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
-     "fecha": "2026-12-17T04:07:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
-     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
-     "fuente": "Vozpópuli",
-     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
-     "fecha": "2026-12-16T20:45:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "El apagón 2G podría dejar inmovilizados millones de ascensores en Francia: ¿podría ocurrir lo mismo en España?",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPclpaY25ZSjRPNjd0NGcyRGdjb0NkZEZ6R1FuOFY5SmNXaHFhM1hxbldBay1OdmRGN2oxcWl6aVhMcWc1d3kxODRSTEwwMmNHUjhrQWE2Ry1GaG1sRnNzTFdGZmUzZ3BLZDFwcnMyRF92VjZhQmhtdkk5MzBscnFRWkxEUV92VFRMcG0xOVRSWTN5YUd5UlI1dm5UNU96S0JuMUtaYmN1cjBXZldiTVBmWHNYZ0M0Zmo2Q2lHMXdPeU5WV25mUjlCWGVrT0tIWnFrTHNYTDZpeXU4cjZpYm5Hc3d3?oc=5",
      "fuente": "Computer Hoy",
@@ -287,6 +255,38 @@
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
      "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
+     "fuente": "lavozdelsur.es",
+     "resumen": "",
+     "fecha": "2026-12-15T16:43:32+01:00",
+     "fecha_txt": "15 dic"
+    },
+    {
+     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-14T05:45:14+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
+     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
+     "fuente": "Levante-EMV",
+     "resumen": "",
+     "fecha": "2026-12-09T09:00:00+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGcyOEJ3Smh2blBpM3B4SXJoUU1XWGEyVkZ4Mkt0Xzc5UlBFcENGakllMEVCbjJuaG43bzVXTUhGYlE1Vko5eGFuRzA2ZjRTQWV1N2lVZ081UjhIRUpjeHN1b01lSDFIM0hXNzhadlpvak96VFNFZ1Qyd1JJT09WWUVjeVJXMnE1SmpDVHJVVTRjSTdWVjd2c0RiLWgtNUdxNFZLWVptR2FMRUZzLVZBS2t0TVh0OXh5Uk9FekE4QTh4YzdOdzFWRk11YnNhbHJIQXd4S3RqdV91TURLTHl1VlVnSzRhRFNwMFZCWlFqTmZwbU9pQkE?oc=5",
+     "fuente": "notiecuador",
+     "resumen": "",
+     "fecha": "2026-12-04T17:01:26+01:00",
+     "fecha_txt": "4 dic"
     }
    ]
   }
