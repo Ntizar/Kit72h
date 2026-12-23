@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-23T19:11:17+01:00",
+  "actualizado": "2026-12-23T22:11:24+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -28,12 +28,12 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "El BCE pide efectivo en casa y la OCU, acceso garantizado: qué reserva preparar si tienes discapacidad",
-     "url": "https://dxtadaptado.com/bce-efectivo-casa-ocu-reserva-discapacidad/",
-     "fuente": "dxtadaptado",
-     "resumen": "Los ciberataques a la banca se duplican y el BCE aconseja tener efectivo en casa. Cómo preparar 72 horas de reserva si tienes discapacidad.",
-     "fecha": "2026-12-23T01:30:00+01:00",
-     "fecha_txt": "23 dic"
+     "titulo": "Hospital Escuela urge donantes de sangre O negativo para atender emergencias",
+     "url": "https://www.hondudiario.com/2026/12/22/hospital-escuela-urge-donantes-de-sangre-o-negativo-para-atender-emergencias/",
+     "fuente": "Hondudiario",
+     "resumen": "*** El centro asistencial no cuenta con reservas de sangre O negativo y solicita donantes para atender cirugías y posibles emergencias. El portavoz del Hospital Escuela, Miguel Osorio, hizo un llamado ...",
+     "fecha": "2026-12-22T08:00:00+01:00",
+     "fecha_txt": "22 dic"
     },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
@@ -87,7 +87,7 @@
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSzZ2bDVRc0RYeXlRZ2w0YzhrbWdLQWtwNHFxdkxXWXJBY29OUTJ5cFJCZUtGVm5lSWgzUHdsbG9CMTBydjA5V0VLVHRiU1dNUldNSjhRVkFzSUlhUGZhNW54aDZqaksxdkRtSE1ZLWY5U0dLUHdtemVRbFl1ZXZ2Z090SnI5UGZrR1NpLV9jU19CaFZWYks0M2dDc0dMOXlNQ0pQTFJreHotel9ENHExUVgwbmVwaVB3dWNDLU1IRk95T3ZkWFZqV3prUmhXZmhEekc0U2pGZUl1bzFDVmttZ3ljREPSAewBQVVfeXFMT1JyWmdTV1BuVWQzd1N2c2Y0R0JreFlzX3JZMDhkRGZ2TXJqcF85Y28xaW9vaFdiREpKSnRnT3Q2eU9KMldXbk5OTWN3R0NYLWQwSFRVT2E1cVViby1iUkhFYkxuTFNPMzc0Qi1ZUjlhdU9EcXJOX1c3N2pLcTFLb3BPN3pQMUg3VE9yaHN1ZnVybVBjRFVCMGRnZXJOZ0FvY1NOdXEyNTZjVDRQLVR1aXRRa2MxdUNCZGNscTBsRVBzSzdkSl9JTFpldnpidGlaQmV1MGN3bURRWUFGVVNKTmJRby0yNGMzSnlKRGU?oc=5",
      "fuente": "La Tribuna",
      "resumen": "",
-     "fecha": "2026-12-23T17:01:59+01:00",
+     "fecha": "2026-12-23T17:46:45+01:00",
      "fecha_txt": "23 dic"
     },
     {
@@ -170,14 +170,6 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "Fueron voluntarios tras una inundación e inventaron un dispositivo que usa el agua para proteger los puentes",
-     "url": "https://www.losandes.com.ar/por-las-redes/fueron-voluntarios-una-inundacion-e-inventaron-un-dispositivo-que-usa-el-agua-proteger-los-puentes-n6018918",
-     "fuente": "Los Andes",
-     "resumen": "Los dos españoles trabajaron como voluntarios después de las inundaciones de Valencia y diseñaron un dispositivo para colocar alrededor de los pilares.",
-     "fecha": "2026-12-23T07:55:00+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
      "url": "https://castellonplaza.com/castellonplaza/comunitat/los-ayuntamientos-de-la-dana-ya-tienen-aprobados-mas-de-1406-millones-en-obras-de-reconstruccion",
      "fuente": "Castellón Plaza",
@@ -192,6 +184,14 @@
      "resumen": "La Delegación del Gobierno de España en Castilla-La Mancha ha trasladado a la Secretaría General de Protección Civil sus propuestas para Medallas al Mérito en este 2026 ...",
      "fecha": "2026-12-23T03:23:00+01:00",
      "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "\"Paiporta inundada\": nuevos 'whatsapps' de alcaldes acreditan graves inundaciones de la dana una hora antes del Es-Alert",
+     "url": "https://www.msn.com/es-es/noticias/other/paiporta-inundada-nuevos-whatsapps-de-alcaldes-acreditan-graves-inundaciones-de-la-dana-una-hora-antes-del-es-alert/ar-AA2k8MOI",
+     "fuente": "eldiario.es on MSN",
+     "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
+     "fecha": "2026-12-22T22:30:00+01:00",
+     "fecha_txt": "22 dic"
     },
     {
      "titulo": "Los planes hidrológicos 2028-2033 movilizarán 29.000 millones, 14.500 estatales, para inundaciones en Júcar y Segura",
@@ -225,44 +225,12 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
-     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
-     "fuente": "20 minutos on MSN",
-     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
-     "fecha": "2026-12-20T21:00:00+01:00",
-     "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "La sigilosa salida en Red Eléctrica tras el apagón: cae su jefe de programación de energía",
-     "url": "https://theobjective.com/economia/energia/",
-     "fuente": "THE OBJECTIVE",
-     "resumen": "Todas las noticias sobre Energía publicadas en THE OBJECTIVE. Información, novedades y última hora de hoy sobre toda la actualidad.",
-     "fecha": "2026-12-19T21:25:00+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
      "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2HSAboBQVVfeXFMT3JJMlFWT0Zfc0VBTkc5c19SdHo4ZnFZUlBPd2N2cTNLbFlSdXdxRlhvVFY1VXVTNkVMc0JuZGdXdHpnOGlDNGlERm0tQ3p6UFdrSzk5TUtBdHVaRDVhTjJsUW9Wb2wtXzdVY1B6R2VqX2VjalNYNmF5LTY0QTBqak11VW9HYS1qSUVFbExzSU9Tc2JnUTFSRG1JM0Z2cjl3MW5IZGk3akpCb0dSSy0xOW5SRDBRWjdmZWpB?oc=5",
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2026-12-19T12:13:15+01:00",
      "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
-     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
-     "fuente": "Perú.21",
-     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
-     "fecha": "2026-12-17T05:19:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
-     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
-     "fuente": "Vozpópuli",
-     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
-     "fecha": "2026-12-16T20:45:00+01:00",
-     "fecha_txt": "16 dic"
     },
     {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
@@ -273,20 +241,52 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
-     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
-     "fuente": "WWWhat's new",
-     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
-     "fecha": "2026-12-16T02:00:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
      "fuente": "OkDiario",
      "resumen": "",
      "fecha": "2026-12-14T09:00:00+01:00",
      "fecha_txt": "14 dic"
+    },
+    {
+     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
+     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
+     "fuente": "Estrella Digital",
+     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
+     "fecha": "2026-12-09T10:30:00+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
+     "fuente": "Levante-EMV",
+     "resumen": "",
+     "fecha": "2026-12-09T09:00:00+01:00",
+     "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGcyOEJ3Smh2blBpM3B4SXJoUU1XWGEyVkZ4Mkt0Xzc5UlBFcENGakllMEVCbjJuaG43bzVXTUhGYlE1Vko5eGFuRzA2ZjRTQWV1N2lVZ081UjhIRUpjeHN1b01lSDFIM0hXNzhadlpvak96VFNFZ1Qyd1JJT09WWUVjeVJXMnE1SmpDVHJVVTRjSTdWVjd2c0RiLWgtNUdxNFZLWVptR2FMRUZzLVZBS2t0TVh0OXh5Uk9FekE4QTh4YzdOdzFWRk11YnNhbHJIQXd4S3RqdV91TURLTHl1VlVnSzRhRFNwMFZCWlFqTmZwbU9pQkE?oc=5",
+     "fuente": "notiecuador",
+     "resumen": "",
+     "fecha": "2026-12-04T17:01:26+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
+     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-03T09:00:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
+     "fuente": "Preferente.com",
+     "resumen": "",
+     "fecha": "2026-12-01T09:00:00+01:00",
+     "fecha_txt": "1 dic"
     }
    ]
   }
