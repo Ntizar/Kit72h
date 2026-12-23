@@ -123,3 +123,5 @@
 | 2026-12-21 | mapa-keywords-cluster-g-agotado | incidencia | propuesto | filas 96/98/102 marcadas cubiertas y anadido Cluster G-bis con 4 keywords sin medir; briefing desbloqueado manana |
 | 2026-12-22 | qué comer en un apagón sin nevera | guia | propuesto | top 40,5 pero ya cubierta por comer-sin-luz-menus-3-dias (1306 pal) y conservar-comida-sin-nevera-ni-frio (2760) |
 | 2026-12-22 | mejor chimenea de bioetanol interior | comparativa | encolado | unico ejecutable con tema nuevo; _entrada.json mejor-chimenea-bioetanol-interior-2026 (1055 pal, 3 fuentes); score 30,4 <55 |
+| 2026-12-23 | qué hacer si se va la luz con niños | guia | propuesto | top 40,5 pero duplicado: bebes-ninos-emergencia-checklist-edades (1059 pal servidas), revamp no pasa gate <=800 |
+| 2026-12-23 | cómo secar ropa sin secadora ni calefacción | guia | encolado | _entrada.json secar-ropa-sin-secadora-ni-calefaccion (1200 pal, 4 fuentes, 7 links internos); score 20,2 <55, unico ejecutable con tema nuevo |
