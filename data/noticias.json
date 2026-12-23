@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-23T01:11:17+01:00",
+  "actualizado": "2026-12-23T04:11:18+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Hospital Escuela urge donantes de sangre O negativo para atender emergencias",
+     "url": "https://www.hondudiario.com/2026/12/22/hospital-escuela-urge-donantes-de-sangre-o-negativo-para-atender-emergencias/",
+     "fuente": "Hondudiario",
+     "resumen": "*** El centro asistencial no cuenta con reservas de sangre O negativo y solicita donantes para atender cirugías y posibles emergencias. El portavoz del Hospital Escuela, Miguel Osorio, hizo un llamado ...",
+     "fecha": "2026-12-22T08:00:00+01:00",
+     "fecha_txt": "22 dic"
+    },
     {
      "titulo": "Hospital Escuela reporta desabastecimiento de sangre O negativo y llama a la población a donar",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWJMWjdyaVJQdG5NTjhYV3RwdzlJa0Y1Zko4ZU8yZl9uNUtjVVFYSm1XUVhVZmdtQkRrRE85dDdlNWo3bm90NWJIM2JuVWluYXFMV1p6d2N1aUs3T0RjU2k5LVFwOUNYeGZob1VLTkpTWmV1TncwSFJxdkNZUklSN3NJZ2hXZEo5dFpDQWVhWDVKOXhUM2duQk1QWHRNOHBSSUJtRGJubzVnRTNZbkdaNHFwcGg?oc=5",
@@ -66,14 +74,6 @@
      "resumen": "El Cabildo de El Hierro ha puesto en marcha una estrategia de impulso y fortalecimiento para hacer frente a una posible caída de las reservas y llegadas de visitantes ante la crisis migratoria que pad ...",
      "fecha": "2026-12-10T11:39:00+01:00",
      "fecha_txt": "10 dic"
-    },
-    {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -91,27 +91,27 @@
      "fecha_txt": "22 dic"
     },
     {
-     "titulo": "Los ingenieros de montes respaldan el nuevo plan forestal de Asturias en plena polémica por la expansión del eucalipto y el riesgo de incendios",
-     "url": "https://www.ecoticias.com/medio-ambiente/plan-forestal-asturias-eucalipto-incendios-biodiversidad",
-     "fuente": "Ecoticias",
-     "resumen": "El plan forestal de Asturias 2027-2041 contempla 53 medidas para conservar los montes, prevenir incendios y mejorar la rentabilidad del medio rural.",
-     "fecha": "2026-12-22T06:40:00+01:00",
-     "fecha_txt": "22 dic"
+     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
+     "url": "https://www.europapress.es/temas/incendios-forestales/31/",
+     "fuente": "Europa Press",
+     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España. No te pierdas ninguna noticia relevante sobre incendios suscribiéndote a nuestro boletín informativo diario.",
+     "fecha": "2026-12-20T17:00:00+01:00",
+     "fecha_txt": "20 dic"
     },
     {
-     "titulo": "Muere a los 59 años Felipe Bru, el piloto de Segorbe que combatía incendios en España y Chile",
-     "url": "https://www.elperiodic.com/segorbe/muere-anos-felipe-piloto-segorbe-combatia-incendios-espana-chile_1108495",
-     "fuente": "El Periódico de Alicante",
-     "resumen": "Este mismo verano todavía estaba a los mandos de un helicóptero, combatiendo el fuego junto a las brigadas de la Comunidad de Madrid.",
-     "fecha": "2026-12-22T03:59:00+01:00",
-     "fecha_txt": "22 dic"
-    },
-    {
-     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblFIS3g2QmFLNWk1bWRzSS1RcTVzX2NjbmUweGpXN216WFozcVQ0WFZqeElYcnViN2VSRlF1dENRYzhPUnU5cE05RWZWLUpwY1hYV1hEV1E4VUV5cGFGeHhPUHVVd1B5RkdNRlcxbFRoblJpcWxpUGZEWlRzTHVldEhiZkx4Z2xTOGNYNnRRUWRrVWRLbW01M2F0YmxROEU?oc=5",
-     "fuente": "EFE Verde",
+     "titulo": "Un incendio en el Puerto de El Musel (Gijón) daña más de 300 coches eléctricos debido al temporal Diane",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQTZpOWtjLUw4SzlUMTY2UndTN1pfTE9Ud2t3Y3liNDNoSC16eG9PZkN6UG9oVmxHblFDTXNZUjN6ckltbkMzbG90eWpjSi10TWhxMDdUeTRrRjR0MVdBakxDdUlRUUotRVl5ZFlJc08xektmb2NycnBPQ3VBRk8zanF30gGCAUFVX3lxTE00QmdnNGJkdi0wRC11QVFLNzlEcU5ZaFhRd2RfLWpGX19qQ3ZwLXJENGUtVFBGV3RaRTVtRENnUktzYWpfQWhsdlFNTTJ4RnY3NzlQSk9kYlpuMkVNUTRMQ1Y1RUpqNFlJSXBPX1RkY1pzd050amtXYUItVmxRVU5PWGc?oc=5",
+     "fuente": "El Mundo",
      "resumen": "",
-     "fecha": "2026-12-20T11:00:59+01:00",
+     "fecha": "2026-12-20T16:24:08+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "Melilla, sin grandes incendios forestales en un año negro para España - El Faro de Melilla",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0o5SUVfbDZHXzNIR1NHZDVVRHJTVWh6QVNhVDJpSnFpSmFiZDRhNWhpWGJ6bGtYbnRDSWR4UHlsYi1hVWF0WlRnX2Nwb2JTbjVRRXR2WnBrcUZycXJiWjdDN2lXaDc5d3AxVHIxUjF0N1JDX1kzM2dVdXM5dE93UnlsWEdQcXh3VVJQdmwyQVpfeldYZXRwejJabWzSAaIBQVVfeXFMUE5ueGltRmNDc0dRcjlIbWs1WXJ0ckp5c0JrRUkxN21PZWhnVi04dVBKUXUwclZVcGxYb3BKbVJLZk94VVJFSGcxeUZBaDVoczV6d1F2RnBRZGlxdVNHREtuM3JMTi1wZEc5eHg3d2Q1V2dfUGVuTnVLaGRDblJ0TDAxLW5jUVA1dHp6LWRrWkV5YUVnSTRNU2FRWnN2RFI3dldn?oc=5",
+     "fuente": "El Faro de Melilla",
+     "resumen": "",
+     "fecha": "2026-12-20T11:48:56+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -120,6 +120,14 @@
      "fuente": "El Mundo",
      "resumen": "",
      "fecha": "2026-12-20T10:05:11+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "Melilla, sin grandes incendios forestales en un año negro para España",
+     "url": "https://elfarodemelilla.es/melilla-sin-grandes-incendios-forestales-en-un-ano-negro-para-espana/",
+     "fuente": "El Faro de Melilla",
+     "resumen": "Melilla ha sido una de las regiones de España en las que no se ha registrado ningún gran incendio forestal durante 2026. La ciudad autónoma figura, junto a Ceuta y otros territorios, entre las zonas q ...",
+     "fecha": "2026-12-20T03:47:00+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -136,14 +144,6 @@
      "fuente": "CLM24",
      "resumen": "",
      "fecha": "2026-12-19T12:42:51+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "España suma casi el 43 % de la superficie quemada en la UE en 2026, con 22 muertos y más de 300.000 hectáreas",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYmN5UEVXUTNQd1NxUTZJbFFrdkRITm5YREoxcll5amFab19XUDFnNERQdjNKeUJiSkJKdXE1Y1Awc2pHRFZIMEFCWS1CV1UwV3F4VWVkTXZLVFZtZHJmVFBWcXFFM0VsTXZjWHFVb1FRTjJIbGZTZDA2UGhoTVZEa1MyYTBienl2SHFmekpEMDlCVzBqU04ycUhWY2pRWkk?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-19T10:04:54+01:00",
      "fecha_txt": "19 dic"
     }
    ]
