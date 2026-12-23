@@ -50,6 +50,28 @@ def pendientes(lang):
     return [e["slug"] for e in base["entradas"] if e["slug"] not in hechas]
 
 
+def claves_huerfanas():
+    """Claves `blog/<slug>` con overlay traducido pero sin HTML horneado en
+    algún mercado.
+
+    El horneado incremental solo rehace lo traducido en esta pasada: si una
+    noche falla una ruta, o si la traducción llegó con el prerender roto, la
+    ficha se queda en 404 para siempre mientras el sitemap la sigue anunciando
+    (y el job auditar-vivo del deploy se pone en rojo en cada push).
+    """
+    sys.path.insert(0, str(RAIZ / "scripts"))
+    import mercados  # noqa: PLC0415
+    faltan = set()
+    for d in mercados.contenido().values():
+        pre = mercados.prefijo(d["mercado"])
+        for _ruta, clave in mercados.rutas_de(d["mercado"], d):
+            if not clave.startswith("blog/"):
+                continue
+            if not (RAIZ / pre / clave / "index.html").exists():
+                faltan.add(clave)
+    return faltan
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--presupuesto", type=int, default=10800,
@@ -73,9 +95,14 @@ def main():
         slugs_antes.update(p)
     print(f"pendientes: {total_antes}", flush=True)
 
-    # Nada nuevo que traducir: salir sin rehornear 700 páginas (el cron corre
-    # dos veces al día y, sin esta guarda, la segunda pasada costaba ~40 min).
-    if not any(total_antes.values()) and not a.solo_traducir:
+    huerfanas = claves_huerfanas()
+    if huerfanas:
+        print(f"huerfanas (traducidas sin HTML): {sorted(huerfanas)}", flush=True)
+
+    # Nada nuevo que traducir ni huecos que hornear: salir sin rehornear 700
+    # páginas (el cron corre dos veces al día y, sin esta guarda, la segunda
+    # pasada costaba ~40 min).
+    if not any(total_antes.values()) and not huerfanas and not a.solo_traducir:
         print("nada pendiente: no se regenera ni se publica")
         return 0
 
@@ -105,7 +132,8 @@ def main():
     # son ~692 rutas ≈ 70 min por pasada, y este cron corre dos veces al día.
     # Mercado a mercado (un proceso por mercado): el driver de Playwright se muere a
     # mitad en el VM y con un solo proceso se perdía el horneado entero.
-    claves = ["home", "blogidx"] + ["blog/%s" % s for s in sorted(slugs_antes)]
+    claves = ["home", "blogidx"] + sorted(
+        {f"blog/{s}" for s in slugs_antes} | huerfanas)
     MERCADOS = ("es", "en-gb", "de", "fr", "it", "nl", "en-us")
     rc_pre = 0
     for _m in MERCADOS:

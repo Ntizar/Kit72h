@@ -237,6 +237,15 @@ def validar_cruce(raiz: Path, kits: list[dict]) -> None:
             err(f"kit '{s}': falta en sitemap.xml")
         for s in sorted(en_sm - slugs):
             err(f"sitemap.xml: ruta /kit/{s}/ que no corresponde a ningún kit")
+        # Toda URL del sitemap debe tener su HTML horneado. Si el overlay trae la
+        # traducción pero el prerender no generó la carpeta, el sitemap anuncia
+        # un 404 y el job auditar-vivo se pone en rojo en cada push.
+        for u in urls:
+            ruta = u[len(BASE):].lstrip("/") if u.startswith(BASE) else u
+            if ruta == "" or ruta.endswith("/"):
+                ruta += "index.html"
+            if not (raiz / ruta).exists():
+                err(f"sitemap.xml: URL sin HTML horneado: {u}")
     else:
         avi("no existe sitemap.xml")
 
