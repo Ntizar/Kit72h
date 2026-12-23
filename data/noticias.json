@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-23T10:12:46+01:00",
+  "actualizado": "2026-12-23T13:11:20+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -12,12 +12,20 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
-     "titulo": "Hospital Escuela reporta desabastecimiento de sangre O negativo y llama a la población a donar",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWJMWjdyaVJQdG5NTjhYV3RwdzlJa0Y1Zko4ZU8yZl9uNUtjVVFYSm1XUVhVZmdtQkRrRE85dDdlNWo3bm90NWJIM2JuVWluYXFMV1p6d2N1aUs3T0RjU2k5LVFwOUNYeGZob1VLTkpTWmV1TncwSFJxdkNZUklSN3NJZ2hXZEo5dFpDQWVhWDVKOXhUM2duQk1QWHRNOHBSSUJtRGJubzVnRTNZbkdaNHFwcGg?oc=5",
-     "fuente": "Proceso Digital",
+     "titulo": "Bruselas pide tener un kit para 72 horas en casa: así debe ser el botiquín perfecto ante una emergencia",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkJidmxwRHU1dk95TjZiQnl4dExqMHRDZ3VqdXFuMWEyTnVVNy00c2liSWx0a09IZU1wWTNmSElQY2s5Sm9nSFp3SWZPMDY2SHFsSUdLN1QzSGR3eFZFRlZwcGJ4WkpZSmdnVGJ5YUl6WUJQXzBXRjhRUTdBcWQ3aDRrUHhVcV9lOWNWbHhzWVBpbEpNMG9EQlFqVzFfMmRiTFdhdFJtbTFhMGRfRk14dGdDLVdES3NvUnFFREMtN0owV252T2txRlplWkUtOFVoOExFdHRqY3pYZGU3Q2FuemRkc3pfdmM?oc=5",
+     "fuente": "ConSalud",
      "resumen": "",
-     "fecha": "2026-12-21T18:06:18+01:00",
-     "fecha_txt": "21 dic"
+     "fecha": "2026-12-23T12:14:30+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Hospital Escuela urge donantes de sangre O negativo para atender emergencias",
+     "url": "https://www.hondudiario.com/2026/12/22/hospital-escuela-urge-donantes-de-sangre-o-negativo-para-atender-emergencias/",
+     "fuente": "Hondudiario",
+     "resumen": "*** El centro asistencial no cuenta con reservas de sangre O negativo y solicita donantes para atender cirugías y posibles emergencias. El portavoz del Hospital Escuela, Miguel Osorio, hizo un llamado ...",
+     "fecha": "2026-12-22T08:00:00+01:00",
+     "fecha_txt": "22 dic"
     },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -82,6 +82,30 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Muere \"Felipón\", piloto español que ayudó a combatir incendios de Yumbel en 2023",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXdEOW5WakZ3LVNkT1RIOG5fU0pFeGdiQkZOOWNhdW5vYldqVXNlaTMxeHBIRm9CeFVIc0lvYXo0ek5xUndVVEpSVjE3NDlsSlFNMmtBZC1DZ3p0X1c5blFDa0lSWkNqT1pqT1lna2pNMVg4YXpobEJ4ak91WDA1SVFFeTJmNTdXcjdEamZmYzNUWlNtRVHSAZsBQVVfeXFMTmxHTkQ1eW4wWHY5UHhSU2NKbzZJb3d5Um4ySy0xRlJIaG1zYVdhMmhTaVlsUklHdi04WERseVZxbW5Ed3lmeUJXajRDeW5jZW5WTGF6M3k0X0QzR2JybVM2WjdWRVNCVmRoM0hWRkItUmpxT2Zqay1yZU13V0NtVUgzTmZCZDFicE1iN05CNklYTXlKUENkVzlwQjg?oc=5",
+     "fuente": "24horas",
+     "resumen": "",
+     "fecha": "2026-12-23T12:13:00+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Emergencias en el accidente de Urda o en el incendio de La Mierla, propuestas de Medallas al mérito de Protección Civil",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUmh3bFFJWlpMNlktSFItVFVrWE1YOUlPMndIT3ZiZ0dBbnE5S0hJaGVTVC15ZnlqNEhmaU9yWjh3dHN3WTU0N3NZZHUwcWo2QUk0S2xWdEpySndSX1FZRW9kNzlWTVQ5elllVmhIeHk4R2hUV19qSWk4TkJ6SVRiNjNHcFcwYnRJUWhlWmJ2OWJSR3d5TG5fbUYySExEV3JJblV1TTY3dnQwbTI4SkdQTFFNNUlfSm5GZmdXdnIzX0VDNlY1M3p0VEdB0gHPAUFVX3lxTE1SejBlMHQ3RzhPX0tBOWRsN2NtRlJyRDcyVGtZd2F3UkJOalYtWEV4UTZCYU92TGs1dGh3M0ZlNnBTczd3THRnb0ZiX2RpYTV0TFM4VU1CdFhLSWQtNnFfMkJwYm95NkdPTVA5MF9pTlBRdTBObGJVcXlUVE50MXFYWHlZN0JnSE85dWtud0Jpakswdzc2MnNINVJVZXV1YjdlUFRQVXVRQVZBdzAxM0tUdm1LRURUU3JxWjJjdjhZSkNtbVRoYnIzSFB0eWl0TQ?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-12-23T11:09:27+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "El reconocido trabajo de Protección Civil en Urda, en el incendio de La Mierla o las inundaciones de Madrigueras",
+     "url": "https://www.eldiario.es/castilla-la-mancha/social/reconocido-trabajo-proteccion-civil-urda-incendio-mierla-inundaciones-madrigueras_1_13755534.html",
+     "fuente": "elDiario.es",
+     "resumen": "La Delegación del Gobierno de España en Castilla-La Mancha ha trasladado a la Secretaría General de Protección Civil sus propuestas para Medallas al Mérito en este 2026 ...",
+     "fecha": "2026-12-23T03:23:00+01:00",
+     "fecha_txt": "23 dic"
+    },
     {
      "titulo": "Muere a los 59 años Felipe Bru, piloto de helicóptero que luchó contra incendios en España y Chile",
      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbXJ5aXZZdHNORGcwTVJrWkFGcjJiMzVQa0dMSGZQXzFLLWxzQW9EaWNOQjlnc2RkcDJod1FTV0t0TUw4NFo0bXd5OTM2aTBpVHJuTUUtdHNtUlBQd1QxY0Z0S0p0QnpCbGUwOVVIclAxekxIQy0zdW9oREl5MU9YOVlXNnN6VDAzZmU2RDJuTzFfdGdCMzBlZVVBWlk5X0NGSVlzaThFajJBQVJmQnFGS0h4U2VseWvSAbwBQVVfeXFMT3QxWFp2QXk2WlZvS2E5c1p2VzdfR2JjQWNfaExYbmt3eXAyaFJCV1RsZU14SzlGTUgtQkt1UU83Zk1tNzA2YkdjNFdYVkhnTWw0QVhuX3BISTZ6SzhtV0M2ZElIb0tlRUtWVXhtWjdmRThvZXlYSV9ob3lvdTJsdWJSVWlCRXoxLTA0ei1EaTVNTmVFN1E1REkwbk8wX0dHcmxVRVVQbmdlMi1EUV9HM1FLQ3RfaXF3eGU5VDc?oc=5",
@@ -107,11 +131,11 @@
      "fecha_txt": "22 dic"
     },
     {
-     "titulo": "Melilla, sin grandes incendios forestales en un año negro para España - El Faro de Melilla",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0o5SUVfbDZHXzNIR1NHZDVVRHJTVWh6QVNhVDJpSnFpSmFiZDRhNWhpWGJ6bGtYbnRDSWR4UHlsYi1hVWF0WlRnX2Nwb2JTbjVRRXR2WnBrcUZycXJiWjdDN2lXaDc5d3AxVHIxUjF0N1JDX1kzM2dVdXM5dE93UnlsWEdQcXh3VVJQdmwyQVpfeldYZXRwejJabWzSAaIBQVVfeXFMUE5ueGltRmNDc0dRcjlIbWs1WXJ0ckp5c0JrRUkxN21PZWhnVi04dVBKUXUwclZVcGxYb3BKbVJLZk94VVJFSGcxeUZBaDVoczV6d1F2RnBRZGlxdVNHREtuM3JMTi1wZEc5eHg3d2Q1V2dfUGVuTnVLaGRDblJ0TDAxLW5jUVA1dHp6LWRrWkV5YUVnSTRNU2FRWnN2RFI3dldn?oc=5",
-     "fuente": "El Faro de Melilla",
+     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblFIS3g2QmFLNWk1bWRzSS1RcTVzX2NjbmUweGpXN216WFozcVQ0WFZqeElYcnViN2VSRlF1dENRYzhPUnU5cE05RWZWLUpwY1hYV1hEV1E4VUV5cGFGeHhPUHVVd1B5RkdNRlcxbFRoblJpcWxpUGZEWlRzTHVldEhiZkx4Z2xTOGNYNnRRUWRrVWRLbW01M2F0YmxROEU?oc=5",
+     "fuente": "EFE Verde",
      "resumen": "",
-     "fecha": "2026-12-20T11:48:56+01:00",
+     "fecha": "2026-12-20T11:00:59+01:00",
      "fecha_txt": "20 dic"
     },
     {
@@ -121,30 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-20T10:05:11+01:00",
      "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "Melilla, sin grandes incendios forestales en un año negro para España",
-     "url": "https://elfarodemelilla.es/melilla-sin-grandes-incendios-forestales-en-un-ano-negro-para-espana/",
-     "fuente": "El Faro de Melilla",
-     "resumen": "Melilla ha sido una de las regiones de España en las que no se ha registrado ningún gran incendio forestal durante 2026. La ciudad autónoma figura, junto a Ceuta y otros territorios, entre las zonas q ...",
-     "fecha": "2026-12-20T03:47:00+01:00",
-     "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
-     "fuente": "Tribuna de Salamanca.",
-     "resumen": "",
-     "fecha": "2026-12-19T20:02:00+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "Incendios en España 2026: 22 muertos y 302.131 hectáreas quemadas",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOekt3cWh5ZXJSRk9jUzB5ekptT09mU2NYLVZnLTZSZ2dkdUgybG1yTGh1YXU3NjBwa21GUjNHbjV6cVhkUFV1SFdTbDFqcWs5MHRlc1ZIT0VHcnFKdmFXeHVMbkd0ZnRtR2tUQmtHeXFha2R1eGlqOFVRX1dXc1F6eGRiaEVkWFVpcGFvTW03V2NleFpfYUVrQzBNN29JOHBramtyX01ILWo1bjVwYVF4RXdycVTSAboBQVVfeXFMTlMxVzhtQmpFNXhRSzh2U3E1bmhEazcxemdmZDJMd0dackZQNlZGUDlacGMzWi1GNmRPNy1mVlFfbTROTnBrT295b3hSaERQRWx1eEFWZGxCVFk1V3JRaHFzTHl6cVRCRHlCTnlfaFdMQ1lWMTA1VlI5cjBGdjN2eENLMVJaNTlyUjJPMm51Vnc1NFhVT25YNUt3MFpDZjVRc3QwWlVEZ0s1Vl9zeE9WdjAyazUtUlN0V1hR?oc=5",
-     "fuente": "CLM24",
-     "resumen": "",
-     "fecha": "2026-12-19T12:42:51+01:00",
-     "fecha_txt": "19 dic"
     }
    ]
   },
@@ -154,12 +154,36 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "El reconocido trabajo de Protección Civil en Urda, en el incendio de La Mierla o las inundaciones de Madrigueras",
+     "url": "https://www.eldiario.es/castilla-la-mancha/social/reconocido-trabajo-proteccion-civil-urda-incendio-mierla-inundaciones-madrigueras_1_13755534.html",
+     "fuente": "elDiario.es",
+     "resumen": "La Delegación del Gobierno de España en Castilla-La Mancha ha trasladado a la Secretaría General de Protección Civil sus propuestas para Medallas al Mérito en este 2026 ...",
+     "fecha": "2026-12-23T03:23:00+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "\"Paiporta inundada\": nuevos 'whatsapps' de alcaldes acreditan graves inundaciones de la dana una hora antes del Es-Alert",
+     "url": "https://www.msn.com/es-es/noticias/other/paiporta-inundada-nuevos-whatsapps-de-alcaldes-acreditan-graves-inundaciones-de-la-dana-una-hora-antes-del-es-alert/ar-AA2k8MOI",
+     "fuente": "eldiario.es on MSN",
+     "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
+     "fecha": "2026-12-22T22:30:00+01:00",
+     "fecha_txt": "22 dic"
+    },
+    {
      "titulo": "Los planes hidrológicos 2028-2033 movilizarán 29.000 millones, 14.500 estatales, para inundaciones en Júcar y Segura",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObklIQ213aDdNY2RTQmxaNVMwSjUya29kanA3S29IZDctaHVBVTdjc0xpZUljUnBDSkF2clNNdHFYV2VQYnQ5RllVTDZZSGFtUlFtSmRjRmRnaTVHaTdBZUFRZHcyWmhkbm16Wmp4RlA2VXA3ODRkcDh5S1FiQzVzdXZ4VU9NczVuZ3JaU2YyMA?oc=5",
      "fuente": "MONCLOA.COM",
      "resumen": "",
      "fecha": "2026-12-22T19:02:38+01:00",
      "fecha_txt": "22 dic"
+    },
+    {
+     "titulo": "La salud mental, la otra herida de la dana en Oliva dos meses después de las inundaciones: \"Vendemos más pastillas para dormir\"",
+     "url": "https://www.levante-emv.com/safor/2026/12/22/salud-mental-herida-dana-oliva-137650720.html",
+     "fuente": "Levante-EMV",
+     "resumen": "Los problemas para dormir, la ansiedad y la preocupación por el futuro se suman a las consecuencias de las inundaciones, ya que muchos vecinos siguen esperando el peritaje o las indemnizaciones ...",
+     "fecha": "2026-12-21T23:00:00+01:00",
+     "fecha_txt": "21 dic"
     },
     {
      "titulo": "El expresidente valenciano que gobernaba durante graves inundaciones sufre una agresión",
@@ -186,36 +210,12 @@
      "fecha_txt": "21 dic"
     },
     {
-     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
-     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
-     "fuente": "Motor16",
-     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
-     "fecha": "2026-12-21T04:20:00+01:00",
-     "fecha_txt": "21 dic"
-    },
-    {
      "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYzV5OHA1aW9BWU1zaHpJYkhXS0FWUEFVQTA3emdpcTlWSmdUQ0RnV08xbTdZNEtibklpdWZwRVo0cXRlYjEzN05sX3U5TFhZWVc5dV9vMDZ3SVh5Xy05bjNxUTc3WGZBQUdQWDJfRlBhVlR6bkk4REFoR0VjLWJTVjB4OE9WLV9XZlpnbVBVR3ZYT0lIU2NjbVBLeUNoVkJpWHY3aHl5MDUwTVIxWVZVLURMam1BMHlrMldRNV9WUC1BdWM2R0t4SDNRc3RkNFB3dDJlaVBBdEphRW5JVDRjSnFzdW9FSGl4bERYNTZaQUFqZk3SAfgBQVVfeXFMTlRIYkZWY3h3TVllSlhkSkJ2Q3FndFhVTkV5QjVvREZuSmZnU0ZsczVxRVgtamZoSVFjbW9RbmxoVC1oTVloaC0yUXdnLVFhc3RyR2lreWY5T3ExejVXeUtHRVZteEtoNEotaHRNdlJONi1KRWlTRVZITVc4YjhMamhDeXlrMW4xcnVkYmFGa0F6RU0wYnIxVlZoMFAzSGJBS1NPVG5Bd3J0dHkybTR5QnBzZTgyN3BnRXJxRG5mYUpoWm1aT0JPNUZ1elVZQ241WVlwVzVqNnFTNWxOWnRQcUE2Qmp5ZmRGRmxhTFhoa1ZNTFNqdjR1NkY?oc=5",
      "fuente": "La República",
      "resumen": "",
      "fecha": "2026-12-20T17:21:53+01:00",
      "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1neWZ3VEhZMGdyZklEWEZ1dFZ3TUFSSWUwRVdrWHh6OGZIUlVQNzZVbTVWT2hTTERBd3RxS21wdGxsQ2ZvWmtodHR0UDFNU2RC?oc=5",
-     "fuente": "EFE Verde",
-     "resumen": "",
-     "fecha": "2026-12-19T11:09:44+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T13:28:00+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
