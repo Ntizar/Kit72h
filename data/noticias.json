@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-24T07:11:23+01:00",
+  "actualizado": "2026-12-24T10:11:23+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -26,6 +26,14 @@
      "resumen": "",
      "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Hospital Escuela urge donantes de sangre O negativo para atender emergencias",
+     "url": "https://www.hondudiario.com/2026/12/22/hospital-escuela-urge-donantes-de-sangre-o-negativo-para-atender-emergencias/",
+     "fuente": "Hondudiario",
+     "resumen": "*** El centro asistencial no cuenta con reservas de sangre O negativo y solicita donantes para atender cirugías y posibles emergencias. El portavoz del Hospital Escuela, Miguel Osorio, hizo un llamado ...",
+     "fecha": "2026-12-22T08:00:00+01:00",
+     "fecha_txt": "22 dic"
     },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
@@ -66,14 +74,6 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -88,14 +88,6 @@
      "fuente": "El Mundo",
      "resumen": "",
      "fecha": "2026-12-23T22:34:20+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Muere \"Felipón\", piloto español que ayudó a combatir incendios de Yumbel en 2023",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWXdEOW5WakZ3LVNkT1RIOG5fU0pFeGdiQkZOOWNhdW5vYldqVXNlaTMxeHBIRm9CeFVIc0lvYXo0ek5xUndVVEpSVjE3NDlsSlFNMmtBZC1DZ3p0X1c5blFDa0lSWkNqT1pqT1lna2pNMVg4YXpobEJ4ak91WDA1SVFFeTJmNTdXcjdEamZmYzNUWlNtRVHSAZsBQVVfeXFMTmxHTkQ1eW4wWHY5UHhSU2NKbzZJb3d5Um4ySy0xRlJIaG1zYVdhMmhTaVlsUklHdi04WERseVZxbW5Ed3lmeUJXajRDeW5jZW5WTGF6M3k0X0QzR2JybVM2WjdWRVNCVmRoM0hWRkItUmpxT2Zqay1yZU13V0NtVUgzTmZCZDFicE1iN05CNklYTXlKUENkVzlwQjg?oc=5",
-     "fuente": "24horas",
-     "resumen": "",
-     "fecha": "2026-12-23T12:13:00+01:00",
      "fecha_txt": "23 dic"
     },
     {
@@ -123,17 +115,17 @@
      "fecha_txt": "22 dic"
     },
     {
-     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblFIS3g2QmFLNWk1bWRzSS1RcTVzX2NjbmUweGpXN216WFozcVQ0WFZqeElYcnViN2VSRlF1dENRYzhPUnU5cE05RWZWLUpwY1hYV1hEV1E4VUV5cGFGeHhPUHVVd1B5RkdNRlcxbFRoblJpcWxpUGZEWlRzTHVldEhiZkx4Z2xTOGNYNnRRUWRrVWRLbW01M2F0YmxROEU?oc=5",
-     "fuente": "EFE Verde",
+     "titulo": "Melilla, sin grandes incendios forestales en un año negro para España - El Faro de Melilla",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0o5SUVfbDZHXzNIR1NHZDVVRHJTVWh6QVNhVDJpSnFpSmFiZDRhNWhpWGJ6bGtYbnRDSWR4UHlsYi1hVWF0WlRnX2Nwb2JTbjVRRXR2WnBrcUZycXJiWjdDN2lXaDc5d3AxVHIxUjF0N1JDX1kzM2dVdXM5dE93UnlsWEdQcXh3VVJQdmwyQVpfeldYZXRwejJabWzSAaIBQVVfeXFMUE5ueGltRmNDc0dRcjlIbWs1WXJ0ckp5c0JrRUkxN21PZWhnVi04dVBKUXUwclZVcGxYb3BKbVJLZk94VVJFSGcxeUZBaDVoczV6d1F2RnBRZGlxdVNHREtuM3JMTi1wZEc5eHg3d2Q1V2dfUGVuTnVLaGRDblJ0TDAxLW5jUVA1dHp6LWRrWkV5YUVnSTRNU2FRWnN2RFI3dldn?oc=5",
+     "fuente": "El Faro de Melilla",
      "resumen": "",
-     "fecha": "2026-12-20T11:00:59+01:00",
+     "fecha": "2026-12-20T11:48:56+01:00",
      "fecha_txt": "20 dic"
     },
     {
      "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
-     "fuente": "Tribuna de Salamanca.",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWl9sQ21fTzQ0X2tOQ29vX3ZiV3h3ZlltWnYxbWt6R1VrdEpvRVNGdF9VcFN3NTJpSXk2OU4tNW5UQURLOWJicnNjcGpWSUtoSmVWMENZLVBWZ1FLWHg2cm01NVdqNGd5TnlTdlczR1Rtek1EWWZ3UXJfcDNDZWhWSlpINkFONTlOSGk4TGJVNDdjQWItRkFVV0gyeE5EWEFPVFpRcEpqM1EwcGJkM0JIMlVKdHh3QkVteHN4RTJzYUdlSVQzaC1idzk5cnBEdG40aGVz?oc=5",
+     "fuente": "Tribuna de Soria.",
      "resumen": "",
      "fecha": "2026-12-19T20:02:00+01:00",
      "fecha_txt": "19 dic"
@@ -145,6 +137,14 @@
      "resumen": "",
      "fecha": "2026-12-19T12:42:51+01:00",
      "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 ha quemadas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmdESzRtM3dqeFlYWkNQaDlhR1FlMzdsOEVocDV0dE9Rek9GSGs2eHJkTEVOMl9la2tTeW5HTFV2Q3JrYkotay1qUWNuZTl3aVhRVC1nNWFqNk9nNk5FYUFQN3h6Q095X2hhbXhDLWV6WUpXZW05Z0JodGRGSWxmQXo2b05FdjI4QUhBanZwMmF4RFlRQWVOaXZQWW13dUR6WGhSNkREWUFxeGpETHJ0QldNUEQ2YmFlQjJoWjVkdHRScGRVUDVyWC1peWxBaFpMOGhqRtIB7wFBVV95cUxOejg0c21sSE9zQzRnNUtRS1NaemhuMGs0SVl4VTJ5S1dDaTd6UFg3RE8xNVBKbGF0TnVBN3NWSXk1SWx4ODFQWVFrdVF5RXRvZ3h4RDltcHlqOWRzcVRRajlCSmQxTHhmYWlvcS1ORnFHWWgxVWN4cWdJTkI4Zm5EazBLcENwWS1oOUo0T0JpejRHczV2dTFGeVJabmg4VnFSQzQxTXZybmNiYmJBU3hnMDQ2TGlwQThXMmhpV1hUTUdvT0RCbHl3X01uM3JXbjlmSThBR3dtYXZTblJKNUFRZF9fN1pqQmRJMlBpUHo2WQ?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-19T09:46:00+01:00",
+     "fecha_txt": "19 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Cataluña identifica 11 nuevos tramos con riesgo de inundación y eleva a casi un millón las personas expuestas según los nuevos mapas",
+     "url": "https://www.ecoticias.com/medio-ambiente/riesgo-inundacion-cataluna-nuevos-mapas-aca",
+     "fuente": "Ecoticias",
+     "resumen": "El riesgo de inundación en Cataluña alcanza a casi un millón de personas y los nuevos mapas identifican 165,3 kilómetros adicionales de tramos fluviales.",
+     "fecha": "2026-12-23T23:32:00+01:00",
+     "fecha_txt": "23 dic"
+    },
     {
      "titulo": "Incendios, trenes e inundaciones: los interrogantes de España ante el Mundial-2030",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTlBQ19Da0wyTEpZN1IwQ0trYjZnZ0Q4NmRsYW5GeVJ5WldlVndJVk5ucllVaDRQalNkSWN3RFBfZEx2emE3bGt3YVRIZGpFYld6V2xfdGQ1TlNrTFQ2UllpVTFfU0RSV3JzNlNoU3EtUHc2ZS04M21hQ1VQd0xGMGE1WGFBODU5RmNCWmFzWVFvTTZLYTdILVlqdGJfY1NnLWktNDRzY0NuQUIyYnpYVFhwTQ?oc=5",
@@ -186,14 +194,6 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "\"Paiporta inundada\": nuevos 'whatsapps' de alcaldes acreditan graves inundaciones de la dana una hora antes del Es-Alert",
-     "url": "https://www.msn.com/es-es/noticias/other/paiporta-inundada-nuevos-whatsapps-de-alcaldes-acreditan-graves-inundaciones-de-la-dana-una-hora-antes-del-es-alert/ar-AA2k8MOI",
-     "fuente": "eldiario.es on MSN",
-     "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
-     "fecha": "2026-12-22T22:30:00+01:00",
-     "fecha_txt": "22 dic"
-    },
-    {
      "titulo": "Los planes hidrológicos 2028-2033 movilizarán 29.000 millones, 14.500 estatales, para inundaciones en Júcar y Segura",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObklIQ213aDdNY2RTQmxaNVMwSjUya29kanA3S29IZDctaHVBVTdjc0xpZUljUnBDSkF2clNNdHFYV2VQYnQ5RllVTDZZSGFtUlFtSmRjRmRnaTVHaTdBZUFRZHcyWmhkbm16Wmp4RlA2VXA3ODRkcDh5S1FiQzVzdXZ4VU9NczVuZ3JaU2YyMA?oc=5",
      "fuente": "MONCLOA.COM",
@@ -225,11 +225,11 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Los conflictos por el acceso a la red eléctrica amenazan con colapsar Competencia",
-     "url": "https://www.abc.es/economia/conflictos-acceso-red-electrica-amenazan-colapsar-competencia-20261224011038-nt.html",
-     "fuente": "ABC",
-     "resumen": "Las peticiones de capacidad de centros de datos y la suma de almacenamiento con renovables cada vez ganan más peso ...",
-     "fecha": "2026-12-23T17:00:00+01:00",
+     "titulo": "Así quiere Canarias evitar otro apagón general en La Palma: dos instalaciones clave",
+     "url": "https://www.msn.com/es-es/noticias/otras/as%C3%AD-quiere-canarias-evitar-otro-apag%C3%B3n-general-en-la-palma-dos-instalaciones-clave/ar-AA2kcZ18",
+     "fuente": "La Razón on MSN",
+     "resumen": "El proyecto, previsto para este nuevo año, llega tras los varios cortes que han dejado sin luz a más 50.000 suministros ...",
+     "fecha": "2026-12-23T10:00:00+01:00",
      "fecha_txt": "23 dic"
     },
     {
@@ -247,6 +247,14 @@
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
      "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
+     "fuente": "lavozdelsur.es",
+     "resumen": "",
+     "fecha": "2026-12-15T16:43:32+01:00",
+     "fecha_txt": "15 dic"
     },
     {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
@@ -279,14 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-03T09:00:00+01:00",
      "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
-     "fuente": "Preferente.com",
-     "resumen": "",
-     "fecha": "2026-12-01T09:00:00+01:00",
-     "fecha_txt": "1 dic"
     }
    ]
   }
