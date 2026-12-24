@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-24T16:11:20+01:00",
+  "actualizado": "2026-12-24T19:11:23+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
+     "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
+     "fuente": "Negocios TV",
+     "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
+     "fecha": "2026-12-24T10:23:00+01:00",
+     "fecha_txt": "24 dic"
+    },
     {
      "titulo": "Guía básica para prepararse ante un ciberataque: cuánto efectivo tener en casa y qué necesitas para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeENHaEllbmZYcUN2clVPYjNseHNRNjdMNThQeDVUWm5EeEVsN0Rfclg4X2t1YkJsV0JZa1R6OG1YMzlMWnZXZHFLTUhEZG9qRUVNTndEVHpQcFZ4VDQ3MGRsaDVJWjg0dXl3X3RtUUxxam5TUVV6WGFhUE9MYk04b24ta9IBiAFBVV95cUxPeVNVUUFHdTFjQkdoSVJHS2FubW1wQUZiR3FfWlhlVlpTOFdyTjIyU2NzbzFZTXFZbVlQbkNEM08xSndjbnNQZ29oNUNPcDRLNXVURDg0RFNEUjdmekhacFVwM1BtSFlWMVo5eVo3Q3lNLTU4OWZ1N2N4NU52clFYbnBtdThaVGhB?oc=5",
@@ -26,14 +34,6 @@
      "resumen": "",
      "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Hospital Escuela urge donantes de sangre O negativo para atender emergencias",
-     "url": "https://www.hondudiario.com/2026/12/22/hospital-escuela-urge-donantes-de-sangre-o-negativo-para-atender-emergencias/",
-     "fuente": "Hondudiario",
-     "resumen": "*** El centro asistencial no cuenta con reservas de sangre O negativo y solicita donantes para atender cirugías y posibles emergencias. El portavoz del Hospital Escuela, Miguel Osorio, hizo un llamado ...",
-     "fecha": "2026-12-22T08:00:00+01:00",
-     "fecha_txt": "22 dic"
     },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
@@ -60,19 +60,19 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "Mejor kit de emergencia para casa: guía de compra",
-     "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
-     "fuente": "El Pespunte",
-     "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
-     "fecha": "2026-12-11T09:45:00+01:00",
-     "fecha_txt": "11 dic"
-    },
-    {
      "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
     }
    ]
@@ -154,22 +154,6 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "‼ La Sección de la Audiencia Provincial de Valencia ha acordado sobreseer las actuaciones por el fallecimiento de una vecina de Catarroja que figuraba entre las víctimas mortales de la DANA en la causa que instruye la jueza de Catarroja. La decisión supone que el cómputo de fallecidos reconocidos en el procedimiento judicial descienda de 234 a 233.\n\n📌 Lee la noticia al completo en el #LnkBio de la biografía 🔗\n\n👨‍⚖ Esto sucede después de que el tribunal haya concluido que no existe una relación de causalidad entre la muerte de esta mujer y las consecuencias de las inundaciones del 29 de octubre de 2024.\n\n#Dana #Víctimas #España #Valencia #Catarroja",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUGNvNFIzT2VCSHhrOUhQaEZKaVRoNU51S3NzTHBMemVsaTNuU2x6MWN6RjBwZ2JmV0ZYejV2dW16RU13Vm4wR0cyMElzM0x0Z1h1cVh3MEUxQkEtUm1xa2cxWVEtZUpDM1VXc01yQ1V0VGJFM2xnSU1nMTYzMWpuOElwUHlCY1VzVXg2d0dxbUhJZXJLSVlIb2ZQYkpwSGVrRThCUjI3SVNjYVBRSXhjOGNPVW42cEtTZzZuN0JXYTRfRTVrV3RWLWIxcTBRUC1uVmpSZGg0b0txZkw3XzJwNGhKMA?oc=5",
-     "fuente": "Facebook",
-     "resumen": "",
-     "fecha": "2026-12-24T11:15:32+01:00",
-     "fecha_txt": "24 dic"
-    },
-    {
-     "titulo": "Cataluña identifica 11 nuevos tramos con riesgo de inundación y eleva a casi un millón las personas expuestas según los nuevos mapas",
-     "url": "https://www.ecoticias.com/medio-ambiente/riesgo-inundacion-cataluna-nuevos-mapas-aca",
-     "fuente": "Ecoticias",
-     "resumen": "El riesgo de inundación en Cataluña alcanza a casi un millón de personas y los nuevos mapas identifican 165,3 kilómetros adicionales de tramos fluviales.",
-     "fecha": "2026-12-23T23:32:00+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
      "titulo": "Incendios, trenes e inundaciones: los interrogantes de España ante el Mundial-2030",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdTlBQ19Da0wyTEpZN1IwQ0trYjZnZ0Q4NmRsYW5GeVJ5WldlVndJVk5ucllVaDRQalNkSWN3RFBfZEx2emE3bGt3YVRIZGpFYld6V2xfdGQ1TlNrTFQ2UllpVTFfU0RSV3JzNlNoU3EtUHc2ZS04M21hQ1VQd0xGMGE1WGFBODU5RmNCWmFzWVFvTTZLYTdILVlqdGJfY1NnLWktNDRzY0NuQUIyYnpYVFhwTQ?oc=5",
      "fuente": "Rue20 Español",
@@ -183,14 +167,6 @@
      "fuente": "La República",
      "resumen": "Sus creadores buscan alianzas para realizar pruebas de campo que validen su resistencia, durabilidad y rendimiento ante crecidas severas, antes de confirmar su utilidad en infraestructuras fluviales.",
      "fecha": "2026-12-23T10:02:00+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Varios alcaldes, entre ellos la de Paiporta, advirtieron por Whatsapp de graves inundaciones en la DANA una hora antes del Es-Alert",
-     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd2NtX0lUNDF5UHg4akJvTXZGOEREdWVVckNvZmZNeUpkSERCVFBGLVRHbDBzclJmWG5wR01nWndrTE5ZT09TSHJrQkUtdkRiYkdTVWZ0bkl2V2pibk5DTkxzbmJDcms5bHd1S0g4elpaUUFSWjVWOGZzNGpGZkwtTEdBVmIzbzk1ZzYwT3lyb1lHTW5BMmpCSXpDbWt2SU9xTXk2TFRoTjduZnllYWJGdzR3Z3J5NHhybER6YlhyTjBDZ1RQLUJaVzZaOWxSUkJfOVJtUlhTdUpPZVpobkh0U20wc2FZWUI1ZFRpejhremVnbjBtcDJnYlBYeGNBUdIBgwJBVV95cUxNcjRvV1hmQXY1YzBOLThJZW93aU1mX0kyN1hzMkw4WXRiVzBkOWJLZ1BSU1p6dXFHTG1teHl6MG92WUNmWUNhZzdLWTNjQXZPNEh6ajg1TjBJMDB2SFlBSDA5bmZ0SVRjWGU2SGJDdGFHSFZyZW5tOXByaU5xd0dYNWljQTVudlowMGRwTXZudE5IRU5rYXdnYjM4TXVYOHVpVjVSY0x1UWZIMlZTdHNzVVpWdTNmSi1DT0EwZ2NfdFdHSkFscDdOcXY5MmJybTg0cXUxSmVNM3hMN1B5R3pVSkdvRWhsX3VvUGZSMUtkdUdwUWJFNmdnWUp3UTZESXdBelY0?oc=5",
-     "fuente": "Elplural.com",
-     "resumen": "",
-     "fecha": "2026-12-23T07:54:00+01:00",
      "fecha_txt": "23 dic"
     },
     {
@@ -216,6 +192,30 @@
      "resumen": "",
      "fecha": "2026-12-22T19:02:38+01:00",
      "fecha_txt": "22 dic"
+    },
+    {
+     "titulo": "El expresidente valenciano que gobernaba durante graves inundaciones sufre una agresión",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjZpNG1NbHAtTE1WOFgzWHJseWhfUEVQN24xXzdnY3Z5YU53Tl9JYUFZZ18wU19zcjVfUjd3VHl4U28xUFJsaGpyRG5Nc3NXWDBzU3ZwLUtXUVBRSXI2TEl6cHdQSUpEMXVpUzhFVnJOSjc0bTZUZFpwTzY4SHJpM1VoN1JTSWdHd3RWd2c4VURLRDVSU1E2Zy03WjJCQjNheGNxQlVjekVmMi1nVWZuUDkwd1RhNXI0Q3ZuMEVfdXlYWWtOOWF5cEJpNFVuVEVITU1ITTVjMNIB8gFBVV95cUxNdlhxb3lfa2JVZWMxMTI4WWU3ZDhaUGdKTVczTENXZmNSTzg0SVlGV2ZBWHgxZndvdHBaanY3VHBHaVNPWXdpaGptdFZ6R0pWY1RmRHRjUkVlRnlIQXVZRF9CdW5PRXhpa2RKaEkwbFVXa2RmOVZCXzI4OHVMc25yaDhFd1A3cDhhVVhQZHZOYi1ydTBsX1V5RnJmY2NsR1NlTjkwUlVMZmY3dnRLa2RQdFZxRG82cndpdFdCNjI3ckM5VnJhMV8wSUctWkR0TDJGcEw0dTYyME5ueks5OGllNjNtSUcxTjd6aEFwMjN4djI2UQ?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-21T19:15:00+01:00",
+     "fecha_txt": "21 dic"
+    },
+    {
+     "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNYzV5OHA1aW9BWU1zaHpJYkhXS0FWUEFVQTA3emdpcTlWSmdUQ0RnV08xbTdZNEtibklpdWZwRVo0cXRlYjEzN05sX3U5TFhZWVc5dV9vMDZ3SVh5Xy05bjNxUTc3WGZBQUdQWDJfRlBhVlR6bkk4REFoR0VjLWJTVjB4OE9WLV9XZlpnbVBVR3ZYT0lIU2NjbVBLeUNoVkJpWHY3aHl5MDUwTVIxWVZVLURMam1BMHlrMldRNV9WUC1BdWM2R0t4SDNRc3RkNFB3dDJlaVBBdEphRW5JVDRjSnFzdW9FSGl4bERYNTZaQUFqZk3SAfgBQVVfeXFMTlRIYkZWY3h3TVllSlhkSkJ2Q3FndFhVTkV5QjVvREZuSmZnU0ZsczVxRVgtamZoSVFjbW9RbmxoVC1oTVloaC0yUXdnLVFhc3RyR2lreWY5T3ExejVXeUtHRVZteEtoNEotaHRNdlJONi1KRWlTRVZITVc4YjhMamhDeXlrMW4xcnVkYmFGa0F6RU0wYnIxVlZoMFAzSGJBS1NPVG5Bd3J0dHkybTR5QnBzZTgyN3BnRXJxRG5mYUpoWm1aT0JPNUZ1elVZQ241WVlwVzVqNnFTNWxOWnRQcUE2Qmp5ZmRGRmxhTFhoa1ZNTFNqdjR1NkY?oc=5",
+     "fuente": "La República",
+     "resumen": "",
+     "fecha": "2026-12-20T17:21:53+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-17T13:28:00+01:00",
+     "fecha_txt": "17 dic"
     }
    ]
   },
