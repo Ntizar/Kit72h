@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-23T22:11:24+01:00",
+  "actualizado": "2026-12-24T01:11:18+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -83,11 +83,19 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORHZGdHIxQ3BXUVg1bE50TjJ0M21NYmJUVEVrWEJXT2tQTURQV3RhaG5IYkdhMjgyQ1pXVkl2XzY3TDhrT01Ba21DVDhtYmJueW9UdE82Qk9DVG9YQkpPUDZPZHViYjVMeE1GZk5IU3FqUE91YTNMZ3llMFRfS3lreU5fMjNkd9IBhgFBVV95cUxOajFOYkcxRTU1QWh3QTVZaTBScTdHNG90cHZRSzJpN3RLV3hDMnU4T2pNaU5zbHlmM1FGcFNCa1NOaWpQN2ljQ0dPOXpqdzU0elI3aVJVTUZ5QjN4WkFOYkI2TmNCU0k0NU5Cb19tbmNyTkhNX1FTeS1sM3NwVVRwVFF3dzJ0dw?oc=5",
+     "fuente": "El Mundo",
+     "resumen": "",
+     "fecha": "2026-12-23T22:34:20+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
      "titulo": "Muere piloto español que denunció impedimentos para cargar agua durante incendios en Yumbel",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPSzZ2bDVRc0RYeXlRZ2w0YzhrbWdLQWtwNHFxdkxXWXJBY29OUTJ5cFJCZUtGVm5lSWgzUHdsbG9CMTBydjA5V0VLVHRiU1dNUldNSjhRVkFzSUlhUGZhNW54aDZqaksxdkRtSE1ZLWY5U0dLUHdtemVRbFl1ZXZ2Z090SnI5UGZrR1NpLV9jU19CaFZWYks0M2dDc0dMOXlNQ0pQTFJreHotel9ENHExUVgwbmVwaVB3dWNDLU1IRk95T3ZkWFZqV3prUmhXZmhEekc0U2pGZUl1bzFDVmttZ3ljREPSAewBQVVfeXFMT1JyWmdTV1BuVWQzd1N2c2Y0R0JreFlzX3JZMDhkRGZ2TXJqcF85Y28xaW9vaFdiREpKSnRnT3Q2eU9KMldXbk5OTWN3R0NYLWQwSFRVT2E1cVViby1iUkhFYkxuTFNPMzc0Qi1ZUjlhdU9EcXJOX1c3N2pLcTFLb3BPN3pQMUg3VE9yaHN1ZnVybVBjRFVCMGRnZXJOZ0FvY1NOdXEyNTZjVDRQLVR1aXRRa2MxdUNCZGNscTBsRVBzSzdkSl9JTFpldnpidGlaQmV1MGN3bURRWUFGVVNKTmJRby0yNGMzSnlKRGU?oc=5",
      "fuente": "La Tribuna",
      "resumen": "",
-     "fecha": "2026-12-23T17:46:45+01:00",
+     "fecha": "2026-12-23T22:32:59+01:00",
      "fecha_txt": "23 dic"
     },
     {
@@ -123,28 +131,20 @@
      "fecha_txt": "22 dic"
     },
     {
+     "titulo": "Quedan menos de diez carboneros en Gran Canaria: el oficio ancestral que ayuda a prevenir incendios",
+     "url": "https://www.cope.es/emisoras/canarias/las-palmas/gran-canaria/noticias/quedan-diez-carboneros-gran-canaria-oficio-ancestral-ayuda-prevenir-incendios-20261222_3497888.html",
+     "fuente": "COPE",
+     "resumen": "El Cabildo destina 35.448 euros a apoyar a estos artesanos, que limpian los montes de madera seca y mantienen viva una tradición en peligro ...",
+     "fecha": "2026-12-22T01:24:00+01:00",
+     "fecha_txt": "22 dic"
+    },
+    {
      "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 hectáreas quemadas",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblFIS3g2QmFLNWk1bWRzSS1RcTVzX2NjbmUweGpXN216WFozcVQ0WFZqeElYcnViN2VSRlF1dENRYzhPUnU5cE05RWZWLUpwY1hYV1hEV1E4VUV5cGFGeHhPUHVVd1B5RkdNRlcxbFRoblJpcWxpUGZEWlRzTHVldEhiZkx4Z2xTOGNYNnRRUWRrVWRLbW01M2F0YmxROEU?oc=5",
      "fuente": "EFE Verde",
      "resumen": "",
      "fecha": "2026-12-20T11:00:59+01:00",
      "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaYVg4b0hESUNzTzJfa0QxZmc5RVJUNmROSXdIdjhRbGE2elB1aGtXU3hiQ3BTWGRzVTFHSHZMX0l1OXdYLXlFdlNXU0pMU3dWYXZnUmRmMktZQ2UyVW4xRzlOUVpYU1U1Q05GLVk3TnJieS1ZMGFyM29R0gF6QVVfeXFMTXI4V0hTNThkYW5SdUNyeE5Bd1l6cVZodURRVzlBaDFUUms2S1JzcUN5WG40N3RaS2JKVXI5NkMyQ2F0Sy1IbGNISnd6S1NzbEFKb3pRZ25jYnR4MllyWV92d0pZejFjRlNwRjhZN19sQ2dzRjNqRzViTWc?oc=5",
-     "fuente": "El Mundo",
-     "resumen": "",
-     "fecha": "2026-12-20T10:05:11+01:00",
-     "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLUxUS3VDZ1BubzBQMlhXbmZueFV4SGdfMjN0TloxMUhfWjBVNmxlME84Y0RkejZEaUJtbFdtcWVfN1VZYnJDTEhlWFJvQy0xUVJvVy1VSkRrZnByQV82aXM5UWVpOXk5ZGZQMW5IZ3phSGZYT0w1aFFiaVlKZG42UUpUc2hPSXpKVDN1Z2lsOElBa2xrUHMyZnVvb2RvMzFzaGg4V1I2Z1o0cDdzQ0tSczFtUEh1SGVkT3RvVmNNTG92QU55SGlhUi1jS0ozUjZhSHBIdzYxcEU?oc=5",
-     "fuente": "Tribuna de Salamanca.",
-     "resumen": "",
-     "fecha": "2026-12-19T20:02:00+01:00",
-     "fecha_txt": "19 dic"
     }
    ]
   },
@@ -167,6 +167,14 @@
      "fuente": "La República",
      "resumen": "Sus creadores buscan alianzas para realizar pruebas de campo que validen su resistencia, durabilidad y rendimiento ante crecidas severas, antes de confirmar su utilidad en infraestructuras fluviales.",
      "fecha": "2026-12-23T10:02:00+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Noticias de medio ambiente desde 2004",
+     "url": "https://www.ecoticias.com/cambio-climatico/reconstruccion-dana-valencia-negacionismo-cambio-climatico",
+     "fuente": "Ecoticias",
+     "resumen": "La reconstrucción tras la dana del 29 de octubre de 2024 abre debate sobre la seguridad de los colegios y la capacidad de los puentes ante futuras riadas.",
+     "fecha": "2026-12-23T08:22:00+01:00",
      "fecha_txt": "23 dic"
     },
     {
@@ -208,14 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-21T19:15:00+01:00",
      "fecha_txt": "21 dic"
-    },
-    {
-     "titulo": "🌊 Las impactantes imágenes del Aquarium Finisterrae de A Coruña inundado por la borrasca Diane\n\n👉 Según ha informado el Ayuntamiento de A Coruña, el centro ha sufrido daños materiales y permanecerá cerrado al público hasta nuevo aviso.\n\n🎥 Europa Press\n\n#ACoruña #Galicia #BorrascaDiane #AquariumFinisterrae #Temporal",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQelgzTms1VngxOVFaNGhIX0lVdjBsWllqOE1MeExqSHFUekxyd0NqdjAzc2MzYThmMUFDdWJXRW45WVJ2bHIxYnc2UmdCdFdDenBFNW1kZ1dXbkRJXzIyN1RZNGVxaVByTXRFNXpQMEp6SkZlZ3YwS3J6OG1ZYmdFXzZ3WHQtVGhSeUhUZGxjUTgtbTQwQ1MzUFQ4emVNSjNGTC1qOXlpcDBVUUZWZVVwM0VRTVEzSm52WVkwVkdrdDRKODdzazA4MDVHcGVwT1cwUnpEc0NZQUJDWVlPNDlyZ3lYd28zdTdkVGc?oc=5",
-     "fuente": "Facebook",
-     "resumen": "",
-     "fecha": "2026-12-21T08:30:49+01:00",
-     "fecha_txt": "21 dic"
     }
    ]
   },
@@ -225,12 +225,52 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
+     "fuente": "20 minutos on MSN",
+     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
+     "fecha": "2026-12-20T21:00:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2HSAboBQVVfeXFMT3JJMlFWT0Zfc0VBTkc5c19SdHo4ZnFZUlBPd2N2cTNLbFlSdXdxRlhvVFY1VXVTNkVMc0JuZGdXdHpnOGlDNGlERm0tQ3p6UFdrSzk5TUtBdHVaRDVhTjJsUW9Wb2wtXzdVY1B6R2VqX2VjalNYNmF5LTY0QTBqak11VW9HYS1qSUVFbExzSU9Tc2JnUTFSRG1JM0Z2cjl3MW5IZGk3akpCb0dSSy0xOW5SRDBRWjdmZWpB?oc=5",
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2026-12-19T12:13:15+01:00",
      "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "Nigeria sufre el segundo apagón nacional en esta semana tras colapsar su red eléctrica",
+     "url": "https://www.abc.com.py/internacionales/2026/12/17/nigeria-sufre-el-segundo-apagon-nacional-en-esta-semana-tras-colapsar-su-red-electrica/",
+     "fuente": "ABC Color",
+     "resumen": "Nairobi, 17 dic (EFE).- Nigeria, una de las principales economías de África, sufrió este jueves el segundo apagón esta semana en todo el país debido al colapso de su red eléctrica, según muestra la pá ...",
+     "fecha": "2026-12-17T13:25:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Nigeria sufre un apagón en todo el país tras el colapso de su red eléctrica",
+     "url": "https://www.ultimahora.es/noticias/internacional/2026/12/17/2771737/nigeria-sufre-apagon-todo-pais-tras-colapso-red-electrica.html",
+     "fuente": "Última Hora",
+     "resumen": "El restablecimiento del suministro en una de las principales economías africanas «comenzó de inmediato» tras la «rápida activación» de las medidas de respuesta ...",
+     "fecha": "2026-12-17T04:07:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
+     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
+     "fuente": "Vozpópuli",
+     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
+     "fecha": "2026-12-16T20:45:00+01:00",
+     "fecha_txt": "16 dic"
     },
     {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
@@ -241,52 +281,12 @@
      "fecha_txt": "16 dic"
     },
     {
-     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-14T09:00:00+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Reforzar la red eléctrica europea contra los apagones costaría hasta 2.500 millones al año, según un estudio",
-     "url": "https://www.estrelladigital.es/sociedad/riesgo-apagones-europa-red-electrica-renovables-estudio-joule-2500-millones/20261209173000454828.html",
-     "fuente": "Estrella Digital",
-     "resumen": "Un equipo de investigadores alemanes ha simulado más de mil millones de averías en la red eléctrica europea para ver cómo cambia el riesgo de apagón a ...",
-     "fecha": "2026-12-09T10:30:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
-     "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGcyOEJ3Smh2blBpM3B4SXJoUU1XWGEyVkZ4Mkt0Xzc5UlBFcENGakllMEVCbjJuaG43bzVXTUhGYlE1Vko5eGFuRzA2ZjRTQWV1N2lVZ081UjhIRUpjeHN1b01lSDFIM0hXNzhadlpvak96VFNFZ1Qyd1JJT09WWUVjeVJXMnE1SmpDVHJVVTRjSTdWVjd2c0RiLWgtNUdxNFZLWVptR2FMRUZzLVZBS2t0TVh0OXh5Uk9FekE4QTh4YzdOdzFWRk11YnNhbHJIQXd4S3RqdV91TURLTHl1VlVnSzRhRFNwMFZCWlFqTmZwbU9pQkE?oc=5",
-     "fuente": "notiecuador",
-     "resumen": "",
-     "fecha": "2026-12-04T17:01:26+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-03T09:00:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
-     "fuente": "Preferente.com",
-     "resumen": "",
-     "fecha": "2026-12-01T09:00:00+01:00",
-     "fecha_txt": "1 dic"
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
+     "fecha_txt": "16 dic"
     }
    ]
   }
