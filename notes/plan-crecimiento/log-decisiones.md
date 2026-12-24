@@ -125,3 +125,5 @@
 | 2026-12-22 | mejor chimenea de bioetanol interior | comparativa | encolado | unico ejecutable con tema nuevo; _entrada.json mejor-chimenea-bioetanol-interior-2026 (1055 pal, 3 fuentes); score 30,4 <55 |
 | 2026-12-23 | qué hacer si se va la luz con niños | guia | propuesto | top 40,5 pero duplicado: bebes-ninos-emergencia-checklist-edades (1059 pal servidas), revamp no pasa gate <=800 |
 | 2026-12-23 | cómo secar ropa sin secadora ni calefacción | guia | encolado | _entrada.json secar-ropa-sin-secadora-ni-calefaccion (1200 pal, 4 fuentes, 7 links internos); score 20,2 <55, unico ejecutable con tema nuevo |
+| 2026-12-24 | Terminar fichas de producto pendientes | asins | propuesto | top score 40,0 pero no ejecutable: 12 items de data/kits.json sin /dp/; pasa a la cola de buscador, sin ASIN inventado |
+| 2026-12-24 | aislar ventanas sin obra | guia | encolado | _entrada.json aislar-ventanas-puertas-sin-obra-invierno (1284 pal, 3 fuentes, 7 links internos); tema nuevo porque los 2 ejecutables del briefing son duplicados |
