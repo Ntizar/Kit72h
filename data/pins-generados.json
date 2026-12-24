@@ -1,8 +1,8 @@
 {
   "meta": {
-    "ultima_generacion": "2026-12-21",
-    "total": 100,
-    "png_total": 100
+    "ultima_generacion": "2026-12-24",
+    "total": 102,
+    "png_total": 102
   },
   "pins": [
     {
@@ -904,6 +904,24 @@
       "emoji": "📖",
       "pin": "pin-blog-que-llevar-en-el-coche-si-nieva.html",
       "png": "png/pin-blog-que-llevar-en-el-coche-si-nieva.png"
+    },
+    {
+      "slug": "pin-blog-secar-ropa-sin-secadora-ni-calefaccion",
+      "tipo": "blog",
+      "titulo": "Cómo secar la ropa sin secadora ni calefacción: 6 métodos que funcionan",
+      "url": "https://kit72h.com/blog/secar-ropa-sin-secadora-ni-calefaccion/",
+      "emoji": "📖",
+      "pin": "pin-blog-secar-ropa-sin-secadora-ni-calefaccion.html",
+      "png": "png/pin-blog-secar-ropa-sin-secadora-ni-calefaccion.png"
+    },
+    {
+      "slug": "pin-blog-mejor-chimenea-bioetanol-interior-2026",
+      "tipo": "blog",
+      "titulo": "Mejor chimenea de bioetanol para interior: tipos, calor real y seguridad (2026)",
+      "url": "https://kit72h.com/blog/mejor-chimenea-bioetanol-interior-2026/",
+      "emoji": "📖",
+      "pin": "pin-blog-mejor-chimenea-bioetanol-interior-2026.html",
+      "png": "png/pin-blog-mejor-chimenea-bioetanol-interior-2026.png"
     }
   ]
 }
