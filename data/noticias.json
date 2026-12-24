@@ -1,6 +1,6 @@
 {
  "meta": {
-  "actualizado": "2026-12-24T10:11:23+01:00",
+  "actualizado": "2026-12-24T13:11:27+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
   "aviso": ""
@@ -26,14 +26,6 @@
      "resumen": "",
      "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Hospital Escuela urge donantes de sangre O negativo para atender emergencias",
-     "url": "https://www.hondudiario.com/2026/12/22/hospital-escuela-urge-donantes-de-sangre-o-negativo-para-atender-emergencias/",
-     "fuente": "Hondudiario",
-     "resumen": "*** El centro asistencial no cuenta con reservas de sangre O negativo y solicita donantes para atender cirugías y posibles emergencias. El portavoz del Hospital Escuela, Miguel Osorio, hizo un llamado ...",
-     "fecha": "2026-12-22T08:00:00+01:00",
-     "fecha_txt": "22 dic"
     },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
@@ -74,6 +66,14 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
+    },
+    {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -82,6 +82,22 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "El riesgo de incendio forestal será alto en 28 municipios asturianos este viernes",
+     "url": "https://www.msn.com/es-es/eltiempo/eventos-meteorol%C3%B3gicos-extremos/el-riesgo-de-incendio-forestal-ser%C3%A1-alto-en-28-municipios-asturianos-este-viernes/ar-AA2kg8dJ",
+     "fuente": "Europa Press on MSN",
+     "resumen": "OVIEDO, 24 (EUROPA PRESS) El índice de riesgo de incendio forestal será 'alto' en 28 municipios asturianos este viernes, 25 de diciembre. En el resto del territorio el riesgo será 'moderado' o 'bajo'.",
+     "fecha": "2026-12-24T04:45:41+01:00",
+     "fecha_txt": "24 dic"
+    },
+    {
+     "titulo": "Andalucía destina más de 40 millones de euros a recuperar los bosques privados y prevenir incendios forestales frente al cambio climático",
+     "url": "https://prensamercosur.org/2026/12/24/andalucia-destina-mas-de-40-millones-de-euros-a-recuperar-los-bosques-privados-y-prevenir-incendios-forestales-frente-al-cambio-climatico/",
+     "fuente": "prensamercosur",
+     "resumen": "Andalucía moviliza más de 40 millones de euros en ayudas para la gestión forestal sostenible, la recuperación de los bosques y la prevención de incendios. La Junta de Andalucía financiará actuaciones ...",
+     "fecha": "2026-12-24T04:09:00+01:00",
+     "fecha_txt": "24 dic"
+    },
     {
      "titulo": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORHZGdHIxQ3BXUVg1bE50TjJ0M21NYmJUVEVrWEJXT2tQTURQV3RhaG5IYkdhMjgyQ1pXVkl2XzY3TDhrT01Ba21DVDhtYmJueW9UdE82Qk9DVG9YQkpPUDZPZHViYjVMeE1GZk5IU3FqUE91YTNMZ3llMFRfS3lreU5fMjNkd9IBhgFBVV95cUxOajFOYkcxRTU1QWh3QTVZaTBScTdHNG90cHZRSzJpN3RLV3hDMnU4T2pNaU5zbHlmM1FGcFNCa1NOaWpQN2ljQ0dPOXpqdzU0elI3aVJVTUZ5QjN4WkFOYkI2TmNCU0k0NU5Cb19tbmNyTkhNX1FTeS1sM3NwVVRwVFF3dzJ0dw?oc=5",
@@ -115,36 +131,20 @@
      "fecha_txt": "22 dic"
     },
     {
+     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
+     "url": "https://www.europapress.es/temas/incendios-forestales/31/",
+     "fuente": "Europa Press",
+     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España. No te pierdas ninguna noticia relevante sobre incendios suscribiéndote a nuestro boletín informativo diario.",
+     "fecha": "2026-12-20T17:00:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
      "titulo": "Melilla, sin grandes incendios forestales en un año negro para España - El Faro de Melilla",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0o5SUVfbDZHXzNIR1NHZDVVRHJTVWh6QVNhVDJpSnFpSmFiZDRhNWhpWGJ6bGtYbnRDSWR4UHlsYi1hVWF0WlRnX2Nwb2JTbjVRRXR2WnBrcUZycXJiWjdDN2lXaDc5d3AxVHIxUjF0N1JDX1kzM2dVdXM5dE93UnlsWEdQcXh3VVJQdmwyQVpfeldYZXRwejJabWzSAaIBQVVfeXFMUE5ueGltRmNDc0dRcjlIbWs1WXJ0ckp5c0JrRUkxN21PZWhnVi04dVBKUXUwclZVcGxYb3BKbVJLZk94VVJFSGcxeUZBaDVoczV6d1F2RnBRZGlxdVNHREtuM3JMTi1wZEc5eHg3d2Q1V2dfUGVuTnVLaGRDblJ0TDAxLW5jUVA1dHp6LWRrWkV5YUVnSTRNU2FRWnN2RFI3dldn?oc=5",
      "fuente": "El Faro de Melilla",
      "resumen": "",
      "fecha": "2026-12-20T11:48:56+01:00",
      "fecha_txt": "20 dic"
-    },
-    {
-     "titulo": "Castilla y León lidera los grandes incendios en un año que deja 302.000 hectáreas calcinadas",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWl9sQ21fTzQ0X2tOQ29vX3ZiV3h3ZlltWnYxbWt6R1VrdEpvRVNGdF9VcFN3NTJpSXk2OU4tNW5UQURLOWJicnNjcGpWSUtoSmVWMENZLVBWZ1FLWHg2cm01NVdqNGd5TnlTdlczR1Rtek1EWWZ3UXJfcDNDZWhWSlpINkFONTlOSGk4TGJVNDdjQWItRkFVV0gyeE5EWEFPVFpRcEpqM1EwcGJkM0JIMlVKdHh3QkVteHN4RTJzYUdlSVQzaC1idzk5cnBEdG40aGVz?oc=5",
-     "fuente": "Tribuna de Soria.",
-     "resumen": "",
-     "fecha": "2026-12-19T20:02:00+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "Incendios en España 2026: 22 muertos y 302.131 hectáreas quemadas",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOekt3cWh5ZXJSRk9jUzB5ekptT09mU2NYLVZnLTZSZ2dkdUgybG1yTGh1YXU3NjBwa21GUjNHbjV6cVhkUFV1SFdTbDFqcWs5MHRlc1ZIT0VHcnFKdmFXeHVMbkd0ZnRtR2tUQmtHeXFha2R1eGlqOFVRX1dXc1F6eGRiaEVkWFVpcGFvTW03V2NleFpfYUVrQzBNN29JOHBramtyX01ILWo1bjVwYVF4RXdycVTSAboBQVVfeXFMTlMxVzhtQmpFNXhRSzh2U3E1bmhEazcxemdmZDJMd0dackZQNlZGUDlacGMzWi1GNmRPNy1mVlFfbTROTnBrT295b3hSaERQRWx1eEFWZGxCVFk1V3JRaHFzTHl6cVRCRHlCTnlfaFdMQ1lWMTA1VlI5cjBGdjN2eENLMVJaNTlyUjJPMm51Vnc1NFhVT25YNUt3MFpDZjVRc3QwWlVEZ0s1Vl9zeE9WdjAyazUtUlN0V1hR?oc=5",
-     "fuente": "CLM24",
-     "resumen": "",
-     "fecha": "2026-12-19T12:42:51+01:00",
-     "fecha_txt": "19 dic"
-    },
-    {
-     "titulo": "2026, el año en que el fuego desbordó España con 22 muertos y más de 300.000 ha quemadas",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZmdESzRtM3dqeFlYWkNQaDlhR1FlMzdsOEVocDV0dE9Rek9GSGs2eHJkTEVOMl9la2tTeW5HTFV2Q3JrYkotay1qUWNuZTl3aVhRVC1nNWFqNk9nNk5FYUFQN3h6Q095X2hhbXhDLWV6WUpXZW05Z0JodGRGSWxmQXo2b05FdjI4QUhBanZwMmF4RFlRQWVOaXZQWW13dUR6WGhSNkREWUFxeGpETHJ0QldNUEQ2YmFlQjJoWjVkdHRScGRVUDVyWC1peWxBaFpMOGhqRtIB7wFBVV95cUxOejg0c21sSE9zQzRnNUtRS1NaemhuMGs0SVl4VTJ5S1dDaTd6UFg3RE8xNVBKbGF0TnVBN3NWSXk1SWx4ODFQWVFrdVF5RXRvZ3h4RDltcHlqOWRzcVRRajlCSmQxTHhmYWlvcS1ORnFHWWgxVWN4cWdJTkI4Zm5EazBLcENwWS1oOUo0T0JpejRHczV2dTFGeVJabmg4VnFSQzQxTXZybmNiYmJBU3hnMDQ2TGlwQThXMmhpV1hUTUdvT0RCbHl3X01uM3JXbjlmSThBR3dtYXZTblJKNUFRZF9fN1pqQmRJMlBpUHo2WQ?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-19T09:46:00+01:00",
-     "fecha_txt": "19 dic"
     }
    ]
   },
@@ -153,6 +153,22 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "‼ La Sección de la Audiencia Provincial de Valencia ha acordado sobreseer las actuaciones por el fallecimiento de una vecina de Catarroja que figuraba entre las víctimas mortales de la DANA en la causa que instruye la jueza de Catarroja. La decisión supone que el cómputo de fallecidos reconocidos en el procedimiento judicial descienda de 234 a 233.\n\n📌 Lee la noticia al completo en el #LnkBio de la biografía 🔗\n\n👨‍⚖ Esto sucede después de que el tribunal haya concluido que no existe una relación de causalidad entre la muerte de esta mujer y las consecuencias de las inundaciones del 29 de octubre de 2024.\n\n#Dana #Víctimas #España #Valencia #Catarroja",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUGNvNFIzT2VCSHhrOUhQaEZKaVRoNU51S3NzTHBMemVsaTNuU2x6MWN6RjBwZ2JmV0ZYejV2dW16RU13Vm4wR0cyMElzM0x0Z1h1cVh3MEUxQkEtUm1xa2cxWVEtZUpDM1VXc01yQ1V0VGJFM2xnSU1nMTYzMWpuOElwUHlCY1VzVXg2d0dxbUhJZXJLSVlIb2ZQYkpwSGVrRThCUjI3SVNjYVBRSXhjOGNPVW42cEtTZzZuN0JXYTRfRTVrV3RWLWIxcTBRUC1uVmpSZGg0b0txZkw3XzJwNGhKMA?oc=5",
+     "fuente": "Facebook",
+     "resumen": "",
+     "fecha": "2026-12-24T11:15:32+01:00",
+     "fecha_txt": "24 dic"
+    },
+    {
+     "titulo": "Estas son las nuevas once zonas de riesgo de inundación en Catalunya y los municipios más afectados",
+     "url": "https://www.msn.com/es-es/noticias/other/estas-son-las-nuevas-once-zonas-de-riesgo-de-inundaci%C3%B3n-en-catalunya-y-los-municipios-m%C3%A1s-afectados/ar-AA2kfD5O",
+     "fuente": "El Nacional on MSN",
+     "resumen": "Cerca de un millón de catalanes viven ahora en áreas inundables, unas 300.000 más ...",
+     "fecha": "2026-12-24T01:46:16+01:00",
+     "fecha_txt": "24 dic"
+    },
     {
      "titulo": "Cataluña identifica 11 nuevos tramos con riesgo de inundación y eleva a casi un millón las personas expuestas según los nuevos mapas",
      "url": "https://www.ecoticias.com/medio-ambiente/riesgo-inundacion-cataluna-nuevos-mapas-aca",
@@ -178,6 +194,14 @@
      "fecha_txt": "23 dic"
     },
     {
+     "titulo": "Noticias de medio ambiente desde 2004",
+     "url": "https://www.ecoticias.com/cambio-climatico/reconstruccion-dana-valencia-negacionismo-cambio-climatico",
+     "fuente": "Ecoticias",
+     "resumen": "La reconstrucción tras la dana del 29 de octubre de 2024 abre debate sobre la seguridad de los colegios y la capacidad de los puentes ante futuras riadas.",
+     "fecha": "2026-12-23T08:22:00+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
      "url": "https://castellonplaza.com/castellonplaza/comunitat/los-ayuntamientos-de-la-dana-ya-tienen-aprobados-mas-de-1406-millones-en-obras-de-reconstruccion",
      "fuente": "Castellón Plaza",
@@ -192,30 +216,6 @@
      "resumen": "La Delegación del Gobierno de España en Castilla-La Mancha ha trasladado a la Secretaría General de Protección Civil sus propuestas para Medallas al Mérito en este 2026 ...",
      "fecha": "2026-12-23T03:23:00+01:00",
      "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Los planes hidrológicos 2028-2033 movilizarán 29.000 millones, 14.500 estatales, para inundaciones en Júcar y Segura",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObklIQ213aDdNY2RTQmxaNVMwSjUya29kanA3S29IZDctaHVBVTdjc0xpZUljUnBDSkF2clNNdHFYV2VQYnQ5RllVTDZZSGFtUlFtSmRjRmRnaTVHaTdBZUFRZHcyWmhkbm16Wmp4RlA2VXA3ODRkcDh5S1FiQzVzdXZ4VU9NczVuZ3JaU2YyMA?oc=5",
-     "fuente": "MONCLOA.COM",
-     "resumen": "",
-     "fecha": "2026-12-22T19:02:38+01:00",
-     "fecha_txt": "22 dic"
-    },
-    {
-     "titulo": "El expresidente valenciano que gobernaba durante graves inundaciones sufre una agresión",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYjZpNG1NbHAtTE1WOFgzWHJseWhfUEVQN24xXzdnY3Z5YU53Tl9JYUFZZ18wU19zcjVfUjd3VHl4U28xUFJsaGpyRG5Nc3NXWDBzU3ZwLUtXUVBRSXI2TEl6cHdQSUpEMXVpUzhFVnJOSjc0bTZUZFpwTzY4SHJpM1VoN1JTSWdHd3RWd2c4VURLRDVSU1E2Zy03WjJCQjNheGNxQlVjekVmMi1nVWZuUDkwd1RhNXI0Q3ZuMEVfdXlYWWtOOWF5cEJpNFVuVEVITU1ITTVjMNIB8gFBVV95cUxNdlhxb3lfa2JVZWMxMTI4WWU3ZDhaUGdKTVczTENXZmNSTzg0SVlGV2ZBWHgxZndvdHBaanY3VHBHaVNPWXdpaGptdFZ6R0pWY1RmRHRjUkVlRnlIQXVZRF9CdW5PRXhpa2RKaEkwbFVXa2RmOVZCXzI4OHVMc25yaDhFd1A3cDhhVVhQZHZOYi1ydTBsX1V5RnJmY2NsR1NlTjkwUlVMZmY3dnRLa2RQdFZxRG82cndpdFdCNjI3ckM5VnJhMV8wSUctWkR0TDJGcEw0dTYyME5ueks5OGllNjNtSUcxTjd6aEFwMjN4djI2UQ?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-21T19:15:00+01:00",
-     "fecha_txt": "21 dic"
-    },
-    {
-     "titulo": "🌊 Las impactantes imágenes del Aquarium Finisterrae de A Coruña inundado por la borrasca Diane\n\n👉 Según ha informado el Ayuntamiento de A Coruña, el centro ha sufrido daños materiales y permanecerá cerrado al público hasta nuevo aviso.\n\n🎥 Europa Press\n\n#ACoruña #Galicia #BorrascaDiane #AquariumFinisterrae #Temporal",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQelgzTms1VngxOVFaNGhIX0lVdjBsWllqOE1MeExqSHFUekxyd0NqdjAzc2MzYThmMUFDdWJXRW45WVJ2bHIxYnc2UmdCdFdDenBFNW1kZ1dXbkRJXzIyN1RZNGVxaVByTXRFNXpQMEp6SkZlZ3YwS3J6OG1ZYmdFXzZ3WHQtVGhSeUhUZGxjUTgtbTQwQ1MzUFQ4emVNSjNGTC1qOXlpcDBVUUZWZVVwM0VRTVEzSm52WVkwVkdrdDRKODdzazA4MDVHcGVwT1cwUnpEc0NZQUJDWVlPNDlyZ3lYd28zdTdkVGc?oc=5",
-     "fuente": "Facebook",
-     "resumen": "",
-     "fecha": "2026-12-21T08:30:49+01:00",
-     "fecha_txt": "21 dic"
     }
    ]
   },
@@ -225,12 +225,36 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "Los conflictos por el acceso a la red eléctrica amenazan con colapsar Competencia",
+     "url": "https://www.abc.es/economia/conflictos-acceso-red-electrica-amenazan-colapsar-competencia-20261224011038-nt.html",
+     "fuente": "ABC",
+     "resumen": "Las peticiones de capacidad de centros de datos y la suma de almacenamiento con renovables cada vez ganan más peso ...",
+     "fecha": "2026-12-23T17:00:00+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
      "titulo": "Así quiere Canarias evitar otro apagón general en La Palma: dos instalaciones clave",
      "url": "https://www.msn.com/es-es/noticias/otras/as%C3%AD-quiere-canarias-evitar-otro-apag%C3%B3n-general-en-la-palma-dos-instalaciones-clave/ar-AA2kcZ18",
      "fuente": "La Razón on MSN",
      "resumen": "El proyecto, previsto para este nuevo año, llega tras los varios cortes que han dejado sin luz a más 50.000 suministros ...",
      "fecha": "2026-12-23T10:00:00+01:00",
      "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
+     "fuente": "20 minutos on MSN",
+     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
+     "fecha": "2026-12-20T21:00:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "La sigilosa salida en Red Eléctrica tras el apagón: cae su jefe de programación de energía",
+     "url": "https://theobjective.com/economia/energia/",
+     "fuente": "THE OBJECTIVE",
+     "resumen": "Todas las noticias sobre Energía publicadas en THE OBJECTIVE. Información, novedades y última hora de hoy sobre toda la actualidad.",
+     "fecha": "2026-12-19T21:25:00+01:00",
+     "fecha_txt": "19 dic"
     },
     {
      "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
@@ -241,52 +265,28 @@
      "fecha_txt": "19 dic"
     },
     {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
+     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
+     "fuente": "Vozpópuli",
+     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
+     "fecha": "2026-12-16T20:45:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
      "fuente": "The Objective",
      "resumen": "",
      "fecha": "2026-12-16T05:25:00+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Sanidad prepara a España para otro gran apagón: censos de enfermos, baterías de emergencia y recetas en papel",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQYVVKMzBrc2Y4amJ3RVk2eUVpNG9vTEVZX2VtYWh5c1hTV3lOcEdPcGRmejNWaWFiZDNYQlN0dERmZlhsdmJQalJIU2RfTkdVMl9mdVpMUF9BZGdZWUNMamVxQ3JEeW94Sjc3RmxyQlhvb25JeG1yQlF4QkxnaTZTeEx2NU44bFRiWVVJVlVad0kyemg0cFlfUlUtejlPcm5BZm04R2pObUtmQzhPZUdtLU9OcDFvOC1HTHdxcE9rMV9acFBFVl83WjdzamYzUWRXR0dNczFDNnVjY0xrc0VFclhGRGZIZy1PYl9PbA?oc=5",
-     "fuente": "lavozdelsur.es",
-     "resumen": "",
-     "fecha": "2026-12-15T16:43:32+01:00",
-     "fecha_txt": "15 dic"
-    },
-    {
-     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-14T09:00:00+01:00",
-     "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
-     "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "Ciencia.-La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcGcyOEJ3Smh2blBpM3B4SXJoUU1XWGEyVkZ4Mkt0Xzc5UlBFcENGakllMEVCbjJuaG43bzVXTUhGYlE1Vko5eGFuRzA2ZjRTQWV1N2lVZ081UjhIRUpjeHN1b01lSDFIM0hXNzhadlpvak96VFNFZ1Qyd1JJT09WWUVjeVJXMnE1SmpDVHJVVTRjSTdWVjd2c0RiLWgtNUdxNFZLWVptR2FMRUZzLVZBS2t0TVh0OXh5Uk9FekE4QTh4YzdOdzFWRk11YnNhbHJIQXd4S3RqdV91TURLTHl1VlVnSzRhRFNwMFZCWlFqTmZwbU9pQkE?oc=5",
-     "fuente": "notiecuador",
-     "resumen": "",
-     "fecha": "2026-12-04T17:01:26+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-03T09:00:00+01:00",
-     "fecha_txt": "3 dic"
     }
    ]
   }
