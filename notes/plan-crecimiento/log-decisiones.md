@@ -127,3 +127,5 @@
 | 2026-12-23 | cómo secar ropa sin secadora ni calefacción | guia | encolado | _entrada.json secar-ropa-sin-secadora-ni-calefaccion (1200 pal, 4 fuentes, 7 links internos); score 20,2 <55, unico ejecutable con tema nuevo |
 | 2026-12-24 | Terminar fichas de producto pendientes | asins | propuesto | top score 40,0 pero no ejecutable: 12 items de data/kits.json sin /dp/; pasa a la cola de buscador, sin ASIN inventado |
 | 2026-12-24 | aislar ventanas sin obra | guia | encolado | _entrada.json aislar-ventanas-puertas-sin-obra-invierno (1284 pal, 3 fuentes, 7 links internos); tema nuevo porque los 2 ejecutables del briefing son duplicados |
+| 2026-12-25 | agua-caliente-sin-electricidad-invierno | guia | encolado | _entrada.json agua-caliente-sin-electricidad-invierno (1383 palabras, 3 fuentes oficiales, 8 internos, 3 afiliados tag=kit72h-21); briefing sin ejecutable >=55  |
+| 2026-12-25 | asins-pendientes | asins | propuesto | top score 40,0 no ejecutable: 12 items de data/kits.json sin /dp/; va a la cola de buscador |
