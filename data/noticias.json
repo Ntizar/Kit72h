@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-25T16:10:52+01:00",
+  "actualizado": "2026-12-25T19:10:48+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/inundaciones España: HTTPError"
+  "aviso": "incendios/google/incendios hectáreas quemadas España: HTTPError"
  },
  "temas": [
   {
@@ -12,11 +12,27 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
+     "titulo": "Suiza insta a la población a mantener reservas de efectivo para emergencias ante el creciente riesgo de ciberataques",
+     "url": "https://www.bernama.com/es/otras.php?id=2651756",
+     "fuente": "BERNAMA",
+     "resumen": "Los bancos están obligados a mantener sistemas contables seguros e independientes, así como copias de seguridad cifradas; además, los depósitos cuentan con protección legal hasta un límite de 100.000 ...",
+     "fecha": "2026-12-24T22:25:00+01:00",
+     "fecha_txt": "24 dic"
+    },
+    {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
      "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
      "fuente": "Negocios TV",
      "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
      "fecha": "2026-12-24T10:23:00+01:00",
+     "fecha_txt": "24 dic"
+    },
+    {
+     "titulo": "Desde Taiwán hasta Canadá, los gobiernos instan a los hogares a abastecerse de alimentos, agua y dinero en efectivo",
+     "url": "https://nuevospapeles.com/nota/desde-taiwan-hasta-canada-los-gobiernos-instan-a-los-hogares-a-abastecerse-de-alimentos-agua-y-dinero-en-efectivo/",
+     "fuente": "Nuevos Papeles",
+     "resumen": "Canadá y Nueva Zelanda emitieron nuevas recomendaciones sobre ciberataques en diciembre. Como consecuencia, algunas sucursales bancarias canadienses se quedaron sin efectivo. Por The Intellectaulist T ...",
+     "fecha": "2026-12-24T02:03:00+01:00",
      "fecha_txt": "24 dic"
     },
     {
@@ -58,22 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-16T09:15:49+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Mejor kit de emergencia para casa: guía de compra",
-     "url": "https://www.elpespunte.es/recomendaciones/mejor-kit-emergencia-casa-guia-compra/20261211164536167767.html",
-     "fuente": "El Pespunte",
-     "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
-     "fecha": "2026-12-11T09:45:00+01:00",
-     "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T17:46:45+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -83,11 +83,11 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "22 muertos y 300.000 hectáreas quemadas y los ecologistas temen retrocesos que golpearían a Canarias",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TRkhxWGI3TUt1WEhJeFVTMXFVM0NqOE9kRDFpc0dua1UwWWUxZmRKYkFJWmNXZ0xfZzJVZ29tOGVYVjRMODBtWkFSeDNfcE5UNjFpSDN4WmhWUmdLajE2blVXdDdYS0hTQkdmY19xckRETkxrTnc?oc=5",
-     "fuente": "Canarias en Pleno",
+     "titulo": "Empresa española desarrolla un sistema que utiliza 40 torres de agua regenerada para proteger bosques y urbanizaciones de los incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYngxTGhTSm1fYzRQTm12Y1J1czNUMDBUbkw2bG9sSkhFakNBX1RVU3Y4NjAzRFBRTG9Rc0VEZnpFWWllOVhtcEhRZHp3UDhDNmxGS1RaRU5Vb2VBRVJCMW55VDA0MnJFTVMxRkZLcXBSS3hvWXc?oc=5",
+     "fuente": "EcoInventos",
      "resumen": "",
-     "fecha": "2026-12-25T14:17:38+01:00",
+     "fecha": "2026-12-25T18:52:06+01:00",
      "fecha_txt": "25 dic"
     },
     {
@@ -107,11 +107,27 @@
      "fecha_txt": "25 dic"
     },
     {
-     "titulo": "España concentra el 42,8% de las hectáreas quemadas en la UE",
+     "titulo": "España concentra el 42,8% de toda la superficie quemada en la UE durante 2026",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVGZ0MFJLdzlkN2pLZFhmbV9WRXZSd3VyNWw2V3ctSFhxdE1IMlRheVFDMEpGZ1ZEeWN2LVNDbFMwWHdTTERtTmEyWkFvSl9FQXJhSEtvN09QZ2Y1WHFVUjk4NElsQWpFeTMtOWRFY3c5cnlvUkZ2eEhmZGxwUzk2TUNjXy1GSXo1Z3c?oc=5",
      "fuente": "Noticias Bierzo",
      "resumen": "",
      "fecha": "2026-12-25T12:00:34+01:00",
+     "fecha_txt": "25 dic"
+    },
+    {
+     "titulo": "Sucesos.- Extinguido el incendio en Osuna que se salda con ocho personas evacuadas, una de ellas muy grave",
+     "url": "https://www.msn.com/es-es/noticias/otras/sucesos-extinguido-el-incendio-en-osuna-que-se-salda-con-ocho-personas-evacuadas-una-de-ellas-muy-grave/ar-AA2kkJgu",
+     "fuente": "Europa Press on MSN",
+     "resumen": "SEVILLA, 25 (EUROPA PRESS) El incendio declarado en la mañana de este 25 de diciembre en el bloque 6 de la barriada Andalucía del municipio hispalense de Osuna que ha obligado a evacuar las quince viv ...",
+     "fecha": "2026-12-25T08:54:04+01:00",
+     "fecha_txt": "25 dic"
+    },
+    {
+     "titulo": "Un incendio con ocho personas afectadas obliga a desalojar un edificio en Osuna",
+     "url": "https://www.aionsur.com/un-incendio-con-ocho-personas-afectadas-obliga-a-desalojar-un-edificio-en-osuna/",
+     "fuente": "AION SUR",
+     "resumen": "Bomberos del Consorcio Provincial han extinguido el incendio declarado en la mañana de este viernes, día de Navidad, en una vivienda del bloque 6 de la barriada Andalucía de Osuna. El fuego ha obligad ...",
+     "fecha": "2026-12-25T06:17:00+01:00",
      "fecha_txt": "25 dic"
     },
     {
@@ -123,28 +139,12 @@
      "fecha_txt": "25 dic"
     },
     {
-     "titulo": "Los incendios forestales de 2026 queman menos hectáreas que en 2025, pero alcanzan muchas más viviendas, según los registradores",
-     "url": "https://www.ecoticias.com/medio-ambiente/incendios-forestales-espana-2026-viviendas-riesgo",
-     "fuente": "Ecoticias",
-     "resumen": "Los incendios forestales en España afectan a más viviendas durante 2026. Un visor permite consultar los riesgos de incendio e inundación de cada finca.",
-     "fecha": "2026-12-25T03:21:00+01:00",
+     "titulo": "España acumula 302.131 hectáreas quemadas en 2026",
+     "url": "https://www.galiciapress.es/articulo/ultima-hora/2026-12-25/6145412-espana-acumula-302131-hectareas-quemadas-2026",
+     "fuente": "Galiciapress",
+     "resumen": "El país concentra el 42,8% de la superficie calcinada en la Unión Europea hasta el 16 de diciembre, según EFFIS, mientras expertos vinculan el aumento del riesgo al calor, el abandono rural ...",
+     "fecha": "2026-12-25T04:49:00+01:00",
      "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "Los incendios arrasan Castilla y León en 2026: 74.000 hectáreas quemadas y un récord histórico",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZEJ1M0RoZkdRUXZOUTZkZ0pZUGxJVUhEb3BlZjk4WWRnQVNpc0FZbDJfUm1tVVFfMDVISEN3eGhBdG4yMXF1UUJIS3pNNU9pM3V0TXlzUG9tMEN0a210WVJDV2RCd1dhWlA4SWNsc1B0NTJKdHFXNC1NNzZ5b0JySm5yQVMtbF9QNTJfaC1mdVd0UllYWllBc2FYQS1teUdBWHVhdDVMR0g2TDZaRmNoTWRGaUR4bi10RVZvalZWblFoMEh6S2Fwa0dhaFRyLUtaSV8tOGE0c2xVZw?oc=5",
-     "fuente": "Tribuna de Salamanca.",
-     "resumen": "",
-     "fecha": "2026-12-24T22:27:22+01:00",
-     "fecha_txt": "24 dic"
-    },
-    {
-     "titulo": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORHZGdHIxQ3BXUVg1bE50TjJ0M21NYmJUVEVrWEJXT2tQTURQV3RhaG5IYkdhMjgyQ1pXVkl2XzY3TDhrT01Ba21DVDhtYmJueW9UdE82Qk9DVG9YQkpPUDZPZHViYjVMeE1GZk5IU3FqUE91YTNMZ3llMFRfS3lreU5fMjNkd9IBhgFBVV95cUxOajFOYkcxRTU1QWh3QTVZaTBScTdHNG90cHZRSzJpN3RLV3hDMnU4T2pNaU5zbHlmM1FGcFNCa1NOaWpQN2ljQ0dPOXpqdzU0elI3aVJVTUZ5QjN4WkFOYkI2TmNCU0k0NU5Cb19tbmNyTkhNX1FTeS1sM3NwVVRwVFF3dzJ0dw?oc=5",
-     "fuente": "El Mundo",
-     "resumen": "",
-     "fecha": "2026-12-23T22:34:20+01:00",
-     "fecha_txt": "23 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "Investigadores de Tecnun-Universidad de Navarra crean un modelo de IA que predice el impacto económico de inundaciones",
+     "url": "https://www.msn.com/es-es/noticias/otras/investigadores-de-tecnun-universidad-de-navarra-crean-un-modelo-de-ia-que-predice-el-impacto-econ%C3%B3mico-de-inundaciones/ar-AA2kkfI0",
+     "fuente": "Europa Press on MSN",
+     "resumen": "PAMPLONA, 25 (EUROPA PRESS) Investigadores de Tecnun-Universidad de Navarra han desarrollado un modelo de inteligencia artificial (IA) capaz de clasificar la magnitud de las pérdidas económicas asegur ...",
+     "fecha": "2026-12-25T09:56:50+01:00",
+     "fecha_txt": "25 dic"
+    },
     {
      "titulo": "Ni motores ni electricidad: el invento español que usa la fuerza del agua para prevenir el colapso de puentes en inundaciones",
      "url": "https://larepublica.pe/mundo/2026/12/23/ni-motores-ni-electricidad-el-invento-espanol-que-usa-la-fuerza-del-agua-para-prevenir-el-colapso-de-puentes-en-inundaciones-2030049",
@@ -178,6 +186,14 @@
      "fecha_txt": "23 dic"
     },
     {
+     "titulo": "Los planes hidrológicos 2028-2033 movilizarán 29.000 millones, 14.500 estatales, para inundaciones en Júcar y Segura",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObklIQ213aDdNY2RTQmxaNVMwSjUya29kanA3S29IZDctaHVBVTdjc0xpZUljUnBDSkF2clNNdHFYV2VQYnQ5RllVTDZZSGFtUlFtSmRjRmRnaTVHaTdBZUFRZHcyWmhkbm16Wmp4RlA2VXA3ODRkcDh5S1FiQzVzdXZ4VU9NczVuZ3JaU2YyMA?oc=5",
+     "fuente": "MONCLOA.COM",
+     "resumen": "",
+     "fecha": "2026-12-22T19:02:38+01:00",
+     "fecha_txt": "22 dic"
+    },
+    {
      "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
      "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
      "fuente": "Motor16",
@@ -195,19 +211,11 @@
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://www.laregion.es/provincia/espana-portugal-blindan-rios-inundaciones-modelo-pionero_1_20261217-4535435.html",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
      "fuente": "La Región",
-     "resumen": "La cooperación transfronteriza entre España y Portugal ha consolidado en las cuencas internacionales de los ríos Miño y Limia un modelo de gestión anticipada frente a inundaciones y sequías que aspira ...",
-     "fecha": "2026-12-17T05:27:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
-     "fuente": "Antena 3 Noticias",
      "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
+     "fecha": "2026-12-17T13:28:00+01:00",
+     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -217,11 +225,51 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "Los conflictos por el acceso a la red eléctrica amenazan con colapsar Competencia",
+     "url": "https://www.abc.es/economia/conflictos-acceso-red-electrica-amenazan-colapsar-competencia-20261224011038-nt.html",
+     "fuente": "ABC",
+     "resumen": "Las peticiones de capacidad de centros de datos y la suma de almacenamiento con renovables cada vez ganan más peso ...",
+     "fecha": "2026-12-23T17:09:00+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
+     "fuente": "20 minutos on MSN",
+     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
+     "fecha": "2026-12-20T21:00:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
+     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
+     "fuente": "Vozpópuli",
+     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
+     "fecha": "2026-12-16T20:45:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
      "fuente": "The Objective",
      "resumen": "",
      "fecha": "2026-12-16T09:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
      "fecha_txt": "16 dic"
     },
     {
@@ -239,46 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-09T09:00:00+01:00",
      "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCdmtDb1FSaWxJUFV2T3pGSDNIZk9GQTE5ZWVubHRoRmc5WFpGVThLNktia1ZKbzRlajFNMVZhU2RfZVRlUE5QQWI0NkFXUHdyRzhIS1NaOVV2ajFFX0FmVGNrYnNNb3BxWUpCeXZHOG81N1YteEh2RVJqWXRESC1vR1E4WG4yajVBNy1iTkI4ck5YcVRnY1lDWmV5YjdkZzg00gGoAUFVX3lxTFBlWnFsVDNXYkxiZmVGTG5RbDBkWUZ1YlYwMTdfV1d3eEdWQzVKMkN1NWR4SzJLX2Q1Vkw4eUhUZHczYjgzSlNOUlFuTjNEWS1LTmxxdGVsYVV0N2ZhVFNlSGkwNWpkSG1uQkZGT1FBYXJFSjhDOUgtbktkaDNFTzhseGhaZ29OZjlwNEhmSWpqUGZMU1dqY244bUFxSzF2YnVpWnAzUmhqSA?oc=5",
-     "fuente": "NotiPress",
-     "resumen": "",
-     "fecha": "2026-12-07T22:15:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-04T09:00:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-03T09:00:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
-     "fuente": "Preferente.com",
-     "resumen": "",
-     "fecha": "2026-12-01T09:00:00+01:00",
-     "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
-     "fuente": "Economía 3",
-     "resumen": "",
-     "fecha": "2026-11-28T09:00:00+01:00",
-     "fecha_txt": "28 nov"
     }
    ]
   }
