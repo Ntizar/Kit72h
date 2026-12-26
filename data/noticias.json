@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-26T01:10:52+01:00",
+  "actualizado": "2026-12-26T04:10:54+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/reservas de emergencia población: HTTPError; incendios/google/incendio forestal España: HTTPError; incendios/google/incendio activo evacuados: HTTPError; inundaciones/google/inundaciones España: HTTPError"
+  "aviso": "apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -44,6 +44,14 @@
      "fecha_txt": "19 dic"
     },
     {
+     "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
+     "fuente": "Chic Magazine",
+     "resumen": "",
+     "fecha": "2026-12-17T19:10:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
      "fuente": "El Economista",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-07T17:46:45+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -89,6 +89,22 @@
      "resumen": "",
      "fecha": "2026-12-26T01:00:00+01:00",
      "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "Tres heridos graves y un edificio evacuado en el incendio de una casa en Sevilla en la mañana de Navidad",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGwxUktfXy1sUFdaQUR3SElzakpacDJsVm5YZ1I3MUFLaDRZSk5pNkZEeTVEdG44Z0E1NTFQcXMtMUVPWjNNSU9mc0x2V01fbHhXdElFdlEwWklXVENxVFpqRlNieU11UF9vVTNaNjRUT0U2Q1p6cXVRYUJ5R0ZKdnV4Ulh4WVZiQlNkOFg3S2l2Y09LSnlXWVNORVJ4R1N20gGmAUFVX3lxTE9sUHJxUU42TE4zVVg5T3A4UU9tZnZnbzBXS2h4WEJlM3RIZ3JVSUpTVXZFN183UmtDVG95cjAyVDB6cS1FMm9TRlp4WEl6UHFzTlY0dWM0MmhWMXRiUVR2bVdLcmtLTGNnT2JadFEtVVB1NU9GMi1Za2x0aHd2QXFYTDczV2lTT0hUVkVzR1N3LTNlNnYxRUN3RlR2MzJDZUlsOXRpZkE?oc=5",
+     "fuente": "Levante-EMV",
+     "resumen": "",
+     "fecha": "2026-12-25T19:39:32+01:00",
+     "fecha_txt": "25 dic"
+    },
+    {
+     "titulo": "Empresa española desarrolla un sistema que utiliza 40 torres de agua regenerada para proteger bosques y urbanizaciones de los incendios forestales",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYngxTGhTSm1fYzRQTm12Y1J1czNUMDBUbkw2bG9sSkhFakNBX1RVU3Y4NjAzRFBRTG9Rc0VEZnpFWWllOVhtcEhRZHp3UDhDNmxGS1RaRU5Vb2VBRVJCMW55VDA0MnJFTVMxRkZLcXBSS3hvWXc?oc=5",
+     "fuente": "EcoInventos",
+     "resumen": "",
+     "fecha": "2026-12-25T18:52:06+01:00",
+     "fecha_txt": "25 dic"
     },
     {
      "titulo": "22 muertos y 300.000 hectáreas quemadas y los ecologistas temen retrocesos que golpearían a Canarias",
@@ -129,22 +145,6 @@
      "resumen": "Los incendios forestales de 2026 quemaron menos hectáreas que los de 2025, pero afectaron a más fincas y viviendas, según advierte el Colegio de ...",
      "fecha": "2026-12-25T05:17:00+01:00",
      "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "España acumula 302.131 hectáreas quemadas en 2026",
-     "url": "https://www.galiciapress.es/articulo/ultima-hora/2026-12-25/6145412-espana-acumula-302131-hectareas-quemadas-2026",
-     "fuente": "Galiciapress",
-     "resumen": "El país concentra el 42,8% de la superficie calcinada en la Unión Europea hasta el 16 de diciembre, según EFFIS, mientras expertos vinculan el aumento del riesgo al calor, el abandono rural ...",
-     "fecha": "2026-12-25T04:49:00+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "Los ecologistas cierran un 2026 marcado por los incendios y alertan de retrocesos medioambientales con PP y Vox",
-     "url": "https://www.elboletin.com/los-ecologistas-cierran-un-2026-marcado-por-los-incendios-y-alertan-de-retrocesos-medioambientales-con-pp-y-vox/",
-     "fuente": "EL BOLETÍN",
-     "resumen": "Los ecologistas cierran un 2026 marcado por los incendios y demandan acciones efectivas ante la emergencia climática en España.",
-     "fecha": "2026-12-25T03:54:00+01:00",
-     "fecha_txt": "25 dic"
     }
    ]
   },
@@ -153,38 +153,6 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
-    {
-     "titulo": "Investigadores de Tecnun-Universidad de Navarra crean un modelo de IA que predice el impacto económico de inundaciones",
-     "url": "https://www.msn.com/es-es/noticias/otras/investigadores-de-tecnun-universidad-de-navarra-crean-un-modelo-de-ia-que-predice-el-impacto-econ%C3%B3mico-de-inundaciones/ar-AA2kkfI0",
-     "fuente": "Europa Press on MSN",
-     "resumen": "PAMPLONA, 25 (EUROPA PRESS) Investigadores de Tecnun-Universidad de Navarra han desarrollado un modelo de inteligencia artificial (IA) capaz de clasificar la magnitud de las pérdidas económicas asegur ...",
-     "fecha": "2026-12-25T09:56:50+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "La Fiscalía pide sumar una nueva víctima a la causa DANA ante el juzgado de Catarroja",
-     "url": "https://www.msn.com/es-es/noticias/otras/la-fiscal%C3%ADa-pide-sumar-una-nueva-v%C3%ADctima-a-la-causa-dana-ante-el-juzgado-de-catarroja/ar-AA2kk6rw",
-     "fuente": "MONCLOA.COM on MSN",
-     "resumen": "La Fiscalía pide al juzgado de Catarroja sumar al recuento de víctimas de la DANA a un vecino de Alginet de 91 años muerto en 2024. La entrada La Fiscalía pide sumar una nueva víctima a la causa DANA ...",
-     "fecha": "2026-12-25T05:52:00+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "La Fiscalía pide incluir a un anciano fallecido por parada cardiaca en la lista de víctimas de la dana",
-     "url": "https://www.lne.es/espana/2026/12/25/fiscalia-pide-incluir-anciano-fallecido-137824162.html",
-     "fuente": "La Nueva España",
-     "resumen": "El Ministerio Público considera que la entrada de agua en su vivienda y el estrés agudo sufrido durante la tarde del 29 de octubre de 2024 pudieron desencadenar el fallecimiento ...",
-     "fecha": "2026-12-25T04:09:00+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "Noticias de medio ambiente desde 2004",
-     "url": "https://www.ecoticias.com/cambio-climatico/reconstruccion-dana-valencia-negacionismo-cambio-climatico",
-     "fuente": "Ecoticias",
-     "resumen": "La reconstrucción tras la dana del 29 de octubre de 2024 abre debate sobre la seguridad de los colegios y la capacidad de los puentes ante futuras riadas.",
-     "fecha": "2026-12-23T08:22:00+01:00",
-     "fecha_txt": "23 dic"
-    },
     {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
      "url": "https://castellonplaza.com/castellonplaza/comunitat/los-ayuntamientos-de-la-dana-ya-tienen-aprobados-mas-de-1406-millones-en-obras-de-reconstruccion",
@@ -202,12 +170,12 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "\"Paiporta inundada\": nuevos 'whatsapps' de alcaldes acreditan graves inundaciones de la dana una hora antes del Es-Alert",
-     "url": "https://www.msn.com/es-es/noticias/other/paiporta-inundada-nuevos-whatsapps-de-alcaldes-acreditan-graves-inundaciones-de-la-dana-una-hora-antes-del-es-alert/ar-AA2k8MOI",
-     "fuente": "eldiario.es on MSN",
-     "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
-     "fecha": "2026-12-22T22:30:00+01:00",
-     "fecha_txt": "22 dic"
+     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
+     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
+     "fuente": "Motor16",
+     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
+     "fecha": "2026-12-21T04:20:00+01:00",
+     "fecha_txt": "21 dic"
     },
     {
      "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
@@ -216,6 +184,38 @@
      "resumen": "La borrasca Diane mantiene en alerta roja a comunidades del norte de España por fenómenos costeros, con olas de hasta 12 metros y vientos sobre 100 km/h. Emergencias reportan un desaparecido y un heri ...",
      "fecha": "2026-12-20T09:21:00+01:00",
      "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-17T13:28:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemtwYkpBMFVxWm1ucUJoQm84VFpkRmtpbVctZVFNVXZFcnNDUE9tUVRieGNycDgzN1N3LVdPSXRRdGhFeWl4WXlVMHo2QVFPZGtFTDBodE13TDJIeHhfTmNJWGlFeXFjMXlnOUowcmdTd2dnUjRfNXZaN2pPdmtpb0hxbV91OHRxQkdrYTBpNGctM0pCenhxWU1Lc1pONGZ0b2xWaWxrWXhhRlFHYjVSRjJjR3hyVTh3Q3hYV0hYa2ZiMEFpdWlGbTJ5SENkY1FSS2ttdERPWdIB8gFBVV95cUxQOGtVSEVxcGpSelFJV0l2MjlQMmV2NlE3UW1IRE1nOWVydThBUHVyQ1RJNzFNRlYxYllQSUhLWnNZcDBaQVh4a1kxQnpiMEphN3ZWbFpiR25qT0huSkxFbnMxQnYzaVhuN1JWNXNYZ3hQOFVJUUNxWGdxQVkySnc1VTNSRGVSZncwOU4xTExpekJIT1dYUm5qMVN1V0pNdDFzSE5HXzhrdDJ6NXFHeThFWDYxUVBwTWt2a0M4eEc3QmRXbjF2Rm8zUEdiMF9aMy1nc0d0d3ZwTmZ0WWEyOHVJUXY5S0dpS3Z2azBQMEw5aGJRdw?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-17T09:46:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-16T09:22:05+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Asturias necesita 3.139 millones para blindarse frente a sequías e inundaciones, según los expertos en infraestructuras",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZVR4SHl4cjY1ZTNUdFVzdUJmWFRsV1pXcXlYY1Y1TTdCTEVBVGFxdnk4VHRGdkptOEZiaTVVTTdqdktEX0twTEVmeFRBZmJ2eFpDTWwxWEFuLUhKbG9POXdKaDhvR0pkZ2RnN2YxSlpIb3BHUDQ5SkhPdU1TeVZDVGFCT2VqX0pPRWJzRnlTQdIBlAFBVV95cUxOdTZ4clVwQktwaUdvUm5adjdMZWFFUXg0eTZpTXlfUS01UWw4bk4zWklNcktFemNJVFppb2hFNkhqZUVTc2Q1N0RSS0xzeWlJbVl0bGNvalBFWUdkQ21SQ0xCZ3FSTkxadWw3QWxGdENpUGNLSm5XbHJaNFhuZXBuVHZyTkN4dFhWd0ozZ2t4dVRDY21s?oc=5",
+     "fuente": "La Nueva España",
+     "resumen": "",
+     "fecha": "2026-12-15T13:03:18+01:00",
+     "fecha_txt": "15 dic"
     }
    ]
   },
