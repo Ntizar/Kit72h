@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-26T10:10:56+01:00",
+  "actualizado": "2026-12-26T13:10:49+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError; incendios/google/incendio activo evacuados: HTTPError"
+  "aviso": "inundaciones/google/inundaciones España: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -20,11 +20,19 @@
      "fecha_txt": "24 dic"
     },
     {
+     "titulo": "Guía básica para prepararse ante un ciberataque: cuánto efectivo tener en casa y qué necesitas para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeENHaEllbmZYcUN2clVPYjNseHNRNjdMNThQeDVUWm5EeEVsN0Rfclg4X2t1YkJsV0JZa1R6OG1YMzlMWnZXZHFLTUhEZG9qRUVNTndEVHpQcFZ4VDQ3MGRsaDVJWjg0dXl3X3RtUUxxam5TUVV6WGFhUE9MYk04b24ta9IBiAFBVV95cUxPeVNVUUFHdTFjQkdoSVJHS2FubW1wQUZiR3FfWlhlVlpTOFdyTjIyU2NzbzFZTXFZbVlQbkNEM08xSndjbnNQZ29oNUNPcDRLNXVURDg0RFNEUjdmekhacFVwM1BtSFlWMVo5eVo3Q3lNLTU4OWZ1N2N4NU52clFYbnBtdThaVGhB?oc=5",
+     "fuente": "Official Press",
+     "resumen": "",
+     "fecha": "2026-12-23T16:01:39+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
      "titulo": "Bruselas pide tener un kit para 72 horas en casa: así debe ser el botiquín perfecto ante una emergencia",
-     "url": "https://www.consalud.es/influcare/viral-news/bruselas-pide-tener-un-kit-para-72-horas-en-casa-asi-debe-ser-el-botiquin-perfecto-ante-una-emergencia.html",
-     "fuente": "ConSalud.es",
-     "resumen": "La Comisión Europea recomienda contar con suministros básicos durante tres días y propone incluso formar a los niños para saber cómo reaccionar en una crisis ...",
-     "fecha": "2026-12-23T04:14:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkJidmxwRHU1dk95TjZiQnl4dExqMHRDZ3VqdXFuMWEyTnVVNy00c2liSWx0a09IZU1wWTNmSElQY2s5Sm9nSFp3SWZPMDY2SHFsSUdLN1QzSGR3eFZFRlZwcGJ4WkpZSmdnVGJ5YUl6WUJQXzBXRjhRUTdBcWQ3aDRrUHhVcV9lOWNWbHhzWVBpbEpNMG9EQlFqVzFfMmRiTFdhdFJtbTFhMGRfRk14dGdDLVdES3NvUnFFREMtN0owV252T2txRlplWkUtOFVoOExFdHRqY3pYZGU3Q2FuemRkc3pfdmM?oc=5",
+     "fuente": "ConSalud",
+     "resumen": "",
+     "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
     },
     {
@@ -37,10 +45,10 @@
     },
     {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://www.msn.com/es-es/noticias/other/el-kit-de-emergencia-para-72-horas-qu%C3%A9-guardar-en-casa-si-fallan-la-luz-o-el-agua/ar-AA2jEJxd",
-     "fuente": "elEconomista.es on MSN",
-     "resumen": "El apagón del 28 de abril de 2025 dejó a la España peninsular sin electricidad y recordó hasta qué punto una casa depende del enchufe. Cuando falla la corriente, encontrar una linterna es solo el prin ...",
-     "fecha": "2026-12-16T01:15:49+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
+     "fuente": "El Economista",
+     "resumen": "",
+     "fecha": "2026-12-16T09:15:49+01:00",
      "fecha_txt": "16 dic"
     },
     {
@@ -52,20 +60,20 @@
      "fecha_txt": "11 dic"
     },
     {
+     "titulo": "Unión Europea prepara nuevas medidas para 2027 y recomienda tener suministros para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOTZzNGpTX0dENHI4R1JJYW9Tbm9QbXJiOUlvbXVlWVBaNVdjaHZNeEV1dnlXYW83TG9DYWZkR2lNY3ZZd0lLdnlzV1ZXTV9ZNkhRZTFRYkphU0RQei1waE51ZVByMkEwX0kxM0wxaHZOQXBoWVJuOXlXOVRUSlNINmJjcTJ1QTVNZzNYcnNjU2VJVktNX1JDeDlsVjV0bl8yVW41VUZreGdaaWowdEY3UVhYVnVLeTNOdl9GdnN5d1ZWX19Pb1hVOGVDTDRqQWR2YzZEMUsxMkZhZw?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T17:46:45+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas",
-     "url": "https://www.elcolombiano.com/colombia/como-preparar-un-kit-de-emergencias-lista-elementos-necesarios-NH44252609",
-     "fuente": "El Colombiano",
-     "resumen": "Una emergencia puede comenzar en cuestión de segundos. Un movimiento sísmico, una inundación, un deslizamiento o una tormenta que interrumpa el ...",
-     "fecha": "2026-11-30T07:44:00+01:00",
-     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -83,11 +91,19 @@
      "fecha_txt": "26 dic"
     },
     {
-     "titulo": "Incendios en España en 2026: 302.131 hectáreas quemadas",
+     "titulo": "El fuego calcina 302.131 hectáreas en España en 2026 y supera el 42% del total europeo",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVFiMzI3VTlzb1didWZyak9TRExGSmk4bmw0UE5GMjRuMUFiMDRyVTlaZDhrbEl5VUhlQTJBb3FvdGc2bzZwYVZPME5VRGhJVjhtc09SLVg5ZVp0Yk5vc19yMUZnbjVQR2txTHE4Y3BFUmw4eHJLUktsMUJfMExQTUxWWHZMRkZKdmNzckdrajY3R09QenoxTEpsR1g2VWxMVFZ0MjR2RVprYkJRbDR4Rm1IS0hDZw?oc=5",
      "fuente": "Fuentes Informadas",
      "resumen": "",
      "fecha": "2026-12-26T06:05:24+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "La Junta destina 4,15 millones a la construcción de nueve bases contra incendios forestales",
+     "url": "https://www.abc.es/espana/castilla-leon/junta-destina-415-millones-construccion-nueve-bases-20261226120330-nt.html",
+     "fuente": "ABC",
+     "resumen": "Las nuevas infraestructuras, cofinanciadas con fondos de la UE, se ubicarán en las provincias de Ávila, Burgos, León, Palencia, Segovia, Soria y Valladolid ...",
+     "fecha": "2026-12-26T04:06:00+01:00",
      "fecha_txt": "26 dic"
     },
     {
@@ -99,12 +115,12 @@
      "fecha_txt": "26 dic"
     },
     {
-     "titulo": "Un nuevo sistema desarrollado en Extremadura anticipa cinco días el peligro de incendios y señala zonas donde acabó ardiendo el 82,7% de la superficie analizada",
-     "url": "https://www.elperiodicoextremadura.com/extremadura/2026/12/26/nuevo-sistema-desarrollado-extremadura-anticipa-137832873.html",
-     "fuente": "El Periódico Extremadura",
-     "resumen": "La investigadora Elia Quirós explica cómo funciona una herramienta que ya se ha puesto a prueba con los fuegos de este verano y que permitirá conocer qué zonas necesitan una mayor vigilancia ...",
-     "fecha": "2026-12-26T00:01:00+01:00",
-     "fecha_txt": "26 dic"
+     "titulo": "Tres heridos graves y un edificio evacuado en el incendio de una casa en Sevilla en la mañana de Navidad",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR2s4ZjRYOGsxUGNlVlQ0MFI5UWR1Y1FVRzE3aXhBZU1YWmhyaGgyeWN0YTlVMWhRYWpnYlB0R3pjZ3o0R3AxQS1tZTAwUnRBdll5S1J1Q2NIWktvVEZIZGtlYm15TWNEeTMtZ2JiUEtfcjQ1WGMydkpMbno2T0pvSGxNSWxabVhSOWZzQzlmOUw1OXZTWEl5R0lVTDNzOXB1bVp5MExzZWlqV3pXRVVFb9IBtgFBVV95cUxObi12aGNObkFKay00Y0QtNXdVcTJrVWhsZUxvZWZqUGJ4eVNJZkVXMnNYVC1mUmstNmxDZnE1eWlJeU95SmUwaWNzREdOY2tlV2FpczZObnNTUk5kbHNLQ21MaGdObThUaGRKQVVfenJsejdqem5nNXl3ZDZ6Qmc5TlN3YW9BakVUUFRUXzZRUUhkV1Y4OHh6d0szZ0R6QnZZRVpPcWN0eDJaQ1VRZWZGa0F3dXBSZw?oc=5",
+     "fuente": "El Periódico Mediterráneo",
+     "resumen": "",
+     "fecha": "2026-12-25T19:39:32+01:00",
+     "fecha_txt": "25 dic"
     },
     {
      "titulo": "Empresa española desarrolla un sistema que utiliza 40 torres de agua regenerada para proteger bosques y urbanizaciones de los incendios forestales",
@@ -129,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-25T12:59:13+01:00",
      "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "España registra 302.131 hectáreas quemadas en 2026 por calor y abandono rural",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPdVg2OWJ0b004S0dqTHpuVWIyeVZObGhLcmd2VWllQ0g2alZfbjIzQURrMkZ2cHo4Si1lRFRNanY5SEFEQnNnQUlaNEFvZ1dKdXpmaUFzWmtZMjZuZHdOSUxXNnIxNkYxWmJua05fVmtHTUV4dExZUllzNmpyMmFXWnhlakdBUjZxUkQyUVltcGJLWWllVUVNTkFPbmtaeUR6ZFdXOGlnR3BoVmZmRHJma1Y2dFNVWG1NdXU4cVlWbVBNVFg3ODNyTWVCVnNLbTFpVFRCZEZORnM5eTVJRkpUSmJweUpnR2RQSTZ2MGVsRFVTazJrNnfSAfsBQVVfeXFMTVMyc0RWb1VwblJNbUhpekZOWGFyUTBJbUNVaW5JUjBJdVZBQ0JWVkxwVlRPRlA3Y2k5d19RTmdQclBySkMxMzhHeUhzM3NTSnZJVDA4V1pVeU9SUDFEdWw0TEdwei14ekNLSlB3Nzk2TTkyNzZ2bnNia3pvYkU1NV9KVjFCaHZmcDFrejF0T1hfS3cySUNxakR4ZEd3Q2Y5bDJ2T3JmYldRMDVkc0dEMGpmNmwyakpJbDlFYV92WU9NRkNRbTNLaWZBa3hEX3hBLWFhY1g3N3JDVWVXbkFwRVdfWm1sdW5tbDIxWXdhOTlfdkpXSVoyQWc5OG8?oc=5",
-     "fuente": "Diario en Positivo",
-     "resumen": "",
-     "fecha": "2026-12-25T12:11:56+01:00",
-     "fecha_txt": "25 dic"
     }
    ]
   },
@@ -146,12 +154,12 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "Cataluña amplía los puntos de inundación con once nuevos tramos fluviales",
-     "url": "https://elpais.com/noticias/inundaciones/",
-     "fuente": "EL PAÍS",
-     "resumen": "Todas las noticias sobre Inundaciones publicadas en EL PAÍS. Información, novedades y última hora sobre Inundaciones.",
-     "fecha": "2026-12-24T10:01:00+01:00",
-     "fecha_txt": "24 dic"
+     "titulo": "La Fiscalía pide incluir a un anciano fallecido por parada cardiaca en la lista de víctimas de la dana",
+     "url": "https://www.lne.es/espana/2026/12/25/fiscalia-pide-incluir-anciano-fallecido-137824162.html",
+     "fuente": "La Nueva España",
+     "resumen": "El Ministerio Público considera que la entrada de agua en su vivienda y el estrés agudo sufrido durante la tarde del 29 de octubre de 2024 pudieron desencadenar el fallecimiento ...",
+     "fecha": "2026-12-25T04:09:00+01:00",
+     "fecha_txt": "25 dic"
     },
     {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
@@ -170,12 +178,12 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
-     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
-     "fuente": "Motor16",
-     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
-     "fecha": "2026-12-21T04:20:00+01:00",
-     "fecha_txt": "21 dic"
+     "titulo": "\"Paiporta inundada\": nuevos 'whatsapps' de alcaldes acreditan graves inundaciones de la dana una hora antes del Es-Alert",
+     "url": "https://www.msn.com/es-es/noticias/other/paiporta-inundada-nuevos-whatsapps-de-alcaldes-acreditan-graves-inundaciones-de-la-dana-una-hora-antes-del-es-alert/ar-AA2k8MOI",
+     "fuente": "eldiario.es on MSN",
+     "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
+     "fecha": "2026-12-22T22:30:00+01:00",
+     "fecha_txt": "22 dic"
     },
     {
      "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
@@ -187,19 +195,11 @@
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
+     "url": "https://www.laregion.es/provincia/espana-portugal-blindan-rios-inundaciones-modelo-pionero_1_20261217-4535435.html",
      "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T13:28:00+01:00",
+     "resumen": "La cooperación transfronteriza entre España y Portugal ha consolidado en las cuencas internacionales de los ríos Miño y Limia un modelo de gestión anticipada frente a inundaciones y sequías que aspira ...",
+     "fecha": "2026-12-17T05:27:00+01:00",
      "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
-     "fuente": "eComercio Agrario",
-     "resumen": "",
-     "fecha": "2026-12-16T09:22:05+01:00",
-     "fecha_txt": "16 dic"
     },
     {
      "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
@@ -208,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
+     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
+     "fuente": "ABC",
+     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
+     "fecha": "2026-12-04T00:42:00+01:00",
+     "fecha_txt": "4 dic"
     }
    ]
   },
@@ -217,14 +225,6 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
-     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
-     "fuente": "20 minutos on MSN",
-     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
-     "fecha": "2026-12-20T21:00:00+01:00",
-     "fecha_txt": "20 dic"
-    },
-    {
      "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2HSAboBQVVfeXFMT3JJMlFWT0Zfc0VBTkc5c19SdHo4ZnFZUlBPd2N2cTNLbFlSdXdxRlhvVFY1VXVTNkVMc0JuZGdXdHpnOGlDNGlERm0tQ3p6UFdrSzk5TUtBdHVaRDVhTjJsUW9Wb2wtXzdVY1B6R2VqX2VjalNYNmF5LTY0QTBqak11VW9HYS1qSUVFbExzSU9Tc2JnUTFSRG1JM0Z2cjl3MW5IZGk3akpCb0dSSy0xOW5SRDBRWjdmZWpB?oc=5",
      "fuente": "ABC",
@@ -233,35 +233,11 @@
      "fecha_txt": "19 dic"
     },
     {
-     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
-     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
-     "fuente": "Perú.21",
-     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
-     "fecha": "2026-12-17T05:19:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
-     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
-     "fuente": "Vozpópuli",
-     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
-     "fecha": "2026-12-16T20:45:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
      "fuente": "The Objective",
      "resumen": "",
      "fecha": "2026-12-16T09:00:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
-     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
-     "fuente": "WWWhat's new",
-     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
-     "fecha": "2026-12-16T02:00:00+01:00",
      "fecha_txt": "16 dic"
     },
     {
@@ -273,12 +249,36 @@
      "fecha_txt": "14 dic"
     },
     {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
+     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
+     "fuente": "La Región",
      "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
+     "fecha": "2026-12-03T09:00:00+01:00",
+     "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
+     "fuente": "Preferente.com",
+     "resumen": "",
+     "fecha": "2026-12-01T09:00:00+01:00",
+     "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
+     "fuente": "Economía 3",
+     "resumen": "",
+     "fecha": "2026-11-28T09:00:00+01:00",
+     "fecha_txt": "28 nov"
+    },
+    {
+     "titulo": "Una de cal y otra de arena: la CNMC niega a Red Eléctrica que cargue al sistema la defensa del apagón, pero incrementa los ingresos de la compañía",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZ2h2TTJYUVByc1pxVno4cUJ1WHZUby1DQllKZlJDaXZIMDRaa1RwQlZKODE4d19IWEFJWlN4OUhjaV9Ea3RIVEhqUlRhWG9wMldPY2NmRkpIOTdxdzRfdkZjeG5xV25aU0ZBRUdqTlRJaFFMS3czWlJfOEVSWE9ycG0zb1ppa2xiVGdaYXUtTzdHNnNrd0hWbTFSWE9jZFU3WUFLSWUxOFF2MllOVFJrcDRyb2xoNzhXeUs1dE93eGhmWThoOW9ZZWF6VFluemdIRnF2amd3SVNfSmo1WXlyR2VSVHlBTzZETU9KdjdDcUpGY3oyXzJQcERRWGM0R19TNUM3VUplRmlfS1RQN1hiV2I5YUM0d1RVLUtUUHhaWVVIWWl5TXZWV0Ftaw?oc=5",
+     "fuente": "Híbridos y Eléctricos",
+     "resumen": "",
+     "fecha": "2026-11-28T09:00:00+01:00",
+     "fecha_txt": "28 nov"
     }
    ]
   }
