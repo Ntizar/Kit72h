@@ -129,3 +129,5 @@
 | 2026-12-24 | aislar ventanas sin obra | guia | encolado | _entrada.json aislar-ventanas-puertas-sin-obra-invierno (1284 pal, 3 fuentes, 7 links internos); tema nuevo porque los 2 ejecutables del briefing son duplicados |
 | 2026-12-25 | agua-caliente-sin-electricidad-invierno | guia | encolado | _entrada.json agua-caliente-sin-electricidad-invierno (1383 palabras, 3 fuentes oficiales, 8 internos, 3 afiliados tag=kit72h-21); briefing sin ejecutable >=55  |
 | 2026-12-25 | asins-pendientes | asins | propuesto | top score 40,0 no ejecutable: 12 items de data/kits.json sin /dp/; va a la cola de buscador |
+| 2026-12-26 | asins-pendientes | asins | propuesto | top score 40,0 no ejecutable: 12 items de data/kits.json sin /dp/; sigue en la cola del buscador, sin ASIN inventado |
+| 2026-12-26 | casa-nevada-sin-luz-72-horas | guia | encolado | _entrada.json casa-nevada-sin-luz-72-horas (961 pal, 3 fuentes oficiales, 9 internos, 3 afiliados tag=kit72h-21); los 2 ejecutables del briefing eran duplicados |
