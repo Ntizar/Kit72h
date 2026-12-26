@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-26T07:10:48+01:00",
+  "actualizado": "2026-12-26T10:10:56+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError; incendios/google/incendio activo evacuados: HTTPError"
  },
  "temas": [
   {
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "Suiza insta a la población a mantener reservas de efectivo para emergencias ante el creciente riesgo de ciberataques",
-     "url": "https://www.bernama.com/es/otras.php?id=2651756",
-     "fuente": "BERNAMA",
-     "resumen": "Los bancos están obligados a mantener sistemas contables seguros e independientes, así como copias de seguridad cifradas; además, los depósitos cuentan con protección legal hasta un límite de 100.000 ...",
-     "fecha": "2026-12-24T22:25:00+01:00",
-     "fecha_txt": "24 dic"
-    },
     {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
      "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
@@ -83,6 +75,14 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "España cierra 2026 con 302.131 hectáreas quemadas y los expertos piden triplicar la prevención",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYWRpamZJajh6b2N2Q3htZm9CT1U2eVZpb1Z2Vlk1YWlTSjFhcjBtbFE0NUZVWVVJbDlsVGNDMm9rUlBpbmhOX29Od25LbElwZ1psanBhVHR5TnhzS090cFFUcFdBcWViQVhsUU1zOUxfTE9UOHdMa0FwaDh4M0hIZEMyZTVYdE85WC15YWw1OXJIVzdwVTEzdjROOGctQjJyYkVPWHB3RDJvUkhRYktEakE4Uy1hTEIyZWc?oc=5",
+     "fuente": "Diario",
+     "resumen": "",
+     "fecha": "2026-12-26T08:00:05+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
      "titulo": "Incendios en España en 2026: 302.131 hectáreas quemadas",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVFiMzI3VTlzb1didWZyak9TRExGSmk4bmw0UE5GMjRuMUFiMDRyVTlaZDhrbEl5VUhlQTJBb3FvdGc2bzZwYVZPME5VRGhJVjhtc09SLVg5ZVp0Yk5vc19yMUZnbjVQR2txTHE4Y3BFUmw4eHJLUktsMUJfMExQTUxWWHZMRkZKdmNzckdrajY3R09QenoxTEpsR1g2VWxMVFZ0MjR2RVprYkJRbDR4Rm1IS0hDZw?oc=5",
      "fuente": "Fuentes Informadas",
@@ -99,19 +99,19 @@
      "fecha_txt": "26 dic"
     },
     {
+     "titulo": "Un nuevo sistema desarrollado en Extremadura anticipa cinco días el peligro de incendios y señala zonas donde acabó ardiendo el 82,7% de la superficie analizada",
+     "url": "https://www.elperiodicoextremadura.com/extremadura/2026/12/26/nuevo-sistema-desarrollado-extremadura-anticipa-137832873.html",
+     "fuente": "El Periódico Extremadura",
+     "resumen": "La investigadora Elia Quirós explica cómo funciona una herramienta que ya se ha puesto a prueba con los fuegos de este verano y que permitirá conocer qué zonas necesitan una mayor vigilancia ...",
+     "fecha": "2026-12-26T00:01:00+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
      "titulo": "Empresa española desarrolla un sistema que utiliza 40 torres de agua regenerada para proteger bosques y urbanizaciones de los incendios forestales",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYngxTGhTSm1fYzRQTm12Y1J1czNUMDBUbkw2bG9sSkhFakNBX1RVU3Y4NjAzRFBRTG9Rc0VEZnpFWWllOVhtcEhRZHp3UDhDNmxGS1RaRU5Vb2VBRVJCMW55VDA0MnJFTVMxRkZLcXBSS3hvWXc?oc=5",
      "fuente": "EcoInventos",
      "resumen": "",
      "fecha": "2026-12-25T18:52:06+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "España suma más de 302.000 hectáreas quemadas en 2026",
-     "url": "https://www.eldiarioalerta.com/articulo/espanha/espana-suma-mas-de-302-000-hectareas-quemadas-en-2026/20261226005230588040.html",
-     "fuente": "ALERTA El Diario de Cantabria",
-     "resumen": "España acumula 302.131 hectáreas quemadas y 478 incendios desde el 1 de enero hasta el 23 de diciembre de 2026, el 42,8% de la superficie calcinada en ...",
-     "fecha": "2026-12-25T17:52:00+01:00",
      "fecha_txt": "25 dic"
     },
     {
@@ -137,14 +137,6 @@
      "resumen": "",
      "fecha": "2026-12-25T12:11:56+01:00",
      "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "España concentra el 42,8% de toda la superficie quemada en la UE durante 2026",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVGZ0MFJLdzlkN2pLZFhmbV9WRXZSd3VyNWw2V3ctSFhxdE1IMlRheVFDMEpGZ1ZEeWN2LVNDbFMwWHdTTERtTmEyWkFvSl9FQXJhSEtvN09QZ2Y1WHFVUjk4NElsQWpFeTMtOWRFY3c5cnlvUkZ2eEhmZGxwUzk2TUNjXy1GSXo1Z3c?oc=5",
-     "fuente": "Noticias Bierzo",
-     "resumen": "",
-     "fecha": "2026-12-25T12:00:34+01:00",
-     "fecha_txt": "25 dic"
     }
    ]
   },
@@ -154,12 +146,12 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "Investigadores de Tecnun-Universidad de Navarra crean un modelo de IA que predice el impacto económico de inundaciones",
-     "url": "https://www.msn.com/es-es/noticias/otras/investigadores-de-tecnun-universidad-de-navarra-crean-un-modelo-de-ia-que-predice-el-impacto-econ%C3%B3mico-de-inundaciones/ar-AA2kkfI0",
-     "fuente": "Europa Press on MSN",
-     "resumen": "PAMPLONA, 25 (EUROPA PRESS) Investigadores de Tecnun-Universidad de Navarra han desarrollado un modelo de inteligencia artificial (IA) capaz de clasificar la magnitud de las pérdidas económicas asegur ...",
-     "fecha": "2026-12-25T09:56:50+01:00",
-     "fecha_txt": "25 dic"
+     "titulo": "Cataluña amplía los puntos de inundación con once nuevos tramos fluviales",
+     "url": "https://elpais.com/noticias/inundaciones/",
+     "fuente": "EL PAÍS",
+     "resumen": "Todas las noticias sobre Inundaciones publicadas en EL PAÍS. Información, novedades y última hora sobre Inundaciones.",
+     "fecha": "2026-12-24T10:01:00+01:00",
+     "fecha_txt": "24 dic"
     },
     {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
@@ -202,20 +194,20 @@
      "fecha_txt": "17 dic"
     },
     {
-     "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemtwYkpBMFVxWm1ucUJoQm84VFpkRmtpbVctZVFNVXZFcnNDUE9tUVRieGNycDgzN1N3LVdPSXRRdGhFeWl4WXlVMHo2QVFPZGtFTDBodE13TDJIeHhfTmNJWGlFeXFjMXlnOUowcmdTd2dnUjRfNXZaN2pPdmtpb0hxbV91OHRxQkdrYTBpNGctM0pCenhxWU1Lc1pONGZ0b2xWaWxrWXhhRlFHYjVSRjJjR3hyVTh3Q3hYV0hYa2ZiMEFpdWlGbTJ5SENkY1FSS2ttdERPWdIB8gFBVV95cUxQOGtVSEVxcGpSelFJV0l2MjlQMmV2NlE3UW1IRE1nOWVydThBUHVyQ1RJNzFNRlYxYllQSUhLWnNZcDBaQVh4a1kxQnpiMEphN3ZWbFpiR25qT0huSkxFbnMxQnYzaVhuN1JWNXNYZ3hQOFVJUUNxWGdxQVkySnc1VTNSRGVSZncwOU4xTExpekJIT1dYUm5qMVN1V0pNdDFzSE5HXzhrdDJ6NXFHeThFWDYxUVBwTWt2a0M4eEc3QmRXbjF2Rm8zUEdiMF9aMy1nc0d0d3ZwTmZ0WWEyOHVJUXY5S0dpS3Z2azBQMEw5aGJRdw?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-17T09:46:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
      "fuente": "eComercio Agrario",
      "resumen": "",
      "fecha": "2026-12-16T09:22:05+01:00",
      "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
+     "fuente": "Antena 3 Noticias",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -225,11 +217,51 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "REE advirtió a Aagesen de que cerrar Almaraz elevaba el riesgo de apagón en un informe donde oculta su papel para controlar tensión",
+     "url": "https://www.msn.com/es-es/dinero/general/ree-advirti%C3%B3-a-aagesen-de-que-cerrar-almaraz-elevaba-el-riesgo-de-apag%C3%B3n-en-un-informe-donde-oculta-su-papel-para-controlar-tensi%C3%B3n/ar-AA2k1tww",
+     "fuente": "20 minutos on MSN",
+     "resumen": "Mantener en funcionamiento los dos reactores de la central nuclear de Almaraz más allá de 2027 y 2028 no soluciona todas las debilidades del sistema eléctrico español, pero clausurar la central antes ...",
+     "fecha": "2026-12-20T21:00:00+01:00",
+     "fecha_txt": "20 dic"
+    },
+    {
+     "titulo": "El vuelo Sevilla-Almería se consolida y pone algo de luz en el apagón ferroviario",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRzdkTzJJaHRlNXBTSnhhOUd2OXdGeUxyUTZ0cjNNWGxMZll2cW1YYWZybXI5bXRlT2FFS1FDQVpDUG00N21aOVN1aWx4YzhzUWlHcFNhb3dFZHlhUXRPWUhBSF9kNlhsOTZmcENCVV9QbFFBSElzQUlLXzlBejVMbU4xUDBGUlF2elB3d1ZyZVVTVENMbnktS21MMnVZcGFOR0R5b2dvZzhKazJhcFpwZFN6S2HSAboBQVVfeXFMT3JJMlFWT0Zfc0VBTkc5c19SdHo4ZnFZUlBPd2N2cTNLbFlSdXdxRlhvVFY1VXVTNkVMc0JuZGdXdHpnOGlDNGlERm0tQ3p6UFdrSzk5TUtBdHVaRDVhTjJsUW9Wb2wtXzdVY1B6R2VqX2VjalNYNmF5LTY0QTBqak11VW9HYS1qSUVFbExzSU9Tc2JnUTFSRG1JM0Z2cjl3MW5IZGk3akpCb0dSSy0xOW5SRDBRWjdmZWpB?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2026-12-19T12:13:15+01:00",
+     "fecha_txt": "19 dic"
+    },
+    {
+     "titulo": "¡Apagón en todo Nigeria! Colapsa la red eléctrica y deja al país sin luz",
+     "url": "https://peru21.pe/mundo/nigeria-colapsa-su-red-electrica-y-deja-todo-el-pais-sin-energia-video/",
+     "fuente": "Perú.21",
+     "resumen": "La falla dejó fuera de servicio más de 838 megavatios y obligó a activar medidas de emergencia. Las autoridades investigan qué provocó la interrupción nacional.",
+     "fecha": "2026-12-17T05:19:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Red Eléctrica restringe los informes sobre los parones de industria que ha activado tras el apagón",
+     "url": "https://www.vozpopuli.com/economia/energia/red-electrica-restringe-los-informes-sobre-los-parones-de-industria-que-ha-activado-tras-el-apagon.html",
+     "fuente": "Vozpópuli",
+     "resumen": "Argumenta razones de confidencialidad para evitar que la CNMC publique íntegramente documentación sobre la aplicación del SRAD ...",
+     "fecha": "2026-12-16T20:45:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
      "fuente": "The Objective",
      "resumen": "",
      "fecha": "2026-12-16T09:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
      "fecha_txt": "16 dic"
     },
     {
@@ -241,36 +273,12 @@
      "fecha_txt": "14 dic"
     },
     {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
+     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
+     "fuente": "Levante-EMV",
      "resumen": "",
-     "fecha": "2026-12-03T09:00:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
-     "fuente": "Preferente.com",
-     "resumen": "",
-     "fecha": "2026-12-01T09:00:00+01:00",
-     "fecha_txt": "1 dic"
-    },
-    {
-     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
-     "fuente": "Economía 3",
-     "resumen": "",
-     "fecha": "2026-11-28T09:00:00+01:00",
-     "fecha_txt": "28 nov"
-    },
-    {
-     "titulo": "Una de cal y otra de arena: la CNMC niega a Red Eléctrica que cargue al sistema la defensa del apagón, pero incrementa los ingresos de la compañía",
-     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZ2h2TTJYUVByc1pxVno4cUJ1WHZUby1DQllKZlJDaXZIMDRaa1RwQlZKODE4d19IWEFJWlN4OUhjaV9Ea3RIVEhqUlRhWG9wMldPY2NmRkpIOTdxdzRfdkZjeG5xV25aU0ZBRUdqTlRJaFFMS3czWlJfOEVSWE9ycG0zb1ppa2xiVGdaYXUtTzdHNnNrd0hWbTFSWE9jZFU3WUFLSWUxOFF2MllOVFJrcDRyb2xoNzhXeUs1dE93eGhmWThoOW9ZZWF6VFluemdIRnF2amd3SVNfSmo1WXlyR2VSVHlBTzZETU9KdjdDcUpGY3oyXzJQcERRWGM0R19TNUM3VUplRmlfS1RQN1hiV2I5YUM0d1RVLUtUUHhaWVVIWWl5TXZWV0Ftaw?oc=5",
-     "fuente": "Híbridos y Eléctricos",
-     "resumen": "",
-     "fecha": "2026-11-28T09:00:00+01:00",
-     "fecha_txt": "28 nov"
+     "fecha": "2026-12-09T09:00:00+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   }
