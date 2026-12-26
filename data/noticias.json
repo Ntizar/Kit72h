@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-25T22:10:51+01:00",
+  "actualizado": "2026-12-26T01:10:52+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendios hectáreas quemadas España: HTTPError"
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/reservas de emergencia población: HTTPError; incendios/google/incendio forestal España: HTTPError; incendios/google/incendio activo evacuados: HTTPError; inundaciones/google/inundaciones España: HTTPError"
  },
  "temas": [
   {
@@ -83,19 +83,19 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Tres heridos graves y un edificio evacuado en el incendio de una casa en Sevilla en la mañana de Navidad",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWGwxUktfXy1sUFdaQUR3SElzakpacDJsVm5YZ1I3MUFLaDRZSk5pNkZEeTVEdG44Z0E1NTFQcXMtMUVPWjNNSU9mc0x2V01fbHhXdElFdlEwWklXVENxVFpqRlNieU11UF9vVTNaNjRUT0U2Q1p6cXVRYUJ5R0ZKdnV4Ulh4WVZiQlNkOFg3S2l2Y09LSnlXWVNORVJ4R1N20gGmAUFVX3lxTE9sUHJxUU42TE4zVVg5T3A4UU9tZnZnbzBXS2h4WEJlM3RIZ3JVSUpTVXZFN183UmtDVG95cjAyVDB6cS1FMm9TRlp4WEl6UHFzTlY0dWM0MmhWMXRiUVR2bVdLcmtLTGNnT2JadFEtVVB1NU9GMi1Za2x0aHd2QXFYTDczV2lTT0hUVkVzR1N3LTNlNnYxRUN3RlR2MzJDZUlsOXRpZkE?oc=5",
-     "fuente": "Levante-EMV",
+     "titulo": "España suma más de 300.000 hectáreas quemadas en 2026",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2tHY2lqUjdzOUVqQ1BhMDY1YnItOFEzUUFSaXh2WS1LdzhqNjlma2xWSFBJd0wwYlRMQkg4OXRIUl9OTTduUHJpSTVieXVJem85dmtaUllmSE9waldLdWdFOGtGX2dZMTJneHZoQ1Eyb1c0S1J0UW9UOUtvZDF5Z0FLRXZ5SWZqNEk3bA?oc=5",
+     "fuente": "La Región",
      "resumen": "",
-     "fecha": "2026-12-25T19:39:32+01:00",
-     "fecha_txt": "25 dic"
+     "fecha": "2026-12-26T01:00:00+01:00",
+     "fecha_txt": "26 dic"
     },
     {
-     "titulo": "Empresa española desarrolla un sistema que utiliza 40 torres de agua regenerada para proteger bosques y urbanizaciones de los incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYngxTGhTSm1fYzRQTm12Y1J1czNUMDBUbkw2bG9sSkhFakNBX1RVU3Y4NjAzRFBRTG9Rc0VEZnpFWWllOVhtcEhRZHp3UDhDNmxGS1RaRU5Vb2VBRVJCMW55VDA0MnJFTVMxRkZLcXBSS3hvWXc?oc=5",
-     "fuente": "EcoInventos",
+     "titulo": "22 muertos y 300.000 hectáreas quemadas y los ecologistas temen retrocesos que golpearían a Canarias",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TRkhxWGI3TUt1WEhJeFVTMXFVM0NqOE9kRDFpc0dua1UwWWUxZmRKYkFJWmNXZ0xfZzJVZ29tOGVYVjRMODBtWkFSeDNfcE5UNjFpSDN4WmhWUmdLajE2blVXdDdYS0hTQkdmY19xckRETkxrTnc?oc=5",
+     "fuente": "Canarias en Pleno",
      "resumen": "",
-     "fecha": "2026-12-25T18:52:06+01:00",
+     "fecha": "2026-12-25T14:17:38+01:00",
      "fecha_txt": "25 dic"
     },
     {
@@ -139,11 +139,11 @@
      "fecha_txt": "25 dic"
     },
     {
-     "titulo": "Los incendios forestales de 2026 queman menos hectáreas que en 2025, pero alcanzan muchas más viviendas, según los registradores",
-     "url": "https://www.ecoticias.com/medio-ambiente/incendios-forestales-espana-2026-viviendas-riesgo",
-     "fuente": "Ecoticias",
-     "resumen": "Los incendios forestales en España afectan a más viviendas durante 2026. Un visor permite consultar los riesgos de incendio e inundación de cada finca.",
-     "fecha": "2026-12-25T03:21:00+01:00",
+     "titulo": "Los ecologistas cierran un 2026 marcado por los incendios y alertan de retrocesos medioambientales con PP y Vox",
+     "url": "https://www.elboletin.com/los-ecologistas-cierran-un-2026-marcado-por-los-incendios-y-alertan-de-retrocesos-medioambientales-con-pp-y-vox/",
+     "fuente": "EL BOLETÍN",
+     "resumen": "Los ecologistas cierran un 2026 marcado por los incendios y demandan acciones efectivas ante la emergencia climática en España.",
+     "fecha": "2026-12-25T03:54:00+01:00",
      "fecha_txt": "25 dic"
     }
    ]
@@ -178,14 +178,6 @@
      "fecha_txt": "25 dic"
     },
     {
-     "titulo": "5 estudiantes españoles diseñaron una alcantarilla que aprovecha las vibraciones de los vehículos para evitar obstrucciones e inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTk9xSXVySmdkQ19zdVRmN3hsajFIdDI3NjhfV2xlaS1FNk85cGtVU0p4RUZtdFNXYlZ3a2JWOVhiS3BBTDZTQUFDRmFrOG9XWEw2dnBFb0pnVS1OMFJZTTIzRkZPVUpkNDV0cFRfT2hSRFUwTzFrNmZGMDU1VFUyVFZxZklqLThtS1BoTUE3bjVPR0xqdTNWQi16RVBtQlUwRV9zTmwxRElQN2doZUJBeFBqS0V6UmxoZ1Y1V2F2d2FWTF9XYm4zanZETzdIN2xCc0d2Um1mZ2tGQUxDeS1paXdEY2ZOMUNHS0YzbU8zRmplTlZaYS1rNDBZRUNRUUdmVnp30gGXAkFVX3lxTE1FbmdkTTB4Vm1CNmlBOGN6LXo1cVZCRjZrQTJwNG9JTzlDcU13a2pBdGZwZG16RFJnWUVVNzBrR3hZWkx5ZTlJYXcxVl9YODNSVzAwNmlCcnY2dzR3Yy1YVnI4Q2VRZGstYmlvQW1pVG9qVE1nSTYwZUo2emhaeGRGQWVzMFhkSU9NNk1FOXRyQUxkYThzYXVXa0lwWkZPelE2Z0RzM1g1OVN6SU5HUjd3LUx5YWc2UFdPRFFUUXAxVmRiemQ3SnZBcGhkSUs2X003d3pqQ1luc09CNnJkSHQ2ZFlBeld2Z01IS2YtaUhjUTVabTN4YV9QbjBvMV9vYVNQRktjQ21mWFNuZy1qVW9OZjgzM01VSQ?oc=5",
-     "fuente": "TN",
-     "resumen": "",
-     "fecha": "2026-12-23T20:50:53+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
      "titulo": "Noticias de medio ambiente desde 2004",
      "url": "https://www.ecoticias.com/cambio-climatico/reconstruccion-dana-valencia-negacionismo-cambio-climatico",
      "fuente": "Ecoticias",
@@ -216,6 +208,14 @@
      "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
      "fecha": "2026-12-22T22:30:00+01:00",
      "fecha_txt": "22 dic"
+    },
+    {
+     "titulo": "España mantiene la alerta roja por la borrasca Diane tras inundaciones, un desaparecido y daños en infraestructuras",
+     "url": "https://larepublica.pe/mundo/2026/12/20/espana-mantiene-la-alerta-roja-por-la-borrasca-diane-tras-inundaciones-un-desaparecido-y-danos-en-infraestructuras-517600",
+     "fuente": "La República",
+     "resumen": "La borrasca Diane mantiene en alerta roja a comunidades del norte de España por fenómenos costeros, con olas de hasta 12 metros y vientos sobre 100 km/h. Emergencias reportan un desaparecido y un heri ...",
+     "fecha": "2026-12-20T09:21:00+01:00",
+     "fecha_txt": "20 dic"
     }
    ]
   },
