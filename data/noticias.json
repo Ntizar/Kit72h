@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-27T13:10:45+01:00",
+  "actualizado": "2026-12-27T16:10:47+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendio activo evacuados: HTTPError"
+  "aviso": "inundaciones/google/riada desbordamiento río: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "\"Todo lo que sea con pilas está agotado\": el kit de supervivencia, de obsesión marginal a ganar cada vez más protagonismo en el hogar",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUXRaNWEzSXhBekV5TkRRVnFCd3VqekczMV81N3lXcW5YMEZXRmRYbS1Pa29KeDVWdFA5NW5Fd0s5aGlkd0dYV1FZVDgwc0wwTHB0WXJhb2RwQzJZNnRQb3Z0WHZPaEpWSWZCb3pLcjZlOVV4Q3pkc3h3dGFyQ2FJXzdJM1RpQ0tYUGRkQ2Z0X3BiQnplYi1TWEdNX25zQW0wMEd6V293TnhIY3hIMUlIU2RGYnE0WXJTWkJPSnpXVWpLTXJfR0pQM1pROTdTM0JmZTY5ZGRiMlZtWE1qb3ZzeGlVZzdLc3RlU0p5UjZpWFY5VWZFbWxIN0stbWVtbVhDQkdDUkRrMHJtT21ROXg3LWEzY9IBkwJBVV95cUxNWVp2X09zRjBxZTdKSXdKYWxpS0huank2LVRMWkhEbDYzc3Q4X2VpRHhkSWhWRWtIYW5OMDJBOUdhQVFPa2ZrcEUwVHZBSF83UEFvMnNQc1ZGVzV3MkdSWXBZQjJhWlRFRXpTUUw0UWVSa2NUX2lKVlpHY1kyUVN1NTdNWXdPTS1od0xZYXVRak0zSnFiSEdwSWxMY1NKWHpQREhzTmRqSUk0YkJMbTNuY0tUQkl2UGpmMldVZWVBME9FYXNGaG43dkhTZTluN1YtZzgtZ2ZqM1JLYTlDQ1hyYkhzYUVHZ1dsTHNtdWRQcFVCX3NqMC1JSlNMUWs5SlA3STdtWC1Udm1VM09OV2hpaGZkSQ?oc=5",
+     "fuente": "LaSexta",
+     "resumen": "",
+     "fecha": "2026-12-27T13:20:11+01:00",
+     "fecha_txt": "27 dic"
+    },
     {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
      "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
@@ -44,6 +52,14 @@
      "fecha_txt": "18 dic"
     },
     {
+     "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
+     "fuente": "Chic Magazine",
+     "resumen": "",
+     "fecha": "2026-12-17T09:00:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
      "fuente": "El Economista",
@@ -58,22 +74,6 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Cómo armar la mochila de emergencia de 72 horas: los kits que recomienda Salud",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYVlqZjY0eWVzeFRIeThKcHI0czhyem1xTkplOEg5dVRvdHNEaXdRM1hVVkpkWk1jRlR4YkhNS2VNSlpuUDRQb2NFSHE1UW1RQk1mTThKZ1ItUTJtUW96V3hnLUVHOVMyeHRMcEM1dm54SWRVUGJRcV9LaEdtMHIyY1YyMWJtY3E3N3RGU25oV2dKeTU2bTUxYjVHb0F5cm5aLXlOX2RCWEkzVXlxdkdTLVZRVHR3VkZDS2c4WUQwdjVJR2RBSk1xandSMDduWnFMdHdGOTlORlNUcEVV0gHrAUFVX3lxTE9kc3J3TFA4QnlDVm1Lejc1M2ZyOWpvNTZqX1poeUloT1lUaUZBcS1DSGZIQnRSZThCNnBndXhiYVJwdnNVQWx0UDJYLWFIQzlzUG1tdWN4UUtoRVFNeGxVSUl3NHJ2STBiUm5sUzVaQ3kwRGN0OEN1Y1Fzc0d5cjVLdDc4NWZOb1Z6azNWcDNHTnU0U1kwaERDaGl0X0VZaVhoX2FZLVhlSGJMbkduUzBncW5xTmxkaFhvclp4NVZFelZVRjY0M1c5NDQ4aHAybXhEeW9mQjR3eV9rekEtbkUxZjZwUkFEMW5sTXM?oc=5",
-     "fuente": "Diario 13 San Juan",
-     "resumen": "",
-     "fecha": "2026-12-06T21:33:22+01:00",
-     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -131,20 +131,20 @@
      "fecha_txt": "26 dic"
     },
     {
+     "titulo": "Los incendios forestales de Andilla y Bejís alteraron la percepción de seguridad de las personas afectadas",
+     "url": "https://cadenaser.com/comunitat-valenciana/2026/12/26/los-incendios-forestales-de-andilla-y-bejis-alteraron-la-percepcion-de-seguridad-de-las-personas-afectadas-radio-valencia/",
+     "fuente": "Cadena SER",
+     "resumen": "Un estudio de la Universitat de València concluye que el impacto social y emocional de los incendios forestales continúa después de que se apaguen las llamas | Cadena SER ...",
+     "fecha": "2026-12-26T05:41:00+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
      "titulo": "España suma más de 300.000 hectáreas quemadas en 2026",
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2tHY2lqUjdzOUVqQ1BhMDY1YnItOFEzUUFSaXh2WS1LdzhqNjlma2xWSFBJd0wwYlRMQkg4OXRIUl9OTTduUHJpSTVieXVJem85dmtaUllmSE9waldLdWdFOGtGX2dZMTJneHZoQ1Eyb1c0S1J0UW9UOUtvZDF5Z0FLRXZ5SWZqNEk3bA?oc=5",
      "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-12-26T01:00:00+01:00",
      "fecha_txt": "26 dic"
-    },
-    {
-     "titulo": "Empresa española desarrolla un sistema que utiliza 40 torres de agua regenerada para proteger bosques y urbanizaciones de los incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYngxTGhTSm1fYzRQTm12Y1J1czNUMDBUbkw2bG9sSkhFakNBX1RVU3Y4NjAzRFBRTG9Rc0VEZnpFWWllOVhtcEhRZHp3UDhDNmxGS1RaRU5Vb2VBRVJCMW55VDA0MnJFTVMxRkZLcXBSS3hvWXc?oc=5",
-     "fuente": "EcoInventos",
-     "resumen": "",
-     "fecha": "2026-12-25T18:52:06+01:00",
-     "fecha_txt": "25 dic"
     }
    ]
   },
@@ -154,14 +154,6 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
-     "titulo": "La Generalitat culmina la reconstrucción de 60 infraestructuras dañadas por la dana con una inversión de 52 millones",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/generalitat-culmina-reconstruccion-infraestructuras-danadas-dana-inversion-20261227123747-nt.html",
-     "fuente": "ABC",
-     "resumen": "Los trabajos han recuperado puentes, pasarelas, caminos y otras infraestructuras de una veintena de municipios ...",
-     "fecha": "2026-12-27T04:37:00+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
      "titulo": "Educar para la próxima Dana: el kit que enseña a los adolescentes valencianos a actuar ante emergencias",
      "url": "https://castellonplaza.com/castellonplaza/comunitat/educar-para-la-proxima-dana-el-kit-que-ensena-a-los-adolescentes-valencianos-a-actuar-ante-emergencias",
      "fuente": "Castellón Plaza",
@@ -170,12 +162,12 @@
      "fecha_txt": "26 dic"
     },
     {
-     "titulo": "Noticias de medio ambiente desde 2004",
-     "url": "https://www.ecoticias.com/cambio-climatico/reconstruccion-dana-valencia-negacionismo-cambio-climatico",
-     "fuente": "Ecoticias",
-     "resumen": "La reconstrucción tras la dana del 29 de octubre de 2024 abre debate sobre la seguridad de los colegios y la capacidad de los puentes ante futuras riadas.",
-     "fecha": "2026-12-23T08:22:00+01:00",
-     "fecha_txt": "23 dic"
+     "titulo": "Cataluña amplía los puntos de inundación con once nuevos tramos fluviales",
+     "url": "https://elpais.com/noticias/inundaciones/",
+     "fuente": "EL PAÍS",
+     "resumen": "Todas las noticias sobre Inundaciones publicadas en EL PAÍS. Información, novedades y última hora sobre Inundaciones.",
+     "fecha": "2026-12-24T10:01:00+01:00",
+     "fecha_txt": "24 dic"
     },
     {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
@@ -186,12 +178,12 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "\"Paiporta inundada\": nuevos 'whatsapps' de alcaldes acreditan graves inundaciones de la dana una hora antes del Es-Alert",
-     "url": "https://www.msn.com/es-es/noticias/other/paiporta-inundada-nuevos-whatsapps-de-alcaldes-acreditan-graves-inundaciones-de-la-dana-una-hora-antes-del-es-alert/ar-AA2k8MOI",
-     "fuente": "eldiario.es on MSN",
-     "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
-     "fecha": "2026-12-22T22:30:00+01:00",
-     "fecha_txt": "22 dic"
+     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
+     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
+     "fuente": "Motor16",
+     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
+     "fecha": "2026-12-21T04:20:00+01:00",
+     "fecha_txt": "21 dic"
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
@@ -210,12 +202,12 @@
      "fecha_txt": "7 dic"
     },
     {
-     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
-     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
-     "fuente": "ABC",
-     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
-     "fecha": "2026-12-04T00:42:00+01:00",
-     "fecha_txt": "4 dic"
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-03T09:05:23+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
