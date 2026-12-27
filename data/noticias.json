@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-27T07:10:47+01:00",
+  "actualizado": "2026-12-27T10:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendios hectáreas quemadas España: HTTPError"
+  "aviso": "apagones/google/corte de luz España: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "Bogotá pide donaciones urgentes de sangre ante reservas críticas",
-     "url": "https://uruguayaldia.com.uy/bogota-pide-donaciones-urgentes-de-sangre-ante-reservas-criticas/",
-     "fuente": "uruguayaldia.com.uy",
-     "resumen": "La crisis en las reservas de sangre en Bogotá requiere donaciones masivas y urgentes La disponibilidad de sangre en Bogotá ha alcanzado niveles que ...",
-     "fecha": "2026-12-26T13:12:00+01:00",
-     "fecha_txt": "26 dic"
-    },
     {
      "titulo": "Suiza insta a la población a mantener reservas de efectivo para emergencias ante el creciente riesgo de ciberataques",
      "url": "https://www.bernama.com/es/otras.php?id=2651756",
@@ -74,6 +66,14 @@
      "resumen": "Cómo elegir el mejor kit de emergencia para casa: comparativa y guía de compra ¿Cuál es el mejor kit de emergencia para casa? Un buen kit de emergencia debe ...",
      "fecha": "2026-12-11T09:45:00+01:00",
      "fecha_txt": "11 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -83,6 +83,14 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Dos tragedias en las vías y un verano de fuego en España",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGxJVDRGTWRWZFpYeWstci1kQ1A5ZDlSdFFRSDBtbWNESUdGQWxtb2NGYnNHckdNb0hSMUVROTRsNHNONkNMRkJzeTl3TG8xdVB0SDNXaW9UUUZHaVlEUUhzNVNtMmlqdVNlajNiMTJqQjh6N0JMR3dZSTZRd0xpekVzZUxLZ0hkU1FLRlF2a2NCU0ps0gGaAUFVX3lxTE5UT2YxTEdCRWVQdmpSbmNWdmIxMEItVXk1Y3BFSFV4b1JOZTBKdzJaYy02ci1LLUF2bkRmV1BzZUg2Sm5FSzZ1X2lvREJMeURlMVd3bFNXa0FVdVVfOVpZdjd6dlN5eU0tMnlSb0hlbWFwVEljTzkzazQ5REsyTzE2dEZwaG83M0taZ1FIckhKMktPWWRKN1hiSEE?oc=5",
+     "fuente": "Eldía",
+     "resumen": "",
+     "fecha": "2026-12-27T09:00:59+01:00",
+     "fecha_txt": "27 dic"
+    },
+    {
      "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUpSUnJka0doZlRiYnNaUHBwSjl3cWlhcTR3b0pzU1pfN0RxZkJITmxaVm1Kdkx6aG13aHVIUzNNRjh1OGJIbW5hRDVhby1INmFsRm9QcEY0NE1ac1pKRmc1Rnl2c0Z1MEVwOVhRaVNwNUlOak92TmV1dXhnVU03OUcyT05iNmlhOWRlamx3YWdXcV9DNk03S2N3bWlaVW9keWpNTGJGMFRzdHg0bUc1NE9ueVI4SDM0N0FiWF9YTnlMbmVwa1FCZUwwSnFQeTNtb19QbEowclduRWR6ZGdDTVB1bm1QWjZKZWtuU192a185LUZjMk5vcF8wQU9CUkZtcDJTcVp2c9IBjAJBVV95cUxPR0VTbmVFRnQtVlVqbG1Xb2MxeUpoY09HOXR4UWgzeFJ6VHhjdWdyLUIta1Iwd0g1cU5URkJHSERiT0JhTnU4X2dxbVRxeXhwcHdrRTFYRHBhWi1tQm9HM2Q5M3llbXZLZFJIUnJsMkdQd01yZVpDUzJPa1BTaFVVLWh6SENiM0ppaFU4U3ZLN1lIdkJSWDFpTVVxNHZKX2ZvaHQzV1Q2cDd4SDhTeDliaEdRbThsZndRWVdsQTdmRDhVR0RPa3V1ZFBmOFIyZmw5cXlmbEZoUU5LbXFFbE9TUUVWaUdsWktUZE04ajZtXzRWc0Fxb2dIckRFeDVlejB1ZkFDckJweUJfZ1pV?oc=5",
      "fuente": "La Gaceta de la Iberosfera",
@@ -91,11 +99,27 @@
      "fecha_txt": "26 dic"
     },
     {
+     "titulo": "Castilla-La Mancha prevé invertir 550 millones en la lucha contra los incendios hasta 2036",
+     "url": "https://www.abc.es/espana/castilla-la-mancha/castillala-mancha-preve-invertir-550-millones-lucha-20261222080004-nt.html",
+     "fuente": "ABC",
+     "resumen": "El nuevo Plan Forestal contempla una inversión global de 1.430 millones de euros y advierte de las deficiencias del actual sistema de prevención ...",
+     "fecha": "2026-12-26T17:00:00+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
      "titulo": "Los incendios forestales queman más de 300.000 hectáreas en España y 25.000 en Reino Unido en 2026",
-     "url": "https://www.democrata.es/actualidad/los-incendios-forestales-queman-mas-de-300000-hectareas-en-espana-y-25000-en-reino-unido-en-2026/",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakJ0Q2FGZUkxekdqYTdXR2s4aGVCS2I5UmRkeEtjeHdGeWRNWTFzV3Z5a3FoaEdDSl9QRWFCUENCeTl3dFV5aFJHOF9EWTU0elYzRDRyM0JzWTEzWU9NelhkRE1zaWhsX1FfZG1mZklla1ZXZm5KeFdsWV9vNjAzUTRyYldTYmt4bXh3bG9UeHhBNzJMZ1I3dnFVRmRmV2pkUUl2VS1UUmdySVl2ekhXSkloTlZ5YzJkeEN3cDBBOVFhNzJKMXJabzFUVGZqQdIB0wFBVV95cUxNTlk3YnBPWE1PNlBNNkFjS256QWw2VE51Nkx2MkwwcmtZeDFnc3VnTkhCUjJrakNTakp0T0I5SUN2RWdQa0ZkdGx4TVVUeUI5SHZabGZYV0Jab2YyQ1VrZjBodG5ndE9xSHhnWXVzdDAzZmttVGdNX1V4WjdWS05FdmRMQ0FVSHpRQnJDQXZQSGdBNjE1Ul9mVGVSTlNOdmZmNV9Rc2FzWl8zZ3RkUnZidmYwXzZMUnZWaUZRd0QxN3pWNU9tTnptVUZzZDRUMmtFTnFZ?oc=5",
      "fuente": "Demócrata",
-     "resumen": "Los datos del Sistema Europeo de Información sobre Incendios Forestales sitúan a España y Reino Unido entre los países europeos más afectados por los fuegos registrados durante 2026.",
-     "fecha": "2026-12-26T09:33:00+01:00",
+     "resumen": "",
+     "fecha": "2026-12-26T16:33:32+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "España cierra 2026 con 302.131 hectáreas quemadas y los expertos piden triplicar la prevención",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYWRpamZJajh6b2N2Q3htZm9CT1U2eVZpb1Z2Vlk1YWlTSjFhcjBtbFE0NUZVWVVJbDlsVGNDMm9rUlBpbmhOX29Od25LbElwZ1psanBhVHR5TnhzS090cFFUcFdBcWViQVhsUU1zOUxfTE9UOHdMa0FwaDh4M0hIZEMyZTVYdE85WC15YWw1OXJIVzdwVTEzdjROOGctQjJyYkVPWHB3RDJvUkhRYktEakE4Uy1hTEIyZWc?oc=5",
+     "fuente": "Diario",
+     "resumen": "",
+     "fecha": "2026-12-26T08:00:05+01:00",
      "fecha_txt": "26 dic"
     },
     {
@@ -121,30 +145,6 @@
      "resumen": "Un estudio de la Universitat de València concluye que el impacto social y emocional de los incendios forestales continúa después de que se apaguen las llamas | Cadena SER ...",
      "fecha": "2026-12-26T05:41:00+01:00",
      "fecha_txt": "26 dic"
-    },
-    {
-     "titulo": "España suma más de 300.000 hectáreas quemadas en 2026",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2tHY2lqUjdzOUVqQ1BhMDY1YnItOFEzUUFSaXh2WS1LdzhqNjlma2xWSFBJd0wwYlRMQkg4OXRIUl9OTTduUHJpSTVieXVJem85dmtaUllmSE9waldLdWdFOGtGX2dZMTJneHZoQ1Eyb1c0S1J0UW9UOUtvZDF5Z0FLRXZ5SWZqNEk3bA?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-26T01:00:00+01:00",
-     "fecha_txt": "26 dic"
-    },
-    {
-     "titulo": "Empresa española desarrolla un sistema que utiliza 40 torres de agua regenerada para proteger bosques y urbanizaciones de los incendios forestales",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qYngxTGhTSm1fYzRQTm12Y1J1czNUMDBUbkw2bG9sSkhFakNBX1RVU3Y4NjAzRFBRTG9Rc0VEZnpFWWllOVhtcEhRZHp3UDhDNmxGS1RaRU5Vb2VBRVJCMW55VDA0MnJFTVMxRkZLcXBSS3hvWXc?oc=5",
-     "fuente": "EcoInventos",
-     "resumen": "",
-     "fecha": "2026-12-25T18:52:06+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "España cierra 2026 con 302.131 hectáreas quemadas y los expertos piden triplicar la prevención",
-     "url": "https://elcotidiano.es/espana-cierra-2026-con-302-131-hectareas-quemadas-y-los-expertos-piden-triplicar-la-prevencion/",
-     "fuente": "elcotidiano",
-     "resumen": "El sistema europeo EFFIS contabiliza 478 incendios en España entre el 1 de enero y el 23 de diciembre, el 42,8 % de la superficie quemada en la UE.",
-     "fecha": "2026-12-25T17:01:00+01:00",
-     "fecha_txt": "25 dic"
     }
    ]
   },
@@ -162,14 +162,6 @@
      "fecha_txt": "26 dic"
     },
     {
-     "titulo": "Ni motores ni electricidad: el invento español que usa la fuerza del agua para prevenir el colapso de puentes en inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM3JkSUQ1aU0tWFYyVVYxU3FQYjVLTUNDZHJzcUFOaFVvM3lxVHNMY2FmRXZBZHF0NjYyUG1CQ3pSdWhmZHRHd3VLZ3h3LUJVYWU3aXZ4NUZzbkZjZ1JHaGNneTlGOEZSRzVqNWY5RU9GelRsZkFQVnZMMk5tbmNOOVE1RUtycFhDT1g5ejZ2N3pKOHFycUFZXzlDZVozTFRsbnc3cHJQOExDbERaRlRoQWlHRWJwNVJDMk5ES2hYN3RmUVFxLWlKZDA0X1FZV01XZncyRjZOZWo1bG4wVGNLZ1ZvY0duMlZXaV9Ca3NaVVdxSmZpaFJWd1NvRUd3NjNfNXfSAYcCQVVfeXFMTlg4MWdMTm1YcUhaZEZWdE9YZXk1UDJ1d19TWm1HNW5NVFZZUzRudTBCZjZtWll6QzZLTmhidEhFSk5wbldJOWNyQ0NRSEZKTHhESVZFWG83a3JJazU4OXlfYnhrWjk3V0toMmp5b3BDLW5LZTFMT2lnaU1TNEEzRU9LbnlwWDlYUTNOcV96a3FibXlBX3paLTEzS0tRLV9QTW8ybGtqdE9rbGliS2U5ejlXbFlRcE9PRC1KdEY5LTdEdVBMbmZsd3ppUHU5OHpvNjFFMGNkWFRvZjE4VE1yUTBKOHVlRC1vZDFOUGdyYUM2S2tfeVhDdmJQTWhCb19kX1VOZmNBaEU?oc=5",
-     "fuente": "La República",
-     "resumen": "",
-     "fecha": "2026-12-23T18:07:12+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
      "url": "https://castellonplaza.com/castellonplaza/comunitat/los-ayuntamientos-de-la-dana-ya-tienen-aprobados-mas-de-1406-millones-en-obras-de-reconstruccion",
      "fuente": "Castellón Plaza",
@@ -178,12 +170,12 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "El reconocido trabajo de Protección Civil en Urda, en el incendio de La Mierla o las inundaciones de Madrigueras",
-     "url": "https://www.eldiario.es/castilla-la-mancha/social/reconocido-trabajo-proteccion-civil-urda-incendio-mierla-inundaciones-madrigueras_1_13755534.html",
-     "fuente": "elDiario.es",
-     "resumen": "La Delegación del Gobierno de España en Castilla-La Mancha ha trasladado a la Secretaría General de Protección Civil sus propuestas para Medallas al Mérito en este 2026 ...",
-     "fecha": "2026-12-23T03:23:00+01:00",
-     "fecha_txt": "23 dic"
+     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
+     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
+     "fuente": "Motor16",
+     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
+     "fecha": "2026-12-21T04:20:00+01:00",
+     "fecha_txt": "21 dic"
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
@@ -249,36 +241,36 @@
      "fecha_txt": "14 dic"
     },
     {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
-     "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCdmtDb1FSaWxJUFV2T3pGSDNIZk9GQTE5ZWVubHRoRmc5WFpGVThLNktia1ZKbzRlajFNMVZhU2RfZVRlUE5QQWI0NkFXUHdyRzhIS1NaOVV2ajFFX0FmVGNrYnNNb3BxWUpCeXZHOG81N1YteEh2RVJqWXRESC1vR1E4WG4yajVBNy1iTkI4ck5YcVRnY1lDWmV5YjdkZzg00gGoAUFVX3lxTFBlWnFsVDNXYkxiZmVGTG5RbDBkWUZ1YlYwMTdfV1d3eEdWQzVKMkN1NWR4SzJLX2Q1Vkw4eUhUZHczYjgzSlNOUlFuTjNEWS1LTmxxdGVsYVV0N2ZhVFNlSGkwNWpkSG1uQkZGT1FBYXJFSjhDOUgtbktkaDNFTzhseGhaZ29OZjlwNEhmSWpqUGZMU1dqY244bUFxSzF2YnVpWnAzUmhqSA?oc=5",
-     "fuente": "NotiPress",
-     "resumen": "",
-     "fecha": "2026-12-07T22:15:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-04T09:00:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
      "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
      "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-12-03T09:00:00+01:00",
      "fecha_txt": "3 dic"
+    },
+    {
+     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
+     "fuente": "Preferente.com",
+     "resumen": "",
+     "fecha": "2026-12-01T09:00:00+01:00",
+     "fecha_txt": "1 dic"
+    },
+    {
+     "titulo": "¿Qué se ha resuelto y qué sigue pendiente en España tras el apagón de 2025?",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3NQei02TTFiQzFUME5xLUk0SU1HcW5xb2N6OWpZRzhXMWNYYUltdU9UbTl4bEhlQjFzNFd6Q1ZxMWFDZVFIQWljd2Ytc29LMl9kblF0Nmd6Z0k0cmlZZkdIbU1LQUhlempnanhQYWM1ZGxIMnBWYTF4dVBMRlhtZFpaNTljVUhSR2lQMElLT3JBTXlvRDJyLWo0b3FTMmItRHhJSzBJLUJlLVZHMGZQYkNkMHo?oc=5",
+     "fuente": "Economía 3",
+     "resumen": "",
+     "fecha": "2026-11-28T09:00:00+01:00",
+     "fecha_txt": "28 nov"
+    },
+    {
+     "titulo": "Una de cal y otra de arena: la CNMC niega a Red Eléctrica que cargue al sistema la defensa del apagón, pero incrementa los ingresos de la compañía",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZ2h2TTJYUVByc1pxVno4cUJ1WHZUby1DQllKZlJDaXZIMDRaa1RwQlZKODE4d19IWEFJWlN4OUhjaV9Ea3RIVEhqUlRhWG9wMldPY2NmRkpIOTdxdzRfdkZjeG5xV25aU0ZBRUdqTlRJaFFMS3czWlJfOEVSWE9ycG0zb1ppa2xiVGdaYXUtTzdHNnNrd0hWbTFSWE9jZFU3WUFLSWUxOFF2MllOVFJrcDRyb2xoNzhXeUs1dE93eGhmWThoOW9ZZWF6VFluemdIRnF2amd3SVNfSmo1WXlyR2VSVHlBTzZETU9KdjdDcUpGY3oyXzJQcERRWGM0R19TNUM3VUplRmlfS1RQN1hiV2I5YUM0d1RVLUtUUHhaWVVIWWl5TXZWV0Ftaw?oc=5",
+     "fuente": "Híbridos y Eléctricos",
+     "resumen": "",
+     "fecha": "2026-11-28T09:00:00+01:00",
+     "fecha_txt": "28 nov"
     }
    ]
   }
