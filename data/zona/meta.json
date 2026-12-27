@@ -1,8 +1,10 @@
 {
-  "generado": "2026-12-20T04:54:06+00:00",
+  "generado": "2026-12-27T04:10:07+00:00",
   "fuente": "OpenStreetMap (ODbL) vía Overpass",
   "capas": {
-    "sanidad": 21929
+    "farmacias": 35069,
+    "emergencias": 7451,
+    "refugios": 20966
   },
-  "total": 21929
+  "total": 63486
 }
