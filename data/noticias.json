@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-27T22:10:51+01:00",
+  "actualizado": "2026-12-28T01:10:52+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/preparación civil 72 horas hogares: HTTPError; provisiones/google/reservas de emergencia población: HTTPError; inundaciones/google/inundaciones España: HTTPError; inundaciones/google/dana inundación España: HTTPError"
+  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError; provisiones/google/reservas de emergencia población: HTTPError; incendios/google/incendio forestal España: HTTPError"
  },
  "temas": [
   {
@@ -18,14 +18,6 @@
      "resumen": "",
      "fecha": "2026-12-27T13:20:11+01:00",
      "fecha_txt": "27 dic"
-    },
-    {
-     "titulo": "Suiza insta a la población a mantener reservas de efectivo para emergencias ante el creciente riesgo de ciberataques",
-     "url": "https://www.bernama.com/es/otras.php?id=2651756",
-     "fuente": "BERNAMA",
-     "resumen": "Los bancos están obligados a mantener sistemas contables seguros e independientes, así como copias de seguridad cifradas; además, los depósitos cuentan con protección legal hasta un límite de 100.000 ...",
-     "fecha": "2026-12-24T22:25:00+01:00",
-     "fecha_txt": "24 dic"
     },
     {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
@@ -74,6 +66,14 @@
      "resumen": "",
      "fecha": "2026-12-06T09:00:00+01:00",
      "fecha_txt": "6 dic"
+    },
+    {
+     "titulo": "Els elementos imprescindibles de un kit de emergencia según Europa",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFpfLUVGajUteXZfN1dVSE5waHFnZHVpbVlFN0FkSzJWTnZ1dGZFSU9VSndGbnZsYjlSM3pMTlYtLTNScVVZUjFtd2h3cFNTc3ItcVd3RERtV21xb3N6Q1NVcFlRVERKbTl4c1Y3a0M5czVVNXdibUhYek1DckFlZEFwdkw1NnZ6TmduRHhqN1huYk5ldTlKQjJpX0xNQzhJQmh5ZVI5NS1idmd6dG5GZFlR?oc=5",
+     "fuente": "El Món",
+     "resumen": "",
+     "fecha": "2026-12-05T17:03:00+01:00",
+     "fecha_txt": "5 dic"
     }
    ]
   },
@@ -83,28 +83,12 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "España registra en 2026 cinco olas de calor, 22 muertos por incendios y desalojos por inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmS2ZUZ2R2WXZSbEdmbVJPazVYVjh4cWlDS3hUc3ZXNmtOZDRmTlZXeThRT2RrQ3ZGYkZJdVZ2NGxiOHMwSVdLdjhQQl9LWXM3RnNST1BLZFowUFJnc1p4enZqX2Z3ZnJRMVFPdXh5Q2syT3RReUYyLS01bW1oUQ?oc=5",
-     "fuente": "CRprensa.com",
+     "titulo": "Un incendio en plena calle Montera de Madrid obliga a evacuar a diez personas y deja once afectados",
+     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41NVBOcTFXa2x5LUI5S1JVbGV4TTQyY2lnVzlQYlV4bUJESmwxWFZhMEhsZDZzcFdhQjJr?oc=5",
+     "fuente": "Howl.link",
      "resumen": "",
-     "fecha": "2026-12-27T18:12:16+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
-     "titulo": "2026, el año en el que España se enfrentó cara a cara con el cambio climático: cinco olas de calor, 22 muertos en incendios forestales y pueblos desalojados por inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOS0VVSnhFUTdwRzY2SGZ6UGlYQVpXTHNVaC1QekR2SlB0STdEekJFRW14emtzMDNFTjV4RHQ3YVlCTlRnTG1OVExuY2MxOFBWV3hKemxDNlZzdEx6QzY5SG4tT3ZsRk82bDRvLXQzWG82Q3VNNy1VeWtmU1VVX2FTcVhPdUppbTNDWDd6VUNRVGVqODQ3ZHlBTXBfOGM2MnNiTkF4N2h6aFJWLUNMZ0VRdFV3OG9rMHBsT0xFVzhCdjgyWUtXQXNMSm83OW9kTm1EM3dxNnlIWDA3a0FqUDVoaDg5d1l3dVRBa2JIX253c2tGVDRNSld3c2xoR1o1UjJVLU5KQ0NHdlNWcGRWRW1EeVBBNUFSNXhJWGhscERBa1JYV19VR0l4c2U2T1NkY0h1SEJfZzlDUmPSAdMCQVVfeXFMUENWLS1KRTgtS1piY3F5YlNPNlp5d3o3UGt0ajc4dm1mOXc1S0VnUFBMVk5iOUE4Q2VQYWMxMnFOVWlRX1dyRkYxamJoOUlwMHRLeC1KaVFvaGd6a1p0SGRLMy1KRzN1R19tQ2lCa3VSYUZJQUJVdmtoamd4Q3RTX3FSRnRSQTBLSHBRZFdzQnNBVlpKRm42M29iZi1IZlFMWTJOc0N0dE4zODVKVGhuY3JWeEQ2dnA0VEVpbFYtVklGSHdMYkJYWkgzZFQ4d0s3X1pWQWxtZHYzaGNTZ014ZnF6QU9OeUdTZFZLOW1La2lnckhLS3RvMi1XM0Y1dHp2SUp3NzVYa2d0Nl8xTTdweEZSbnl5ZlVibGNRMHpjSVhWTGZSejJ0WVk1dU12MTlDQTM3Ti0xS2lUZE9hOWw5bVYtcGpDMXQzZ3ZzR2JKTWV3TUdr?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-27T17:29:00+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
-     "titulo": "\"Donde el fuego lo destruyó todo, la vida volverá a abrirse camino\": Ituci Verde lucha por reforestar el Condado de Huelva tras el peor incendio de la historia de España",
-     "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNYXBUOGx2TWRwSF9qX1kwZ1Vxc0g2Q040ZVBEMkJwMTd0Wml1czBGd0I2SnBhQWIxa1hNX3ZTRGlhdkNPa2g1WEU1N0RKb3hrWkZkQ1paMllvS1Vyd0VoMWx6eUVyWUlidTZsUUNPVVhWTzNHdjRyNjA5SGFERFpzVVd0elBjTUJaMkN3LW1ESmZqQXB1VW9DTGc1SVZMRWx6U1BwWDM1bzJSNGtZbElKOS1sSEpaWXg4R21STTkyYlZGRC1aSmZQZS1LeHRZY0o3TXdpV0tSN3I1ZjEwVVNFQ01waHc4SnVDVGJSQVFWSVZ3WFdhZ0hqQVpudUEzRHJYNmZvakl3My3SAY4CQVVfeXFMTm9wbDJpSDZBLVFtczI4TUVWY2FOcDVZTkJkN1dhMHVVcVlfNk9sRzR0VVNSVDBKQ2VnTlg4amE1dTdEX3RURGxMNU1naDBhNWpUd25jNjFFbGR4TlBnXy1PbGZhVzVvRGswcElqUVRUUTlNWnNwWWk2dThGZ1h1aEg0RjNFVmxxeUhjSlZEVFVMTnFWSXZreXQwYWFBSmYycHd1T2F3VUdxcHpxYmdnbVRBallnV25tMDBtODhQd01ncmtkWF9ZQmQ1T3lxc0poa19faG1qUzZtZ0I2c3ZvU1pfdnpScmdiQ1RpVTkxRFRIMllnWE9wNVdFSGpoZU9wUC1CcFpocE5YNDZLLVN3?oc=5",
-     "fuente": "Huelva Información",
-     "resumen": "",
-     "fecha": "2026-12-27T10:04:00+01:00",
-     "fecha_txt": "27 dic"
+     "fecha": "2026-12-28T00:21:17+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
@@ -131,20 +115,36 @@
      "fecha_txt": "26 dic"
     },
     {
-     "titulo": "Un nuevo sistema desarrollado en Extremadura anticipa cinco días el peligro de incendios y señala zonas donde acabó ardiendo el 82,7% de la superficie analizada",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNamxpZjVzLVY5ZGNWR2ZuSHdiQ2Y4c3lfbldUY2tLQUNjY0wzY2NMTTlpaHNJZDJOcW5jWENJNFpORmhjNU45YXBySDdMbzZSUEFWN054Zk0zazVhaGdoTzhKZEVKczBkQXBxcC1hTms0SXp4QXlTbHFYM3IzWTg4OW1CWTcxX2tyVi1sNmNtM1RuS0dTNXdDZERRTVFuald2UV9na09lTlUtR2gzaDlESkRSWHk0d3N5Y183dTdNYjA1UdIBxwFBVV95cUxOMjU0R1ZqaktJV1I4OUN0QXp0YmFDc1gxTS1xanNoWUY5ZzFzV19BMjBpMFhScEhlNldRdjl2eHdfbmprVWt2eThSOVZMa0F0VlliWjI5Q1NtWEFBN2xYcm5HaWZHdE4tLTRRVjR5cldEcW9ocGpLY3Y5UTZXR0daWnlrX3pqeFJHYkJMZmtBRHVOTXNHMGRScWp3MzRaOGxpdjA3bmVLdEtfc2toSVpzV09uekg0ZE9HNmw3a3dVaTFaR2M4ZmpB?oc=5",
-     "fuente": "El Periódico Extremadura",
-     "resumen": "",
-     "fecha": "2026-12-26T07:00:14+01:00",
-     "fecha_txt": "26 dic"
-    },
-    {
      "titulo": "El fuego calcina 302.131 hectáreas en España en 2026 y supera el 42% del total europeo",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVFiMzI3VTlzb1didWZyak9TRExGSmk4bmw0UE5GMjRuMUFiMDRyVTlaZDhrbEl5VUhlQTJBb3FvdGc2bzZwYVZPME5VRGhJVjhtc09SLVg5ZVp0Yk5vc19yMUZnbjVQR2txTHE4Y3BFUmw4eHJLUktsMUJfMExQTUxWWHZMRkZKdmNzckdrajY3R09QenoxTEpsR1g2VWxMVFZ0MjR2RVprYkJRbDR4Rm1IS0hDZw?oc=5",
      "fuente": "Fuentes Informadas",
      "resumen": "",
      "fecha": "2026-12-26T06:05:24+01:00",
      "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "España suma más de 300.000 hectáreas quemadas en 2026",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2tHY2lqUjdzOUVqQ1BhMDY1YnItOFEzUUFSaXh2WS1LdzhqNjlma2xWSFBJd0wwYlRMQkg4OXRIUl9OTTduUHJpSTVieXVJem85dmtaUllmSE9waldLdWdFOGtGX2dZMTJneHZoQ1Eyb1c0S1J0UW9UOUtvZDF5Z0FLRXZ5SWZqNEk3bA?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-26T01:00:00+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "22 muertos y 300.000 hectáreas quemadas y los ecologistas temen retrocesos que golpearían a Canarias",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TRkhxWGI3TUt1WEhJeFVTMXFVM0NqOE9kRDFpc0dua1UwWWUxZmRKYkFJWmNXZ0xfZzJVZ29tOGVYVjRMODBtWkFSeDNfcE5UNjFpSDN4WmhWUmdLajE2blVXdDdYS0hTQkdmY19xckRETkxrTnc?oc=5",
+     "fuente": "Canarias en Pleno",
+     "resumen": "",
+     "fecha": "2026-12-25T14:17:38+01:00",
+     "fecha_txt": "25 dic"
+    },
+    {
+     "titulo": "España suma 302.131 hectáreas quemadas en 2026 por calor y abandono rural, según expertos, que piden más prevención",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNc3I3NmE1YkdkSDI2MWZ0MExwT0s1ZlNjMzdXV1BMLVF5NzJZTGd5UEIyMmdqUUF0MFAzZzVPVHVyQ2JxT3ZRZGFoUVBwVDcwS1E2Y1NMeEZpR3hEYmMxOFVod0J6Uk5JWGZLM3dKamJqT3k4dnRzLU9feXo0VmJEczNVZjlqdEVCRnNOSG9uNnpFTDNCWWRsV2l2NEROcjFBNjNJNDBPOGM0Z3F6anBnYXc0N01SMmg2LWRPNlVlMkRjNFNBbHpFZmRwS2NHT0NmWEtqM3h5SnVlZmMwRjYtTXE4bXRLcFBQMmFOSnpB0gHzAUFVX3lxTE5fbWRhV1NMOEFKdHZYa08wdURBcjNKUk1CQkNzRVJqQjNIdjRBTEFSdEhLOElQVVQ2WnYtSzdCMHVOeWNwXzhISDFXdU5qMVpfcjBzQWtLUWdQbkhvLUQ3Ym55eWZWY2V4ZlFPWW96V3ExOURKOWFvZGVRU2pMMS1jTWZFVVN0Qzc2ZHp4LWlJb3I5RDlHeEtxN2hfcUQ0ajQ5WHNBVV8takF1WVByZzFHc0d1bmVLQUZtTGN4d05yUkhUbFplZ1VjM21tSUVxczZZRXNtbHhUMXA0dTZ4dlFaTF9WdTlRb1lFZUhZa0ZrdncwVQ?oc=5",
+     "fuente": "20 Minutos",
+     "resumen": "",
+     "fecha": "2026-12-25T12:59:13+01:00",
+     "fecha_txt": "25 dic"
     }
    ]
   },
@@ -154,36 +154,28 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "España registra en 2026 cinco olas de calor, 22 muertos por incendios y desalojos por inundaciones",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmS2ZUZ2R2WXZSbEdmbVJPazVYVjh4cWlDS3hUc3ZXNmtOZDRmTlZXeThRT2RrQ3ZGYkZJdVZ2NGxiOHMwSVdLdjhQQl9LWXM3RnNST1BLZFowUFJnc1p4enZqX2Z3ZnJRMVFPdXh5Q2syT3RReUYyLS01bW1oUQ?oc=5",
+     "fuente": "CRprensa.com",
+     "resumen": "",
+     "fecha": "2026-12-27T18:12:16+01:00",
+     "fecha_txt": "27 dic"
+    },
+    {
      "titulo": "2026, el año en el que España se enfrentó cara a cara con el cambio climático: cinco olas de calor, 22 muertos en incendios forestales y pueblos desalojados por inundaciones",
-     "url": "https://www.infobae.com/espana/2026/12/27/2026-el-ano-en-el-que-espana-se-enfrento-cara-a-cara-con-el-cambio-climatico-cinco-olas-de-calor-22-muertos-en-incendios-forestales-y-pueblos-desalojados-por-inundaciones/",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOS0VVSnhFUTdwRzY2SGZ6UGlYQVpXTHNVaC1QekR2SlB0STdEekJFRW14emtzMDNFTjV4RHQ3YVlCTlRnTG1OVExuY2MxOFBWV3hKemxDNlZzdEx6QzY5SG4tT3ZsRk82bDRvLXQzWG82Q3VNNy1VeWtmU1VVX2FTcVhPdUppbTNDWDd6VUNRVGVqODQ3ZHlBTXBfOGM2MnNiTkF4N2h6aFJWLUNMZ0VRdFV3OG9rMHBsT0xFVzhCdjgyWUtXQXNMSm83OW9kTm1EM3dxNnlIWDA3a0FqUDVoaDg5d1l3dVRBa2JIX253c2tGVDRNSld3c2xoR1o1UjJVLU5KQ0NHdlNWcGRWRW1EeVBBNUFSNXhJWGhscERBa1JYV19VR0l4c2U2T1NkY0h1SEJfZzlDUmPSAdMCQVVfeXFMUENWLS1KRTgtS1piY3F5YlNPNlp5d3o3UGt0ajc4dm1mOXc1S0VnUFBMVk5iOUE4Q2VQYWMxMnFOVWlRX1dyRkYxamJoOUlwMHRLeC1KaVFvaGd6a1p0SGRLMy1KRzN1R19tQ2lCa3VSYUZJQUJVdmtoamd4Q3RTX3FSRnRSQTBLSHBRZFdzQnNBVlpKRm42M29iZi1IZlFMWTJOc0N0dE4zODVKVGhuY3JWeEQ2dnA0VEVpbFYtVklGSHdMYkJYWkgzZFQ4d0s3X1pWQWxtZHYzaGNTZ014ZnF6QU9OeUdTZFZLOW1La2lnckhLS3RvMi1XM0Y1dHp2SUp3NzVYa2d0Nl8xTTdweEZSbnl5ZlVibGNRMHpjSVhWTGZSejJ0WVk1dU12MTlDQTM3Ti0xS2lUZE9hOWw5bVYtcGpDMXQzZ3ZzR2JKTWV3TUdr?oc=5",
      "fuente": "Infobae",
-     "resumen": "El fuego en Ávila y Madrid o las fuertes precipitaciones caídas sobre Grazalema (Cádiz) han sido algunos de los momentos más críticos de estos doce meses ...",
-     "fecha": "2026-12-27T09:29:00+01:00",
+     "resumen": "",
+     "fecha": "2026-12-27T17:29:00+01:00",
      "fecha_txt": "27 dic"
     },
     {
-     "titulo": "La Generalitat culmina la reconstrucción de 60 infraestructuras dañadas por la dana con una inversión de 52 millones",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/generalitat-culmina-reconstruccion-infraestructuras-danadas-dana-inversion-20261227123747-nt.html",
-     "fuente": "ABC",
-     "resumen": "Los trabajos han recuperado puentes, pasarelas, caminos y otras infraestructuras de una veintena de municipios ...",
-     "fecha": "2026-12-27T04:37:00+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
-     "titulo": "La Fiscalía pide sumar una nueva víctima a la causa DANA ante el juzgado de Catarroja",
-     "url": "https://www.msn.com/es-es/noticias/otras/la-fiscal%C3%ADa-pide-sumar-una-nueva-v%C3%ADctima-a-la-causa-dana-ante-el-juzgado-de-catarroja/ar-AA2kk6rw",
-     "fuente": "MONCLOA.COM on MSN",
-     "resumen": "La Fiscalía pide al juzgado de Catarroja sumar al recuento de víctimas de la DANA a un vecino de Alginet de 91 años muerto en 2024. La entrada La Fiscalía pide sumar una nueva víctima a la causa DANA ...",
-     "fecha": "2026-12-25T05:52:00+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "Cataluña amplía los puntos de inundación con once nuevos tramos fluviales",
-     "url": "https://elpais.com/noticias/inundaciones/",
-     "fuente": "EL PAÍS",
-     "resumen": "Todas las noticias sobre Inundaciones publicadas en EL PAÍS. Información, novedades y última hora sobre Inundaciones.",
-     "fecha": "2026-12-24T10:01:00+01:00",
-     "fecha_txt": "24 dic"
+     "titulo": "Educar para la próxima Dana: el kit que enseña a los adolescentes valencianos a actuar ante emergencias",
+     "url": "https://castellonplaza.com/castellonplaza/comunitat/educar-para-la-proxima-dana-el-kit-que-ensena-a-los-adolescentes-valencianos-a-actuar-ante-emergencias",
+     "fuente": "Castellón Plaza",
+     "resumen": "Plan International adapta a las aulas de la Comunitat un modelo de formación en emergencias para jóvenes de entre 12 y 18 años que ya ha aplicado en Centroamérica y Filipinas y que distribuirá gratis ...",
+     "fecha": "2026-12-26T23:00:00+01:00",
+     "fecha_txt": "26 dic"
     },
     {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
@@ -194,28 +186,36 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "El reconocido trabajo de Protección Civil en Urda, en el incendio de La Mierla o las inundaciones de Madrigueras",
-     "url": "https://www.eldiario.es/castilla-la-mancha/social/reconocido-trabajo-proteccion-civil-urda-incendio-mierla-inundaciones-madrigueras_1_13755534.html",
-     "fuente": "elDiario.es",
-     "resumen": "La Delegación del Gobierno de España en Castilla-La Mancha ha trasladado a la Secretaría General de Protección Civil sus propuestas para Medallas al Mérito en este 2026 ...",
-     "fecha": "2026-12-23T03:23:00+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "\"Paiporta inundada\": nuevos 'whatsapps' de alcaldes acreditan graves inundaciones de la dana una hora antes del Es-Alert",
-     "url": "https://www.msn.com/es-es/noticias/other/paiporta-inundada-nuevos-whatsapps-de-alcaldes-acreditan-graves-inundaciones-de-la-dana-una-hora-antes-del-es-alert/ar-AA2k8MOI",
-     "fuente": "eldiario.es on MSN",
-     "resumen": "La jueza incorpora a la causa los mensajes en un grupo de representantes de la Mancomunitat de l'Horta Sud en el que la alcaldesa de Paiporta informó de que estaba \"entrando el agua en las casas” Audi ...",
-     "fecha": "2026-12-22T22:30:00+01:00",
-     "fecha_txt": "22 dic"
+     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
+     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
+     "fuente": "Motor16",
+     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
+     "fecha": "2026-12-21T04:20:00+01:00",
+     "fecha_txt": "21 dic"
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://www.laregion.es/provincia/espana-portugal-blindan-rios-inundaciones-modelo-pionero_1_20261217-4535435.html",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
      "fuente": "La Región",
-     "resumen": "La cooperación transfronteriza entre España y Portugal ha consolidado en las cuencas internacionales de los ríos Miño y Limia un modelo de gestión anticipada frente a inundaciones y sequías que aspira ...",
-     "fecha": "2026-12-17T05:27:00+01:00",
+     "resumen": "",
+     "fecha": "2026-12-17T09:00:00+01:00",
      "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
+     "fuente": "Antena 3 Noticias",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Incendios e inundaciones afectan a más de 250.000 hectáreas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFlmMnhDMmpSdHlxLVcyM1NOOHpwSmFaMmFKOVNOUV9VejAtbDJQaUR2SjNiUHY2X0p3TWhwWnVsc0o3S3FScWxjSmFUc2UxSEpDSl9ZUkhxMWxCYWlVUEp1aXRmd2ptVXZYQmE0X3hXcnVjRUpXSW9vY0tIU25hRnQ4NFBMZzJaWjNNcEs0R0tHZk5BV2pWYnpTYll4UTJXQ0VqMmx1bk4wT1E?oc=5",
+     "fuente": "eComercio Agrario",
+     "resumen": "",
+     "fecha": "2026-12-03T09:05:23+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   },
