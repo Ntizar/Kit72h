@@ -1,8 +1,8 @@
 {
   "meta": {
-    "ultima_generacion": "2026-12-24",
-    "total": 102,
-    "png_total": 102
+    "ultima_generacion": "2026-12-28",
+    "total": 106,
+    "png_total": 106
   },
   "pins": [
     {
@@ -922,6 +922,42 @@
       "emoji": "📖",
       "pin": "pin-blog-mejor-chimenea-bioetanol-interior-2026.html",
       "png": "png/pin-blog-mejor-chimenea-bioetanol-interior-2026.png"
+    },
+    {
+      "slug": "pin-blog-goteras-y-deshielo-tras-la-nevada-casa",
+      "tipo": "blog",
+      "titulo": "Deshielo tras la nevada: goteras, canalones y humedad en casa",
+      "url": "https://kit72h.com/blog/goteras-y-deshielo-tras-la-nevada-casa/",
+      "emoji": "📖",
+      "pin": "pin-blog-goteras-y-deshielo-tras-la-nevada-casa.html",
+      "png": "png/pin-blog-goteras-y-deshielo-tras-la-nevada-casa.png"
+    },
+    {
+      "slug": "pin-blog-casa-nevada-sin-luz-72-horas",
+      "tipo": "blog",
+      "titulo": "Nevada y corte de luz: cómo sobrevivir 72 horas en casa sin calefacción ni nevera",
+      "url": "https://kit72h.com/blog/casa-nevada-sin-luz-72-horas/",
+      "emoji": "📖",
+      "pin": "pin-blog-casa-nevada-sin-luz-72-horas.html",
+      "png": "png/pin-blog-casa-nevada-sin-luz-72-horas.png"
+    },
+    {
+      "slug": "pin-blog-agua-caliente-sin-electricidad-invierno",
+      "tipo": "blog",
+      "titulo": "Agua caliente sin electricidad: cómo ducharte en invierno durante un apagón",
+      "url": "https://kit72h.com/blog/agua-caliente-sin-electricidad-invierno/",
+      "emoji": "📖",
+      "pin": "pin-blog-agua-caliente-sin-electricidad-invierno.html",
+      "png": "png/pin-blog-agua-caliente-sin-electricidad-invierno.png"
+    },
+    {
+      "slug": "pin-blog-aislar-ventanas-puertas-sin-obra-invierno",
+      "tipo": "blog",
+      "titulo": "Cómo aislar ventanas y puertas sin obra: 5 arreglos para el frío",
+      "url": "https://kit72h.com/blog/aislar-ventanas-puertas-sin-obra-invierno/",
+      "emoji": "📖",
+      "pin": "pin-blog-aislar-ventanas-puertas-sin-obra-invierno.html",
+      "png": "png/pin-blog-aislar-ventanas-puertas-sin-obra-invierno.png"
     }
   ]
 }
