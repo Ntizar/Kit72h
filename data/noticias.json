@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-28T01:10:52+01:00",
+  "actualizado": "2026-12-28T04:10:49+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError; provisiones/google/reservas de emergencia población: HTTPError; incendios/google/incendio forestal España: HTTPError"
+  "aviso": "incendios/google/incendio forestal España: HTTPError; incendios/google/incendio activo evacuados: HTTPError"
  },
  "temas": [
   {
@@ -52,6 +52,14 @@
      "fecha_txt": "16 dic"
     },
     {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
      "titulo": "Cómo armar la mochila de emergencia de 72 horas: los kits que recomienda Salud",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYVlqZjY0eWVzeFRIeThKcHI0czhyem1xTkplOEg5dVRvdHNEaXdRM1hVVkpkWk1jRlR4YkhNS2VNSlpuUDRQb2NFSHE1UW1RQk1mTThKZ1ItUTJtUW96V3hnLUVHOVMyeHRMcEM1dm54SWRVUGJRcV9LaEdtMHIyY1YyMWJtY3E3N3RGU25oV2dKeTU2bTUxYjVHb0F5cm5aLXlOX2RCWEkzVXlxdkdTLVZRVHR3VkZDS2c4WUQwdjVJR2RBSk1xandSMDduWnFMdHdGOTlORlNUcEVV0gHrAUFVX3lxTE9kc3J3TFA4QnlDVm1Lejc1M2ZyOWpvNTZqX1poeUloT1lUaUZBcS1DSGZIQnRSZThCNnBndXhiYVJwdnNVQWx0UDJYLWFIQzlzUG1tdWN4UUtoRVFNeGxVSUl3NHJ2STBiUm5sUzVaQ3kwRGN0OEN1Y1Fzc0d5cjVLdDc4NWZOb1Z6azNWcDNHTnU0U1kwaERDaGl0X0VZaVhoX2FZLVhlSGJMbkduUzBncW5xTmxkaFhvclp4NVZFelZVRjY0M1c5NDQ4aHAybXhEeW9mQjR3eV9rekEtbkUxZjZwUkFEMW5sTXM?oc=5",
      "fuente": "Diario 13 San Juan",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-06T09:00:00+01:00",
      "fecha_txt": "6 dic"
-    },
-    {
-     "titulo": "Els elementos imprescindibles de un kit de emergencia según Europa",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVFpfLUVGajUteXZfN1dVSE5waHFnZHVpbVlFN0FkSzJWTnZ1dGZFSU9VSndGbnZsYjlSM3pMTlYtLTNScVVZUjFtd2h3cFNTc3ItcVd3RERtV21xb3N6Q1NVcFlRVERKbTl4c1Y3a0M5czVVNXdibUhYek1DckFlZEFwdkw1NnZ6TmduRHhqN1huYk5ldTlKQjJpX0xNQzhJQmh5ZVI5NS1idmd6dG5GZFlR?oc=5",
-     "fuente": "El Món",
-     "resumen": "",
-     "fecha": "2026-12-05T17:03:00+01:00",
-     "fecha_txt": "5 dic"
     }
    ]
   },
@@ -83,12 +83,12 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "Un incendio en plena calle Montera de Madrid obliga a evacuar a diez personas y deja once afectados",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41NVBOcTFXa2x5LUI5S1JVbGV4TTQyY2lnVzlQYlV4bUJESmwxWFZhMEhsZDZzcFdhQjJr?oc=5",
-     "fuente": "Howl.link",
-     "resumen": "",
-     "fecha": "2026-12-28T00:21:17+01:00",
-     "fecha_txt": "28 dic"
+     "titulo": "2026, el año en el que España se enfrentó cara a cara con el cambio climático: cinco olas de calor, 22 muertos en incendios forestales y pueblos desalojados por inundaciones",
+     "url": "https://www.infobae.com/espana/2026/12/27/2026-el-ano-en-el-que-espana-se-enfrento-cara-a-cara-con-el-cambio-climatico-cinco-olas-de-calor-22-muertos-en-incendios-forestales-y-pueblos-desalojados-por-inundaciones/",
+     "fuente": "Infobae",
+     "resumen": "El fuego en Ávila y Madrid o las fuertes precipitaciones caídas sobre Grazalema (Cádiz) han sido algunos de los momentos más críticos de estos doce meses ...",
+     "fecha": "2026-12-27T09:29:00+01:00",
+     "fecha_txt": "27 dic"
     },
     {
      "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
