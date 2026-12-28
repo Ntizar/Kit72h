@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-28T19:10:47+01:00",
+  "actualizado": "2026-12-28T22:10:53+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/preparación civil 72 horas hogares: HTTPError; provisiones/google/reservas de emergencia población: HTTPError"
  },
  "temas": [
   {
@@ -16,7 +16,7 @@
      "url": "https://larazon.bo/sociedad/2026/12/28/gobierno-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis/",
      "fuente": "larazon",
      "resumen": "Desde el Ministerio de Salud aseguraron la provisión de medicamentos y mochilas de emergencia para las regiones afectadas.",
-     "fecha": "2026-12-28T05:00:00+01:00",
+     "fecha": "2026-12-28T05:22:00+01:00",
      "fecha_txt": "28 dic"
     },
     {
@@ -28,11 +28,11 @@
      "fecha_txt": "27 dic"
     },
     {
-     "titulo": "Bogotá pide donaciones urgentes de sangre ante reservas críticas",
-     "url": "https://uruguayaldia.com.uy/bogota-pide-donaciones-urgentes-de-sangre-ante-reservas-criticas/",
-     "fuente": "uruguayaldia.com.uy",
-     "resumen": "La crisis en las reservas de sangre en Bogotá requiere donaciones masivas y urgentes La disponibilidad de sangre en Bogotá ha alcanzado niveles que ...",
-     "fecha": "2026-12-26T13:12:00+01:00",
+     "titulo": "Madrid llama a donar sangre esta Navidad ante la caída de las reservas: dónde acudir y qué requisitos cumplir",
+     "url": "https://www.epe.es/es/madrid/20261226/madrid-llama-donar-sangre-navidad-caida-reservas-137840394",
+     "fuente": "El Periódico de España",
+     "resumen": "El Centro de Transfusión de la Comunidad de Madrid recuerda que las necesidades de los hospitales no disminuyen durante las fiestas y anima a acudir a los puntos de donación fijos y móviles ...",
+     "fecha": "2026-12-26T07:14:00+01:00",
      "fecha_txt": "26 dic"
     },
     {
@@ -60,20 +60,20 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
-     "fuente": "El Sol de México",
-     "resumen": "",
-     "fecha": "2026-12-18T09:00:00+01:00",
-     "fecha_txt": "18 dic"
-    },
-    {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
      "fuente": "El Economista",
      "resumen": "",
      "fecha": "2026-12-16T09:00:00+01:00",
      "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Cómo armar la mochila de emergencia de 72 horas: los kits que recomienda Salud",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYVlqZjY0eWVzeFRIeThKcHI0czhyem1xTkplOEg5dVRvdHNEaXdRM1hVVkpkWk1jRlR4YkhNS2VNSlpuUDRQb2NFSHE1UW1RQk1mTThKZ1ItUTJtUW96V3hnLUVHOVMyeHRMcEM1dm54SWRVUGJRcV9LaEdtMHIyY1YyMWJtY3E3N3RGU25oV2dKeTU2bTUxYjVHb0F5cm5aLXlOX2RCWEkzVXlxdkdTLVZRVHR3VkZDS2c4WUQwdjVJR2RBSk1xandSMDduWnFMdHdGOTlORlNUcEVV0gHrAUFVX3lxTE9kc3J3TFA4QnlDVm1Lejc1M2ZyOWpvNTZqX1poeUloT1lUaUZBcS1DSGZIQnRSZThCNnBndXhiYVJwdnNVQWx0UDJYLWFIQzlzUG1tdWN4UUtoRVFNeGxVSUl3NHJ2STBiUm5sUzVaQ3kwRGN0OEN1Y1Fzc0d5cjVLdDc4NWZOb1Z6azNWcDNHTnU0U1kwaERDaGl0X0VZaVhoX2FZLVhlSGJMbkduUzBncW5xTmxkaFhvclp4NVZFelZVRjY0M1c5NDQ4aHAybXhEeW9mQjR3eV9rekEtbkUxZjZwUkFEMW5sTXM?oc=5",
+     "fuente": "Diario 13 San Juan",
+     "resumen": "",
+     "fecha": "2026-12-06T21:33:22+01:00",
+     "fecha_txt": "6 dic"
     }
    ]
   },
@@ -88,6 +88,14 @@
      "fuente": "EcoAvant.com",
      "resumen": "",
      "fecha": "2026-12-28T13:23:24+01:00",
+     "fecha_txt": "28 dic"
+    },
+    {
+     "titulo": "El Real Betis impulsa la plantación de 1.000 ejemplares autóctonos en una zona de Doñana afectada por incendios",
+     "url": "https://www.msn.com/es-es/noticias/otras/el-real-betis-impulsa-la-plantaci%C3%B3n-de-1000-ejemplares-aut%C3%B3ctonos-en-una-zona-de-do%C3%B1ana-afectada-por-incendios/ar-AA2ktOWQ",
+     "fuente": "Europa Press on MSN",
+     "resumen": "SEVILLA, 28 (EUROPA PRESS) El Real Betis Balompié ha llevado a cabo, en colaboración con la Fundación Plant-for-the-Planet España, una jornada de plantación de 1.000 ejemplares de nueve especies autóc ...",
+     "fecha": "2026-12-28T11:30:44+01:00",
      "fecha_txt": "28 dic"
     },
     {
@@ -107,14 +115,6 @@
      "fecha_txt": "28 dic"
     },
     {
-     "titulo": "El Real Betis impulsa la plantación de 1.000 ejemplares autóctonos en una zona de Doñana afectada por incendios",
-     "url": "https://www.msn.com/es-es/noticias/otras/el-real-betis-impulsa-la-plantaci%C3%B3n-de-1000-ejemplares-aut%C3%B3ctonos-en-una-zona-de-do%C3%B1ana-afectada-por-incendios/ar-AA2ktOWQ",
-     "fuente": "Europa Press on MSN",
-     "resumen": "SEVILLA, 28 (EUROPA PRESS) El Real Betis Balompié ha llevado a cabo, en colaboración con la Fundación Plant-for-the-Planet España, una jornada de plantación de 1.000 ejemplares de nueve especies autóc ...",
-     "fecha": "2026-12-27T21:30:00+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
      "titulo": "España registra en 2026 cinco olas de calor, 22 muertos por incendios y desalojos por inundaciones",
      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmS2ZUZ2R2WXZSbEdmbVJPazVYVjh4cWlDS3hUc3ZXNmtOZDRmTlZXeThRT2RrQ3ZGYkZJdVZ2NGxiOHMwSVdLdjhQQl9LWXM3RnNST1BLZFowUFJnc1p4enZqX2Z3ZnJRMVFPdXh5Q2syT3RReUYyLS01bW1oUQ?oc=5",
      "fuente": "CRprensa.com",
@@ -131,19 +131,19 @@
      "fecha_txt": "27 dic"
     },
     {
-     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
-     "url": "https://www.europapress.es/temas/incendios-forestales/30/",
-     "fuente": "Europa Press",
-     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España.",
-     "fecha": "2026-12-27T17:00:00+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
      "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUpSUnJka0doZlRiYnNaUHBwSjl3cWlhcTR3b0pzU1pfN0RxZkJITmxaVm1Kdkx6aG13aHVIUzNNRjh1OGJIbW5hRDVhby1INmFsRm9QcEY0NE1ac1pKRmc1Rnl2c0Z1MEVwOVhRaVNwNUlOak92TmV1dXhnVU03OUcyT05iNmlhOWRlamx3YWdXcV9DNk03S2N3bWlaVW9keWpNTGJGMFRzdHg0bUc1NE9ueVI4SDM0N0FiWF9YTnlMbmVwa1FCZUwwSnFQeTNtb19QbEowclduRWR6ZGdDTVB1bm1QWjZKZWtuU192a185LUZjMk5vcF8wQU9CUkZtcDJTcVp2c9IBjAJBVV95cUxPR0VTbmVFRnQtVlVqbG1Xb2MxeUpoY09HOXR4UWgzeFJ6VHhjdWdyLUIta1Iwd0g1cU5URkJHSERiT0JhTnU4X2dxbVRxeXhwcHdrRTFYRHBhWi1tQm9HM2Q5M3llbXZLZFJIUnJsMkdQd01yZVpDUzJPa1BTaFVVLWh6SENiM0ppaFU4U3ZLN1lIdkJSWDFpTVVxNHZKX2ZvaHQzV1Q2cDd4SDhTeDliaEdRbThsZndRWVdsQTdmRDhVR0RPa3V1ZFBmOFIyZmw5cXlmbEZoUU5LbXFFbE9TUUVWaUdsWktUZE04ajZtXzRWc0Fxb2dIckRFeDVlejB1ZkFDckJweUJfZ1pV?oc=5",
      "fuente": "La Gaceta de la Iberosfera",
      "resumen": "",
      "fecha": "2026-12-26T17:46:44+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "Los incendios forestales queman más de 300.000 hectáreas en España y 25.000 en Reino Unido en 2026",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakJ0Q2FGZUkxekdqYTdXR2s4aGVCS2I5UmRkeEtjeHdGeWRNWTFzV3Z5a3FoaEdDSl9QRWFCUENCeTl3dFV5aFJHOF9EWTU0elYzRDRyM0JzWTEzWU9NelhkRE1zaWhsX1FfZG1mZklla1ZXZm5KeFdsWV9vNjAzUTRyYldTYmt4bXh3bG9UeHhBNzJMZ1I3dnFVRmRmV2pkUUl2VS1UUmdySVl2ekhXSkloTlZ5YzJkeEN3cDBBOVFhNzJKMXJabzFUVGZqQdIB0wFBVV95cUxNTlk3YnBPWE1PNlBNNkFjS256QWw2VE51Nkx2MkwwcmtZeDFnc3VnTkhCUjJrakNTakp0T0I5SUN2RWdQa0ZkdGx4TVVUeUI5SHZabGZYV0Jab2YyQ1VrZjBodG5ndE9xSHhnWXVzdDAzZmttVGdNX1V4WjdWS05FdmRMQ0FVSHpRQnJDQXZQSGdBNjE1Ul9mVGVSTlNOdmZmNV9Rc2FzWl8zZ3RkUnZidmYwXzZMUnZWaUZRd0QxN3pWNU9tTnptVUZzZDRUMmtFTnFZ?oc=5",
+     "fuente": "Demócrata",
+     "resumen": "",
+     "fecha": "2026-12-26T16:33:32+01:00",
      "fecha_txt": "26 dic"
     }
    ]
@@ -226,11 +226,11 @@
    "items": [
     {
      "titulo": "Los operadores de red de EEUU y Reino Unido avisan: hay riesgo real de sufrir un apagón por el aumento del consumo eléctrico",
-     "url": "https://www.elespanol.com/invertia/empresas/energia/20261228/operadores-red-eeuu-reino-unido-avisan-riesgo-real-sufrir-apagon-aumento-consumo-electrico/1003744506373_0.html",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT25jbGFPdFpqMjVkRkpuMEt0MWs3SW5fbHZIbzd2SDFlU1hXNWVSeEpjSGJpYXQ2R3hVM1psYXpBTTNFbGJ6N2R5a3o2Z3pvR0NTa3lSQkVXZVUwRkVkbjZBcFpHa2wyRnF1SFlfODUtZHo3ejBGR2kxYTNpa0FUa2N3V0NMaTJ6OGFXd3MzLW9GVW1uZ2NibElxVjF5RnBVYUsxSnBXTjNwNjc1eWJCOU80SmJXNkI0RmY0ZW1fcUpQVDZ3bVJGMzNyZXFSTVBCV2xxNkdDV0xBdmhRUUo1YV9TY2hEZUFhNWpNeGRndHh1SGczUEhOTEFRMG1ZazVaOWfSAYcCQVVfeXFMUDJPUXhtWjdvRVZHbVdzUHVmSndGT3huRHY2MnE3SlRaOHpyZ2h6cUNSOFNIWXpzRm5kVTdHYzRmNVVoZlpFaFVIejgwTng2LW5iUl9IWkpkMVRPTHdNRnZ1VHF2NmlTS042bmUyRTUyek9VclE4NVRMOFFra0x6d0M4TXN3VG5tMzF1X2pMQU41Zk5ob21rVkJKTWNGNFdfcmw1WWZYNGpLZWpMeWwzNHNPVThPbUlrZklQTDg4aG9WaHFwNnR6enJheVpyS05IQ3R5YWJVa2hfa2VibFNWcjVKaUh2dHBkX0JKU2NITmR1ZnppOEhhTFdpQjczWXI2X3h1b3JvWDQ?oc=5",
      "fuente": "El Español",
-     "resumen": "PJM, el mayor operador de la red eléctrica estadounidense, lo ha advertido. El operador británico, NESO, alerta de que la demanda crecerá con fuerza. Más información: El colapso de las redes eléctrica ...",
-     "fecha": "2026-12-27T20:59:00+01:00",
-     "fecha_txt": "27 dic"
+     "resumen": "",
+     "fecha": "2026-12-28T05:00:00+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "Corredor se encaró con el exCEO de Endesa por alertar de desequilibrios antes del apagón",
@@ -265,6 +265,14 @@
      "fecha_txt": "16 dic"
     },
     {
+     "titulo": "España enseña a sus plantas solares a estabilizar la red eléctrica, una tarea que hacían las centrales de gas",
+     "url": "https://wwwhatsnew.com/2026/12/16/plantas-solares-control-tension-red-electrica-po-7-4/",
+     "fuente": "WWWhat's new",
+     "resumen": "Las plantas fotovoltaicas españolas van a empezar a hacer algo que hasta ahora estaba reservado sobre todo a las centrales de ciclo combinado: controlar la tensión de la red eléctrica. A partir del 4 ...",
+     "fecha": "2026-12-16T02:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
      "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
      "fuente": "OkDiario",
@@ -273,20 +281,12 @@
      "fecha_txt": "14 dic"
     },
     {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
+     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
+     "fuente": "Levante-EMV",
      "resumen": "",
-     "fecha": "2026-12-03T09:00:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
-     "fuente": "Preferente.com",
-     "resumen": "",
-     "fecha": "2026-12-01T09:00:00+01:00",
-     "fecha_txt": "1 dic"
+     "fecha": "2026-12-09T09:00:00+01:00",
+     "fecha_txt": "9 dic"
     }
    ]
   }
