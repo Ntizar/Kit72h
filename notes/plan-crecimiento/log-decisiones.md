@@ -133,3 +133,5 @@
 | 2026-12-26 | casa-nevada-sin-luz-72-horas | guia | encolado | _entrada.json casa-nevada-sin-luz-72-horas (961 pal, 3 fuentes oficiales, 9 internos, 3 afiliados tag=kit72h-21); los 2 ejecutables del briefing eran duplicados |
 | 2026-12-27 | asins-pendientes | asins | propuesto | top score 40,0 no ejecutable: 12 items de data/kits.json sin /dp/; sigue en la cola del buscador, sin ASIN inventado |
 | 2026-12-27 | goteras-y-deshielo-tras-la-nevada-casa | guia | encolado | _entrada.json goteras-y-deshielo-tras-la-nevada-casa (1316 pal, 4 fuentes oficiales, 11 internos, 3 afiliados tag=kit72h-21); los 2 ejecutables del briefing era |
+| 2026-12-28 | asins-pendientes | asins | propuesto | top score 40,0 no ejecutable: 12 items de data/kits.json sin /dp/; sigue en la cola del buscador, sin ASIN inventado |
+| 2026-12-28 | quitar-nieve-y-hielo-acera-y-entrada-casa | guia | encolado | _entrada.json quitar-nieve-y-hielo-acera-y-entrada-casa (1257 pal, 3 fuentes oficiales, 6 internos, 3 afiliados tag=kit72h-21); los 2 ejecutables del briefing e |
