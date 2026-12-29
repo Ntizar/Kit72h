@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-29T01:10:52+01:00",
+  "actualizado": "2026-12-29T04:10:52+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/corte de luz España: HTTPError"
+  "aviso": "inundaciones/google/dana inundación España: HTTPError; apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -60,20 +60,20 @@
      "fecha_txt": "18 dic"
     },
     {
-     "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
-     "fuente": "Chic Magazine",
-     "resumen": "",
-     "fecha": "2026-12-17T09:00:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
      "fuente": "El Economista",
      "resumen": "",
      "fecha": "2026-12-16T09:00:00+01:00",
      "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -96,14 +96,6 @@
      "fuente": "EcoAvant.com",
      "resumen": "",
      "fecha": "2026-12-28T13:23:24+01:00",
-     "fecha_txt": "28 dic"
-    },
-    {
-     "titulo": "El Real Betis impulsa la plantación de 1.000 ejemplares autóctonos en una zona de Doñana afectada por incendios",
-     "url": "https://www.msn.com/es-es/noticias/otras/el-real-betis-impulsa-la-plantaci%C3%B3n-de-1000-ejemplares-aut%C3%B3ctonos-en-una-zona-de-do%C3%B1ana-afectada-por-incendios/ar-AA2ktOWQ",
-     "fuente": "Europa Press on MSN",
-     "resumen": "SEVILLA, 28 (EUROPA PRESS) El Real Betis Balompié ha llevado a cabo, en colaboración con la Fundación Plant-for-the-Planet España, una jornada de plantación de 1.000 ejemplares de nueve especies autóc ...",
-     "fecha": "2026-12-28T11:30:44+01:00",
      "fecha_txt": "28 dic"
     },
     {
@@ -139,12 +131,20 @@
      "fecha_txt": "27 dic"
     },
     {
-     "titulo": "Incendios forestales activos hoy en España: incendio de hoy",
-     "url": "https://www.europapress.es/temas/incendios-forestales/30/",
-     "fuente": "Europa Press",
-     "resumen": "Toda la actualidad y últimas noticias sobre incendios forestales hoy en España. No te pierdas ninguna noticia relevante sobre incendios suscribiéndote a nuestro boletín informativo diario.",
-     "fecha": "2026-12-27T17:00:00+01:00",
-     "fecha_txt": "27 dic"
+     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUpSUnJka0doZlRiYnNaUHBwSjl3cWlhcTR3b0pzU1pfN0RxZkJITmxaVm1Kdkx6aG13aHVIUzNNRjh1OGJIbW5hRDVhby1INmFsRm9QcEY0NE1ac1pKRmc1Rnl2c0Z1MEVwOVhRaVNwNUlOak92TmV1dXhnVU03OUcyT05iNmlhOWRlamx3YWdXcV9DNk03S2N3bWlaVW9keWpNTGJGMFRzdHg0bUc1NE9ueVI4SDM0N0FiWF9YTnlMbmVwa1FCZUwwSnFQeTNtb19QbEowclduRWR6ZGdDTVB1bm1QWjZKZWtuU192a185LUZjMk5vcF8wQU9CUkZtcDJTcVp2c9IBjAJBVV95cUxPR0VTbmVFRnQtVlVqbG1Xb2MxeUpoY09HOXR4UWgzeFJ6VHhjdWdyLUIta1Iwd0g1cU5URkJHSERiT0JhTnU4X2dxbVRxeXhwcHdrRTFYRHBhWi1tQm9HM2Q5M3llbXZLZFJIUnJsMkdQd01yZVpDUzJPa1BTaFVVLWh6SENiM0ppaFU4U3ZLN1lIdkJSWDFpTVVxNHZKX2ZvaHQzV1Q2cDd4SDhTeDliaEdRbThsZndRWVdsQTdmRDhVR0RPa3V1ZFBmOFIyZmw5cXlmbEZoUU5LbXFFbE9TUUVWaUdsWktUZE04ajZtXzRWc0Fxb2dIckRFeDVlejB1ZkFDckJweUJfZ1pV?oc=5",
+     "fuente": "La Gaceta de la Iberosfera",
+     "resumen": "",
+     "fecha": "2026-12-26T17:46:44+01:00",
+     "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "Los incendios forestales queman más de 300.000 hectáreas en España y 25.000 en Reino Unido en 2026",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakJ0Q2FGZUkxekdqYTdXR2s4aGVCS2I5UmRkeEtjeHdGeWRNWTFzV3Z5a3FoaEdDSl9QRWFCUENCeTl3dFV5aFJHOF9EWTU0elYzRDRyM0JzWTEzWU9NelhkRE1zaWhsX1FfZG1mZklla1ZXZm5KeFdsWV9vNjAzUTRyYldTYmt4bXh3bG9UeHhBNzJMZ1I3dnFVRmRmV2pkUUl2VS1UUmdySVl2ekhXSkloTlZ5YzJkeEN3cDBBOVFhNzJKMXJabzFUVGZqQdIB0wFBVV95cUxNTlk3YnBPWE1PNlBNNkFjS256QWw2VE51Nkx2MkwwcmtZeDFnc3VnTkhCUjJrakNTakp0T0I5SUN2RWdQa0ZkdGx4TVVUeUI5SHZabGZYV0Jab2YyQ1VrZjBodG5ndE9xSHhnWXVzdDAzZmttVGdNX1V4WjdWS05FdmRMQ0FVSHpRQnJDQXZQSGdBNjE1Ul9mVGVSTlNOdmZmNV9Rc2FzWl8zZ3RkUnZidmYwXzZMUnZWaUZRd0QxN3pWNU9tTnptVUZzZDRUMmtFTnFZ?oc=5",
+     "fuente": "Demócrata",
+     "resumen": "",
+     "fecha": "2026-12-26T16:33:32+01:00",
+     "fecha_txt": "26 dic"
     }
    ]
   },
@@ -202,20 +202,20 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "Temporal en el puerto de Gijón: qué cubre el seguro si la inundación daña tu coche y cuándo responde el Consorcio",
-     "url": "https://www.motor16.com/las-ultimas-noticias/seguro-temporal-inundacion-coche-consorcio/",
-     "fuente": "Motor16",
-     "resumen": "El temporal que dañó cientos de coches en el puerto de Gijón deja una regla clara: la inundación la asume el Consorcio y el granizo, tu póliza.",
-     "fecha": "2026-12-21T04:20:00+01:00",
-     "fecha_txt": "21 dic"
-    },
-    {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
      "fuente": "La Región",
      "resumen": "",
      "fecha": "2026-12-17T09:00:00+01:00",
      "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
+     "fuente": "Antena 3 Noticias",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   },
