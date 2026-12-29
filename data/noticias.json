@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-29T16:10:45+01:00",
+  "actualizado": "2026-12-29T19:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendios hectáreas quemadas España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -37,10 +37,10 @@
     },
     {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzRWMjNTRXpHSy16X3RtNU1aVGFzOUsxeVhPWjE5VmRKdmlkaUZ3TWJJdE93STN0TDZWdTBsVXJGejlIbl9YUmc3cHVfckd0SnllYXlabklpRmRnZ2FVWGdCQnJvT2loOEI1ME5hcjhRZGFrYmRVM0NrRTg4V0VnNjA4dTRUZldydTVuTUdxU1BJaWsxUHZyRDJJb0VWNV82TzNjYzMwV212TDRDNnVPdUp2WU1UUFgxU2l4blFYbDdVODJuMXJ5OVlzaWFWbFFVUXNRcdIB2gFBVV95cUxPWkJMR3VQdHNMbGNZNHpreVRSWnV2TUhYeVZOVFRhbkVmSkFHeW9WbzFhWHluaW9jTDY5UmhVT29WcV9YaDNsY1NpWVByVlJDQnBndHdnX3hKeWRiWTF2a09KZS1YMWdJekJST0xKNXVLQ2tmRGIxVHpVbktSc3FZZTgtSlNnYTFMVkx3VllJQXVoQ0NBM3VQOUJWd2VnVm9oSm1XVUc2d1A5ZHBtODc2S2hOdnhzYTYxNzZHUElMTzJEYkxoWnd1OWJYckFxTW5rd0pPRlJMdUtRZw?oc=5",
-     "fuente": "Negocios.com",
-     "resumen": "",
-     "fecha": "2026-12-24T17:23:39+01:00",
+     "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
+     "fuente": "Negocios TV",
+     "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
+     "fecha": "2026-12-24T10:23:00+01:00",
      "fecha_txt": "24 dic"
     },
     {
@@ -91,11 +91,27 @@
      "fecha_txt": "29 dic"
     },
     {
-     "titulo": "Incendios, olas de calor y catástrofes: lo que revela el balance climático de 2026",
-     "url": "https://www.mundiario.com/sociedad/incendios-olas-calor-catastrofes-que-revela-balance-climatico-2026/20261229130021461172.html",
-     "fuente": "Mundiario",
-     "resumen": "Un balance internacional identifica la huella del calentamiento global en 19 de los 24 fenómenos meteorológicos extremos analizados este año.",
-     "fecha": "2026-12-29T05:59:00+01:00",
+     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
+     "fuente": "La Razón",
+     "resumen": "",
+     "fecha": "2026-12-29T09:39:17+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "De los incendios forestales a las inundaciones en Grazalema: el cambio climático nos ha costado 27.000 millones de euros solo en 2026",
+     "url": "https://www.lasexta.com/noticias/sociedad/incendios-forestales-inundaciones-grazalema-cambio-climatico-nos-costado-27000-millones-euros-solo-2026_202612296b33d5a6ca3ee244ee0f5bd8.html",
+     "fuente": "laSexta",
+     "resumen": "Los detalles Así lo recoge un informe en el que se ha calculado el impacto económico y humano de los desastres climáticos. En él, España aparece con dos catástrofes climáticas entre las diez más caras ...",
+     "fecha": "2026-12-29T08:45:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "AEMET confirma el verano más cálido en España desde 1869: 24,5 ºC de media, 6.000 muertes y 300.000 hectáreas quemadas",
+     "url": "https://www.msn.com/es-es/noticias/otras/aemet-confirma-el-verano-m%C3%A1s-c%C3%A1lido-en-espa%C3%B1a-desde-1869-245-%C2%BAc-de-media-6000-muertes-y-300000-hect%C3%A1reas-quemadas/ar-AA2kxvIv",
+     "fuente": "Merca2 on MSN",
+     "resumen": "La AEMET confirma el verano más cálido en España desde 1869: 24,5 ºC de media, cerca de 6.000 muertes por calor y casi 285.000 hectáreas quemadas. La entrada AEMET confirma el verano más cálido en Esp ...",
+     "fecha": "2026-12-29T06:51:00+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -115,14 +131,6 @@
      "fecha_txt": "29 dic"
     },
     {
-     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
-     "url": "https://www.larazon.es/sociedad/tren-borrascas-incendios-situan-espana-lista-10-desastres-climaticos-mas-costosos-2026_202612296b3371b5e379b114e4e7a1f2.html",
-     "fuente": "La Razón",
-     "resumen": "El informe de Christian Aid cifra en 136.300 millones de dólares los daños de las diez mayores catástrofes climáticas del año ...",
-     "fecha": "2026-12-29T02:39:00+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
      "fuente": "ABC",
@@ -137,14 +145,6 @@
      "resumen": "El año 2026 deja atrás el verano cálido de la historia en España, con 61 días bajo olas de calor y más de 285.000 hectáreas arradas por casi 9.500 incendios forestales. Las llamas se cobraron la vida ...",
      "fecha": "2026-12-28T23:17:43+01:00",
      "fecha_txt": "28 dic"
-    },
-    {
-     "titulo": "España aporta dos de los 10 desastres climáticos mundiales más costosos de 2026: el tren de borrascas y los incendios",
-     "url": "https://www.servimedia.es/noticias/espana-aporta-dos-10-desastres-climaticos-mundiales-mas-costosos-2026-tren-borrascas-incendios/1413763538",
-     "fuente": "Servimedia",
-     "resumen": "España cierra 2026 en el epicentro de la factura climática mundial al protagonizar de forma directa dos de los 10 desastres meteorológicos ...",
-     "fecha": "2026-12-28T18:00:00+01:00",
-     "fecha_txt": "28 dic"
     }
    ]
   },
@@ -153,6 +153,14 @@
    "titulo": "Inundaciones",
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
+    {
+     "titulo": "De los incendios forestales a las inundaciones en Grazalema: el cambio climático nos ha costado 27.000 millones de euros solo en 2026",
+     "url": "https://www.lasexta.com/noticias/sociedad/incendios-forestales-inundaciones-grazalema-cambio-climatico-nos-costado-27000-millones-euros-solo-2026_202612296b33d5a6ca3ee244ee0f5bd8.html",
+     "fuente": "laSexta",
+     "resumen": "Los detalles Así lo recoge un informe en el que se ha calculado el impacto económico y humano de los desastres climáticos. En él, España aparece con dos catástrofes climáticas entre las diez más caras ...",
+     "fecha": "2026-12-29T08:45:00+01:00",
+     "fecha_txt": "29 dic"
+    },
     {
      "titulo": "Sequías prolongadas e inundaciones repentinas",
      "url": "https://www.msn.com/es-es/noticias/otras/sequ%C3%ADas-prolongadas-e-inundaciones-repentinas/ar-AA2kvXri",
@@ -208,14 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
-     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
-     "fuente": "ABC",
-     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
-     "fecha": "2026-12-04T00:42:00+01:00",
-     "fecha_txt": "4 dic"
     }
    ]
   },
@@ -225,12 +225,12 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "El consumo de luz para IA se dispara mientras el PP plantea derogar el decreto de centros de datos",
-     "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
-     "fuente": "EL PAÍS",
-     "resumen": "Red Eléctrica desvela que la demanda de esta nueva industria ha crecido un 50% este año, muy por encima de cualquier otra actividad económica ...",
-     "fecha": "2026-12-28T16:59:00+01:00",
-     "fecha_txt": "28 dic"
+     "titulo": "Túnez: Riesgo de apagón en el verano de 2027; carrera contrarreloj para reforzar la red eléctrica.",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZHpMRFJLZ2YwNV9oQlJUcFM5YVFvMUplNkY3LWFSUUQ1VWxDOWFyNFI1VWVYemZlMXd6Y0NUbWxOT0tiZXhoeTRtQlpNYUFkUy1pczdJNmppV3ZZTkVMQlZ0Um1mRVF4ek1GUnNYdzlwVWt5Y0JBNXFUaFkzY0ZuNnc5MnAzX285UGRmeElJeHNiWWxkZTdEWVExUk1mcDloenBRbVBzLVZ2NUc4RTRNdzRCeExRTVFoZVBfcGgzaGJHVGlERVI3emhySmFhU0syekMyMXpXTTV2bGl0ZktxNHdaOXNtY1pCS2RJV0pFRmtDb3AzdTd1LUd2T2FtNTZhd1FMUg?oc=5",
+     "fuente": "Agenzia Nova",
+     "resumen": "",
+     "fecha": "2026-12-29T14:41:26+01:00",
+     "fecha_txt": "29 dic"
     },
     {
      "titulo": "Los operadores de red de EEUU y Reino Unido avisan: hay riesgo real de sufrir un apagón por el aumento del consumo eléctrico",
