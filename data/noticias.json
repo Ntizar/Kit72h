@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-29T19:10:45+01:00",
+  "actualizado": "2026-12-29T22:10:49+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": ""
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/reservas de emergencia población: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -17,6 +17,14 @@
      "fuente": "Cadena SER",
      "resumen": "",
      "fecha": "2026-12-29T14:35:16+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "Las reservas de sangre se mantienen estables en Canarias, pero hay que reforzar las de los grupos A-,0+ y 0-",
+     "url": "https://www.eldia.es/canarias/2026/12/29/reservas-sangre-mantienen-estables-canarias-137913808.html",
+     "fuente": "El Día",
+     "resumen": "La Dirección General de Hemodonación y Hemoterapia valora de forma positiva la respuesta ciudadana a las campañas celebradas en diciembre ...",
+     "fecha": "2026-12-29T08:33:00+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-18T09:00:00+01:00",
      "fecha_txt": "18 dic"
-    },
-    {
-     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
-     "fuente": "El Economista",
-     "resumen": "",
-     "fecha": "2026-12-16T09:00:00+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -111,7 +111,7 @@
      "url": "https://www.msn.com/es-es/noticias/otras/aemet-confirma-el-verano-m%C3%A1s-c%C3%A1lido-en-espa%C3%B1a-desde-1869-245-%C2%BAc-de-media-6000-muertes-y-300000-hect%C3%A1reas-quemadas/ar-AA2kxvIv",
      "fuente": "Merca2 on MSN",
      "resumen": "La AEMET confirma el verano más cálido en España desde 1869: 24,5 ºC de media, cerca de 6.000 muertes por calor y casi 285.000 hectáreas quemadas. La entrada AEMET confirma el verano más cálido en Esp ...",
-     "fecha": "2026-12-29T06:51:00+01:00",
+     "fecha": "2026-12-29T05:51:14+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -139,11 +139,11 @@
      "fecha_txt": "29 dic"
     },
     {
-     "titulo": "Adiós al 2026 que dejó el verano más extremo, 61 días en ola de calor y 285.000 hectáreas quemadas: \"Es una llamada de atención\"",
-     "url": "https://www.msn.com/es-es/noticias/otras/adi%C3%B3s-al-2026-que-dej%C3%B3-el-verano-m%C3%A1s-extremo-61-d%C3%ADas-en-ola-de-calor-y-285000-hect%C3%A1reas-quemadas-es-una-llamada-de-atenci%C3%B3n/ar-AA2kwaqk",
-     "fuente": "20 minutos on MSN",
-     "resumen": "El año 2026 deja atrás el verano cálido de la historia en España, con 61 días bajo olas de calor y más de 285.000 hectáreas arradas por casi 9.500 incendios forestales. Las llamas se cobraron la vida ...",
-     "fecha": "2026-12-28T23:17:43+01:00",
+     "titulo": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFBjOTNpN29leTVycUNhUkUtRlY4dHRWRU9oaXg4QW9PQmdXdjB4eUNSVGRoVFVHNEZNSGhFWGJVQVQzZWRhSmZaSWtXX1ZUWXlyT0dOU0JaQXlMMVhFWFN1bEFLZ0lENmlsWDg1OHFKek5jbzlsV1hoOHNhVkJfM3EycDFjaURpSFdXNFpwOS15OFBBWGhNVnBmcGlhZmU0aDdpRUlSbTkwZWpsRDNKNlowUEVkalE3ZFU5TzNrSDZ0MDZxZnZXSmg0Wk7SAdIBQVVfeXFMT3BCVWFOZTJWYUtsRkQ0dV9pOEdPM3BkRVp6TWdhZHF5WkZlbUNydVZ3VU5BZGtKd0FMdTctV3JxckRnX1REZ0FDeEJfME1pN0JUV1dWbVVmeGJKVXRQMnhsUkdaMTU4VVk3MExkeGdTV2VRVTRzejRoOGpGZnR3V1pPWE0wakFqX0lURVA2U0VIVUZpTXhVWEt6MWp1YmJreGtsNG9PdjliR0ZfZ25qNDRGUnZhTDdGajJXU3Zac1RMQ0ZneHNKX0NzSmEtRjVmNmR3?oc=5",
+     "fuente": "EcoAvant.com",
+     "resumen": "",
+     "fecha": "2026-12-28T13:23:24+01:00",
      "fecha_txt": "28 dic"
     }
    ]
@@ -225,20 +225,12 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Túnez: Riesgo de apagón en el verano de 2027; carrera contrarreloj para reforzar la red eléctrica.",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZHpMRFJLZ2YwNV9oQlJUcFM5YVFvMUplNkY3LWFSUUQ1VWxDOWFyNFI1VWVYemZlMXd6Y0NUbWxOT0tiZXhoeTRtQlpNYUFkUy1pczdJNmppV3ZZTkVMQlZ0Um1mRVF4ek1GUnNYdzlwVWt5Y0JBNXFUaFkzY0ZuNnc5MnAzX285UGRmeElJeHNiWWxkZTdEWVExUk1mcDloenBRbVBzLVZ2NUc4RTRNdzRCeExRTVFoZVBfcGgzaGJHVGlERVI3emhySmFhU0syekMyMXpXTTV2bGl0ZktxNHdaOXNtY1pCS2RJV0pFRmtDb3AzdTd1LUd2T2FtNTZhd1FMUg?oc=5",
-     "fuente": "Agenzia Nova",
-     "resumen": "",
-     "fecha": "2026-12-29T14:41:26+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "Los operadores de red de EEUU y Reino Unido avisan: hay riesgo real de sufrir un apagón por el aumento del consumo eléctrico",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT25jbGFPdFpqMjVkRkpuMEt0MWs3SW5fbHZIbzd2SDFlU1hXNWVSeEpjSGJpYXQ2R3hVM1psYXpBTTNFbGJ6N2R5a3o2Z3pvR0NTa3lSQkVXZVUwRkVkbjZBcFpHa2wyRnF1SFlfODUtZHo3ejBGR2kxYTNpa0FUa2N3V0NMaTJ6OGFXd3MzLW9GVW1uZ2NibElxVjF5RnBVYUsxSnBXTjNwNjc1eWJCOU80SmJXNkI0RmY0ZW1fcUpQVDZ3bVJGMzNyZXFSTVBCV2xxNkdDV0xBdmhRUUo1YV9TY2hEZUFhNWpNeGRndHh1SGczUEhOTEFRMG1ZazVaOWfSAYcCQVVfeXFMUDJPUXhtWjdvRVZHbVdzUHVmSndGT3huRHY2MnE3SlRaOHpyZ2h6cUNSOFNIWXpzRm5kVTdHYzRmNVVoZlpFaFVIejgwTng2LW5iUl9IWkpkMVRPTHdNRnZ1VHF2NmlTS042bmUyRTUyek9VclE4NVRMOFFra0x6d0M4TXN3VG5tMzF1X2pMQU41Zk5ob21rVkJKTWNGNFdfcmw1WWZYNGpLZWpMeWwzNHNPVThPbUlrZklQTDg4aG9WaHFwNnR6enJheVpyS05IQ3R5YWJVa2hfa2VibFNWcjVKaUh2dHBkX0JKU2NITmR1ZnppOEhhTFdpQjczWXI2X3h1b3JvWDQ?oc=5",
+     "url": "https://www.elespanol.com/invertia/empresas/energia/20261228/operadores-red-eeuu-reino-unido-avisan-riesgo-real-sufrir-apagon-aumento-consumo-electrico/1003744506373_0.html",
      "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2026-12-28T05:00:00+01:00",
-     "fecha_txt": "28 dic"
+     "resumen": "PJM, el mayor operador de la red eléctrica estadounidense, lo ha advertido. El operador británico, NESO, alerta de que la demanda crecerá con fuerza. Más información: El colapso de las redes eléctrica ...",
+     "fecha": "2026-12-27T20:59:00+01:00",
+     "fecha_txt": "27 dic"
     },
     {
      "titulo": "Corredor se encaró con el exCEO de Endesa por alertar de desequilibrios antes del apagón",
@@ -273,20 +265,20 @@
      "fecha_txt": "14 dic"
     },
     {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
+     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
+     "fuente": "La Región",
      "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
+     "fecha": "2026-12-03T09:00:00+01:00",
+     "fecha_txt": "3 dic"
     },
     {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCdmtDb1FSaWxJUFV2T3pGSDNIZk9GQTE5ZWVubHRoRmc5WFpGVThLNktia1ZKbzRlajFNMVZhU2RfZVRlUE5QQWI0NkFXUHdyRzhIS1NaOVV2ajFFX0FmVGNrYnNNb3BxWUpCeXZHOG81N1YteEh2RVJqWXRESC1vR1E4WG4yajVBNy1iTkI4ck5YcVRnY1lDWmV5YjdkZzg00gGoAUFVX3lxTFBlWnFsVDNXYkxiZmVGTG5RbDBkWUZ1YlYwMTdfV1d3eEdWQzVKMkN1NWR4SzJLX2Q1Vkw4eUhUZHczYjgzSlNOUlFuTjNEWS1LTmxxdGVsYVV0N2ZhVFNlSGkwNWpkSG1uQkZGT1FBYXJFSjhDOUgtbktkaDNFTzhseGhaZ29OZjlwNEhmSWpqUGZMU1dqY244bUFxSzF2YnVpWnAzUmhqSA?oc=5",
-     "fuente": "NotiPress",
+     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
+     "fuente": "Preferente.com",
      "resumen": "",
-     "fecha": "2026-12-07T22:15:00+01:00",
-     "fecha_txt": "7 dic"
+     "fecha": "2026-12-01T09:00:00+01:00",
+     "fecha_txt": "1 dic"
     }
    ]
   }
