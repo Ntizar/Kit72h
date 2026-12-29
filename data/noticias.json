@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-29T04:10:52+01:00",
+  "actualizado": "2026-12-29T07:10:47+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/dana inundación España: HTTPError; apagones/google/corte de luz España: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Las reservas de sangre se mantienen estables en Canarias, pero hay que reforzar las de los grupos A-,0+ y 0-",
+     "url": "https://www.laprovincia.es/canarias/2026/12/29/reservas-sangre-mantienen-estables-canarias-137885515.html",
+     "fuente": "La Provincia - Diario de Las Palmas",
+     "resumen": "La Dirección General de Hemodonación y Hemoterapia valora de forma positiva la respuesta ciudadana a las campañas celebradas en diciembre ...",
+     "fecha": "2026-12-28T16:59:00+01:00",
+     "fecha_txt": "28 dic"
+    },
     {
      "titulo": "Gobierno confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis",
      "url": "https://larazon.bo/sociedad/2026/12/28/gobierno-confirma-19-muertes-por-lluvias-y-alerta-por-dengue-zika-y-leptospirosis/",
@@ -29,10 +37,10 @@
     },
     {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
-     "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
-     "fuente": "Negocios TV",
-     "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
-     "fecha": "2026-12-24T10:23:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzRWMjNTRXpHSy16X3RtNU1aVGFzOUsxeVhPWjE5VmRKdmlkaUZ3TWJJdE93STN0TDZWdTBsVXJGejlIbl9YUmc3cHVfckd0SnllYXlabklpRmRnZ2FVWGdCQnJvT2loOEI1ME5hcjhRZGFrYmRVM0NrRTg4V0VnNjA4dTRUZldydTVuTUdxU1BJaWsxUHZyRDJJb0VWNV82TzNjYzMwV212TDRDNnVPdUp2WU1UUFgxU2l4blFYbDdVODJuMXJ5OVlzaWFWbFFVUXNRcdIB2gFBVV95cUxPWkJMR3VQdHNMbGNZNHpreVRSWnV2TUhYeVZOVFRhbkVmSkFHeW9WbzFhWHluaW9jTDY5UmhVT29WcV9YaDNsY1NpWVByVlJDQnBndHdnX3hKeWRiWTF2a09KZS1YMWdJekJST0xKNXVLQ2tmRGIxVHpVbktSc3FZZTgtSlNnYTFMVkx3VllJQXVoQ0NBM3VQOUJWd2VnVm9oSm1XVUc2d1A5ZHBtODc2S2hOdnhzYTYxNzZHUElMTzJEYkxoWnd1OWJYckFxTW5rd0pPRlJMdUtRZw?oc=5",
+     "fuente": "Negocios.com",
+     "resumen": "",
+     "fecha": "2026-12-24T17:23:39+01:00",
      "fecha_txt": "24 dic"
     },
     {
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-16T09:00:00+01:00",
      "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   },
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "El año en el que España vivió su verano más cálido desde 1869: casi 6.000 muertes por calor y 300.000 hectáreas quemadas",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTk9TTklZampCQXhWaTEzeGlwMl92Q3BjT2dsSjNlc05OZXg0Wjdia2xQRmp6ZWg1MUxRQ185bUUyWHdWUzFPeEFMLUZONFFoR0JIaHdhTVhOZTRsMVRadkdRZzdzLWR3bEpibjVINk53eUlHR1puY2RkdmtibDdmWld4Sm1XdHY0OVdpWGZwTEZZeXNSelhnTlM5Vm5WZDhQZS0yOEE1SGF4TEMwUjJCWTgzeW9TeXlMNmpKbUc2dVJYTjQ0NHfSAcsBQVVfeXFMUHJzZXRnSmVaRXVDSlB2Q0Q1d3hxT1dneEZ0VU1vTXJPd0IzcHpmbjVHRWxGbmFmaG5nS09laDlRWDNNTkxxMllQWnpqOWJCa1dqNHI0aW5kODQwTGxIRVFBUTlGa2FUR1dYY1RiZC14dXVoLWNKMElrX3FUM2wtQzJVeElCVHVaSC16S2YxUW40czFYWmNsbEtqZkRha0lSejEyLVNaVC1kNC1jMlo4MDdzZTRxSUVXbC1zWVR5Wm4tWkM2UEpBQjk5Mms?oc=5",
+     "fuente": "El Español",
+     "resumen": "",
+     "fecha": "2026-12-29T05:00:00+01:00",
+     "fecha_txt": "29 dic"
+    },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
@@ -137,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-26T17:46:44+01:00",
      "fecha_txt": "26 dic"
-    },
-    {
-     "titulo": "Los incendios forestales queman más de 300.000 hectáreas en España y 25.000 en Reino Unido en 2026",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakJ0Q2FGZUkxekdqYTdXR2s4aGVCS2I5UmRkeEtjeHdGeWRNWTFzV3Z5a3FoaEdDSl9QRWFCUENCeTl3dFV5aFJHOF9EWTU0elYzRDRyM0JzWTEzWU9NelhkRE1zaWhsX1FfZG1mZklla1ZXZm5KeFdsWV9vNjAzUTRyYldTYmt4bXh3bG9UeHhBNzJMZ1I3dnFVRmRmV2pkUUl2VS1UUmdySVl2ekhXSkloTlZ5YzJkeEN3cDBBOVFhNzJKMXJabzFUVGZqQdIB0wFBVV95cUxNTlk3YnBPWE1PNlBNNkFjS256QWw2VE51Nkx2MkwwcmtZeDFnc3VnTkhCUjJrakNTakp0T0I5SUN2RWdQa0ZkdGx4TVVUeUI5SHZabGZYV0Jab2YyQ1VrZjBodG5ndE9xSHhnWXVzdDAzZmttVGdNX1V4WjdWS05FdmRMQ0FVSHpRQnJDQXZQSGdBNjE1Ul9mVGVSTlNOdmZmNV9Rc2FzWl8zZ3RkUnZidmYwXzZMUnZWaUZRd0QxN3pWNU9tTnptVUZzZDRUMmtFTnFZ?oc=5",
-     "fuente": "Demócrata",
-     "resumen": "",
-     "fecha": "2026-12-26T16:33:32+01:00",
-     "fecha_txt": "26 dic"
     }
    ]
   },
@@ -178,14 +178,6 @@
      "fecha_txt": "27 dic"
     },
     {
-     "titulo": "Educar para la próxima Dana: el kit que enseña a los adolescentes valencianos a actuar ante emergencias",
-     "url": "https://castellonplaza.com/castellonplaza/comunitat/educar-para-la-proxima-dana-el-kit-que-ensena-a-los-adolescentes-valencianos-a-actuar-ante-emergencias",
-     "fuente": "Castellón Plaza",
-     "resumen": "Plan International adapta a las aulas de la Comunitat un modelo de formación en emergencias para jóvenes de entre 12 y 18 años que ya ha aplicado en Centroamérica y Filipinas y que distribuirá gratis ...",
-     "fecha": "2026-12-26T23:00:00+01:00",
-     "fecha_txt": "26 dic"
-    },
-    {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
      "url": "https://castellonplaza.com/castellonplaza/comunitat/los-ayuntamientos-de-la-dana-ya-tienen-aprobados-mas-de-1406-millones-en-obras-de-reconstruccion",
      "fuente": "Castellón Plaza",
@@ -216,6 +208,14 @@
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
+     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
+     "fuente": "ABC",
+     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
+     "fecha": "2026-12-04T00:42:00+01:00",
+     "fecha_txt": "4 dic"
     }
    ]
   },
@@ -224,6 +224,14 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "El consumo de luz para IA se dispara mientras el PP plantea derogar el decreto de centros de datos",
+     "url": "https://elpais.com/economia/2026-12-29/el-consumo-de-luz-para-ia-se-dispara-mientras-el-pp-plantea-derogar-el-decreto-de-centros-de-datos.html",
+     "fuente": "EL PAÍS",
+     "resumen": "Red Eléctrica desvela que la demanda de esta nueva industria ha crecido un 50% este año, muy por encima de cualquier otra actividad económica ...",
+     "fecha": "2026-12-28T16:59:00+01:00",
+     "fecha_txt": "28 dic"
+    },
     {
      "titulo": "Los operadores de red de EEUU y Reino Unido avisan: hay riesgo real de sufrir un apagón por el aumento del consumo eléctrico",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT25jbGFPdFpqMjVkRkpuMEt0MWs3SW5fbHZIbzd2SDFlU1hXNWVSeEpjSGJpYXQ2R3hVM1psYXpBTTNFbGJ6N2R5a3o2Z3pvR0NTa3lSQkVXZVUwRkVkbjZBcFpHa2wyRnF1SFlfODUtZHo3ejBGR2kxYTNpa0FUa2N3V0NMaTJ6OGFXd3MzLW9GVW1uZ2NibElxVjF5RnBVYUsxSnBXTjNwNjc1eWJCOU80SmJXNkI0RmY0ZW1fcUpQVDZ3bVJGMzNyZXFSTVBCV2xxNkdDV0xBdmhRUUo1YV9TY2hEZUFhNWpNeGRndHh1SGczUEhOTEFRMG1ZazVaOWfSAYcCQVVfeXFMUDJPUXhtWjdvRVZHbVdzUHVmSndGT3huRHY2MnE3SlRaOHpyZ2h6cUNSOFNIWXpzRm5kVTdHYzRmNVVoZlpFaFVIejgwTng2LW5iUl9IWkpkMVRPTHdNRnZ1VHF2NmlTS042bmUyRTUyek9VclE4NVRMOFFra0x6d0M4TXN3VG5tMzF1X2pMQU41Zk5ob21rVkJKTWNGNFdfcmw1WWZYNGpLZWpMeWwzNHNPVThPbUlrZklQTDg4aG9WaHFwNnR6enJheVpyS05IQ3R5YWJVa2hfa2VibFNWcjVKaUh2dHBkX0JKU2NITmR1ZnppOEhhTFdpQjczWXI2X3h1b3JvWDQ?oc=5",
@@ -279,14 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-07T22:15:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-04T09:00:00+01:00",
-     "fecha_txt": "4 dic"
     }
    ]
   }
