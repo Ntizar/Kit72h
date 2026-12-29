@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-29T10:10:46+01:00",
+  "actualizado": "2026-12-29T13:10:50+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/reservas de emergencia población: HTTPError; inundaciones/google/inundaciones España: HTTPError; inundaciones/google/riada desbordamiento río: HTTPError"
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; incendios/google/incendio forestal España: HTTPError; incendios/google/incendios hectáreas quemadas España: HTTPError; apagones/google/apagón España: HTTPError; apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -37,10 +37,10 @@
     },
     {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzRWMjNTRXpHSy16X3RtNU1aVGFzOUsxeVhPWjE5VmRKdmlkaUZ3TWJJdE93STN0TDZWdTBsVXJGejlIbl9YUmc3cHVfckd0SnllYXlabklpRmRnZ2FVWGdCQnJvT2loOEI1ME5hcjhRZGFrYmRVM0NrRTg4V0VnNjA4dTRUZldydTVuTUdxU1BJaWsxUHZyRDJJb0VWNV82TzNjYzMwV212TDRDNnVPdUp2WU1UUFgxU2l4blFYbDdVODJuMXJ5OVlzaWFWbFFVUXNRcdIB2gFBVV95cUxPWkJMR3VQdHNMbGNZNHpreVRSWnV2TUhYeVZOVFRhbkVmSkFHeW9WbzFhWHluaW9jTDY5UmhVT29WcV9YaDNsY1NpWVByVlJDQnBndHdnX3hKeWRiWTF2a09KZS1YMWdJekJST0xKNXVLQ2tmRGIxVHpVbktSc3FZZTgtSlNnYTFMVkx3VllJQXVoQ0NBM3VQOUJWd2VnVm9oSm1XVUc2d1A5ZHBtODc2S2hOdnhzYTYxNzZHUElMTzJEYkxoWnd1OWJYckFxTW5rd0pPRlJMdUtRZw?oc=5",
-     "fuente": "Negocios.com",
-     "resumen": "",
-     "fecha": "2026-12-24T17:23:39+01:00",
+     "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
+     "fuente": "Negocios TV",
+     "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
+     "fecha": "2026-12-24T10:23:00+01:00",
      "fecha_txt": "24 dic"
     },
     {
@@ -68,12 +68,12 @@
      "fecha_txt": "18 dic"
     },
     {
-     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
-     "fuente": "El Economista",
+     "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
+     "fuente": "Chic Magazine",
      "resumen": "",
-     "fecha": "2026-12-16T09:00:00+01:00",
-     "fecha_txt": "16 dic"
+     "fecha": "2026-12-17T09:00:00+01:00",
+     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -83,67 +83,67 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
-     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
-     "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-29T09:39:17+01:00",
+     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
+     "url": "https://www.msn.com/es-es/eltiempo/eventos-meteorol%C3%B3gicos-extremos/los-diez-desastres-clim%C3%A1ticos-m%C3%A1s-costosos-de-2026-los-incendios-en-espa%C3%B1a-dejan-p%C3%A9rdidas-de-3-700-millones-de-euros/ar-AA2kx729",
+     "fuente": "El Debate on MSN",
+     "resumen": "Incendios, inundaciones, tormentas, danas, vientos huracanados, temporales marinos... Son muchos los efectos de la naturaleza que repercuten en nuestras vidas a lo largo del año. Los meteorólogos insi ...",
+     "fecha": "2026-12-29T03:23:19+01:00",
      "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "El cambio climático se impone a El Niño en 2026 y empieza a desbordar los límites de la adaptación",
+     "url": "https://www.msn.com/es-es/noticias/otras/el-cambio-clim%C3%A1tico-se-impone-a-el-ni%C3%B1o-en-2026-y-empieza-a-desbordar-los-l%C3%ADmites-de-la-adaptaci%C3%B3n/ar-AA2kvTza",
+     "fuente": "Europa Press on MSN",
+     "resumen": "El calentamiento global multiplica por 20 la probabilidad de condiciones favorables a incendios en el centro de España MADRID, 29 (EUROPA PRESS) El cambio climático, impulsado principalmente por la qu ...",
+     "fecha": "2026-12-29T02:50:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
+     "url": "https://www.larazon.es/sociedad/tren-borrascas-incendios-situan-espana-lista-10-desastres-climaticos-mas-costosos-2026_202612296b3371b5e379b114e4e7a1f2.html",
+     "fuente": "La Razón",
+     "resumen": "El informe de Christian Aid cifra en 136.300 millones de dólares los daños de las diez mayores catástrofes climáticas del año ...",
+     "fecha": "2026-12-29T02:39:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "Adiós al 2026 que dejó el verano más extremo, 61 días en ola de calor y 285.000 hectáreas quemadas: \"Es una llamada de atención\"",
+     "url": "https://www.msn.com/es-es/noticias/otras/adi%C3%B3s-al-2026-que-dej%C3%B3-el-verano-m%C3%A1s-extremo-61-d%C3%ADas-en-ola-de-calor-y-285000-hect%C3%A1reas-quemadas-es-una-llamada-de-atenci%C3%B3n/ar-AA2kwaqk",
+     "fuente": "20 minutos on MSN",
+     "resumen": "El año 2026 deja atrás el verano cálido de la historia en España, con 61 días bajo olas de calor y más de 285.000 hectáreas arradas por casi 9.500 incendios forestales. Las llamas se cobraron la vida ...",
+     "fecha": "2026-12-28T23:17:43+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
+     "url": "https://www.abc.es/sociedad/incendios-inundaciones-espana-entran-diez-peores-desastres-20261229010100-nt.html",
      "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-29T06:57:33+01:00",
-     "fecha_txt": "29 dic"
+     "resumen": "De los enchufes supurando agua en Grazalema (Cádiz) a las llamas sin freno de Burgohondo (Ávila), España ha vivido un 2026 marcado por las lluvias y el fuego extremos con apenas meses de diferencia.",
+     "fecha": "2026-12-28T17:01:00+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "El año en el que España vivió su verano más cálido desde 1869: casi 6.000 muertes por calor y 300.000 hectáreas quemadas",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTk9TTklZampCQXhWaTEzeGlwMl92Q3BjT2dsSjNlc05OZXg0Wjdia2xQRmp6ZWg1MUxRQ185bUUyWHdWUzFPeEFMLUZONFFoR0JIaHdhTVhOZTRsMVRadkdRZzdzLWR3bEpibjVINk53eUlHR1puY2RkdmtibDdmWld4Sm1XdHY0OVdpWGZwTEZZeXNSelhnTlM5Vm5WZDhQZS0yOEE1SGF4TEMwUjJCWTgzeW9TeXlMNmpKbUc2dVJYTjQ0NHc?oc=5",
+     "url": "https://www.elespanol.com/ciencia/20261229/ano-espana-vivio-verano-calido-muertes-calor-hectareas-quemadas/1003744497694_0.html",
      "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2026-12-29T05:00:00+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFBjOTNpN29leTVycUNhUkUtRlY4dHRWRU9oaXg4QW9PQmdXdjB4eUNSVGRoVFVHNEZNSGhFWGJVQVQzZWRhSmZaSWtXX1ZUWXlyT0dOU0JaQXlMMVhFWFN1bEFLZ0lENmlsWDg1OHFKek5jbzlsV1hoOHNhVkJfM3EycDFjaURpSFdXNFpwOS15OFBBWGhNVnBmcGlhZmU0aDdpRUlSbTkwZWpsRDNKNlowUEVkalE3ZFU5TzNrSDZ0MDZxZnZXSmg0Wk7SAdIBQVVfeXFMT3BCVWFOZTJWYUtsRkQ0dV9pOEdPM3BkRVp6TWdhZHF5WkZlbUNydVZ3VU5BZGtKd0FMdTctV3JxckRnX1REZ0FDeEJfME1pN0JUV1dWbVVmeGJKVXRQMnhsUkdaMTU4VVk3MExkeGdTV2VRVTRzejRoOGpGZnR3V1pPWE0wakFqX0lURVA2U0VIVUZpTXhVWEt6MWp1YmJreGtsNG9PdjliR0ZfZ25qNDRGUnZhTDdGajJXU3Zac1RMQ0ZneHNKX0NzSmEtRjVmNmR3?oc=5",
-     "fuente": "EcoAvant.com",
-     "resumen": "",
-     "fecha": "2026-12-28T13:23:24+01:00",
+     "resumen": "Con una temperatura media de 24,5 ºC en la Península y registros históricos, España completa un verano extendido de cuatro meses con graves secuelas. Más información: Los meteorólogos avisan: en 20 añ ...",
+     "fecha": "2026-12-28T16:59:00+01:00",
      "fecha_txt": "28 dic"
     },
     {
-     "titulo": "Los fuegos que no celebramos: De los páramos venezolanos a los megaincendios de España",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaVJZbnFpUmNiSkJqSjNhV0dSY3g5R1FPXzBrRklzYnh3T2lISXNsMTBPQVZncExWZkVfS1RtcG5MaUY1RThUTUVjRDVEcWNXTFNScmhpbVB4YUh2aS1mTU9nUkc2Q2pIa010WDMzMWpKbnVJVGhvNC1pNjhnQzZGVzBfOHBRM1liOUh1Vy1oNXVSNy1DMXFRRThxV3ZXOC1BX2poR3ZhZWdxeERNbkZlMC1XbDJFVGtaUzVZelhVbjNzS2x0bjBkeFdn?oc=5",
-     "fuente": "El Nacional",
-     "resumen": "",
-     "fecha": "2026-12-28T06:17:58+01:00",
-     "fecha_txt": "28 dic"
+     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000 hectáreas arrasadas por los incendios",
+     "url": "https://gaceta.es/espana/espana-concentra-el-428-de-la-superficie-quemada-en-la-union-europea-tras-registrar-mas-de-300-000-hectareas-arrasadas-por-los-incendios-20261226-1746/",
+     "fuente": "La Gaceta",
+     "resumen": "Los especialistas alertan de que las olas de calor, la sequedad ambiental y la acumulación de vegetación favorecen la propagación de los incendios ...",
+     "fecha": "2026-12-26T09:46:00+01:00",
+     "fecha_txt": "26 dic"
     },
     {
-     "titulo": "España registra en 2026 cinco olas de calor, 22 muertos por incendios y desalojos por inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmS2ZUZ2R2WXZSbEdmbVJPazVYVjh4cWlDS3hUc3ZXNmtOZDRmTlZXeThRT2RrQ3ZGYkZJdVZ2NGxiOHMwSVdLdjhQQl9LWXM3RnNST1BLZFowUFJnc1p4enZqX2Z3ZnJRMVFPdXh5Q2syT3RReUYyLS01bW1oUQ?oc=5",
-     "fuente": "CRprensa.com",
-     "resumen": "",
-     "fecha": "2026-12-27T18:12:16+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
-     "titulo": "2026, el año en el que España se enfrentó cara a cara con el cambio climático: cinco olas de calor, 22 muertos en incendios forestales y pueblos desalojados por inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOS0VVSnhFUTdwRzY2SGZ6UGlYQVpXTHNVaC1QekR2SlB0STdEekJFRW14emtzMDNFTjV4RHQ3YVlCTlRnTG1OVExuY2MxOFBWV3hKemxDNlZzdEx6QzY5SG4tT3ZsRk82bDRvLXQzWG82Q3VNNy1VeWtmU1VVX2FTcVhPdUppbTNDWDd6VUNRVGVqODQ3ZHlBTXBfOGM2MnNiTkF4N2h6aFJWLUNMZ0VRdFV3OG9rMHBsT0xFVzhCdjgyWUtXQXNMSm83OW9kTm1EM3dxNnlIWDA3a0FqUDVoaDg5d1l3dVRBa2JIX253c2tGVDRNSld3c2xoR1o1UjJVLU5KQ0NHdlNWcGRWRW1EeVBBNUFSNXhJWGhscERBa1JYV19VR0l4c2U2T1NkY0h1SEJfZzlDUmPSAdMCQVVfeXFMUENWLS1KRTgtS1piY3F5YlNPNlp5d3o3UGt0ajc4dm1mOXc1S0VnUFBMVk5iOUE4Q2VQYWMxMnFOVWlRX1dyRkYxamJoOUlwMHRLeC1KaVFvaGd6a1p0SGRLMy1KRzN1R19tQ2lCa3VSYUZJQUJVdmtoamd4Q3RTX3FSRnRSQTBLSHBRZFdzQnNBVlpKRm42M29iZi1IZlFMWTJOc0N0dE4zODVKVGhuY3JWeEQ2dnA0VEVpbFYtVklGSHdMYkJYWkgzZFQ4d0s3X1pWQWxtZHYzaGNTZ014ZnF6QU9OeUdTZFZLOW1La2lnckhLS3RvMi1XM0Y1dHp2SUp3NzVYa2d0Nl8xTTdweEZSbnl5ZlVibGNRMHpjSVhWTGZSejJ0WVk1dU12MTlDQTM3Ti0xS2lUZE9hOWw5bVYtcGpDMXQzZ3ZzR2JKTWV3TUdr?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-27T17:29:00+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
-     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUpSUnJka0doZlRiYnNaUHBwSjl3cWlhcTR3b0pzU1pfN0RxZkJITmxaVm1Kdkx6aG13aHVIUzNNRjh1OGJIbW5hRDVhby1INmFsRm9QcEY0NE1ac1pKRmc1Rnl2c0Z1MEVwOVhRaVNwNUlOak92TmV1dXhnVU03OUcyT05iNmlhOWRlamx3YWdXcV9DNk03S2N3bWlaVW9keWpNTGJGMFRzdHg0bUc1NE9ueVI4SDM0N0FiWF9YTnlMbmVwa1FCZUwwSnFQeTNtb19QbEowclduRWR6ZGdDTVB1bm1QWjZKZWtuU192a185LUZjMk5vcF8wQU9CUkZtcDJTcVp2c9IBjAJBVV95cUxPR0VTbmVFRnQtVlVqbG1Xb2MxeUpoY09HOXR4UWgzeFJ6VHhjdWdyLUIta1Iwd0g1cU5URkJHSERiT0JhTnU4X2dxbVRxeXhwcHdrRTFYRHBhWi1tQm9HM2Q5M3llbXZLZFJIUnJsMkdQd01yZVpDUzJPa1BTaFVVLWh6SENiM0ppaFU4U3ZLN1lIdkJSWDFpTVVxNHZKX2ZvaHQzV1Q2cDd4SDhTeDliaEdRbThsZndRWVdsQTdmRDhVR0RPa3V1ZFBmOFIyZmw5cXlmbEZoUU5LbXFFbE9TUUVWaUdsWktUZE04ajZtXzRWc0Fxb2dIckRFeDVlejB1ZkFDckJweUJfZ1pV?oc=5",
-     "fuente": "La Gaceta de la Iberosfera",
-     "resumen": "",
-     "fecha": "2026-12-26T17:46:44+01:00",
+     "titulo": "Los incendios forestales queman más de 300.000 hectáreas en España y 25.000 en Reino Unido en 2026",
+     "url": "https://www.democrata.es/actualidad/los-incendios-forestales-queman-mas-de-300000-hectareas-en-espana-y-25000-en-reino-unido-en-2026/",
+     "fuente": "Demócrata",
+     "resumen": "Los datos del Sistema Europeo de Información sobre Incendios Forestales sitúan a España y Reino Unido entre los países europeos más afectados por los fuegos registrados durante 2026.",
+     "fecha": "2026-12-26T09:33:00+01:00",
      "fecha_txt": "26 dic"
     }
    ]
@@ -163,11 +163,27 @@
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
-     "url": "https://www.abc.es/sociedad/incendios-inundaciones-espana-entran-diez-peores-desastres-20261229010100-nt.html",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
      "fuente": "ABC",
-     "resumen": "De los enchufes supurando agua en Grazalema (Cádiz) a las llamas sin freno de Burgohondo (Ávila), España ha vivido un 2026 marcado por las lluvias y el fuego extremos con apenas meses de diferencia.",
-     "fecha": "2026-12-28T17:01:00+01:00",
-     "fecha_txt": "28 dic"
+     "resumen": "",
+     "fecha": "2026-12-29T01:01:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "España registra en 2026 cinco olas de calor, 22 muertos por incendios y desalojos por inundaciones",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmS2ZUZ2R2WXZSbEdmbVJPazVYVjh4cWlDS3hUc3ZXNmtOZDRmTlZXeThRT2RrQ3ZGYkZJdVZ2NGxiOHMwSVdLdjhQQl9LWXM3RnNST1BLZFowUFJnc1p4enZqX2Z3ZnJRMVFPdXh5Q2syT3RReUYyLS01bW1oUQ?oc=5",
+     "fuente": "CRprensa.com",
+     "resumen": "",
+     "fecha": "2026-12-27T18:12:16+01:00",
+     "fecha_txt": "27 dic"
+    },
+    {
+     "titulo": "2026, el año en el que España se enfrentó cara a cara con el cambio climático: cinco olas de calor, 22 muertos en incendios forestales y pueblos desalojados por inundaciones",
+     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOS0VVSnhFUTdwRzY2SGZ6UGlYQVpXTHNVaC1QekR2SlB0STdEekJFRW14emtzMDNFTjV4RHQ3YVlCTlRnTG1OVExuY2MxOFBWV3hKemxDNlZzdEx6QzY5SG4tT3ZsRk82bDRvLXQzWG82Q3VNNy1VeWtmU1VVX2FTcVhPdUppbTNDWDd6VUNRVGVqODQ3ZHlBTXBfOGM2MnNiTkF4N2h6aFJWLUNMZ0VRdFV3OG9rMHBsT0xFVzhCdjgyWUtXQXNMSm83OW9kTm1EM3dxNnlIWDA3a0FqUDVoaDg5d1l3dVRBa2JIX253c2tGVDRNSld3c2xoR1o1UjJVLU5KQ0NHdlNWcGRWRW1EeVBBNUFSNXhJWGhscERBa1JYV19VR0l4c2U2T1NkY0h1SEJfZzlDUmPSAdMCQVVfeXFMUENWLS1KRTgtS1piY3F5YlNPNlp5d3o3UGt0ajc4dm1mOXc1S0VnUFBMVk5iOUE4Q2VQYWMxMnFOVWlRX1dyRkYxamJoOUlwMHRLeC1KaVFvaGd6a1p0SGRLMy1KRzN1R19tQ2lCa3VSYUZJQUJVdmtoamd4Q3RTX3FSRnRSQTBLSHBRZFdzQnNBVlpKRm42M29iZi1IZlFMWTJOc0N0dE4zODVKVGhuY3JWeEQ2dnA0VEVpbFYtVklGSHdMYkJYWkgzZFQ4d0s3X1pWQWxtZHYzaGNTZ014ZnF6QU9OeUdTZFZLOW1La2lnckhLS3RvMi1XM0Y1dHp2SUp3NzVYa2d0Nl8xTTdweEZSbnl5ZlVibGNRMHpjSVhWTGZSejJ0WVk1dU12MTlDQTM3Ti0xS2lUZE9hOWw5bVYtcGpDMXQzZ3ZzR2JKTWV3TUdr?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-27T17:29:00+01:00",
+     "fecha_txt": "27 dic"
     },
     {
      "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
@@ -179,10 +195,18 @@
     },
     {
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://www.laregion.es/provincia/espana-portugal-blindan-rios-inundaciones-modelo-pionero_1_20261217-4535435.html",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
      "fuente": "La Región",
-     "resumen": "La cooperación transfronteriza entre España y Portugal ha consolidado en las cuencas internacionales de los ríos Miño y Limia un modelo de gestión anticipada frente a inundaciones y sequías que aspira ...",
-     "fecha": "2026-12-17T05:27:00+01:00",
+     "resumen": "",
+     "fecha": "2026-12-17T09:00:00+01:00",
+     "fecha_txt": "17 dic"
+    },
+    {
+     "titulo": "Tren de borrascas, olas de calor y lluvias torrenciales marcan en 2026 el clima de España",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQemtwYkpBMFVxWm1ucUJoQm84VFpkRmtpbVctZVFNVXZFcnNDUE9tUVRieGNycDgzN1N3LVdPSXRRdGhFeWl4WXlVMHo2QVFPZGtFTDBodE13TDJIeHhfTmNJWGlFeXFjMXlnOUowcmdTd2dnUjRfNXZaN2pPdmtpb0hxbV91OHRxQkdrYTBpNGctM0pCenhxWU1Lc1pONGZ0b2xWaWxrWXhhRlFHYjVSRjJjR3hyVTh3Q3hYV0hYa2ZiMEFpdWlGbTJ5SENkY1FSS2ttdERPWdIB8gFBVV95cUxQOGtVSEVxcGpSelFJV0l2MjlQMmV2NlE3UW1IRE1nOWVydThBUHVyQ1RJNzFNRlYxYllQSUhLWnNZcDBaQVh4a1kxQnpiMEphN3ZWbFpiR25qT0huSkxFbnMxQnYzaVhuN1JWNXNYZ3hQOFVJUUNxWGdxQVkySnc1VTNSRGVSZncwOU4xTExpekJIT1dYUm5qMVN1V0pNdDFzSE5HXzhrdDJ6NXFHeThFWDYxUVBwTWt2a0M4eEc3QmRXbjF2Rm8zUEdiMF9aMy1nc0d0d3ZwTmZ0WWEyOHVJUXY5S0dpS3Z2azBQMEw5aGJRdw?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-17T09:00:00+01:00",
      "fecha_txt": "17 dic"
     },
     {
@@ -192,22 +216,6 @@
      "resumen": "",
      "fecha": "2026-12-07T09:00:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
-     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
-     "fuente": "ABC",
-     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
-     "fecha": "2026-12-04T00:42:00+01:00",
-     "fecha_txt": "4 dic"
-    },
-    {
-     "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
-     "url": "https://www.msn.com/es-es/noticias/otras/el-puente-de-diciembre-marcado-por-una-dana-estas-ser%C3%A1n-las-zonas-m%C3%A1s-afectadas-en-espa%C3%B1a/ar-AA2iKztF",
-     "fuente": "MARCA on MSN",
-     "resumen": "La inestabilidad crecerá en varias comunidades del país. El frío se abre paso a lo largo y ancho del país, aunque con cierta estabilidad atmosférica que, al menos por el momento, no está dejando lluvi ...",
-     "fecha": "2026-12-03T00:01:56+01:00",
-     "fecha_txt": "3 dic"
     }
    ]
   },
@@ -242,27 +250,11 @@
     },
     {
      "titulo": "Tesla estrena en España una función que permite usar el coche durante un apagón: estos son los modelos compatibles",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT2d6a2FVSWRscXd2b3FsRVA0V3h0VE0zWERtZUxYVF9WVHFhMWpKMFFiTXN3VTROX3Q0TG9Cazk5ejNLV0VfQnNreE5wQW5PN01Ja2dfaWxEdVlhQlBIdnAzVTJnRm13cUl1cEVLNTI0TzVTMGRscDdSa0RrT0xfZVlEY1JLdktPYzdndDk5VUFWTEFSZlhPc0wtd1dLeHdKazVQZU9zNTc5WE9nVFRDWm8tb3hnVEhIT0hnR1FUb3E0b2hHS3VXbWNZcl9mckFzNnlXM25DZ1pHazhrXzktdzlvSDgwcUlD0gHuAUFVX3lxTE5pcVhOak5lTHJGT1A4TGw2THZBekZKZFJUWEJPbkEtcFd6dXJyZm01eEE3ZHRZdGNuMUJwLURac0RIR3YzbFQ4NEFGZ3lpSWU2em9pYXNvZVJmN2d5Q2E0WTg4dlhuVmRLc21wUHVzTVZCX3VUV3ljaUZXMVBlTkNDY3hlTGhsbVFtZ2x0Ry04Y195N1lSMXlZeF9FZ0Q0MkkwODFENHRhM1oxTEROMXhnUC00YjNZeVVPck9SSmxqVV91SFVFdVA0Z3A3SndRekhpcGh1NGtVd2VSXy1zcGxvbEJfaXA4eVRlSFAwLUE?oc=5",
+     "url": "https://www.elconfidencialdigital.com/motor/tesla-estrena-espana-funcion-que-permite-usar-coche-apagon-son-modelos-compatibles/202612261347411513580.html",
      "fuente": "Confidencial Digital",
-     "resumen": "",
-     "fecha": "2026-12-26T13:47:41+01:00",
+     "resumen": "La nueva función Powershare permite alimentar electrodomésticos durante un apagón e incluso recargar otro coche eléctrico mediante un adaptador de 115 euros.",
+     "fecha": "2026-12-26T06:47:00+01:00",
      "fecha_txt": "26 dic"
-    },
-    {
-     "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
-     "fuente": "The Objective",
-     "resumen": "",
-     "fecha": "2026-12-16T09:00:00+01:00",
-     "fecha_txt": "16 dic"
-    },
-    {
-     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-     "fuente": "OkDiario",
-     "resumen": "",
-     "fecha": "2026-12-14T09:00:00+01:00",
-     "fecha_txt": "14 dic"
     },
     {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
@@ -279,6 +271,14 @@
      "resumen": "",
      "fecha": "2026-12-07T22:15:00+01:00",
      "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2026-12-04T09:00:00+01:00",
+     "fecha_txt": "4 dic"
     }
    ]
   }
