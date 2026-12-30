@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-30T04:10:48+01:00",
+  "actualizado": "2026-12-30T07:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/reservas de emergencia población: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -12,19 +12,27 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
+     "titulo": "Europa pide a sus ciudadanos prepararse para emergencias: ¿por qué recomiendan reservas para 72 horas?",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUGg5XzNBY2duYlpCdW5EZkZXZThjaktNSnFMdmpteWM4eEh3ay1DUEYwWDdybGQ0NDVQNzVfNzAzUW1JM09hQk5YX0xqd3FTcllBVzB2WUMtYU8wbFExQjh6akwtLTU0NUoxWlZmWEdaQkxobW1rNFBwTVlrT0E1Tng5dXNwdU9MM1VZVk9ta1MtVm1TUklXMDhiMWdfRFAxTXRYUXJDV1JYOXdTSXJCc19pb2w1ak50STFoaFdTXzJkMnk1OG1zUDR6UTk4TXRjQk9Bcm1wNzZmNG8xN0dTY0RUdW4?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-30T06:30:17+01:00",
+     "fecha_txt": "30 dic"
+    },
+    {
+     "titulo": "Gobiernos de Europa piden a sus ciudadanos prepararse para posibles guerras, ciberataques y desastres naturales con reservas de alimentos y agua para sobrevivir hasta 72 horas",
+     "url": "https://www.elimparcial.com/mundo/2026/12/29/gobiernos-de-europa-piden-a-sus-ciudadanos-prepararse-para-posibles-guerras-ciberataques-y-desastres-naturales-con-reservas-de-alimentos-y-agua-para-sobrevivir-hasta72-horas/",
+     "fuente": "EL IMPARCIAL",
+     "resumen": "Reino Unido, Polonia y Estonia refuerzan sus planes de defensa civil ante distintas amenazas, mientras una encuesta revela que menos del 10% de los ciudadanos se siente preparado para una emergencia ...",
+     "fecha": "2026-12-29T17:00:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
      "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUmZUcllydHRqT1I0VmlkSndxbG0ta090QXl2RjdmdWZHb0oxeDhUMFZpcUphVHJlTGxQMHk3amx2WHdvNURudzMybXhtT0daaF9BNVZsb3l6ZWhzMGhvTjMwMG1rY3VZdjdXd1ZXZ3Y0c0Nrdnhvd01zSlFBNVBVS0FyUFVGc3JjeklIMTRnZVdCOE5ZY29XQ1hmQ1ExZlhkenh3UXJCZXNkMDBBb2JVSGx2SThrNVI0RnptRGJqb1F3TWx5R2RVY25NWFhKM0ZXSFBGUHUxWTBhdXQta2FDWEVKUFdlVF9iM3fSAf4BQVVfeXFMUGd6VkNua0w2SHZycG9XY0pLaWtBZHo2VTZia3NqUGVqUUFwelJnVDNZMzFHQVAtLWdxbXdCaVJpeUtVT3p1aWhrZWYtTDByeXpZSkZUZjJOUkNIVk1OQUgwMndMNGNoYUVkb1N4a2ZfUWg0RjZrUmRnSlJBUTJuYWViampvZWxFVHdoQ05aSzllcWtkTFI2Y0FtSko3aUlqT3Jwelo4M1ltWjBjQ2s0NHRrNWVQUmNEQk1JODU5a3BaZEp4MEVQSWFRNUoyOHR1VGlsMUdMd0RlN3NsU1VoblNibkJmMEJERkIxdWJQTTM1QktLOWU0S3FTY3RoUGc?oc=5",
      "fuente": "Cadena SER",
      "resumen": "",
      "fecha": "2026-12-29T14:35:16+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "Las reservas de sangre se mantienen estables en Canarias, pero hay que reforzar las de los grupos A-,0+ y 0-",
-     "url": "https://www.eldia.es/canarias/2026/12/29/reservas-sangre-mantienen-estables-canarias-137913808.html",
-     "fuente": "El Día",
-     "resumen": "La Dirección General de Hemodonación y Hemoterapia valora de forma positiva la respuesta ciudadana a las campañas celebradas en diciembre ...",
-     "fecha": "2026-12-29T08:33:00+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
-     "fuente": "El Sol de México",
-     "resumen": "",
-     "fecha": "2026-12-18T09:00:00+01:00",
-     "fecha_txt": "18 dic"
     }
    ]
   },
@@ -131,19 +131,19 @@
      "fecha_txt": "29 dic"
     },
     {
-     "titulo": "Adiós al 2026 que dejó el verano más extremo, 61 días en ola de calor y 285.000 hectáreas quemadas: \"Es una llamada de atención\"",
-     "url": "https://www.msn.com/es-es/noticias/otras/adi%C3%B3s-al-2026-que-dej%C3%B3-el-verano-m%C3%A1s-extremo-61-d%C3%ADas-en-ola-de-calor-y-285000-hect%C3%A1reas-quemadas-es-una-llamada-de-atenci%C3%B3n/ar-AA2kwaqk",
-     "fuente": "20 minutos on MSN",
-     "resumen": "El año 2026 deja atrás el verano cálido de la historia en España, con 61 días bajo olas de calor y más de 285.000 hectáreas arradas por casi 9.500 incendios forestales. Las llamas se cobraron la vida ...",
-     "fecha": "2026-12-28T23:17:43+01:00",
-     "fecha_txt": "28 dic"
-    },
-    {
      "titulo": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026",
      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFBjOTNpN29leTVycUNhUkUtRlY4dHRWRU9oaXg4QW9PQmdXdjB4eUNSVGRoVFVHNEZNSGhFWGJVQVQzZWRhSmZaSWtXX1ZUWXlyT0dOU0JaQXlMMVhFWFN1bEFLZ0lENmlsWDg1OHFKek5jbzlsV1hoOHNhVkJfM3EycDFjaURpSFdXNFpwOS15OFBBWGhNVnBmcGlhZmU0aDdpRUlSbTkwZWpsRDNKNlowUEVkalE3ZFU5TzNrSDZ0MDZxZnZXSmg0Wk7SAdIBQVVfeXFMT3BCVWFOZTJWYUtsRkQ0dV9pOEdPM3BkRVp6TWdhZHF5WkZlbUNydVZ3VU5BZGtKd0FMdTctV3JxckRnX1REZ0FDeEJfME1pN0JUV1dWbVVmeGJKVXRQMnhsUkdaMTU4VVk3MExkeGdTV2VRVTRzejRoOGpGZnR3V1pPWE0wakFqX0lURVA2U0VIVUZpTXhVWEt6MWp1YmJreGtsNG9PdjliR0ZfZ25qNDRGUnZhTDdGajJXU3Zac1RMQ0ZneHNKX0NzSmEtRjVmNmR3?oc=5",
      "fuente": "EcoAvant.com",
      "resumen": "",
      "fecha": "2026-12-28T13:23:24+01:00",
+     "fecha_txt": "28 dic"
+    },
+    {
+     "titulo": "Incendios de Ávila y Madrid: casi seis veces más carbono que nunca en julio",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNN3RtTDJsTi01aEV4Y1EyU1p4bmkzNTJpcEFJeU1lS0h3TVR4TnBNeEtPMV8wY3BqdXJXYjVBMkhYbURkcVlmUWhoXzBoUEVrVG9LXzNiNWFSTkg2R2owa0c5dHFaclp0QTlHSS1uTVpCcHg0U01hdVhXTG5xb0N2QTVLOHZGMDFlWlc0VUR1RVZfUXpjR2RabHV4N3I1eFl2OF9mNEVHWVRwS0lsaTNpU3ZoM3ZFbGF2OEhCUzhyc9IBxAFBVV95cUxQOEVzQkRBY09KUGN6WElDa3J6NHFHakdtQWg3UzE3VEtZLXZzTVZJVDNFZ3htRkllcFRmRXQyc0FXdmRLRUxtZi1aUjRYaTEtcUd1eXpmejFwWk5mODBFM3BNU1NoN3dQa1o0eFpsSWdlYVI4N1ZvdFBCaGdfLWYwMzJlR2FfU2MwQ29nR1dSc01GaTZLTjlFMlQwUmJHTU12aVZyNGxPR19VTGtTcFZ5VWFLaFpMMHpOVjJmcDJidVhrRW9k?oc=5",
+     "fuente": "Estrella Digital",
+     "resumen": "",
+     "fecha": "2026-12-28T10:15:00+01:00",
      "fecha_txt": "28 dic"
     }
    ]
