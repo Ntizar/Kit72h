@@ -137,3 +137,5 @@
 | 2026-12-28 | quitar-nieve-y-hielo-acera-y-entrada-casa | guia | encolado | _entrada.json quitar-nieve-y-hielo-acera-y-entrada-casa (1257 pal, 3 fuentes oficiales, 6 internos, 3 afiliados tag=kit72h-21); los 2 ejecutables del briefing e |
 | 2026-12-29 | asins-pendientes | asins | propuesto | top score 40,0 no ejecutable: 12 items de data/kits.json sin /dp/; sigue en la cola del buscador, sin ASIN inventado |
 | 2026-12-29 | coche-atrapado-en-la-nieve-que-hacer | guia | encolado | _entrada.json coche-atrapado-en-la-nieve-que-hacer (1044 pal, 3 fuentes oficiales verificadas, 6 internos, 4 afiliados tag=kit72h-21); tema nuevo de temporada,  |
+| 2026-12-30 | asins-pendientes | asins | propuesto | top score 40,0 no ejecutable: 12 items de data/kits.json sin /dp/; sigue en la cola del buscador |
+| 2026-12-30 | que-comer-en-un-apagon-sin-nevera | guia | encolado | _entrada.json que-comer-en-un-apagon-sin-nevera (1155 pal, 4 fuentes oficiales, 10 internos, 4 busquedas Amazon); score 18,2 bajo umbral, encolada igual |
