@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-29T22:10:49+01:00",
+  "actualizado": "2026-12-30T01:10:50+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/reservas de emergencia población: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
+  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError; incendios/google/incendio forestal España: HTTPError; inundaciones/google/dana inundación España: HTTPError; inundaciones/google/riada desbordamiento río: HTTPError"
  },
  "temas": [
   {
@@ -12,19 +12,19 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
-     "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUmZUcllydHRqT1I0VmlkSndxbG0ta090QXl2RjdmdWZHb0oxeDhUMFZpcUphVHJlTGxQMHk3amx2WHdvNURudzMybXhtT0daaF9BNVZsb3l6ZWhzMGhvTjMwMG1rY3VZdjdXd1ZXZ3Y0c0Nrdnhvd01zSlFBNVBVS0FyUFVGc3JjeklIMTRnZVdCOE5ZY29XQ1hmQ1ExZlhkenh3UXJCZXNkMDBBb2JVSGx2SThrNVI0RnptRGJqb1F3TWx5R2RVY25NWFhKM0ZXSFBGUHUxWTBhdXQta2FDWEVKUFdlVF9iM3fSAf4BQVVfeXFMUGd6VkNua0w2SHZycG9XY0pLaWtBZHo2VTZia3NqUGVqUUFwelJnVDNZMzFHQVAtLWdxbXdCaVJpeUtVT3p1aWhrZWYtTDByeXpZSkZUZjJOUkNIVk1OQUgwMndMNGNoYUVkb1N4a2ZfUWg0RjZrUmRnSlJBUTJuYWViampvZWxFVHdoQ05aSzllcWtkTFI2Y0FtSko3aUlqT3Jwelo4M1ltWjBjQ2s0NHRrNWVQUmNEQk1JODU5a3BaZEp4MEVQSWFRNUoyOHR1VGlsMUdMd0RlN3NsU1VoblNibkJmMEJERkIxdWJQTTM1QktLOWU0S3FTY3RoUGc?oc=5",
-     "fuente": "Cadena SER",
-     "resumen": "",
-     "fecha": "2026-12-29T14:35:16+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "Las reservas de sangre se mantienen estables en Canarias, pero hay que reforzar las de los grupos A-,0+ y 0-",
      "url": "https://www.eldia.es/canarias/2026/12/29/reservas-sangre-mantienen-estables-canarias-137913808.html",
      "fuente": "El Día",
      "resumen": "La Dirección General de Hemodonación y Hemoterapia valora de forma positiva la respuesta ciudadana a las campañas celebradas en diciembre ...",
      "fecha": "2026-12-29T08:33:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
+     "url": "https://cadenaser.com/castillayleon/2026/12/29/la-union-de-consumidores-de-palencia-recomienda-preparar-un-kit-de-emergencia-para-72-horas-radio-palencia/",
+     "fuente": "Cadena SER",
+     "resumen": "La organización aconseja disponer de agua, alimentos, medicamentos, una radio con pilas y dinero en efectivo para afrontar posibles apagones y otras situaciones excepcionales | Cadena SER ...",
+     "fecha": "2026-12-29T06:35:00+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -36,36 +36,12 @@
      "fecha_txt": "28 dic"
     },
     {
-     "titulo": "\"Todo lo que sea con pilas está agotado\": el kit de supervivencia, de obsesión marginal a ganar cada vez más protagonismo en el hogar",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUXRaNWEzSXhBekV5TkRRVnFCd3VqekczMV81N3lXcW5YMEZXRmRYbS1Pa29KeDVWdFA5NW5Fd0s5aGlkd0dYV1FZVDgwc0wwTHB0WXJhb2RwQzJZNnRQb3Z0WHZPaEpWSWZCb3pLcjZlOVV4Q3pkc3h3dGFyQ2FJXzdJM1RpQ0tYUGRkQ2Z0X3BiQnplYi1TWEdNX25zQW0wMEd6V293TnhIY3hIMUlIU2RGYnE0WXJTWkJPSnpXVWpLTXJfR0pQM1pROTdTM0JmZTY5ZGRiMlZtWE1qb3ZzeGlVZzdLc3RlU0p5UjZpWFY5VWZFbWxIN0stbWVtbVhDQkdDUkRrMHJtT21ROXg3LWEzY9IBkwJBVV95cUxNWVp2X09zRjBxZTdKSXdKYWxpS0huank2LVRMWkhEbDYzc3Q4X2VpRHhkSWhWRWtIYW5OMDJBOUdhQVFPa2ZrcEUwVHZBSF83UEFvMnNQc1ZGVzV3MkdSWXBZQjJhWlRFRXpTUUw0UWVSa2NUX2lKVlpHY1kyUVN1NTdNWXdPTS1od0xZYXVRak0zSnFiSEdwSWxMY1NKWHpQREhzTmRqSUk0YkJMbTNuY0tUQkl2UGpmMldVZWVBME9FYXNGaG43dkhTZTluN1YtZzgtZ2ZqM1JLYTlDQ1hyYkhzYUVHZ1dsTHNtdWRQcFVCX3NqMC1JSlNMUWs5SlA3STdtWC1Udm1VM09OV2hpaGZkSQ?oc=5",
-     "fuente": "LaSexta",
-     "resumen": "",
-     "fecha": "2026-12-27T13:20:11+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
-     "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
-     "fuente": "Negocios TV",
-     "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
-     "fecha": "2026-12-24T10:23:00+01:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzRWMjNTRXpHSy16X3RtNU1aVGFzOUsxeVhPWjE5VmRKdmlkaUZ3TWJJdE93STN0TDZWdTBsVXJGejlIbl9YUmc3cHVfckd0SnllYXlabklpRmRnZ2FVWGdCQnJvT2loOEI1ME5hcjhRZGFrYmRVM0NrRTg4V0VnNjA4dTRUZldydTVuTUdxU1BJaWsxUHZyRDJJb0VWNV82TzNjYzMwV212TDRDNnVPdUp2WU1UUFgxU2l4blFYbDdVODJuMXJ5OVlzaWFWbFFVUXNRcdIB2gFBVV95cUxPWkJMR3VQdHNMbGNZNHpreVRSWnV2TUhYeVZOVFRhbkVmSkFHeW9WbzFhWHluaW9jTDY5UmhVT29WcV9YaDNsY1NpWVByVlJDQnBndHdnX3hKeWRiWTF2a09KZS1YMWdJekJST0xKNXVLQ2tmRGIxVHpVbktSc3FZZTgtSlNnYTFMVkx3VllJQXVoQ0NBM3VQOUJWd2VnVm9oSm1XVUc2d1A5ZHBtODc2S2hOdnhzYTYxNzZHUElMTzJEYkxoWnd1OWJYckFxTW5rd0pPRlJMdUtRZw?oc=5",
+     "fuente": "Negocios.com",
+     "resumen": "",
+     "fecha": "2026-12-24T17:23:39+01:00",
      "fecha_txt": "24 dic"
-    },
-    {
-     "titulo": "Guía básica para prepararse ante un ciberataque: cuánto efectivo tener en casa y qué necesitas para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeENHaEllbmZYcUN2clVPYjNseHNRNjdMNThQeDVUWm5EeEVsN0Rfclg4X2t1YkJsV0JZa1R6OG1YMzlMWnZXZHFLTUhEZG9qRUVNTndEVHpQcFZ4VDQ3MGRsaDVJWjg0dXl3X3RtUUxxam5TUVV6WGFhUE9MYk04b24ta9IBiAFBVV95cUxPeVNVUUFHdTFjQkdoSVJHS2FubW1wQUZiR3FfWlhlVlpTOFdyTjIyU2NzbzFZTXFZbVlQbkNEM08xSndjbnNQZ29oNUNPcDRLNXVURDg0RFNEUjdmekhacFVwM1BtSFlWMVo5eVo3Q3lNLTU4OWZ1N2N4NU52clFYbnBtdThaVGhB?oc=5",
-     "fuente": "Official Press",
-     "resumen": "",
-     "fecha": "2026-12-23T16:01:39+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Bruselas pide tener un kit para 72 horas en casa: así debe ser el botiquín perfecto ante una emergencia",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkJidmxwRHU1dk95TjZiQnl4dExqMHRDZ3VqdXFuMWEyTnVVNy00c2liSWx0a09IZU1wWTNmSElQY2s5Sm9nSFp3SWZPMDY2SHFsSUdLN1QzSGR3eFZFRlZwcGJ4WkpZSmdnVGJ5YUl6WUJQXzBXRjhRUTdBcWQ3aDRrUHhVcV9lOWNWbHhzWVBpbEpNMG9EQlFqVzFfMmRiTFdhdFJtbTFhMGRfRk14dGdDLVdES3NvUnFFREMtN0owV252T2txRlplWkUtOFVoOExFdHRqY3pYZGU3Q2FuemRkc3pfdmM?oc=5",
-     "fuente": "ConSalud",
-     "resumen": "",
-     "fecha": "2026-12-23T12:14:30+01:00",
-     "fecha_txt": "23 dic"
     },
     {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
@@ -74,6 +50,22 @@
      "resumen": "",
      "fecha": "2026-12-18T09:00:00+01:00",
      "fecha_txt": "18 dic"
+    },
+    {
+     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
+     "fuente": "Debate",
+     "resumen": "",
+     "fecha": "2026-12-07T09:00:00+01:00",
+     "fecha_txt": "7 dic"
+    },
+    {
+     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas",
+     "url": "https://www.elcolombiano.com/colombia/como-preparar-un-kit-de-emergencias-lista-elementos-necesarios-NH44252609",
+     "fuente": "El Colombiano",
+     "resumen": "Una emergencia puede comenzar en cuestión de segundos. Un movimiento sísmico, una inundación, un deslizamiento o una tormenta que interrumpa el ...",
+     "fecha": "2026-11-30T07:44:00+01:00",
+     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -82,14 +74,6 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
-    {
-     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV3YxQm5KemdJOUR0U0FDQTlRSzlxRU9Ea1JYeTdWeEFXNzNhZTkxd0xGSXd1WE9WTnI4QlZ1N2thRjJSbnlVcE03TGc1cVl3SmFhM3ZOYjNtT0k1RV9iSDRPNnNwRGlFNDUwMFlKSm1iZVIwd0hmemRKR1NXNUxTQ0lrcDJyVl92SU8xZEZYZjNJamplTWNVQ3VPcjFPOFFwZy1WMWJvWlNDaGtJVk1mdG5fOUhkaEFQTUJDTVZBUW1IbFhhVWc4UDA3LTBSNE5Ia25qRTRqZ2hXZEk0ZG9ncjBwN01fUnVLR0FpVUdaVmkyNzdWRjVrTktzbEtFZW_SAYQCQVVfeXFMTy1vaEpKTDFEU0RKckF6d1FUbE5rcERvYWFSU0lIU3ZFTGFyMEY1bEpDbzhkWGpCMlRDTWZSemhhUnpjWm50WlFtT25FZE1aWkVuRGdIZUJLb3ZSWTRmRndmT3F2WERlWXNUa0VEVTB4ZHJyX1k3di1Sa01TMHc2aENfeEFvNTczR1E2RVlidjRrTURDdk9BNTJfSk5mZ0pUdk81TDA1N0NxTkR4VldJeHlOOUxVbmt0bXFuNHFQYmpFek9vVjNmNWhWZmg2ZTlUUUh2YTRDang3dTlJamJiSkd2TFdvcEIzOE5ZYUs0WHBLdjRxa3JZbTR6S2NpRmpIYUNTc1E?oc=5",
-     "fuente": "El Debate",
-     "resumen": "",
-     "fecha": "2026-12-29T11:23:19+01:00",
-     "fecha_txt": "29 dic"
-    },
     {
      "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
@@ -107,19 +91,19 @@
      "fecha_txt": "29 dic"
     },
     {
-     "titulo": "AEMET confirma el verano más cálido en España desde 1869: 24,5 ºC de media, 6.000 muertes y 300.000 hectáreas quemadas",
-     "url": "https://www.msn.com/es-es/noticias/otras/aemet-confirma-el-verano-m%C3%A1s-c%C3%A1lido-en-espa%C3%B1a-desde-1869-245-%C2%BAc-de-media-6000-muertes-y-300000-hect%C3%A1reas-quemadas/ar-AA2kxvIv",
-     "fuente": "Merca2 on MSN",
-     "resumen": "La AEMET confirma el verano más cálido en España desde 1869: 24,5 ºC de media, cerca de 6.000 muertes por calor y casi 285.000 hectáreas quemadas. La entrada AEMET confirma el verano más cálido en Esp ...",
-     "fecha": "2026-12-29T05:51:14+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "El año en el que España vivió su verano más cálido desde 1869: casi 6.000 muertes por calor y 300.000 hectáreas quemadas",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTk9TTklZampCQXhWaTEzeGlwMl92Q3BjT2dsSjNlc05OZXg0Wjdia2xQRmp6ZWg1MUxRQ185bUUyWHdWUzFPeEFMLUZONFFoR0JIaHdhTVhOZTRsMVRadkdRZzdzLWR3bEpibjVINk53eUlHR1puY2RkdmtibDdmWld4Sm1XdHY0OVdpWGZwTEZZeXNSelhnTlM5Vm5WZDhQZS0yOEE1SGF4TEMwUjJCWTgzeW9TeXlMNmpKbUc2dVJYTjQ0NHfSAcsBQVVfeXFMUHJzZXRnSmVaRXVDSlB2Q0Q1d3hxT1dneEZ0VU1vTXJPd0IzcHpmbjVHRWxGbmFmaG5nS09laDlRWDNNTkxxMllQWnpqOWJCa1dqNHI0aW5kODQwTGxIRVFBUTlGa2FUR1dYY1RiZC14dXVoLWNKMElrX3FUM2wtQzJVeElCVHVaSC16S2YxUW40czFYWmNsbEtqZkRha0lSejEyLVNaVC1kNC1jMlo4MDdzZTRxSUVXbC1zWVR5Wm4tWkM2UEpBQjk5Mms?oc=5",
      "fuente": "El Español",
      "resumen": "",
      "fecha": "2026-12-29T05:00:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
+     "url": "https://www.msn.com/es-es/eltiempo/eventos-meteorol%C3%B3gicos-extremos/los-diez-desastres-clim%C3%A1ticos-m%C3%A1s-costosos-de-2026-los-incendios-en-espa%C3%B1a-dejan-p%C3%A9rdidas-de-3-700-millones-de-euros/ar-AA2kx729",
+     "fuente": "El Debate on MSN",
+     "resumen": "Incendios, inundaciones, tormentas, danas, vientos huracanados, temporales marinos... Son muchos los efectos de la naturaleza que repercuten en nuestras vidas a lo largo del año. Los meteorólogos insi ...",
+     "fecha": "2026-12-29T03:23:19+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -132,11 +116,11 @@
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
+     "url": "https://www.abc.es/sociedad/incendios-inundaciones-espana-entran-diez-peores-desastres-20261229010100-nt.html",
      "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-29T01:01:00+01:00",
-     "fecha_txt": "29 dic"
+     "resumen": "De los enchufes supurando agua en Grazalema (Cádiz) a las llamas sin freno de Burgohondo (Ávila), España ha vivido un 2026 marcado por las lluvias y el fuego extremos con apenas meses de diferencia.",
+     "fecha": "2026-12-28T17:01:00+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026",
@@ -145,6 +129,14 @@
      "resumen": "",
      "fecha": "2026-12-28T13:23:24+01:00",
      "fecha_txt": "28 dic"
+    },
+    {
+     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUpSUnJka0doZlRiYnNaUHBwSjl3cWlhcTR3b0pzU1pfN0RxZkJITmxaVm1Kdkx6aG13aHVIUzNNRjh1OGJIbW5hRDVhby1INmFsRm9QcEY0NE1ac1pKRmc1Rnl2c0Z1MEVwOVhRaVNwNUlOak92TmV1dXhnVU03OUcyT05iNmlhOWRlamx3YWdXcV9DNk03S2N3bWlaVW9keWpNTGJGMFRzdHg0bUc1NE9ueVI4SDM0N0FiWF9YTnlMbmVwa1FCZUwwSnFQeTNtb19QbEowclduRWR6ZGdDTVB1bm1QWjZKZWtuU192a185LUZjMk5vcF8wQU9CUkZtcDJTcVp2c9IBjAJBVV95cUxPR0VTbmVFRnQtVlVqbG1Xb2MxeUpoY09HOXR4UWgzeFJ6VHhjdWdyLUIta1Iwd0g1cU5URkJHSERiT0JhTnU4X2dxbVRxeXhwcHdrRTFYRHBhWi1tQm9HM2Q5M3llbXZLZFJIUnJsMkdQd01yZVpDUzJPa1BTaFVVLWh6SENiM0ppaFU4U3ZLN1lIdkJSWDFpTVVxNHZKX2ZvaHQzV1Q2cDd4SDhTeDliaEdRbThsZndRWVdsQTdmRDhVR0RPa3V1ZFBmOFIyZmw5cXlmbEZoUU5LbXFFbE9TUUVWaUdsWktUZE04ajZtXzRWc0Fxb2dIckRFeDVlejB1ZkFDckJweUJfZ1pV?oc=5",
+     "fuente": "La Gaceta de la Iberosfera",
+     "resumen": "",
+     "fecha": "2026-12-26T17:46:44+01:00",
+     "fecha_txt": "26 dic"
     }
    ]
   },
@@ -225,12 +217,28 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "Túnez: Riesgo de apagón en el verano de 2027; carrera contrarreloj para reforzar la red eléctrica.",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZHpMRFJLZ2YwNV9oQlJUcFM5YVFvMUplNkY3LWFSUUQ1VWxDOWFyNFI1VWVYemZlMXd6Y0NUbWxOT0tiZXhoeTRtQlpNYUFkUy1pczdJNmppV3ZZTkVMQlZ0Um1mRVF4ek1GUnNYdzlwVWt5Y0JBNXFUaFkzY0ZuNnc5MnAzX285UGRmeElJeHNiWWxkZTdEWVExUk1mcDloenBRbVBzLVZ2NUc4RTRNdzRCeExRTVFoZVBfcGgzaGJHVGlERVI3emhySmFhU0syekMyMXpXTTV2bGl0ZktxNHdaOXNtY1pCS2RJV0pFRmtDb3AzdTd1LUd2T2FtNTZhd1FMUg?oc=5",
+     "fuente": "Agenzia Nova",
+     "resumen": "",
+     "fecha": "2026-12-29T14:41:26+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "EE. UU. ordena mantener plantas de carbón disponibles ante riesgos para la red eléctrica",
+     "url": "https://www.diariobitcoin.com/estados-unidos/ee-uu-ordena-mantener-plantas-de-carbon-disponibles-ante-riesgos-para-la-red-electrica/",
+     "fuente": "DiarioBitcoin",
+     "resumen": "El Departamento de Energía de EE. UU. ordenó mantener disponibles varias unidades de carbón en cinco estados, mientras aumentan las preocupaciones por la demanda eléctrica, los centros de datos de IA ...",
+     "fecha": "2026-12-28T16:59:00+01:00",
+     "fecha_txt": "28 dic"
+    },
+    {
      "titulo": "Los operadores de red de EEUU y Reino Unido avisan: hay riesgo real de sufrir un apagón por el aumento del consumo eléctrico",
-     "url": "https://www.elespanol.com/invertia/empresas/energia/20261228/operadores-red-eeuu-reino-unido-avisan-riesgo-real-sufrir-apagon-aumento-consumo-electrico/1003744506373_0.html",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT25jbGFPdFpqMjVkRkpuMEt0MWs3SW5fbHZIbzd2SDFlU1hXNWVSeEpjSGJpYXQ2R3hVM1psYXpBTTNFbGJ6N2R5a3o2Z3pvR0NTa3lSQkVXZVUwRkVkbjZBcFpHa2wyRnF1SFlfODUtZHo3ejBGR2kxYTNpa0FUa2N3V0NMaTJ6OGFXd3MzLW9GVW1uZ2NibElxVjF5RnBVYUsxSnBXTjNwNjc1eWJCOU80SmJXNkI0RmY0ZW1fcUpQVDZ3bVJGMzNyZXFSTVBCV2xxNkdDV0xBdmhRUUo1YV9TY2hEZUFhNWpNeGRndHh1SGczUEhOTEFRMG1ZazVaOWfSAYcCQVVfeXFMUDJPUXhtWjdvRVZHbVdzUHVmSndGT3huRHY2MnE3SlRaOHpyZ2h6cUNSOFNIWXpzRm5kVTdHYzRmNVVoZlpFaFVIejgwTng2LW5iUl9IWkpkMVRPTHdNRnZ1VHF2NmlTS042bmUyRTUyek9VclE4NVRMOFFra0x6d0M4TXN3VG5tMzF1X2pMQU41Zk5ob21rVkJKTWNGNFdfcmw1WWZYNGpLZWpMeWwzNHNPVThPbUlrZklQTDg4aG9WaHFwNnR6enJheVpyS05IQ3R5YWJVa2hfa2VibFNWcjVKaUh2dHBkX0JKU2NITmR1ZnppOEhhTFdpQjczWXI2X3h1b3JvWDQ?oc=5",
      "fuente": "El Español",
-     "resumen": "PJM, el mayor operador de la red eléctrica estadounidense, lo ha advertido. El operador británico, NESO, alerta de que la demanda crecerá con fuerza. Más información: El colapso de las redes eléctrica ...",
-     "fecha": "2026-12-27T20:59:00+01:00",
-     "fecha_txt": "27 dic"
+     "resumen": "",
+     "fecha": "2026-12-28T05:00:00+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "Corredor se encaró con el exCEO de Endesa por alertar de desequilibrios antes del apagón",
@@ -249,6 +257,14 @@
      "fecha_txt": "26 dic"
     },
     {
+     "titulo": "El Departamento de Energía propone vetar equipos extranjeros en la red eléctrica de EE. UU. por puertas traseras",
+     "url": "https://www.msn.com/es-es/noticias/otras/el-departamento-de-energ%C3%ADa-propone-vetar-equipos-extranjeros-en-la-red-el%C3%A9ctrica-de-ee-uu-por-puertas-traseras/ar-AA2khu4m",
+     "fuente": "Moncloa on MSN",
+     "resumen": "El Departamento de Energía prepara una regla para vetar equipos de la red eléctrica de EE. UU. por riesgo de puertas traseras digitales en origen. La entrada El Departamento de Energía propone vetar e ...",
+     "fecha": "2026-12-24T12:27:59+01:00",
+     "fecha_txt": "24 dic"
+    },
+    {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
      "fuente": "The Objective",
@@ -263,22 +279,6 @@
      "resumen": "",
      "fecha": "2026-12-14T09:00:00+01:00",
      "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-03T09:00:00+01:00",
-     "fecha_txt": "3 dic"
-    },
-    {
-     "titulo": "Un apagón en Sevilla altera el tráfico aéreo del sur de España",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT0JidnY1TW44Vjl2Y05GaHJXajhRc1IxRUd1c2w1V2NndE1OQ2djVkxkd0tJdlJyaUttQ00td3U5OERibjBRWWo0V1pBdk9XZkhaRVkyNnUySVYxSnd5RlRwa1lWRG43TW11TDRLbnMxVGZYQWNtMnBselo5bzlrYmZvN3h1WDlqNllDSHFqdEY1VFBhc09QUE1BSGdGY2xsOTlFV3BPRzdCMlBfSlpidUtsSGNKSThDcFZkQTQtX0gyWTZ5V2hlVFAxMmZGaHRySWNRaHBkanFlUQ?oc=5",
-     "fuente": "Preferente.com",
-     "resumen": "",
-     "fecha": "2026-12-01T09:00:00+01:00",
-     "fecha_txt": "1 dic"
     }
    ]
   }
