@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-30T16:10:45+01:00",
+  "actualizado": "2026-12-30T19:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/riada desbordamiento río: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Europa pide a sus habitantes prepararse para crisis y almacenar provisiones",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDE1el9GLTd1Z3dVLVBqeHVwc1pYdTB3RE1tUGhiSm5kVWVyOEtZUDc0VHZXTHJtVWtEdmg5RnhUU3NzQWg4NVFoOEU4QjR1RXhESlIxR21QWDJ4SFdZanlLeFpSNXhiOGhsVGYzRlVDbi1rVXhkcWNlV3hWQnctUEhvZTFLV2VDV0M5QlFpWVl0VFp4T0VTUk15T0RQSUdwNTJEZGFMUXlhT1VmWk9JejdrSjZrRlRmUnV3?oc=5",
+     "fuente": "www.elmonitoredomex.com",
+     "resumen": "",
+     "fecha": "2026-12-30T17:09:05+01:00",
+     "fecha_txt": "30 dic"
+    },
     {
      "titulo": "Europa pide a sus ciudadanos prepararse para emergencias: ¿por qué recomiendan reservas para 72 horas?",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUGg5XzNBY2duYlpCdW5EZkZXZThjaktNSnFMdmpteWM4eEh3ay1DUEYwWDdybGQ0NDVQNzVfNzAzUW1JM09hQk5YX0xqd3FTcllBVzB2WUMtYU8wbFExQjh6akwtLTU0NUoxWlZmWEdaQkxobW1rNFBwTVlrT0E1Tng5dXNwdU9MM1VZVk9ta1MtVm1TUklXMDhiMWdfRFAxTXRYUXJDV1JYOXdTSXJCc19pb2w1ak50STFoaFdTXzJkMnk1OG1zUDR6UTk4TXRjQk9Bcm1wNzZmNG8xN0dTY0RUdW4?oc=5",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-18T09:00:00+01:00",
      "fecha_txt": "18 dic"
-    },
-    {
-     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
-     "fuente": "El Economista",
-     "resumen": "",
-     "fecha": "2026-12-16T09:00:00+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -154,6 +154,14 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Hace 48 mil años, una inundación elevó más de 11 metros el río Eresma, en España",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaFBKQnJpaTBXMDh0QXY5VEw1TzdnRHZsbEw1Z0lOc0xoeUxFVTFCXzI0Y2c0MXhkZEVJdW94aVhmRE5IcUFpdjY3X0tiQi10OW41YTQyQnAwVndZdllvbXBYZXAtVEdROVV2UU1kUW1PeHNFcTJjWDJ2MVBIOVBteFJnVmtnT29kdXdObU53RnRoU2hnd3JLRDJiRFNZaU9kc1RvSU1PNnZHeGRxU0NvanY5QVJLN3FhRVVuTGFHV09KT19QR1RVTmFweTZyc0Yz?oc=5",
+     "fuente": "Escapada H",
+     "resumen": "",
+     "fecha": "2026-12-30T18:25:06+01:00",
+     "fecha_txt": "30 dic"
+    },
+    {
      "titulo": "Descubren un antiguo refugio de neandertales en España en el que se esconden las huellas de una inundación extraordinaria y cómo lograron sobrevivir",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNLTdoc0Ffd3BGd1h2bmlwUWdLMnRyV0lMSmN2blE1WEx5Z3lZRi1UZGxqbjdUd0tua3NNRU5IWE00ekRUTHRlNU9PMUJvYTdURWVsbGUzbWtWcXdXT2FyUkFRbTBXWTN1OXhNLVV1U0s2cU9CWWJ3Zy1ZSVZ6ZFFucGF3VU9vZ2dHVmg0eUhBMmtLZWUwR1J6Y2ZTR20tM2VnNHY4Vl83bG13OEoyczVoMk11WWhRLXdsZmZjaHZwREZ6UDJwMTRabExOVG9halRBbHhCZ1RBZG5INGxFTzVlckpUWWlrNkVZVnAtWkVJaC1URnFlQUNwMVFSTHYtWHNXZVE?oc=5",
      "fuente": "Gizmodo en Español",
@@ -208,14 +216,6 @@
      "resumen": "La cifra equivale al 80,6% de los 1.745 millones de euros transferidos por el Gobierno de España a los municipios, que han presentado más de 1.100 memorias de proyectos de reconstrucción ...",
      "fecha": "2026-12-23T04:19:00+01:00",
      "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T09:00:00+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
