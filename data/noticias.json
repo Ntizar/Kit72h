@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-30T01:10:50+01:00",
+  "actualizado": "2026-12-30T04:10:48+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError; incendios/google/incendio forestal España: HTTPError; inundaciones/google/dana inundación España: HTTPError; inundaciones/google/riada desbordamiento río: HTTPError"
+  "aviso": "provisiones/google/reservas de emergencia población: HTTPError"
  },
  "temas": [
   {
@@ -12,19 +12,19 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
+     "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUmZUcllydHRqT1I0VmlkSndxbG0ta090QXl2RjdmdWZHb0oxeDhUMFZpcUphVHJlTGxQMHk3amx2WHdvNURudzMybXhtT0daaF9BNVZsb3l6ZWhzMGhvTjMwMG1rY3VZdjdXd1ZXZ3Y0c0Nrdnhvd01zSlFBNVBVS0FyUFVGc3JjeklIMTRnZVdCOE5ZY29XQ1hmQ1ExZlhkenh3UXJCZXNkMDBBb2JVSGx2SThrNVI0RnptRGJqb1F3TWx5R2RVY25NWFhKM0ZXSFBGUHUxWTBhdXQta2FDWEVKUFdlVF9iM3fSAf4BQVVfeXFMUGd6VkNua0w2SHZycG9XY0pLaWtBZHo2VTZia3NqUGVqUUFwelJnVDNZMzFHQVAtLWdxbXdCaVJpeUtVT3p1aWhrZWYtTDByeXpZSkZUZjJOUkNIVk1OQUgwMndMNGNoYUVkb1N4a2ZfUWg0RjZrUmRnSlJBUTJuYWViampvZWxFVHdoQ05aSzllcWtkTFI2Y0FtSko3aUlqT3Jwelo4M1ltWjBjQ2s0NHRrNWVQUmNEQk1JODU5a3BaZEp4MEVQSWFRNUoyOHR1VGlsMUdMd0RlN3NsU1VoblNibkJmMEJERkIxdWJQTTM1QktLOWU0S3FTY3RoUGc?oc=5",
+     "fuente": "Cadena SER",
+     "resumen": "",
+     "fecha": "2026-12-29T14:35:16+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
      "titulo": "Las reservas de sangre se mantienen estables en Canarias, pero hay que reforzar las de los grupos A-,0+ y 0-",
      "url": "https://www.eldia.es/canarias/2026/12/29/reservas-sangre-mantienen-estables-canarias-137913808.html",
      "fuente": "El Día",
      "resumen": "La Dirección General de Hemodonación y Hemoterapia valora de forma positiva la respuesta ciudadana a las campañas celebradas en diciembre ...",
      "fecha": "2026-12-29T08:33:00+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
-     "url": "https://cadenaser.com/castillayleon/2026/12/29/la-union-de-consumidores-de-palencia-recomienda-preparar-un-kit-de-emergencia-para-72-horas-radio-palencia/",
-     "fuente": "Cadena SER",
-     "resumen": "La organización aconseja disponer de agua, alimentos, medicamentos, una radio con pilas y dinero en efectivo para afrontar posibles apagones y otras situaciones excepcionales | Cadena SER ...",
-     "fecha": "2026-12-29T06:35:00+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -36,6 +36,14 @@
      "fecha_txt": "28 dic"
     },
     {
+     "titulo": "\"Todo lo que sea con pilas está agotado\": el kit de supervivencia, de obsesión marginal a ganar cada vez más protagonismo en el hogar",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUXRaNWEzSXhBekV5TkRRVnFCd3VqekczMV81N3lXcW5YMEZXRmRYbS1Pa29KeDVWdFA5NW5Fd0s5aGlkd0dYV1FZVDgwc0wwTHB0WXJhb2RwQzJZNnRQb3Z0WHZPaEpWSWZCb3pLcjZlOVV4Q3pkc3h3dGFyQ2FJXzdJM1RpQ0tYUGRkQ2Z0X3BiQnplYi1TWEdNX25zQW0wMEd6V293TnhIY3hIMUlIU2RGYnE0WXJTWkJPSnpXVWpLTXJfR0pQM1pROTdTM0JmZTY5ZGRiMlZtWE1qb3ZzeGlVZzdLc3RlU0p5UjZpWFY5VWZFbWxIN0stbWVtbVhDQkdDUkRrMHJtT21ROXg3LWEzY9IBkwJBVV95cUxNWVp2X09zRjBxZTdKSXdKYWxpS0huank2LVRMWkhEbDYzc3Q4X2VpRHhkSWhWRWtIYW5OMDJBOUdhQVFPa2ZrcEUwVHZBSF83UEFvMnNQc1ZGVzV3MkdSWXBZQjJhWlRFRXpTUUw0UWVSa2NUX2lKVlpHY1kyUVN1NTdNWXdPTS1od0xZYXVRak0zSnFiSEdwSWxMY1NKWHpQREhzTmRqSUk0YkJMbTNuY0tUQkl2UGpmMldVZWVBME9FYXNGaG43dkhTZTluN1YtZzgtZ2ZqM1JLYTlDQ1hyYkhzYUVHZ1dsTHNtdWRQcFVCX3NqMC1JSlNMUWs5SlA3STdtWC1Udm1VM09OV2hpaGZkSQ?oc=5",
+     "fuente": "LaSexta",
+     "resumen": "",
+     "fecha": "2026-12-27T13:20:11+01:00",
+     "fecha_txt": "27 dic"
+    },
+    {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzRWMjNTRXpHSy16X3RtNU1aVGFzOUsxeVhPWjE5VmRKdmlkaUZ3TWJJdE93STN0TDZWdTBsVXJGejlIbl9YUmc3cHVfckd0SnllYXlabklpRmRnZ2FVWGdCQnJvT2loOEI1ME5hcjhRZGFrYmRVM0NrRTg4V0VnNjA4dTRUZldydTVuTUdxU1BJaWsxUHZyRDJJb0VWNV82TzNjYzMwV212TDRDNnVPdUp2WU1UUFgxU2l4blFYbDdVODJuMXJ5OVlzaWFWbFFVUXNRcdIB2gFBVV95cUxPWkJMR3VQdHNMbGNZNHpreVRSWnV2TUhYeVZOVFRhbkVmSkFHeW9WbzFhWHluaW9jTDY5UmhVT29WcV9YaDNsY1NpWVByVlJDQnBndHdnX3hKeWRiWTF2a09KZS1YMWdJekJST0xKNXVLQ2tmRGIxVHpVbktSc3FZZTgtSlNnYTFMVkx3VllJQXVoQ0NBM3VQOUJWd2VnVm9oSm1XVUc2d1A5ZHBtODc2S2hOdnhzYTYxNzZHUElMTzJEYkxoWnd1OWJYckFxTW5rd0pPRlJMdUtRZw?oc=5",
      "fuente": "Negocios.com",
@@ -44,28 +52,28 @@
      "fecha_txt": "24 dic"
     },
     {
+     "titulo": "Guía básica para prepararse ante un ciberataque: cuánto efectivo tener en casa y qué necesitas para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeENHaEllbmZYcUN2clVPYjNseHNRNjdMNThQeDVUWm5EeEVsN0Rfclg4X2t1YkJsV0JZa1R6OG1YMzlMWnZXZHFLTUhEZG9qRUVNTndEVHpQcFZ4VDQ3MGRsaDVJWjg0dXl3X3RtUUxxam5TUVV6WGFhUE9MYk04b24ta9IBiAFBVV95cUxPeVNVUUFHdTFjQkdoSVJHS2FubW1wQUZiR3FfWlhlVlpTOFdyTjIyU2NzbzFZTXFZbVlQbkNEM08xSndjbnNQZ29oNUNPcDRLNXVURDg0RFNEUjdmekhacFVwM1BtSFlWMVo5eVo3Q3lNLTU4OWZ1N2N4NU52clFYbnBtdThaVGhB?oc=5",
+     "fuente": "Official Press",
+     "resumen": "",
+     "fecha": "2026-12-23T16:01:39+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Bruselas pide tener un kit para 72 horas en casa: así debe ser el botiquín perfecto ante una emergencia",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkJidmxwRHU1dk95TjZiQnl4dExqMHRDZ3VqdXFuMWEyTnVVNy00c2liSWx0a09IZU1wWTNmSElQY2s5Sm9nSFp3SWZPMDY2SHFsSUdLN1QzSGR3eFZFRlZwcGJ4WkpZSmdnVGJ5YUl6WUJQXzBXRjhRUTdBcWQ3aDRrUHhVcV9lOWNWbHhzWVBpbEpNMG9EQlFqVzFfMmRiTFdhdFJtbTFhMGRfRk14dGdDLVdES3NvUnFFREMtN0owV252T2txRlplWkUtOFVoOExFdHRqY3pYZGU3Q2FuemRkc3pfdmM?oc=5",
+     "fuente": "ConSalud",
+     "resumen": "",
+     "fecha": "2026-12-23T12:14:30+01:00",
+     "fecha_txt": "23 dic"
+    },
+    {
      "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
      "fuente": "El Sol de México",
      "resumen": "",
      "fecha": "2026-12-18T09:00:00+01:00",
      "fecha_txt": "18 dic"
-    },
-    {
-     "titulo": "Reino Unido pide preparar los hogares para 72 horas de emergencia; esto recomienda almacenar",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGU1MTBncko0dDJDYVUySHU4cUVHREZJYUFnX3hIclVYMENrSkZPS3Zfa1RKNUJsSG1TdFR1VWhHYzRNWGVSSUh2ZXVkaFozNVdiSWJmWHI4dElCajFXTWFMZ1BOZDllU3R0YmJSODJzUm5McFp6VFNLaFJsR2lHMWRoVHp2YjdSVk1ZWWRnQTlYaGZvaVJYSWdVdGdQUExBRS1wWG00Y1U0Z1RMd0RWUXFPZEVHelNVWlRkWDl1MjhXaWZObDhZMUFZR1NPdENWdG5ydTlKZTZwUQ?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "Así se prepara un kit de emergencia para sobrevivir las primeras 72 horas",
-     "url": "https://www.elcolombiano.com/colombia/como-preparar-un-kit-de-emergencias-lista-elementos-necesarios-NH44252609",
-     "fuente": "El Colombiano",
-     "resumen": "Una emergencia puede comenzar en cuestión de segundos. Un movimiento sísmico, una inundación, un deslizamiento o una tormenta que interrumpa el ...",
-     "fecha": "2026-11-30T07:44:00+01:00",
-     "fecha_txt": "30 nov"
     }
    ]
   },
@@ -74,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV3YxQm5KemdJOUR0U0FDQTlRSzlxRU9Ea1JYeTdWeEFXNzNhZTkxd0xGSXd1WE9WTnI4QlZ1N2thRjJSbnlVcE03TGc1cVl3SmFhM3ZOYjNtT0k1RV9iSDRPNnNwRGlFNDUwMFlKSm1iZVIwd0hmemRKR1NXNUxTQ0lrcDJyVl92SU8xZEZYZjNJamplTWNVQ3VPcjFPOFFwZy1WMWJvWlNDaGtJVk1mdG5fOUhkaEFQTUJDTVZBUW1IbFhhVWc4UDA3LTBSNE5Ia25qRTRqZ2hXZEk0ZG9ncjBwN01fUnVLR0FpVUdaVmkyNzdWRjVrTktzbEtFZW_SAYQCQVVfeXFMTy1vaEpKTDFEU0RKckF6d1FUbE5rcERvYWFSU0lIU3ZFTGFyMEY1bEpDbzhkWGpCMlRDTWZSemhhUnpjWm50WlFtT25FZE1aWkVuRGdIZUJLb3ZSWTRmRndmT3F2WERlWXNUa0VEVTB4ZHJyX1k3di1Sa01TMHc2aENfeEFvNTczR1E2RVlidjRrTURDdk9BNTJfSk5mZ0pUdk81TDA1N0NxTkR4VldJeHlOOUxVbmt0bXFuNHFQYmpFek9vVjNmNWhWZmg2ZTlUUUh2YTRDang3dTlJamJiSkd2TFdvcEIzOE5ZYUs0WHBLdjRxa3JZbTR6S2NpRmpIYUNTc1E?oc=5",
+     "fuente": "El Debate",
+     "resumen": "",
+     "fecha": "2026-12-29T11:23:19+01:00",
+     "fecha_txt": "29 dic"
+    },
     {
      "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
@@ -99,14 +115,6 @@
      "fecha_txt": "29 dic"
     },
     {
-     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
-     "url": "https://www.msn.com/es-es/eltiempo/eventos-meteorol%C3%B3gicos-extremos/los-diez-desastres-clim%C3%A1ticos-m%C3%A1s-costosos-de-2026-los-incendios-en-espa%C3%B1a-dejan-p%C3%A9rdidas-de-3-700-millones-de-euros/ar-AA2kx729",
-     "fuente": "El Debate on MSN",
-     "resumen": "Incendios, inundaciones, tormentas, danas, vientos huracanados, temporales marinos... Son muchos los efectos de la naturaleza que repercuten en nuestras vidas a lo largo del año. Los meteorólogos insi ...",
-     "fecha": "2026-12-29T03:23:19+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "El cambio climático se impone a El Niño en 2026 y empieza a desbordar los límites de la adaptación",
      "url": "https://www.msn.com/es-es/noticias/otras/el-cambio-clim%C3%A1tico-se-impone-a-el-ni%C3%B1o-en-2026-y-empieza-a-desbordar-los-l%C3%ADmites-de-la-adaptaci%C3%B3n/ar-AA2kvTza",
      "fuente": "Europa Press on MSN",
@@ -116,10 +124,18 @@
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
-     "url": "https://www.abc.es/sociedad/incendios-inundaciones-espana-entran-diez-peores-desastres-20261229010100-nt.html",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
      "fuente": "ABC",
-     "resumen": "De los enchufes supurando agua en Grazalema (Cádiz) a las llamas sin freno de Burgohondo (Ávila), España ha vivido un 2026 marcado por las lluvias y el fuego extremos con apenas meses de diferencia.",
-     "fecha": "2026-12-28T17:01:00+01:00",
+     "resumen": "",
+     "fecha": "2026-12-29T01:01:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "Adiós al 2026 que dejó el verano más extremo, 61 días en ola de calor y 285.000 hectáreas quemadas: \"Es una llamada de atención\"",
+     "url": "https://www.msn.com/es-es/noticias/otras/adi%C3%B3s-al-2026-que-dej%C3%B3-el-verano-m%C3%A1s-extremo-61-d%C3%ADas-en-ola-de-calor-y-285000-hect%C3%A1reas-quemadas-es-una-llamada-de-atenci%C3%B3n/ar-AA2kwaqk",
+     "fuente": "20 minutos on MSN",
+     "resumen": "El año 2026 deja atrás el verano cálido de la historia en España, con 61 días bajo olas de calor y más de 285.000 hectáreas arradas por casi 9.500 incendios forestales. Las llamas se cobraron la vida ...",
+     "fecha": "2026-12-28T23:17:43+01:00",
      "fecha_txt": "28 dic"
     },
     {
@@ -129,14 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-28T13:23:24+01:00",
      "fecha_txt": "28 dic"
-    },
-    {
-     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000...",
-     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUpSUnJka0doZlRiYnNaUHBwSjl3cWlhcTR3b0pzU1pfN0RxZkJITmxaVm1Kdkx6aG13aHVIUzNNRjh1OGJIbW5hRDVhby1INmFsRm9QcEY0NE1ac1pKRmc1Rnl2c0Z1MEVwOVhRaVNwNUlOak92TmV1dXhnVU03OUcyT05iNmlhOWRlamx3YWdXcV9DNk03S2N3bWlaVW9keWpNTGJGMFRzdHg0bUc1NE9ueVI4SDM0N0FiWF9YTnlMbmVwa1FCZUwwSnFQeTNtb19QbEowclduRWR6ZGdDTVB1bm1QWjZKZWtuU192a185LUZjMk5vcF8wQU9CUkZtcDJTcVp2c9IBjAJBVV95cUxPR0VTbmVFRnQtVlVqbG1Xb2MxeUpoY09HOXR4UWgzeFJ6VHhjdWdyLUIta1Iwd0g1cU5URkJHSERiT0JhTnU4X2dxbVRxeXhwcHdrRTFYRHBhWi1tQm9HM2Q5M3llbXZLZFJIUnJsMkdQd01yZVpDUzJPa1BTaFVVLWh6SENiM0ppaFU4U3ZLN1lIdkJSWDFpTVVxNHZKX2ZvaHQzV1Q2cDd4SDhTeDliaEdRbThsZndRWVdsQTdmRDhVR0RPa3V1ZFBmOFIyZmw5cXlmbEZoUU5LbXFFbE9TUUVWaUdsWktUZE04ajZtXzRWc0Fxb2dIckRFeDVlejB1ZkFDckJweUJfZ1pV?oc=5",
-     "fuente": "La Gaceta de la Iberosfera",
-     "resumen": "",
-     "fecha": "2026-12-26T17:46:44+01:00",
-     "fecha_txt": "26 dic"
     }
    ]
   },
