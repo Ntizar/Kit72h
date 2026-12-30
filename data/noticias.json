@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-30T13:10:49+01:00",
+  "actualizado": "2026-12-30T16:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/riada desbordamiento río: HTTPError; apagones/google/corte de luz España: HTTPError"
+  "aviso": "inundaciones/google/riada desbordamiento río: HTTPError"
  },
  "temas": [
   {
@@ -18,14 +18,6 @@
      "resumen": "",
      "fecha": "2026-12-30T06:30:17+01:00",
      "fecha_txt": "30 dic"
-    },
-    {
-     "titulo": "Gobiernos de Europa piden a sus ciudadanos prepararse para posibles guerras, ciberataques y desastres naturales con reservas de alimentos y agua para sobrevivir hasta 72 horas",
-     "url": "https://www.elimparcial.com/mundo/2026/12/29/gobiernos-de-europa-piden-a-sus-ciudadanos-prepararse-para-posibles-guerras-ciberataques-y-desastres-naturales-con-reservas-de-alimentos-y-agua-para-sobrevivir-hasta72-horas/",
-     "fuente": "EL IMPARCIAL",
-     "resumen": "Reino Unido, Polonia y Estonia refuerzan sus planes de defensa civil ante distintas amenazas, mientras una encuesta revela que menos del 10% de los ciudadanos se siente preparado para una emergencia ...",
-     "fecha": "2026-12-29T17:00:00+01:00",
-     "fecha_txt": "29 dic"
     },
     {
      "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
@@ -60,20 +52,28 @@
      "fecha_txt": "24 dic"
     },
     {
-     "titulo": "Guía básica para prepararse ante un ciberataque: cuánto efectivo tener en casa y qué necesitas para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeENHaEllbmZYcUN2clVPYjNseHNRNjdMNThQeDVUWm5EeEVsN0Rfclg4X2t1YkJsV0JZa1R6OG1YMzlMWnZXZHFLTUhEZG9qRUVNTndEVHpQcFZ4VDQ3MGRsaDVJWjg0dXl3X3RtUUxxam5TUVV6WGFhUE9MYk04b24ta9IBiAFBVV95cUxPeVNVUUFHdTFjQkdoSVJHS2FubW1wQUZiR3FfWlhlVlpTOFdyTjIyU2NzbzFZTXFZbVlQbkNEM08xSndjbnNQZ29oNUNPcDRLNXVURDg0RFNEUjdmekhacFVwM1BtSFlWMVo5eVo3Q3lNLTU4OWZ1N2N4NU52clFYbnBtdThaVGhB?oc=5",
-     "fuente": "Official Press",
-     "resumen": "",
-     "fecha": "2026-12-23T16:01:39+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
      "titulo": "Bruselas pide tener un kit para 72 horas en casa: así debe ser el botiquín perfecto ante una emergencia",
      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkJidmxwRHU1dk95TjZiQnl4dExqMHRDZ3VqdXFuMWEyTnVVNy00c2liSWx0a09IZU1wWTNmSElQY2s5Sm9nSFp3SWZPMDY2SHFsSUdLN1QzSGR3eFZFRlZwcGJ4WkpZSmdnVGJ5YUl6WUJQXzBXRjhRUTdBcWQ3aDRrUHhVcV9lOWNWbHhzWVBpbEpNMG9EQlFqVzFfMmRiTFdhdFJtbTFhMGRfRk14dGdDLVdES3NvUnFFREMtN0owV252T2txRlplWkUtOFVoOExFdHRqY3pYZGU3Q2FuemRkc3pfdmM?oc=5",
      "fuente": "ConSalud",
      "resumen": "",
      "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
+     "fuente": "El Sol de México",
+     "resumen": "",
+     "fecha": "2026-12-18T09:00:00+01:00",
+     "fecha_txt": "18 dic"
+    },
+    {
+     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
+     "fuente": "El Economista",
+     "resumen": "",
+     "fecha": "2026-12-16T09:00:00+01:00",
+     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -87,8 +87,16 @@
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanUtOE1yMl9vbWluTzUwTm1odHlqVk9LTWpqNTE3Ymg4b25qTldqczVCemJXLUctRmhEaTVaZkEzbmxzS1V3eFVkWlNic1p0OHlxam5NOW5iWV83dHVadXZnaW02cWRaSWFpNkxoeGxvS1JMNmwyWWpDTW5PTl9lQWw3cUNBWktGMUlaSlN5OWpfVHRYSHFkcnk2THdCU3VnNHAzaDZNS2U0RmJPVHpsdWxfbmo?oc=5",
      "fuente": "Ambientum",
      "resumen": "",
-     "fecha": "2026-12-30T09:31:07+01:00",
+     "fecha": "2026-12-30T10:00:00+01:00",
      "fecha_txt": "30 dic"
+    },
+    {
+     "titulo": "España concentra el 42,8% de la superficie quemada en la UE en 2026 por el calor y el abandono rural",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWURKNFIxOGsxZTFqUU16U1dpZ2I0MjJheFFjd0FTVGRsaWNpeDl0bHZIa29MYzB0Q0FRWVFlZHQxSGVWcWl5RVZlS2ZaLUJJQzJaaG94c2k3RjRPZXdnbW4td2NfaFpJcF9DazlyNDlUOVVTUDV0aHZnYVZhNlR1X3dsYThTb001VVNvT0xGckJmWXVxMkZ4di1ORWtwN2xQZndmNkd1Qm5ZMVktRnFPMkl4MWRDUGRRUHpZb0ZvNV9rUHNpVWFsaWZ3OUwwdXJVdGlWV2h2X1AzaUhyRVNmUU1PWHhBUdIB5gFBVV95cUxQWElwQ0d2MU9zS3BYV01GZnZObDlaSThpSWp2ckRwWEN2UjREbWF0QTIyT1JubWE0SGdvd00wZkZrLXRRbmM4RTVEdWNjaWhVTFdXNEg0Zjh1YkN6OEpJZnY0aTJ2RWJsSUFlU1RsSTVlbHFMUUdyZU91Qy1uOXBCS2pNT1VJMDB4M0YxQURsMmFNeHFwVGlSRFJfZXJuWXFlYmN6aURoRzhLQ2xfVkw2S3F5X0RQV0FEZG1OZi0yYnBTc21YY285akdYYTJpTWh4YnBSSzVoWk13alcwak83NTBTV3M4UQ?oc=5",
+     "fuente": "Atresmedia",
+     "resumen": "",
+     "fecha": "2026-12-29T12:15:46+01:00",
+     "fecha_txt": "29 dic"
     },
     {
      "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
@@ -136,14 +144,6 @@
      "fuente": "EcoAvant.com",
      "resumen": "",
      "fecha": "2026-12-28T13:23:24+01:00",
-     "fecha_txt": "28 dic"
-    },
-    {
-     "titulo": "Los fuegos que no celebramos: De los páramos venezolanos a los megaincendios de España",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaVJZbnFpUmNiSkJqSjNhV0dSY3g5R1FPXzBrRklzYnh3T2lISXNsMTBPQVZncExWZkVfS1RtcG5MaUY1RThUTUVjRDVEcWNXTFNScmhpbVB4YUh2aS1mTU9nUkc2Q2pIa010WDMzMWpKbnVJVGhvNC1pNjhnQzZGVzBfOHBRM1liOUh1Vy1oNXVSNy1DMXFRRThxV3ZXOC1BX2poR3ZhZWdxeERNbkZlMC1XbDJFVGtaUzVZelhVbjNzS2x0bjBkeFdn?oc=5",
-     "fuente": "El Nacional",
-     "resumen": "",
-     "fecha": "2026-12-28T06:17:58+01:00",
      "fecha_txt": "28 dic"
     }
    ]
@@ -249,14 +249,6 @@
      "fecha_txt": "28 dic"
     },
     {
-     "titulo": "Corredor se encaró con el exCEO de Endesa por alertar de desequilibrios antes del apagón",
-     "url": "https://theobjective.com/economia/energia/2026-12-27/beatriz-corredor-endesa-alertar-apagon/",
-     "fuente": "THE OBJECTIVE",
-     "resumen": "La todavía presidenta de Red Eléctrica, Beatriz Corredor, se encaró a José Damián Bogas, entonces CEO de Endesa, por alertar de que había «desequilibrios» ...",
-     "fecha": "2026-12-26T22:48:00+01:00",
-     "fecha_txt": "26 dic"
-    },
-    {
      "titulo": "Tesla estrena en España una función que permite usar el coche durante un apagón: estos son los modelos compatibles",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT2d6a2FVSWRscXd2b3FsRVA0V3h0VE0zWERtZUxYVF9WVHFhMWpKMFFiTXN3VTROX3Q0TG9Cazk5ejNLV0VfQnNreE5wQW5PN01Ja2dfaWxEdVlhQlBIdnAzVTJnRm13cUl1cEVLNTI0TzVTMGRscDdSa0RrT0xfZVlEY1JLdktPYzdndDk5VUFWTEFSZlhPc0wtd1dLeHdKazVQZU9zNTc5WE9nVFRDWm8tb3hnVEhIT0hnR1FUb3E0b2hHS3VXbWNZcl9mckFzNnlXM25DZ1pHazhrXzktdzlvSDgwcUlD0gHuAUFVX3lxTE5pcVhOak5lTHJGT1A4TGw2THZBekZKZFJUWEJPbkEtcFd6dXJyZm01eEE3ZHRZdGNuMUJwLURac0RIR3YzbFQ4NEFGZ3lpSWU2em9pYXNvZVJmN2d5Q2E0WTg4dlhuVmRLc21wUHVzTVZCX3VUV3ljaUZXMVBlTkNDY3hlTGhsbVFtZ2x0Ry04Y195N1lSMXlZeF9FZ0Q0MkkwODFENHRhM1oxTEROMXhnUC00YjNZeVVPck9SSmxqVV91SFVFdVA0Z3A3SndRekhpcGh1NGtVd2VSXy1zcGxvbEJfaXA4eVRlSFAwLUE?oc=5",
      "fuente": "Confidencial Digital",
@@ -287,6 +279,14 @@
      "resumen": "",
      "fecha": "2026-12-09T09:00:00+01:00",
      "fecha_txt": "9 dic"
+    },
+    {
+     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCdmtDb1FSaWxJUFV2T3pGSDNIZk9GQTE5ZWVubHRoRmc5WFpGVThLNktia1ZKbzRlajFNMVZhU2RfZVRlUE5QQWI0NkFXUHdyRzhIS1NaOVV2ajFFX0FmVGNrYnNNb3BxWUpCeXZHOG81N1YteEh2RVJqWXRESC1vR1E4WG4yajVBNy1iTkI4ck5YcVRnY1lDWmV5YjdkZzg00gGoAUFVX3lxTFBlWnFsVDNXYkxiZmVGTG5RbDBkWUZ1YlYwMTdfV1d3eEdWQzVKMkN1NWR4SzJLX2Q1Vkw4eUhUZHczYjgzSlNOUlFuTjNEWS1LTmxxdGVsYVV0N2ZhVFNlSGkwNWpkSG1uQkZGT1FBYXJFSjhDOUgtbktkaDNFTzhseGhaZ29OZjlwNEhmSWpqUGZMU1dqY244bUFxSzF2YnVpWnAzUmhqSA?oc=5",
+     "fuente": "NotiPress",
+     "resumen": "",
+     "fecha": "2026-12-07T22:15:00+01:00",
+     "fecha_txt": "7 dic"
     }
    ]
   }
