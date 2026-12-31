@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-31T13:10:46+01:00",
+  "actualizado": "2026-12-31T16:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError; incendios/google/incendio activo evacuados: HTTPError; inundaciones/google/dana inundación España: HTTPError; apagones/google/corte de luz España: HTTPError"
+  "aviso": "apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -91,6 +91,14 @@
      "fecha_txt": "30 dic"
     },
     {
+     "titulo": "Alerta Roja en Villa Alemana: ordenan evacuación por incendio forestal",
+     "url": "https://www.observador.cl/alerta-roja-en-villa-alemana-ordenan-evacuacion-por-incendio-forestal/",
+     "fuente": "El Observador",
+     "resumen": "Senapred activó la mensajería SAE para evacuar el sector Fundo Viña del Bosque, mientras Bomberos y Conaf combaten las llamas El Servicio Nacional de Prevención y Respuesta ante Desastres (Senapred) d ...",
+     "fecha": "2026-12-30T11:08:00+01:00",
+     "fecha_txt": "30 dic"
+    },
+    {
      "titulo": "2025 bate el récord de superficie quemada en la UE: más de un millón de hectáreas, el 63 % en España y Portugal",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanUtOE1yMl9vbWluTzUwTm1odHlqVk9LTWpqNTE3Ymg4b25qTldqczVCemJXLUctRmhEaTVaZkEzbmxzS1V3eFVkWlNic1p0OHlxam5NOW5iWV83dHVadXZnaW02cWRaSWFpNkxoeGxvS1JMNmwyWWpDTW5PTl9lQWw3cUNBWktGMUlaSlN5OWpfVHRYSHFkcnk2THdCU3VnNHAzaDZNS2U0RmJPVHpsdWxfbmo?oc=5",
      "fuente": "Ambientum",
@@ -136,14 +144,6 @@
      "fuente": "ABC",
      "resumen": "De los enchufes supurando agua en Grazalema (Cádiz) a las llamas sin freno de Burgohondo (Ávila), España ha vivido un 2026 marcado por las lluvias y el fuego extremos con apenas meses de diferencia.",
      "fecha": "2026-12-28T17:01:00+01:00",
-     "fecha_txt": "28 dic"
-    },
-    {
-     "titulo": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFBjOTNpN29leTVycUNhUkUtRlY4dHRWRU9oaXg4QW9PQmdXdjB4eUNSVGRoVFVHNEZNSGhFWGJVQVQzZWRhSmZaSWtXX1ZUWXlyT0dOU0JaQXlMMVhFWFN1bEFLZ0lENmlsWDg1OHFKek5jbzlsV1hoOHNhVkJfM3EycDFjaURpSFdXNFpwOS15OFBBWGhNVnBmcGlhZmU0aDdpRUlSbTkwZWpsRDNKNlowUEVkalE3ZFU5TzNrSDZ0MDZxZnZXSmg0Wk7SAdIBQVVfeXFMT3BCVWFOZTJWYUtsRkQ0dV9pOEdPM3BkRVp6TWdhZHF5WkZlbUNydVZ3VU5BZGtKd0FMdTctV3JxckRnX1REZ0FDeEJfME1pN0JUV1dWbVVmeGJKVXRQMnhsUkdaMTU4VVk3MExkeGdTV2VRVTRzejRoOGpGZnR3V1pPWE0wakFqX0lURVA2U0VIVUZpTXhVWEt6MWp1YmJreGtsNG9PdjliR0ZfZ25qNDRGUnZhTDdGajJXU3Zac1RMQ0ZneHNKX0NzSmEtRjVmNmR3?oc=5",
-     "fuente": "EcoAvant.com",
-     "resumen": "",
-     "fecha": "2026-12-28T13:23:24+01:00",
      "fecha_txt": "28 dic"
     }
    ]
@@ -210,12 +210,12 @@
      "fecha_txt": "27 dic"
     },
     {
-     "titulo": "Los ayuntamientos de la Dana ya tienen aprobados más de 1.406 millones en obras de reconstrucción",
-     "url": "https://castellonplaza.com/castellonplaza/comunitat/los-ayuntamientos-de-la-dana-ya-tienen-aprobados-mas-de-1406-millones-en-obras-de-reconstruccion",
+     "titulo": "Educar para la próxima Dana: el kit que enseña a los adolescentes valencianos a actuar ante emergencias",
+     "url": "https://castellonplaza.com/castellonplaza/comunitat/educar-para-la-proxima-dana-el-kit-que-ensena-a-los-adolescentes-valencianos-a-actuar-ante-emergencias",
      "fuente": "Castellón Plaza",
-     "resumen": "La cifra equivale al 80,6% de los 1.745 millones de euros transferidos por el Gobierno de España a los municipios, que han presentado más de 1.100 memorias de proyectos de reconstrucción ...",
-     "fecha": "2026-12-23T04:19:00+01:00",
-     "fecha_txt": "23 dic"
+     "resumen": "Plan International adapta a las aulas de la Comunitat un modelo de formación en emergencias para jóvenes de entre 12 y 18 años que ya ha aplicado en Centroamérica y Filipinas y que distribuirá gratis ...",
+     "fecha": "2026-12-26T23:00:00+01:00",
+     "fecha_txt": "26 dic"
     }
    ]
   },
@@ -225,12 +225,12 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
-     "titulo": "Los electricistas expertos coinciden: Si no tienes un diferencial que tenga protección de sobretensión, un apagón te fastidia los electrodomésticos",
-     "url": "https://okdiario.com/curiosidades/electricistas-expertos-coinciden-si-no-tienes-diferencial-que-tenga-proteccion-sobretension-apagon-te-fastidia-electrodomesticos-21496329",
-     "fuente": "Okdiario",
-     "resumen": "Según advierten los electricistas, el apagón en sí mismo rara vez daña los aparatos del hogar; el peligro real reside en el pico de tensión.",
-     "fecha": "2026-12-31T04:51:00+01:00",
-     "fecha_txt": "31 dic"
+     "titulo": "¿Por qué decretaron emergencia en la red eléctrica de EE. UU.? Florida, Colorado y Pensilvania en la lista de nueve estados con órdenes federales, pero sin alertas de apagones",
+     "url": "https://www.clarin.com/estados-unidos/decretaron-emergencia-red-electrica-ee-uu-florida-colorado-pensilvania-lista-estados-ordenes-federales-alertas-apagones_0_Rf1zXsO65c.html",
+     "fuente": "Clarín",
+     "resumen": "Diez centrales de nueve estados están bajo órdenes de emergencia este 31 de diciembre. ¿Qué significa para los usuarios y por qué no equivale a una alerta de apagón?Puerto Rico también está dentro de ...",
+     "fecha": "2026-12-30T21:28:00+01:00",
+     "fecha_txt": "30 dic"
     },
     {
      "titulo": "España está en riesgo de suministro eléctrico incluso con Almaraz operativa: necesita el mercado de capacidad y mucho almacenamiento",
