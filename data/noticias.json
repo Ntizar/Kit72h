@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-31T16:10:45+01:00",
+  "actualizado": "2026-12-31T19:10:47+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/corte de luz España: HTTPError"
+  "aviso": "provisiones/google/reservas de emergencia población: HTTPError; inundaciones/google/riada desbordamiento río: HTTPError"
  },
  "temas": [
   {
@@ -12,28 +12,12 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
-     "titulo": "Europa pide a sus habitantes prepararse para crisis y almacenar provisiones",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDE1el9GLTd1Z3dVLVBqeHVwc1pYdTB3RE1tUGhiSm5kVWVyOEtZUDc0VHZXTHJtVWtEdmg5RnhUU3NzQWg4NVFoOEU4QjR1RXhESlIxR21QWDJ4SFdZanlLeFpSNXhiOGhsVGYzRlVDbi1rVXhkcWNlV3hWQnctUEhvZTFLV2VDV0M5QlFpWVl0VFp4T0VTUk15T0RQSUdwNTJEZGFMUXlhT1VmWk9JejdrSjZrRlRmUnV3?oc=5",
-     "fuente": "https://www.elmonitoredomex.com/",
-     "resumen": "",
-     "fecha": "2026-12-30T17:09:05+01:00",
-     "fecha_txt": "30 dic"
-    },
-    {
      "titulo": "Europa pide a sus ciudadanos prepararse para emergencias: ¿por qué recomiendan reservas para 72 horas?",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUGg5XzNBY2duYlpCdW5EZkZXZThjaktNSnFMdmpteWM4eEh3ay1DUEYwWDdybGQ0NDVQNzVfNzAzUW1JM09hQk5YX0xqd3FTcllBVzB2WUMtYU8wbFExQjh6akwtLTU0NUoxWlZmWEdaQkxobW1rNFBwTVlrT0E1Tng5dXNwdU9MM1VZVk9ta1MtVm1TUklXMDhiMWdfRFAxTXRYUXJDV1JYOXdTSXJCc19pb2w1ak50STFoaFdTXzJkMnk1OG1zUDR6UTk4TXRjQk9Bcm1wNzZmNG8xN0dTY0RUdW4?oc=5",
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-30T06:30:17+01:00",
      "fecha_txt": "30 dic"
-    },
-    {
-     "titulo": "Gobiernos de Europa piden a sus ciudadanos prepararse para posibles guerras, ciberataques y desastres naturales con reservas de alimentos y agua para sobrevivir hasta 72 horas",
-     "url": "https://www.elimparcial.com/mundo/2026/12/29/gobiernos-de-europa-piden-a-sus-ciudadanos-prepararse-para-posibles-guerras-ciberataques-y-desastres-naturales-con-reservas-de-alimentos-y-agua-para-sobrevivir-hasta72-horas/",
-     "fuente": "EL IMPARCIAL",
-     "resumen": "Reino Unido, Polonia y Estonia refuerzan sus planes de defensa civil ante distintas amenazas, mientras una encuesta revela que menos del 10% de los ciudadanos se siente preparado para una emergencia ...",
-     "fecha": "2026-12-29T17:00:00+01:00",
-     "fecha_txt": "29 dic"
     },
     {
      "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
@@ -74,6 +58,22 @@
      "resumen": "",
      "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
+     "fuente": "El Sol de México",
+     "resumen": "",
+     "fecha": "2026-12-18T09:00:00+01:00",
+     "fecha_txt": "18 dic"
+    },
+    {
+     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
+     "fuente": "El Economista",
+     "resumen": "",
+     "fecha": "2026-12-16T09:00:00+01:00",
+     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -225,6 +225,22 @@
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
     {
+     "titulo": "En 1994, un apagón de 16 horas dejó a un pueblo de España sin festejos de Año Nuevo: desde entonces, celebra la llegada del nuevo año en agosto",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdmxPR1Qtc004ZzRQT0VZbjRxbndPVXJPZW9wSnFENW4wVV9ZVWhKVU1vVE00MkZ2UG5ncUtCVWtXMVU1c3I0aDBaRE1Fcm5vSFlYclBtTjl5U2VRSzRPYVdfQ0ttemdKSDNnS3MwVFMzVGVXRUtsUHNoQTI2RUFUUWZQWTY2ZFZvLUV6THk4Q0tiOFFFRjRPRVRGem12bjF3VEF3Y0pFN2pEeDJfRXlkTUNqYVFCNWlWcmZoSXJ4Y3NYLUdqMHlXM0ZfNFcyRWY5UkhwMlA4OVBBZzNrRmdFbENrTlF5VDZwUTJnV0Fya0pON3lCcDlndE5idWRSY2d4Y0tzSEFaQm9pN21NVGJnOHkxZw?oc=5",
+     "fuente": "Canal26",
+     "resumen": "",
+     "fecha": "2026-12-31T18:31:00+01:00",
+     "fecha_txt": "31 dic"
+    },
+    {
+     "titulo": "El rural no tendrá baterías para mantener la cobertura móvil en un apagón, así que la CNMC propone tirar del satélite",
+     "url": "https://bandaancha.eu/articulos/rural-no-tendra-baterias-mantener-12049",
+     "fuente": "BandaAncha.eu",
+     "resumen": "El decreto que obligará a las operadoras a mantener la cobertura móvil durante 4 horas en caso de apagón puede dejar fuera a toda la España rural. Para esas zonas, la CNMC plantea recurrir a la conexi ...",
+     "fecha": "2026-12-31T09:10:00+01:00",
+     "fecha_txt": "31 dic"
+    },
+    {
      "titulo": "¿Por qué decretaron emergencia en la red eléctrica de EE. UU.? Florida, Colorado y Pensilvania en la lista de nueve estados con órdenes federales, pero sin alertas de apagones",
      "url": "https://www.clarin.com/estados-unidos/decretaron-emergencia-red-electrica-ee-uu-florida-colorado-pensilvania-lista-estados-ordenes-federales-alertas-apagones_0_Rf1zXsO65c.html",
      "fuente": "Clarín",
@@ -271,22 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-14T09:00:00+01:00",
      "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
-     "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCdmtDb1FSaWxJUFV2T3pGSDNIZk9GQTE5ZWVubHRoRmc5WFpGVThLNktia1ZKbzRlajFNMVZhU2RfZVRlUE5QQWI0NkFXUHdyRzhIS1NaOVV2ajFFX0FmVGNrYnNNb3BxWUpCeXZHOG81N1YteEh2RVJqWXRESC1vR1E4WG4yajVBNy1iTkI4ck5YcVRnY1lDWmV5YjdkZzg00gGoAUFVX3lxTFBlWnFsVDNXYkxiZmVGTG5RbDBkWUZ1YlYwMTdfV1d3eEdWQzVKMkN1NWR4SzJLX2Q1Vkw4eUhUZHczYjgzSlNOUlFuTjNEWS1LTmxxdGVsYVV0N2ZhVFNlSGkwNWpkSG1uQkZGT1FBYXJFSjhDOUgtbktkaDNFTzhseGhaZ29OZjlwNEhmSWpqUGZMU1dqY244bUFxSzF2YnVpWnAzUmhqSA?oc=5",
-     "fuente": "NotiPress",
-     "resumen": "",
-     "fecha": "2026-12-07T22:15:00+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   }
