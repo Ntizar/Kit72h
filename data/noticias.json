@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-30T22:10:49+01:00",
+  "actualizado": "2026-12-31T01:10:49+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/reservas de emergencia población: HTTPError; incendios/google/incendio forestal España: HTTPError; incendios/google/incendios hectáreas quemadas España: HTTPError; apagones/google/apagón España: HTTPError"
+  "aviso": "inundaciones/google/dana inundación España: HTTPError"
  },
  "temas": [
   {
@@ -11,6 +11,14 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
+    {
+     "titulo": "Europa pide a sus habitantes prepararse para crisis y almacenar provisiones",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDE1el9GLTd1Z3dVLVBqeHVwc1pYdTB3RE1tUGhiSm5kVWVyOEtZUDc0VHZXTHJtVWtEdmg5RnhUU3NzQWg4NVFoOEU4QjR1RXhESlIxR21QWDJ4SFdZanlLeFpSNXhiOGhsVGYzRlVDbi1rVXhkcWNlV3hWQnctUEhvZTFLV2VDV0M5QlFpWVl0VFp4T0VTUk15T0RQSUdwNTJEZGFMUXlhT1VmWk9JejdrSjZrRlRmUnV3?oc=5",
+     "fuente": "https://www.elmonitoredomex.com/",
+     "resumen": "",
+     "fecha": "2026-12-30T17:09:05+01:00",
+     "fecha_txt": "30 dic"
+    },
     {
      "titulo": "Europa pide a sus ciudadanos prepararse para emergencias: ¿por qué recomiendan reservas para 72 horas?",
      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUGg5XzNBY2duYlpCdW5EZkZXZThjaktNSnFMdmpteWM4eEh3ay1DUEYwWDdybGQ0NDVQNzVfNzAzUW1JM09hQk5YX0xqd3FTcllBVzB2WUMtYU8wbFExQjh6akwtLTU0NUoxWlZmWEdaQkxobW1rNFBwTVlrT0E1Tng5dXNwdU9MM1VZVk9ta1MtVm1TUklXMDhiMWdfRFAxTXRYUXJDV1JYOXdTSXJCc19pb2w1ak50STFoaFdTXzJkMnk1OG1zUDR6UTk4TXRjQk9Bcm1wNzZmNG8xN0dTY0RUdW4?oc=5",
@@ -66,14 +74,6 @@
      "resumen": "",
      "fecha": "2026-12-18T09:00:00+01:00",
      "fecha_txt": "18 dic"
-    },
-    {
-     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
-     "fuente": "El Economista",
-     "resumen": "",
-     "fecha": "2026-12-16T09:00:00+01:00",
-     "fecha_txt": "16 dic"
     }
    ]
   },
@@ -83,20 +83,44 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "2025 bate el récord de superficie quemada en la UE: más de un millón de hectáreas, el 63 % en España y Portugal",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanUtOE1yMl9vbWluTzUwTm1odHlqVk9LTWpqNTE3Ymg4b25qTldqczVCemJXLUctRmhEaTVaZkEzbmxzS1V3eFVkWlNic1p0OHlxam5NOW5iWV83dHVadXZnaW02cWRaSWFpNkxoeGxvS1JMNmwyWWpDTW5PTl9lQWw3cUNBWktGMUlaSlN5OWpfVHRYSHFkcnk2THdCU3VnNHAzaDZNS2U0RmJPVHpsdWxfbmo?oc=5",
+     "fuente": "Ambientum",
+     "resumen": "",
+     "fecha": "2026-12-30T10:00:00+01:00",
+     "fecha_txt": "30 dic"
+    },
+    {
+     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV3YxQm5KemdJOUR0U0FDQTlRSzlxRU9Ea1JYeTdWeEFXNzNhZTkxd0xGSXd1WE9WTnI4QlZ1N2thRjJSbnlVcE03TGc1cVl3SmFhM3ZOYjNtT0k1RV9iSDRPNnNwRGlFNDUwMFlKSm1iZVIwd0hmemRKR1NXNUxTQ0lrcDJyVl92SU8xZEZYZjNJamplTWNVQ3VPcjFPOFFwZy1WMWJvWlNDaGtJVk1mdG5fOUhkaEFQTUJDTVZBUW1IbFhhVWc4UDA3LTBSNE5Ia25qRTRqZ2hXZEk0ZG9ncjBwN01fUnVLR0FpVUdaVmkyNzdWRjVrTktzbEtFZW_SAYQCQVVfeXFMTy1vaEpKTDFEU0RKckF6d1FUbE5rcERvYWFSU0lIU3ZFTGFyMEY1bEpDbzhkWGpCMlRDTWZSemhhUnpjWm50WlFtT25FZE1aWkVuRGdIZUJLb3ZSWTRmRndmT3F2WERlWXNUa0VEVTB4ZHJyX1k3di1Sa01TMHc2aENfeEFvNTczR1E2RVlidjRrTURDdk9BNTJfSk5mZ0pUdk81TDA1N0NxTkR4VldJeHlOOUxVbmt0bXFuNHFQYmpFek9vVjNmNWhWZmg2ZTlUUUh2YTRDang3dTlJamJiSkd2TFdvcEIzOE5ZYUs0WHBLdjRxa3JZbTR6S2NpRmpIYUNTc1E?oc=5",
+     "fuente": "El Debate",
+     "resumen": "",
+     "fecha": "2026-12-29T11:23:19+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
+     "fuente": "La Razón",
+     "resumen": "",
+     "fecha": "2026-12-29T09:39:17+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
+     "titulo": "El año en el que España vivió su verano más cálido desde 1869: casi 6.000 muertes por calor y 300.000 hectáreas quemadas",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTk9TTklZampCQXhWaTEzeGlwMl92Q3BjT2dsSjNlc05OZXg0Wjdia2xQRmp6ZWg1MUxRQ185bUUyWHdWUzFPeEFMLUZONFFoR0JIaHdhTVhOZTRsMVRadkdRZzdzLWR3bEpibjVINk53eUlHR1puY2RkdmtibDdmWld4Sm1XdHY0OVdpWGZwTEZZeXNSelhnTlM5Vm5WZDhQZS0yOEE1SGF4TEMwUjJCWTgzeW9TeXlMNmpKbUc2dVJYTjQ0NHfSAcsBQVVfeXFMUHJzZXRnSmVaRXVDSlB2Q0Q1d3hxT1dneEZ0VU1vTXJPd0IzcHpmbjVHRWxGbmFmaG5nS09laDlRWDNNTkxxMllQWnpqOWJCa1dqNHI0aW5kODQwTGxIRVFBUTlGa2FUR1dYY1RiZC14dXVoLWNKMElrX3FUM2wtQzJVeElCVHVaSC16S2YxUW40czFYWmNsbEtqZkRha0lSejEyLVNaVC1kNC1jMlo4MDdzZTRxSUVXbC1zWVR5Wm4tWkM2UEpBQjk5Mms?oc=5",
+     "fuente": "El Español",
+     "resumen": "",
+     "fecha": "2026-12-29T05:00:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
      "titulo": "El cambio climático se impone a El Niño en 2026 y empieza a desbordar los límites de la adaptación",
      "url": "https://www.msn.com/es-es/noticias/otras/el-cambio-clim%C3%A1tico-se-impone-a-el-ni%C3%B1o-en-2026-y-empieza-a-desbordar-los-l%C3%ADmites-de-la-adaptaci%C3%B3n/ar-AA2kvTza",
      "fuente": "Europa Press on MSN",
      "resumen": "El calentamiento global multiplica por 20 la probabilidad de condiciones favorables a incendios en el centro de España MADRID, 29 (EUROPA PRESS) El cambio climático, impulsado principalmente por la qu ...",
      "fecha": "2026-12-29T02:50:00+01:00",
      "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "El año en el que España vivió su verano más cálido desde 1869: casi 6.000 muertes por calor y 300.000 hectáreas quemadas",
-     "url": "https://www.elespanol.com/ciencia/20261229/ano-espana-vivio-verano-calido-muertes-calor-hectareas-quemadas/1003744497694_0.html",
-     "fuente": "El Español",
-     "resumen": "Con una temperatura media de 24,5 ºC en la Península y registros históricos, España completa un verano extendido de cuatro meses con graves secuelas. Más información: Los meteorólogos avisan: en 20 añ ...",
-     "fecha": "2026-12-28T21:00:00+01:00",
-     "fecha_txt": "28 dic"
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
@@ -107,44 +131,20 @@
      "fecha_txt": "28 dic"
     },
     {
-     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000 hectáreas arrasadas por los incendios",
-     "url": "https://gaceta.es/espana/espana-concentra-el-428-de-la-superficie-quemada-en-la-union-europea-tras-registrar-mas-de-300-000-hectareas-arrasadas-por-los-incendios-20261226-1746/",
-     "fuente": "La Gaceta",
-     "resumen": "Los especialistas alertan de que las olas de calor, la sequedad ambiental y la acumulación de vegetación favorecen la propagación de los incendios ...",
-     "fecha": "2026-12-26T09:46:00+01:00",
-     "fecha_txt": "26 dic"
+     "titulo": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVFBjOTNpN29leTVycUNhUkUtRlY4dHRWRU9oaXg4QW9PQmdXdjB4eUNSVGRoVFVHNEZNSGhFWGJVQVQzZWRhSmZaSWtXX1ZUWXlyT0dOU0JaQXlMMVhFWFN1bEFLZ0lENmlsWDg1OHFKek5jbzlsV1hoOHNhVkJfM3EycDFjaURpSFdXNFpwOS15OFBBWGhNVnBmcGlhZmU0aDdpRUlSbTkwZWpsRDNKNlowUEVkalE3ZFU5TzNrSDZ0MDZxZnZXSmg0Wk7SAdIBQVVfeXFMT3BCVWFOZTJWYUtsRkQ0dV9pOEdPM3BkRVp6TWdhZHF5WkZlbUNydVZ3VU5BZGtKd0FMdTctV3JxckRnX1REZ0FDeEJfME1pN0JUV1dWbVVmeGJKVXRQMnhsUkdaMTU4VVk3MExkeGdTV2VRVTRzejRoOGpGZnR3V1pPWE0wakFqX0lURVA2U0VIVUZpTXhVWEt6MWp1YmJreGtsNG9PdjliR0ZfZ25qNDRGUnZhTDdGajJXU3Zac1RMQ0ZneHNKX0NzSmEtRjVmNmR3?oc=5",
+     "fuente": "EcoAvant.com",
+     "resumen": "",
+     "fecha": "2026-12-28T13:23:24+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "Los incendios forestales queman más de 300.000 hectáreas en España y 25.000 en Reino Unido en 2026",
-     "url": "https://www.democrata.es/actualidad/los-incendios-forestales-queman-mas-de-300000-hectareas-en-espana-y-25000-en-reino-unido-en-2026/",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakJ0Q2FGZUkxekdqYTdXR2s4aGVCS2I5UmRkeEtjeHdGeWRNWTFzV3Z5a3FoaEdDSl9QRWFCUENCeTl3dFV5aFJHOF9EWTU0elYzRDRyM0JzWTEzWU9NelhkRE1zaWhsX1FfZG1mZklla1ZXZm5KeFdsWV9vNjAzUTRyYldTYmt4bXh3bG9UeHhBNzJMZ1I3dnFVRmRmV2pkUUl2VS1UUmdySVl2ekhXSkloTlZ5YzJkeEN3cDBBOVFhNzJKMXJabzFUVGZqQdIB0wFBVV95cUxNTlk3YnBPWE1PNlBNNkFjS256QWw2VE51Nkx2MkwwcmtZeDFnc3VnTkhCUjJrakNTakp0T0I5SUN2RWdQa0ZkdGx4TVVUeUI5SHZabGZYV0Jab2YyQ1VrZjBodG5ndE9xSHhnWXVzdDAzZmttVGdNX1V4WjdWS05FdmRMQ0FVSHpRQnJDQXZQSGdBNjE1Ul9mVGVSTlNOdmZmNV9Rc2FzWl8zZ3RkUnZidmYwXzZMUnZWaUZRd0QxN3pWNU9tTnptVUZzZDRUMmtFTnFZ?oc=5",
      "fuente": "Demócrata",
-     "resumen": "Los datos del Sistema Europeo de Información sobre Incendios Forestales sitúan a España y Reino Unido entre los países europeos más afectados por los fuegos registrados durante 2026.",
-     "fecha": "2026-12-26T09:33:00+01:00",
+     "resumen": "",
+     "fecha": "2026-12-26T16:33:32+01:00",
      "fecha_txt": "26 dic"
-    },
-    {
-     "titulo": "España suma más de 300.000 hectáreas quemadas en 2026",
-     "url": "https://www.laregion.es/espana/espana-suma-300-000-hectareas_1_20261226-4543550.html",
-     "fuente": "La Región",
-     "resumen": "En cuanto al número de fuegos, a mediados de diciembre de 2025 España sumaba 350 incendios —por encima de los 257 de Francia, pero por debajo de Italia (612) y Rumanía (491)—. El peor tramo de aquel a ...",
-     "fecha": "2026-12-25T17:01:00+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "España cierra 2026 con 302.131 hectáreas quemadas y los expertos piden triplicar la prevención",
-     "url": "https://elcotidiano.es/espana-cierra-2026-con-302-131-hectareas-quemadas-y-los-expertos-piden-triplicar-la-prevencion/",
-     "fuente": "elcotidiano",
-     "resumen": "El sistema europeo EFFIS contabiliza 478 incendios en España entre el 1 de enero y el 23 de diciembre, el 42,8 % de la superficie quemada en la UE.",
-     "fecha": "2026-12-25T17:01:00+01:00",
-     "fecha_txt": "25 dic"
-    },
-    {
-     "titulo": "España suma 302.131 hectáreas quemadas en 2026 por calor y abandono rural, según expertos que piden más prevención",
-     "url": "https://www.msn.com/es-es/noticias/otras/espa%C3%B1a-suma-302131-hect%C3%A1reas-quemadas-en-2026-por-calor-y-abandono-rural-seg%C3%BAn-expertos-que-piden-m%C3%A1s-prevenci%C3%B3n/ar-AA2kjPOU",
-     "fuente": "20 minutos on MSN",
-     "resumen": "España acumula 302.131 hectáreas quemadas y 478 incendios desde el 1 de enero hasta el 23 de diciembre de 2026, el 42,8% de la superficie calcinada en la Unión Europea (705.041 hectáreas), según el Si ...",
-     "fecha": "2026-12-25T04:59:13+01:00",
-     "fecha_txt": "25 dic"
     }
    ]
   },
@@ -247,6 +247,22 @@
      "resumen": "",
      "fecha": "2026-12-28T05:00:00+01:00",
      "fecha_txt": "28 dic"
+    },
+    {
+     "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
+     "fuente": "The Objective",
+     "resumen": "",
+     "fecha": "2026-12-16T09:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-14T09:00:00+01:00",
+     "fecha_txt": "14 dic"
     },
     {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
