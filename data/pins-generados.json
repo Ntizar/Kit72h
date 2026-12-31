@@ -1,8 +1,8 @@
 {
   "meta": {
-    "ultima_generacion": "2026-12-28",
-    "total": 106,
-    "png_total": 106
+    "ultima_generacion": "2026-12-31",
+    "total": 109,
+    "png_total": 109
   },
   "pins": [
     {
@@ -958,6 +958,33 @@
       "emoji": "📖",
       "pin": "pin-blog-aislar-ventanas-puertas-sin-obra-invierno.html",
       "png": "png/pin-blog-aislar-ventanas-puertas-sin-obra-invierno.png"
+    },
+    {
+      "slug": "pin-blog-que-comer-en-un-apagon-sin-nevera",
+      "tipo": "blog",
+      "titulo": "Qué comer en un apagón sin nevera: menú de 72 horas",
+      "url": "https://kit72h.com/blog/que-comer-en-un-apagon-sin-nevera/",
+      "emoji": "📖",
+      "pin": "pin-blog-que-comer-en-un-apagon-sin-nevera.html",
+      "png": "png/pin-blog-que-comer-en-un-apagon-sin-nevera.png"
+    },
+    {
+      "slug": "pin-blog-coche-atrapado-en-la-nieve-que-hacer",
+      "tipo": "blog",
+      "titulo": "Coche atrapado en la nieve: qué hacer, paso a paso",
+      "url": "https://kit72h.com/blog/coche-atrapado-en-la-nieve-que-hacer/",
+      "emoji": "📖",
+      "pin": "pin-blog-coche-atrapado-en-la-nieve-que-hacer.html",
+      "png": "png/pin-blog-coche-atrapado-en-la-nieve-que-hacer.png"
+    },
+    {
+      "slug": "pin-blog-quitar-nieve-y-hielo-acera-y-entrada-casa",
+      "tipo": "blog",
+      "titulo": "Cómo quitar la nieve y el hielo de la acera y la entrada de casa",
+      "url": "https://kit72h.com/blog/quitar-nieve-y-hielo-acera-y-entrada-casa/",
+      "emoji": "📖",
+      "pin": "pin-blog-quitar-nieve-y-hielo-acera-y-entrada-casa.html",
+      "png": "png/pin-blog-quitar-nieve-y-hielo-acera-y-entrada-casa.png"
     }
   ]
 }
