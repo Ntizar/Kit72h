@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-31T04:10:49+01:00",
+  "actualizado": "2026-12-31T07:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "incendios/google/incendio forestal España: HTTPError"
+  "aviso": "apagones/bing/corte de luz España: URLError"
  },
  "temas": [
   {
@@ -83,6 +83,14 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "La huella de los incendios de 2026: un verano de llamas, 22 muertos y pueblos que aún intentan recuperarse",
+     "url": "https://www.msn.com/es-es/noticias/other/la-huella-de-los-incendios-de-2026-un-verano-de-llamas-22-muertos-y-pueblos-que-a%C3%BAn-intentan-recuperarse/ar-AA2kE86l",
+     "fuente": "Vozpópuli on MSN",
+     "resumen": "El calendario está a punto de cambiar, pero en muchos rincones de España el verano todavía no ha terminado. Donde hace unos meses había bosques, pastos y viviendas rodeadas de vegetación, ahora quedan ...",
+     "fecha": "2026-12-30T20:45:00+01:00",
+     "fecha_txt": "30 dic"
+    },
+    {
      "titulo": "2025 bate el récord de superficie quemada en la UE: más de un millón de hectáreas, el 63 % en España y Portugal",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanUtOE1yMl9vbWluTzUwTm1odHlqVk9LTWpqNTE3Ymg4b25qTldqczVCemJXLUctRmhEaTVaZkEzbmxzS1V3eFVkWlNic1p0OHlxam5NOW5iWV83dHVadXZnaW02cWRaSWFpNkxoeGxvS1JMNmwyWWpDTW5PTl9lQWw3cUNBWktGMUlaSlN5OWpfVHRYSHFkcnk2THdCU3VnNHAzaDZNS2U0RmJPVHpsdWxfbmo?oc=5",
      "fuente": "Ambientum",
@@ -91,11 +99,11 @@
      "fecha_txt": "30 dic"
     },
     {
-     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
-     "fuente": "La Razón",
+     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV3YxQm5KemdJOUR0U0FDQTlRSzlxRU9Ea1JYeTdWeEFXNzNhZTkxd0xGSXd1WE9WTnI4QlZ1N2thRjJSbnlVcE03TGc1cVl3SmFhM3ZOYjNtT0k1RV9iSDRPNnNwRGlFNDUwMFlKSm1iZVIwd0hmemRKR1NXNUxTQ0lrcDJyVl92SU8xZEZYZjNJamplTWNVQ3VPcjFPOFFwZy1WMWJvWlNDaGtJVk1mdG5fOUhkaEFQTUJDTVZBUW1IbFhhVWc4UDA3LTBSNE5Ia25qRTRqZ2hXZEk0ZG9ncjBwN01fUnVLR0FpVUdaVmkyNzdWRjVrTktzbEtFZW_SAYQCQVVfeXFMTy1vaEpKTDFEU0RKckF6d1FUbE5rcERvYWFSU0lIU3ZFTGFyMEY1bEpDbzhkWGpCMlRDTWZSemhhUnpjWm50WlFtT25FZE1aWkVuRGdIZUJLb3ZSWTRmRndmT3F2WERlWXNUa0VEVTB4ZHJyX1k3di1Sa01TMHc2aENfeEFvNTczR1E2RVlidjRrTURDdk9BNTJfSk5mZ0pUdk81TDA1N0NxTkR4VldJeHlOOUxVbmt0bXFuNHFQYmpFek9vVjNmNWhWZmg2ZTlUUUh2YTRDang3dTlJamJiSkd2TFdvcEIzOE5ZYUs0WHBLdjRxa3JZbTR6S2NpRmpIYUNTc1E?oc=5",
+     "fuente": "El Debate",
      "resumen": "",
-     "fecha": "2026-12-29T09:39:17+01:00",
+     "fecha": "2026-12-29T11:23:19+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -115,6 +123,14 @@
      "fecha_txt": "29 dic"
     },
     {
+     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
+     "url": "https://www.larazon.es/sociedad/tren-borrascas-incendios-situan-espana-lista-10-desastres-climaticos-mas-costosos-2026_202612296b3371b5e379b114e4e7a1f2.html",
+     "fuente": "La Razón",
+     "resumen": "El informe de Christian Aid cifra en 136.300 millones de dólares los daños de las diez mayores catástrofes climáticas del año ...",
+     "fecha": "2026-12-29T02:39:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
      "url": "https://www.abc.es/sociedad/incendios-inundaciones-espana-entran-diez-peores-desastres-20261229010100-nt.html",
      "fuente": "ABC",
@@ -129,22 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-28T13:23:24+01:00",
      "fecha_txt": "28 dic"
-    },
-    {
-     "titulo": "Los incendios forestales queman más de 300.000 hectáreas en España y 25.000 en Reino Unido en 2026",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPakJ0Q2FGZUkxekdqYTdXR2s4aGVCS2I5UmRkeEtjeHdGeWRNWTFzV3Z5a3FoaEdDSl9QRWFCUENCeTl3dFV5aFJHOF9EWTU0elYzRDRyM0JzWTEzWU9NelhkRE1zaWhsX1FfZG1mZklla1ZXZm5KeFdsWV9vNjAzUTRyYldTYmt4bXh3bG9UeHhBNzJMZ1I3dnFVRmRmV2pkUUl2VS1UUmdySVl2ekhXSkloTlZ5YzJkeEN3cDBBOVFhNzJKMXJabzFUVGZqQdIB0wFBVV95cUxNTlk3YnBPWE1PNlBNNkFjS256QWw2VE51Nkx2MkwwcmtZeDFnc3VnTkhCUjJrakNTakp0T0I5SUN2RWdQa0ZkdGx4TVVUeUI5SHZabGZYV0Jab2YyQ1VrZjBodG5ndE9xSHhnWXVzdDAzZmttVGdNX1V4WjdWS05FdmRMQ0FVSHpRQnJDQXZQSGdBNjE1Ul9mVGVSTlNOdmZmNV9Rc2FzWl8zZ3RkUnZidmYwXzZMUnZWaUZRd0QxN3pWNU9tTnptVUZzZDRUMmtFTnFZ?oc=5",
-     "fuente": "Demócrata",
-     "resumen": "",
-     "fecha": "2026-12-26T16:33:32+01:00",
-     "fecha_txt": "26 dic"
-    },
-    {
-     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000 hectáreas arrasadas por los incendios",
-     "url": "https://gaceta.es/espana/espana-concentra-el-428-de-la-superficie-quemada-en-la-union-europea-tras-registrar-mas-de-300-000-hectareas-arrasadas-por-los-incendios-20261226-1746/",
-     "fuente": "La Gaceta",
-     "resumen": "Los especialistas alertan de que las olas de calor, la sequedad ambiental y la acumulación de vegetación favorecen la propagación de los incendios ...",
-     "fecha": "2026-12-26T09:46:00+01:00",
-     "fecha_txt": "26 dic"
     }
    ]
   },
@@ -178,6 +178,14 @@
      "fecha_txt": "30 dic"
     },
     {
+     "titulo": "Cinco estudiantes españoles hacen historia al diseñar una alcantarilla que aprovecha las vibraciones de los vehículos para evitar obstrucciones e inundaciones",
+     "url": "https://okdiario.com/curiosidades/cinco-estudiantes-espanoles-hacen-historia-disenar-alcantarilla-que-aprovecha-vibraciones-vehiculos-evitar-obstrucciones-inundaciones-21492206",
+     "fuente": "Okdiario",
+     "resumen": "Cinco estudiantes de la UPM crean WAG, una innovadora alcantarilla que aprovecha las vibraciones del tráfico para prevenir inundaciones.",
+     "fecha": "2026-12-30T10:00:00+01:00",
+     "fecha_txt": "30 dic"
+    },
+    {
      "titulo": "Sequías prolongadas e inundaciones repentinas",
      "url": "https://www.msn.com/es-es/noticias/otras/sequ%C3%ADas-prolongadas-e-inundaciones-repentinas/ar-AA2kvXri",
      "fuente": "La Razón on MSN",
@@ -208,14 +216,6 @@
      "resumen": "La cifra equivale al 80,6% de los 1.745 millones de euros transferidos por el Gobierno de España a los municipios, que han presentado más de 1.100 memorias de proyectos de reconstrucción ...",
      "fecha": "2026-12-23T04:19:00+01:00",
      "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T09:00:00+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
