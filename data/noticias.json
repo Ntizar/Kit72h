@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-31T01:10:49+01:00",
+  "actualizado": "2026-12-31T04:10:49+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "inundaciones/google/dana inundación España: HTTPError"
+  "aviso": "incendios/google/incendio forestal España: HTTPError"
  },
  "temas": [
   {
@@ -91,14 +91,6 @@
      "fecha_txt": "30 dic"
     },
     {
-     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV3YxQm5KemdJOUR0U0FDQTlRSzlxRU9Ea1JYeTdWeEFXNzNhZTkxd0xGSXd1WE9WTnI4QlZ1N2thRjJSbnlVcE03TGc1cVl3SmFhM3ZOYjNtT0k1RV9iSDRPNnNwRGlFNDUwMFlKSm1iZVIwd0hmemRKR1NXNUxTQ0lrcDJyVl92SU8xZEZYZjNJamplTWNVQ3VPcjFPOFFwZy1WMWJvWlNDaGtJVk1mdG5fOUhkaEFQTUJDTVZBUW1IbFhhVWc4UDA3LTBSNE5Ia25qRTRqZ2hXZEk0ZG9ncjBwN01fUnVLR0FpVUdaVmkyNzdWRjVrTktzbEtFZW_SAYQCQVVfeXFMTy1vaEpKTDFEU0RKckF6d1FUbE5rcERvYWFSU0lIU3ZFTGFyMEY1bEpDbzhkWGpCMlRDTWZSemhhUnpjWm50WlFtT25FZE1aWkVuRGdIZUJLb3ZSWTRmRndmT3F2WERlWXNUa0VEVTB4ZHJyX1k3di1Sa01TMHc2aENfeEFvNTczR1E2RVlidjRrTURDdk9BNTJfSk5mZ0pUdk81TDA1N0NxTkR4VldJeHlOOUxVbmt0bXFuNHFQYmpFek9vVjNmNWhWZmg2ZTlUUUh2YTRDang3dTlJamJiSkd2TFdvcEIzOE5ZYUs0WHBLdjRxa3JZbTR6S2NpRmpIYUNTc1E?oc=5",
-     "fuente": "El Debate",
-     "resumen": "",
-     "fecha": "2026-12-29T11:23:19+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
      "fuente": "La Razón",
@@ -145,6 +137,14 @@
      "resumen": "",
      "fecha": "2026-12-26T16:33:32+01:00",
      "fecha_txt": "26 dic"
+    },
+    {
+     "titulo": "España concentra el 42,8% de la superficie quemada en la Unión Europea tras registrar más de 300.000 hectáreas arrasadas por los incendios",
+     "url": "https://gaceta.es/espana/espana-concentra-el-428-de-la-superficie-quemada-en-la-union-europea-tras-registrar-mas-de-300-000-hectareas-arrasadas-por-los-incendios-20261226-1746/",
+     "fuente": "La Gaceta",
+     "resumen": "Los especialistas alertan de que las olas de calor, la sequedad ambiental y la acumulación de vegetación favorecen la propagación de los incendios ...",
+     "fecha": "2026-12-26T09:46:00+01:00",
+     "fecha_txt": "26 dic"
     }
    ]
   },
@@ -178,14 +178,6 @@
      "fecha_txt": "30 dic"
     },
     {
-     "titulo": "De los incendios forestales a las inundaciones en Grazalema: el cambio climático nos ha costado 27.000 millones de euros solo en 2026",
-     "url": "https://www.lasexta.com/noticias/sociedad/incendios-forestales-inundaciones-grazalema-cambio-climatico-nos-costado-27000-millones-euros-solo-2026_202612296b33d5a6ca3ee244ee0f5bd8.html",
-     "fuente": "laSexta",
-     "resumen": "Los detalles Así lo recoge un informe en el que se ha calculado el impacto económico y humano de los desastres climáticos. En él, España aparece con dos catástrofes climáticas entre las diez más caras ...",
-     "fecha": "2026-12-29T08:45:00+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "Sequías prolongadas e inundaciones repentinas",
      "url": "https://www.msn.com/es-es/noticias/otras/sequ%C3%ADas-prolongadas-e-inundaciones-repentinas/ar-AA2kvXri",
      "fuente": "La Razón on MSN",
@@ -216,6 +208,14 @@
      "resumen": "La cifra equivale al 80,6% de los 1.745 millones de euros transferidos por el Gobierno de España a los municipios, que han presentado más de 1.100 memorias de proyectos de reconstrucción ...",
      "fecha": "2026-12-23T04:19:00+01:00",
      "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-17T09:00:00+01:00",
+     "fecha_txt": "17 dic"
     }
    ]
   },

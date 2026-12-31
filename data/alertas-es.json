@@ -3,74 +3,22 @@
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
   "elaborado": "20261230225001",
-  "actualizado": "2026-12-31T01:11:03+01:00",
+  "actualizado": "2026-12-31T04:10:58+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20261230225001_penbal_20261231CET_1798675200.geojson"
+   "r_D+0_20261230225001_penbal_20261231CET_1798686000.geojson"
   ]
  },
  "resumen": {
   "rojo": 0,
-  "naranja": 6,
-  "amarillo": 2,
+  "naranja": 7,
+  "amarillo": 1,
   "sin_aviso": 51,
   "zonas_en_aviso": 27,
   "provincias": 59
  },
  "provincias": [
-  {
-   "nombre": "Pontevedra",
-   "ccaa": "Galicia",
-   "nivel": 3,
-   "nivel_txt": "Amarillo",
-   "zonas": [
-    {
-     "nombre": "Rias Baixas - Costa",
-     "nivel": 3,
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
-       "desde": "2026-12-31T03:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 4 a 5 m.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T02:59:59+01:00",
-       "probabilidad": "40%-70%"
-      }
-     ]
-    },
-    {
-     "nombre": "Miño de Pontevedra - Costa",
-     "nivel": 3,
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 4 a 5 m.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T02:59:59+01:00",
-       "probabilidad": "40%-70%"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
-       "desde": "2026-12-31T03:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
-      }
-     ]
-    }
-   ]
-  },
   {
    "nombre": "Tarragona",
    "ccaa": "Cataluña",
@@ -274,6 +222,42 @@
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
        "desde": "2026-12-31T00:00:00+01:00",
+       "hasta": "2026-12-31T23:59:59+01:00",
+       "probabilidad": "40%-70%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Pontevedra",
+   "ccaa": "Galicia",
+   "nivel": 2,
+   "nivel_txt": "Naranja",
+   "zonas": [
+    {
+     "nombre": "Rias Baixas - Costa",
+     "nivel": 2,
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
+       "desde": "2026-12-31T03:00:00+01:00",
+       "hasta": "2026-12-31T23:59:59+01:00",
+       "probabilidad": "40%-70%"
+      }
+     ]
+    },
+    {
+     "nombre": "Miño de Pontevedra - Costa",
+     "nivel": 2,
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
+       "desde": "2026-12-31T03:00:00+01:00",
        "hasta": "2026-12-31T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
@@ -10827,8 +10811,8 @@
     "properties": {
      "zona": "Rias Baixas - Costa",
      "provincia": "Pontevedra",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
      "avisos": [
       {
        "fenomeno": "CO",
@@ -10838,17 +10822,6 @@
        "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
        "desde": "2026-12-31T03:00:00+01:00",
        "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del Noroeste de 4 a 5 m.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T02:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -11327,20 +11300,9 @@
     "properties": {
      "zona": "Miño de Pontevedra - Costa",
      "provincia": "Pontevedra",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
      "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del Noroeste de 4 a 5 m.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T02:59:59+01:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      },
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
