@@ -2,12 +2,12 @@
  "meta": {
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-  "elaborado": "20261230225001",
-  "actualizado": "2026-12-31T10:10:55+01:00",
+  "elaborado": "20261231103220",
+  "actualizado": "2026-12-31T13:10:55+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20261230225001_penbal_20261231CET_1798707600.geojson"
+   "r_D+0_20261231103220_penbal_20261231CET_1798718400.geojson"
   ]
  },
  "resumen": {
@@ -34,7 +34,7 @@
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
        "desde": "2026-12-31T12:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "hasta": "2027-01-01T05:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -48,7 +48,7 @@
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
        "desde": "2026-12-31T12:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "hasta": "2027-01-01T05:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -68,10 +68,10 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%"
       }
      ]
     },
@@ -82,9 +82,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro.",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T08:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -96,10 +96,10 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%"
       }
      ]
     }
@@ -118,9 +118,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -132,9 +132,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -154,10 +154,10 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1 mar adentro, ocasionalmente viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%"
       }
      ]
     }
@@ -176,10 +176,10 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1, viento del oeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%"
       }
      ]
     }
@@ -198,10 +198,10 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1 mar adentro, ocasionalmente viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%"
       }
      ]
     }
@@ -220,10 +220,10 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%"
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%"
       }
      ]
     }
@@ -242,9 +242,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
-       "desde": "2026-12-31T03:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando localmente a 6 a 7 m mar adentro.",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T04:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -256,9 +256,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
-       "desde": "2026-12-31T03:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando localmente a 6 a 7 m mar adentro.",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T04:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -1326,7 +1326,7 @@
        "severidad": "Amarillo",
        "descripcion": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
        "desde": "2026-12-31T12:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "hasta": "2027-01-01T05:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -4348,9 +4348,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -4657,10 +4657,10 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
      ]
@@ -6211,10 +6211,10 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
      ]
@@ -7301,9 +7301,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro.",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T08:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -8596,10 +8596,10 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1 mar adentro, ocasionalmente viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
      ]
@@ -8783,7 +8783,7 @@
        "severidad": "Amarillo",
        "descripcion": "Viento del oeste y noroeste con intervalos de 50 a 60 km/h (fuerza 7).",
        "desde": "2026-12-31T12:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "hasta": "2027-01-01T05:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -8886,9 +8886,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 50 a 61 km/h (fuerza 7), localmente de 62 a 74 km/h (fuerza 8) de madrugada.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -9127,10 +9127,10 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1 mar adentro, ocasionalmente viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
      ]
@@ -9717,10 +9717,10 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. En el norte de A Coruña y Lugo, viento del Oeste de 50 a 61 km/h (fuerza 7) hasta la mañana y por la noche.",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
      ]
@@ -10326,9 +10326,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
-       "desde": "2026-12-31T03:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando localmente a 6 a 7 m mar adentro.",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T04:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -10815,9 +10815,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 7 m.",
-       "desde": "2026-12-31T03:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando localmente a 6 a 7 m mar adentro.",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T04:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -10912,10 +10912,10 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del Noroeste de 5 a 6 m aumentando a 6 a 8 m. Viento del Oeste de 62 a 74 km/h (fuerza 8) amainando a 50 a 61 km/h (fuerza 7).",
-       "desde": "2026-12-31T00:00:00+01:00",
-       "hasta": "2026-12-31T23:59:59+01:00",
-       "probabilidad": "40%-70%",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m, principalmente mar adentro. A partir del mediodía del día 1, viento del oeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2026-12-31T11:00:00+01:00",
+       "hasta": "2027-01-01T23:59:59+01:00",
+       "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
      ]

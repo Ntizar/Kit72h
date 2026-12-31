@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2026-12-31T10:10:45+01:00",
+  "actualizado": "2026-12-31T13:10:46+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError"
+  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError; incendios/google/incendio activo evacuados: HTTPError; inundaciones/google/dana inundación España: HTTPError; apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -11,14 +11,6 @@
    "titulo": "Países que piden provisiones",
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
-    {
-     "titulo": "Aragón cierra 2026 con los embalses por debajo de la media: Mequinenza, al 41,5 %, y el Huerva, en emergencia por escasez",
-     "url": "https://diariodezaragoza.es/embalses-aragon-2026-reservas-debajo-media-mequinenza-huerva-emergencia-escasez/",
-     "fuente": "diariodezaragoza",
-     "resumen": "Las reservas de agua del Ebro cierran 2026 al 51,6 %, por debajo de la media. Mequinenza está al 41,5 % y el Huerva sigue en emergencia por escasez.",
-     "fecha": "2026-12-31T02:00:00+01:00",
-     "fecha_txt": "31 dic"
-    },
     {
      "titulo": "Europa pide a sus habitantes prepararse para crisis y almacenar provisiones",
      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDE1el9GLTd1Z3dVLVBqeHVwc1pYdTB3RE1tUGhiSm5kVWVyOEtZUDc0VHZXTHJtVWtEdmg5RnhUU3NzQWg4NVFoOEU4QjR1RXhESlIxR21QWDJ4SFdZanlLeFpSNXhiOGhsVGYzRlVDbi1rVXhkcWNlV3hWQnctUEhvZTFLV2VDV0M5QlFpWVl0VFp4T0VTUk15T0RQSUdwNTJEZGFMUXlhT1VmWk9JejdrSjZrRlRmUnV3?oc=5",
@@ -33,14 +25,6 @@
      "fuente": "Debate",
      "resumen": "",
      "fecha": "2026-12-30T06:30:17+01:00",
-     "fecha_txt": "30 dic"
-    },
-    {
-     "titulo": "Asturias concede 184.533 euros a 20 concejos para proyectos de conservación y desarrollo rural",
-     "url": "https://www.msn.com/es-es/noticias/otras/asturias-concede-184533-euros-a-20-concejos-para-proyectos-de-conservaci%C3%B3n-y-desarrollo-rural/ar-AA2kCyel",
-     "fuente": "Merca2 on MSN",
-     "resumen": "En Asturias, la Consejería de Movilidad, Medio Ambiente y Gestión de Emergencias ha concedido ayudas a veinte ayuntamientos con territorio en parques naturales y reservas de la biosfera para conservac ...",
-     "fecha": "2026-12-30T06:24:00+01:00",
      "fecha_txt": "30 dic"
     },
     {
@@ -74,6 +58,22 @@
      "resumen": "",
      "fecha": "2026-12-27T13:20:11+01:00",
      "fecha_txt": "27 dic"
+    },
+    {
+     "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
+     "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
+     "fuente": "Negocios TV",
+     "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
+     "fecha": "2026-12-24T10:23:00+01:00",
+     "fecha_txt": "24 dic"
+    },
+    {
+     "titulo": "Bruselas pide tener un kit para 72 horas en casa: así debe ser el botiquín perfecto ante una emergencia",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkJidmxwRHU1dk95TjZiQnl4dExqMHRDZ3VqdXFuMWEyTnVVNy00c2liSWx0a09IZU1wWTNmSElQY2s5Sm9nSFp3SWZPMDY2SHFsSUdLN1QzSGR3eFZFRlZwcGJ4WkpZSmdnVGJ5YUl6WUJQXzBXRjhRUTdBcWQ3aDRrUHhVcV9lOWNWbHhzWVBpbEpNMG9EQlFqVzFfMmRiTFdhdFJtbTFhMGRfRk14dGdDLVdES3NvUnFFREMtN0owV252T2txRlplWkUtOFVoOExFdHRqY3pYZGU3Q2FuemRkc3pfdmM?oc=5",
+     "fuente": "ConSalud",
+     "resumen": "",
+     "fecha": "2026-12-23T12:14:30+01:00",
+     "fecha_txt": "23 dic"
     }
    ]
   },
@@ -154,6 +154,14 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Los meteorólogos avisan: el mayor riesgo de inundación en España hacia 2100 no vendrá de las tormentas, sino del mar",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWlo3c2VxMm1MSXVDUTNmMGlVQ2o0MUdldmk0dFFVVDhsOHc4Yk9SRUt0Z2pvNC1WMVZjMkxrMU1KODloRlNQZVZ2ejNSQjhFbVRFZEJmeDEySWVOSFpOUk1ZaFV5WHk3TjdhVktvY05samhyRGZPQjFRaUtITko0alJaY0pQX3U3YnZOdjhKeGZ2ZTJGcFpvVUFGMUhfbjBoY3A1YlhDU2ExamwyNWcwRmF1WlB6U0RVamZjWGxOcV91b1h4amZCc1dKMzZYNWdkaFpLN9IB2gFBVV95cUxNVWRpS19uOWdlUzgtUjRFaVhGQWY4dGRiS3dSdHJ2UmtFOV9kTmxvMmlqb0JlNXFnWUl1bm1pdFU4czVVaGNFOTNxQkVQOC01eWdIUVpjN1dMdTVBeDdZbmFsd051R1hoYndhOFJfVjlpS1ItX1VqOTFEc2RKTmhqLWUyVENQUmxEWkNBak5uM3p0a3V5N1NVaTVGdTJRUTRjUFFSQ1hiQV9VSndQdU9qZmI3ZWRKQ1FmV1B1ckl2Vi0xeGdBZWU3YXhkSlY2NDJTOEFiT2NYMGFfUQ?oc=5",
+     "fuente": "El Español",
+     "resumen": "",
+     "fecha": "2026-12-31T12:03:39+01:00",
+     "fecha_txt": "31 dic"
+    },
+    {
      "titulo": "Cinco estudiantes españoles hacen historia al diseñar una alcantarilla que aprovecha las vibraciones de los vehículos para evitar obstrucciones e inundaciones",
      "url": "https://okdiario.com/curiosidades/cinco-estudiantes-espanoles-hacen-historia-disenar-alcantarilla-que-aprovecha-vibraciones-vehiculos-evitar-obstrucciones-inundaciones-21492206",
      "fuente": "Okdiario",
@@ -208,14 +216,6 @@
      "resumen": "La cifra equivale al 80,6% de los 1.745 millones de euros transferidos por el Gobierno de España a los municipios, que han presentado más de 1.100 memorias de proyectos de reconstrucción ...",
      "fecha": "2026-12-23T04:19:00+01:00",
      "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T09:00:00+01:00",
-     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -224,6 +224,14 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "Los electricistas expertos coinciden: Si no tienes un diferencial que tenga protección de sobretensión, un apagón te fastidia los electrodomésticos",
+     "url": "https://okdiario.com/curiosidades/electricistas-expertos-coinciden-si-no-tienes-diferencial-que-tenga-proteccion-sobretension-apagon-te-fastidia-electrodomesticos-21496329",
+     "fuente": "Okdiario",
+     "resumen": "Según advierten los electricistas, el apagón en sí mismo rara vez daña los aparatos del hogar; el peligro real reside en el pico de tensión.",
+     "fecha": "2026-12-31T04:51:00+01:00",
+     "fecha_txt": "31 dic"
+    },
     {
      "titulo": "España está en riesgo de suministro eléctrico incluso con Almaraz operativa: necesita el mercado de capacidad y mucho almacenamiento",
      "url": "https://elperiodicodelaenergia.com/el-sistema-electrico-espanol-esta-en-riesgo-de-suministro-incluso-con-almaraz-operativa-necesita-el-mercado-de-capacidad-y-mucho-almacenamiento/",
@@ -279,14 +287,6 @@
      "resumen": "",
      "fecha": "2026-12-07T22:15:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-04T09:00:00+01:00",
-     "fecha_txt": "4 dic"
     }
    ]
   }
