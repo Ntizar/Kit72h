@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2027-01-01T13:10:50+01:00",
+  "actualizado": "2027-01-01T16:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError; incendios/google/incendio forestal España: HTTPError; apagones/google/apagón España: HTTPError"
+  "aviso": "incendios/google/incendio forestal España: HTTPError; inundaciones/google/dana inundación España: HTTPError; apagones/google/apagón España: HTTPError"
  },
  "temas": [
   {
@@ -60,12 +60,12 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
-     "fuente": "Chic Magazine",
+     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
+     "fuente": "El Sol de México",
      "resumen": "",
-     "fecha": "2026-12-17T09:00:00+01:00",
-     "fecha_txt": "17 dic"
+     "fecha": "2026-12-18T09:00:00+01:00",
+     "fecha_txt": "18 dic"
     },
     {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
@@ -154,20 +154,28 @@
    "claim": "DANA, riadas, desbordamientos y avisos por lluvia.",
    "items": [
     {
+     "titulo": "Albacete, la provincia de España que más dinero recibirá para reparar los destrozos de las inundaciones: estos son los 18 pueblos beneficiados",
+     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPN0tIYTkwNUlPRWFlbVRlTW1IYl9XZ29Delhrd3JDXzExUGl2ejFfbFRZMEZTbnFOSkt1YXVpdExNU2l4YmFwUVdvNlFjZWJudndSYzhkWU04T3VHX29wM2QyNUJvdURVOGc5b3BGdk04eFVXUDh2QUVWamJkTHVBN3lVaXFlSWlzT0g1TW5OZnJRc0w5amlYdGxLdDJ4cWhFZ0twSWVyRElqX3ZsSkNYazhLamVBU1FSeXhqS0k0a3JFTkpsNE5vM1lIOGVOYmxNaG9TN01XUU04bUNrRkZWdnVqcHlyT0hLVzZMRm9xb09wWmdoaXFSV010RjVXRUZXVGlITVMyczFIeHpxaDZYbEUtcWtGekE?oc=5",
+     "fuente": "El Digital de Albacete",
+     "resumen": "",
+     "fecha": "2027-01-01T14:18:14+01:00",
+     "fecha_txt": "1 ene"
+    },
+    {
+     "titulo": "Los 33 pueblos de Cuenca que recibirán dinero del Gobierno para reparar los destrozos de las inundaciones",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY0dCMzU0dWRIRjJaYXF6OUhyZnhOQmtwdWdfRHJWcEZHYmhnTUlSRmk5bXg4X1AtcUdyVThPU2JKZVRFb29DVDB6b3A5Tk5Ma0JkVFBIZzRQV3c5Z0NFMTAtdjk1d1g5Uk5VYm5FUjU2YS02S1lJWU9YRkx0TUJGaGJWYTZWNG1HUkh1ZnpwRk9kckhHMEh4Si1uZzBCV3lkVnd6eTFibHI2a0pSWnM4emV2ZUhqYUdFdGtLMjFTU1N0WTdMaHZwdEZrd1F5OUhMMGZZN01mbTNoaVMwWDkyVA?oc=5",
+     "fuente": "El Digital de Cuenca",
+     "resumen": "",
+     "fecha": "2027-01-01T14:12:46+01:00",
+     "fecha_txt": "1 ene"
+    },
+    {
      "titulo": "Los meteorólogos avisan: el mayor riesgo de inundación en España hacia 2100 no vendrá de las tormentas, sino del mar",
      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWlo3c2VxMm1MSXVDUTNmMGlVQ2o0MUdldmk0dFFVVDhsOHc4Yk9SRUt0Z2pvNC1WMVZjMkxrMU1KODloRlNQZVZ2ejNSQjhFbVRFZEJmeDEySWVOSFpOUk1ZaFV5WHk3TjdhVktvY05samhyRGZPQjFRaUtITko0alJaY0pQX3U3YnZOdjhKeGZ2ZTJGcFpvVUFGMUhfbjBoY3A1YlhDU2ExamwyNWcwRmF1WlB6U0RVamZjWGxOcV91b1h4amZCc1dKMzZYNWdkaFpLN9IB2gFBVV95cUxNVWRpS19uOWdlUzgtUjRFaVhGQWY4dGRiS3dSdHJ2UmtFOV9kTmxvMmlqb0JlNXFnWUl1bm1pdFU4czVVaGNFOTNxQkVQOC01eWdIUVpjN1dMdTVBeDdZbmFsd051R1hoYndhOFJfVjlpS1ItX1VqOTFEc2RKTmhqLWUyVENQUmxEWkNBak5uM3p0a3V5N1NVaTVGdTJRUTRjUFFSQ1hiQV9VSndQdU9qZmI3ZWRKQ1FmV1B1ckl2Vi0xeGdBZWU3YXhkSlY2NDJTOEFiT2NYMGFfUQ?oc=5",
      "fuente": "El Español",
      "resumen": "",
      "fecha": "2026-12-31T12:03:39+01:00",
      "fecha_txt": "31 dic"
-    },
-    {
-     "titulo": "Hace 48 mil años, una inundación elevó más de 11 metros el río Eresma, en España",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaFBKQnJpaTBXMDh0QXY5VEw1TzdnRHZsbEw1Z0lOc0xoeUxFVTFCXzI0Y2c0MXhkZEVJdW94aVhmRE5IcUFpdjY3X0tiQi10OW41YTQyQnAwVndZdllvbXBYZXAtVEdROVV2UU1kUW1PeHNFcTJjWDJ2MVBIOVBteFJnVmtnT29kdXdObU53RnRoU2hnd3JLRDJiRFNZaU9kc1RvSU1PNnZHeGRxU0NvanY5QVJLN3FhRVVuTGFHV09KT19QR1RVTmFweTZyc0Yz?oc=5",
-     "fuente": "Escapada H",
-     "resumen": "",
-     "fecha": "2026-12-30T18:25:06+01:00",
-     "fecha_txt": "30 dic"
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
@@ -205,14 +213,6 @@
      "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
      "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T09:00:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "El cambio de tiempo llega a España: lluvias generalizadas, nieve en el norte y fuertes rachas de viento",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcUc3SHptSzI0ZWZyM3ZncTBmTmVYYm9FeFlSV29fcF9XdTVzQ1J0ZFY1dExVVmQ4SU1nRlZFNE9ybFZmdmJJbmxfYWQtdTMxWUxiVzJKbEkwMkdOQ2Z5U3hsX016UVRvS0h0azFUcUlGUE5vQ2JHWHFKQXFycEx1aVdSZWVjZFYtVmdSUkdEMF9iM2FUV2VYX0toZnLSAaIBQVVfeXFMUDZBMDN5cFVPQjl3aE1hNkRTd3hNUjBoM2l6cEhIU0hxSGFyM1JlclZ3b1Y3SUJqdHhHSmpZTWEtYTNlaUhld1NZT2NrLVBkOE9zZUNWNHlhSEI4WG5pR0dSR0VicFNENV9QRDhMdUZ1bGE4RElwMkpyRHNySUFxcGQyclRNR3hBWE4zMUZVSVlmdTVpZXE4WVJiOHQ5UjFXaE53?oc=5",
-     "fuente": "Demócrata",
      "resumen": "",
      "fecha": "2026-12-17T09:00:00+01:00",
      "fecha_txt": "17 dic"
