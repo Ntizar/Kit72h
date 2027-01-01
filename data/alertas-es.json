@@ -2,19 +2,19 @@
  "meta": {
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
-  "elaborado": "20270101072416",
-  "actualizado": "2027-01-01T10:10:53+01:00",
+  "elaborado": "20270101102927",
+  "actualizado": "2027-01-01T13:11:00+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20270101072416_penbal_20270101CET_1798794000.geojson",
-   "r_D+0_20270101072416_can_20270101WET_1798794000.geojson"
+   "r_D+0_20270101102927_can_20270101WET_1798804800.geojson",
+   "r_D+0_20270101102927_penbal_20270101CET_1798804800.geojson"
   ]
  },
  "resumen": {
   "rojo": 0,
-  "naranja": 6,
-  "amarillo": 4,
+  "naranja": 7,
+  "amarillo": 3,
   "sin_aviso": 51,
   "zonas_en_aviso": 39,
   "provincias": 61
@@ -49,7 +49,7 @@
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
        "desde": "2027-01-01T12:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "hasta": "2027-01-02T13:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -71,7 +71,7 @@
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 metros.",
        "desde": "2027-01-01T18:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "hasta": "2027-01-02T23:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -93,59 +93,7 @@
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del norte de en torno a 4 m, principalmente en el norte.",
        "desde": "2027-01-01T12:00:00+00:00",
-       "hasta": "2027-01-01T23:59:59+00:00",
-       "probabilidad": "40%-70%"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "nombre": "Pontevedra",
-   "ccaa": "Galicia",
-   "nivel": 3,
-   "nivel_txt": "Amarillo",
-   "zonas": [
-    {
-     "nombre": "Rias Baixas - Costa",
-     "nivel": 3,
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
-       "desde": "2027-01-01T12:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
-       "probabilidad": "40%-70%"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 4 a 5 metros.",
-       "desde": "2027-01-01T08:00:00+01:00",
-       "hasta": "2027-01-01T11:59:59+01:00",
-       "probabilidad": "mayor 70%"
-      }
-     ]
-    },
-    {
-     "nombre": "Miño de Pontevedra - Costa",
-     "nivel": 3,
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 4 a 5 metros.",
-       "desde": "2027-01-01T08:00:00+01:00",
-       "hasta": "2027-01-01T11:59:59+01:00",
-       "probabilidad": "mayor 70%"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
-       "desde": "2027-01-01T12:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "hasta": "2027-01-02T01:59:59+00:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -166,8 +114,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -179,9 +127,9 @@
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
-       "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
-       "desde": "2027-01-01T09:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -194,8 +142,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%"
       }
      ]
@@ -216,8 +164,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -230,8 +178,8 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "40%-70%"
       }
      ]
@@ -318,9 +266,45 @@
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Pontevedra",
+   "ccaa": "Galicia",
+   "nivel": 2,
+   "nivel_txt": "Naranja",
+   "zonas": [
+    {
+     "nombre": "Rias Baixas - Costa",
+     "nivel": 2,
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
+       "desde": "2027-01-01T12:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
+       "probabilidad": "40%-70%"
+      }
+     ]
+    },
+    {
+     "nombre": "Miño de Pontevedra - Costa",
+     "nivel": 2,
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
+       "desde": "2027-01-01T12:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
+       "probabilidad": "40%-70%"
       }
      ]
     }
@@ -690,6 +674,489 @@
    {
     "type": "Feature",
     "properties": {
+     "zona": "Lanzarote - Costa",
+     "provincia": "Lanzarote",
+     "nivel": 3,
+     "nivel_txt": "Amarillo",
+     "avisos": [
+      {
+       "fenomeno": "CO",
+       "fenomeno_txt": "Fenómenos costeros",
+       "nivel": 3,
+       "severidad": "Amarillo",
+       "descripcion": "Mar combinada del norte de en torno a 4 m, principalmente en el norte.",
+       "desde": "2027-01-01T12:00:00+00:00",
+       "hasta": "2027-01-02T01:59:59+00:00",
+       "probabilidad": "40%-70%",
+       "certainty": "previsto"
+      }
+     ]
+    },
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -13.4566,
+        28.647
+       ],
+       [
+        -13.5335,
+        28.7052
+       ],
+       [
+        -13.5627,
+        28.7219
+       ],
+       [
+        -13.6488,
+        28.7569
+       ],
+       [
+        -13.7802,
+        28.7948
+       ],
+       [
+        -13.8336,
+        28.8037
+       ],
+       [
+        -13.9037,
+        28.8046
+       ],
+       [
+        -13.9873,
+        28.8153
+       ],
+       [
+        -14.1766,
+        28.9161
+       ],
+       [
+        -14.2594,
+        28.9611
+       ],
+       [
+        -14.2122,
+        28.9922
+       ],
+       [
+        -14.1457,
+        29.16
+       ],
+       [
+        -14.1084,
+        29.2278
+       ],
+       [
+        -14.0544,
+        29.2864
+       ],
+       [
+        -13.9866,
+        29.3327
+       ],
+       [
+        -13.9029,
+        29.3774
+       ],
+       [
+        -13.8897,
+        29.4783
+       ],
+       [
+        -13.8668,
+        29.5418
+       ],
+       [
+        -13.8299,
+        29.5999
+       ],
+       [
+        -13.7803,
+        29.6503
+       ],
+       [
+        -13.72,
+        29.6911
+       ],
+       [
+        -13.6516,
+        29.7204
+       ],
+       [
+        -13.5778,
+        29.7371
+       ],
+       [
+        -13.5016,
+        29.7405
+       ],
+       [
+        -13.4263,
+        29.7304
+       ],
+       [
+        -13.3909,
+        29.7224
+       ],
+       [
+        -13.3185,
+        29.6989
+       ],
+       [
+        -13.2531,
+        29.663
+       ],
+       [
+        -13.1974,
+        29.6161
+       ],
+       [
+        -13.1539,
+        29.5604
+       ],
+       [
+        -13.1243,
+        29.498
+       ],
+       [
+        -13.1099,
+        29.4317
+       ],
+       [
+        -13.1107,
+        29.3914
+       ],
+       [
+        -13.0984,
+        29.3768
+       ],
+       [
+        -13.0669,
+        29.3178
+       ],
+       [
+        -13.0493,
+        29.2546
+       ],
+       [
+        -13.0462,
+        29.1896
+       ],
+       [
+        -13.0577,
+        29.1253
+       ],
+       [
+        -13.1216,
+        28.909
+       ],
+       [
+        -13.1458,
+        28.8502
+       ],
+       [
+        -13.1823,
+        28.7965
+       ],
+       [
+        -13.2295,
+        28.7499
+       ],
+       [
+        -13.2858,
+        28.7118
+       ],
+       [
+        -13.3492,
+        28.6838
+       ],
+       [
+        -13.4566,
+        28.647
+       ]
+      ],
+      [
+       [
+        -13.8704,
+        28.8538
+       ],
+       [
+        -13.861,
+        28.8598
+       ],
+       [
+        -13.8271,
+        28.8617
+       ],
+       [
+        -13.8005,
+        28.8582
+       ],
+       [
+        -13.7823,
+        28.8419
+       ],
+       [
+        -13.7525,
+        28.8725
+       ],
+       [
+        -13.7379,
+        28.9031
+       ],
+       [
+        -13.7092,
+        28.9146
+       ],
+       [
+        -13.6744,
+        28.9204
+       ],
+       [
+        -13.6417,
+        28.9183
+       ],
+       [
+        -13.6081,
+        28.9333
+       ],
+       [
+        -13.5958,
+        28.9476
+       ],
+       [
+        -13.5461,
+        28.9569
+       ],
+       [
+        -13.5297,
+        28.9725
+       ],
+       [
+        -13.4751,
+        29.0046
+       ],
+       [
+        -13.4622,
+        29.0236
+       ],
+       [
+        -13.4677,
+        29.0327
+       ],
+       [
+        -13.446,
+        29.0906
+       ],
+       [
+        -13.4623,
+        29.1146
+       ],
+       [
+        -13.4625,
+        29.1285
+       ],
+       [
+        -13.4433,
+        29.1469
+       ],
+       [
+        -13.4266,
+        29.1541
+       ],
+       [
+        -13.4179,
+        29.2006
+       ],
+       [
+        -13.4527,
+        29.2256
+       ],
+       [
+        -13.4763,
+        29.2273
+       ],
+       [
+        -13.4948,
+        29.2178
+       ],
+       [
+        -13.5119,
+        29.1775
+       ],
+       [
+        -13.5202,
+        29.168
+       ],
+       [
+        -13.5231,
+        29.1406
+       ],
+       [
+        -13.5396,
+        29.1218
+       ],
+       [
+        -13.5567,
+        29.1149
+       ],
+       [
+        -13.5819,
+        29.1322
+       ],
+       [
+        -13.6001,
+        29.1352
+       ],
+       [
+        -13.6274,
+        29.1174
+       ],
+       [
+        -13.6567,
+        29.1227
+       ],
+       [
+        -13.6601,
+        29.112
+       ],
+       [
+        -13.6861,
+        29.091
+       ],
+       [
+        -13.7175,
+        29.0813
+       ],
+       [
+        -13.7545,
+        29.0765
+       ],
+       [
+        -13.7611,
+        29.0655
+       ],
+       [
+        -13.7914,
+        29.051
+       ],
+       [
+        -13.8136,
+        29.0325
+       ],
+       [
+        -13.8277,
+        29.0076
+       ],
+       [
+        -13.8274,
+        28.9751
+       ],
+       [
+        -13.8319,
+        28.9376
+       ],
+       [
+        -13.828,
+        28.9276
+       ],
+       [
+        -13.8456,
+        28.9145
+       ],
+       [
+        -13.8582,
+        28.8948
+       ],
+       [
+        -13.8803,
+        28.8854
+       ],
+       [
+        -13.8704,
+        28.8538
+       ]
+      ],
+      [
+       [
+        -13.5341,
+        29.2155
+       ],
+       [
+        -13.4951,
+        29.2328
+       ],
+       [
+        -13.4853,
+        29.255
+       ],
+       [
+        -13.4708,
+        29.2634
+       ],
+       [
+        -13.4795,
+        29.2775
+       ],
+       [
+        -13.5062,
+        29.2901
+       ],
+       [
+        -13.5205,
+        29.269
+       ],
+       [
+        -13.5248,
+        29.2419
+       ],
+       [
+        -13.5438,
+        29.2312
+       ],
+       [
+        -13.5341,
+        29.2155
+       ]
+      ],
+      [
+       [
+        -13.521,
+        29.3819
+       ],
+       [
+        -13.5047,
+        29.3841
+       ],
+       [
+        -13.4882,
+        29.4025
+       ],
+       [
+        -13.497,
+        29.4123
+       ],
+       [
+        -13.5208,
+        29.4108
+       ],
+       [
+        -13.5304,
+        29.3962
+       ],
+       [
+        -13.521,
+        29.3819
+       ]
+      ]
+     ]
+    }
+   },
+   {
+    "type": "Feature",
+    "properties": {
      "zona": "Ampurdán - Costa",
      "provincia": "Girona",
      "nivel": 3,
@@ -975,7 +1442,7 @@
        "severidad": "Amarillo",
        "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 3 metros.",
        "desde": "2027-01-01T12:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "hasta": "2027-01-02T13:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -7195,8 +7662,8 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -7865,8 +8332,8 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -11260,7 +11727,7 @@
        "severidad": "Amarillo",
        "descripcion": "Viento del oeste y suroeste de 50 a 60 km/h (fuerza 7) y olas de 2 a 3 metros.",
        "desde": "2027-01-01T18:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "hasta": "2027-01-02T23:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -12684,9 +13151,9 @@
        "fenomeno_txt": "Fenómenos costeros",
        "nivel": 2,
        "severidad": "Naranja",
-       "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
-       "desde": "2027-01-01T09:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -15612,8 +16079,8 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m mar adentro. Ocasionalmente mar adentro a partir de la madrugada, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -16082,8 +16549,8 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -16303,8 +16770,8 @@
        "nivel": 2,
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 5 a 6 m aumentando temporalmente a 6 a 7 m. A partir de la madrugada, mar adentro al norte de Prior y en torno a Ortegal y Bares, viento del oeste o suroeste de 62 a 74 km/h (fuerza 8).",
-       "desde": "2026-12-31T11:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "desde": "2027-01-01T11:00:00+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
@@ -16903,8 +17370,8 @@
     "properties": {
      "zona": "Rias Baixas - Costa",
      "provincia": "Pontevedra",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
      "avisos": [
       {
        "fenomeno": "CO",
@@ -16913,19 +17380,8 @@
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
        "desde": "2027-01-01T12:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      },
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del noroeste de 4 a 5 metros.",
-       "desde": "2027-01-01T08:00:00+01:00",
-       "hasta": "2027-01-01T11:59:59+01:00",
-       "probabilidad": "mayor 70%",
        "certainty": "previsto"
       }
      ]
@@ -17403,20 +17859,9 @@
     "properties": {
      "zona": "Miño de Pontevedra - Costa",
      "provincia": "Pontevedra",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
+     "nivel": 2,
+     "nivel_txt": "Naranja",
      "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del noroeste de 4 a 5 metros.",
-       "desde": "2027-01-01T08:00:00+01:00",
-       "hasta": "2027-01-01T11:59:59+01:00",
-       "probabilidad": "mayor 70%",
-       "certainty": "previsto"
-      },
       {
        "fenomeno": "CO",
        "fenomeno_txt": "Fenómenos costeros",
@@ -17424,7 +17869,7 @@
        "severidad": "Naranja",
        "descripcion": "Mar combinada del noroeste de 5 a 6 metros.",
        "desde": "2027-01-01T12:00:00+01:00",
-       "hasta": "2027-01-01T23:59:59+01:00",
+       "hasta": "2027-01-02T11:59:59+01:00",
        "probabilidad": "40%-70%",
        "certainty": "previsto"
       }
@@ -17858,489 +18303,6 @@
        [
         -3.152,
         43.3535
-       ]
-      ]
-     ]
-    }
-   },
-   {
-    "type": "Feature",
-    "properties": {
-     "zona": "Lanzarote - Costa",
-     "provincia": "Lanzarote",
-     "nivel": 3,
-     "nivel_txt": "Amarillo",
-     "avisos": [
-      {
-       "fenomeno": "CO",
-       "fenomeno_txt": "Fenómenos costeros",
-       "nivel": 3,
-       "severidad": "Amarillo",
-       "descripcion": "Mar combinada del norte de en torno a 4 m, principalmente en el norte.",
-       "desde": "2027-01-01T12:00:00+00:00",
-       "hasta": "2027-01-01T23:59:59+00:00",
-       "probabilidad": "40%-70%",
-       "certainty": "previsto"
-      }
-     ]
-    },
-    "geometry": {
-     "type": "Polygon",
-     "coordinates": [
-      [
-       [
-        -13.4566,
-        28.647
-       ],
-       [
-        -13.5335,
-        28.7052
-       ],
-       [
-        -13.5627,
-        28.7219
-       ],
-       [
-        -13.6488,
-        28.7569
-       ],
-       [
-        -13.7802,
-        28.7948
-       ],
-       [
-        -13.8336,
-        28.8037
-       ],
-       [
-        -13.9037,
-        28.8046
-       ],
-       [
-        -13.9873,
-        28.8153
-       ],
-       [
-        -14.1766,
-        28.9161
-       ],
-       [
-        -14.2594,
-        28.9611
-       ],
-       [
-        -14.2122,
-        28.9922
-       ],
-       [
-        -14.1457,
-        29.16
-       ],
-       [
-        -14.1084,
-        29.2278
-       ],
-       [
-        -14.0544,
-        29.2864
-       ],
-       [
-        -13.9866,
-        29.3327
-       ],
-       [
-        -13.9029,
-        29.3774
-       ],
-       [
-        -13.8897,
-        29.4783
-       ],
-       [
-        -13.8668,
-        29.5418
-       ],
-       [
-        -13.8299,
-        29.5999
-       ],
-       [
-        -13.7803,
-        29.6503
-       ],
-       [
-        -13.72,
-        29.6911
-       ],
-       [
-        -13.6516,
-        29.7204
-       ],
-       [
-        -13.5778,
-        29.7371
-       ],
-       [
-        -13.5016,
-        29.7405
-       ],
-       [
-        -13.4263,
-        29.7304
-       ],
-       [
-        -13.3909,
-        29.7224
-       ],
-       [
-        -13.3185,
-        29.6989
-       ],
-       [
-        -13.2531,
-        29.663
-       ],
-       [
-        -13.1974,
-        29.6161
-       ],
-       [
-        -13.1539,
-        29.5604
-       ],
-       [
-        -13.1243,
-        29.498
-       ],
-       [
-        -13.1099,
-        29.4317
-       ],
-       [
-        -13.1107,
-        29.3914
-       ],
-       [
-        -13.0984,
-        29.3768
-       ],
-       [
-        -13.0669,
-        29.3178
-       ],
-       [
-        -13.0493,
-        29.2546
-       ],
-       [
-        -13.0462,
-        29.1896
-       ],
-       [
-        -13.0577,
-        29.1253
-       ],
-       [
-        -13.1216,
-        28.909
-       ],
-       [
-        -13.1458,
-        28.8502
-       ],
-       [
-        -13.1823,
-        28.7965
-       ],
-       [
-        -13.2295,
-        28.7499
-       ],
-       [
-        -13.2858,
-        28.7118
-       ],
-       [
-        -13.3492,
-        28.6838
-       ],
-       [
-        -13.4566,
-        28.647
-       ]
-      ],
-      [
-       [
-        -13.8704,
-        28.8538
-       ],
-       [
-        -13.861,
-        28.8598
-       ],
-       [
-        -13.8271,
-        28.8617
-       ],
-       [
-        -13.8005,
-        28.8582
-       ],
-       [
-        -13.7823,
-        28.8419
-       ],
-       [
-        -13.7525,
-        28.8725
-       ],
-       [
-        -13.7379,
-        28.9031
-       ],
-       [
-        -13.7092,
-        28.9146
-       ],
-       [
-        -13.6744,
-        28.9204
-       ],
-       [
-        -13.6417,
-        28.9183
-       ],
-       [
-        -13.6081,
-        28.9333
-       ],
-       [
-        -13.5958,
-        28.9476
-       ],
-       [
-        -13.5461,
-        28.9569
-       ],
-       [
-        -13.5297,
-        28.9725
-       ],
-       [
-        -13.4751,
-        29.0046
-       ],
-       [
-        -13.4622,
-        29.0236
-       ],
-       [
-        -13.4677,
-        29.0327
-       ],
-       [
-        -13.446,
-        29.0906
-       ],
-       [
-        -13.4623,
-        29.1146
-       ],
-       [
-        -13.4625,
-        29.1285
-       ],
-       [
-        -13.4433,
-        29.1469
-       ],
-       [
-        -13.4266,
-        29.1541
-       ],
-       [
-        -13.4179,
-        29.2006
-       ],
-       [
-        -13.4527,
-        29.2256
-       ],
-       [
-        -13.4763,
-        29.2273
-       ],
-       [
-        -13.4948,
-        29.2178
-       ],
-       [
-        -13.5119,
-        29.1775
-       ],
-       [
-        -13.5202,
-        29.168
-       ],
-       [
-        -13.5231,
-        29.1406
-       ],
-       [
-        -13.5396,
-        29.1218
-       ],
-       [
-        -13.5567,
-        29.1149
-       ],
-       [
-        -13.5819,
-        29.1322
-       ],
-       [
-        -13.6001,
-        29.1352
-       ],
-       [
-        -13.6274,
-        29.1174
-       ],
-       [
-        -13.6567,
-        29.1227
-       ],
-       [
-        -13.6601,
-        29.112
-       ],
-       [
-        -13.6861,
-        29.091
-       ],
-       [
-        -13.7175,
-        29.0813
-       ],
-       [
-        -13.7545,
-        29.0765
-       ],
-       [
-        -13.7611,
-        29.0655
-       ],
-       [
-        -13.7914,
-        29.051
-       ],
-       [
-        -13.8136,
-        29.0325
-       ],
-       [
-        -13.8277,
-        29.0076
-       ],
-       [
-        -13.8274,
-        28.9751
-       ],
-       [
-        -13.8319,
-        28.9376
-       ],
-       [
-        -13.828,
-        28.9276
-       ],
-       [
-        -13.8456,
-        28.9145
-       ],
-       [
-        -13.8582,
-        28.8948
-       ],
-       [
-        -13.8803,
-        28.8854
-       ],
-       [
-        -13.8704,
-        28.8538
-       ]
-      ],
-      [
-       [
-        -13.5341,
-        29.2155
-       ],
-       [
-        -13.4951,
-        29.2328
-       ],
-       [
-        -13.4853,
-        29.255
-       ],
-       [
-        -13.4708,
-        29.2634
-       ],
-       [
-        -13.4795,
-        29.2775
-       ],
-       [
-        -13.5062,
-        29.2901
-       ],
-       [
-        -13.5205,
-        29.269
-       ],
-       [
-        -13.5248,
-        29.2419
-       ],
-       [
-        -13.5438,
-        29.2312
-       ],
-       [
-        -13.5341,
-        29.2155
-       ]
-      ],
-      [
-       [
-        -13.521,
-        29.3819
-       ],
-       [
-        -13.5047,
-        29.3841
-       ],
-       [
-        -13.4882,
-        29.4025
-       ],
-       [
-        -13.497,
-        29.4123
-       ],
-       [
-        -13.5208,
-        29.4108
-       ],
-       [
-        -13.5304,
-        29.3962
-       ],
-       [
-        -13.521,
-        29.3819
        ]
       ]
      ]
