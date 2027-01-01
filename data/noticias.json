@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2027-01-01T01:10:50+01:00",
+  "actualizado": "2027-01-01T04:10:51+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/preparación civil 72 horas hogares: HTTPError; incendios/google/incendio forestal España: HTTPError; inundaciones/google/inundaciones España: HTTPError; inundaciones/google/riada desbordamiento río: HTTPError"
+  "aviso": "provisiones/google/reservas de emergencia población: HTTPError; inundaciones/google/inundaciones España: HTTPError; apagones/google/corte de luz España: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -12,20 +12,12 @@
    "claim": "Gobiernos diciendo a sus ciudadanos que tengan casa, agua y comida para tres días.",
    "items": [
     {
-     "titulo": "Europa pide a sus habitantes prepararse para crisis y almacenar provisiones",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONDE1el9GLTd1Z3dVLVBqeHVwc1pYdTB3RE1tUGhiSm5kVWVyOEtZUDc0VHZXTHJtVWtEdmg5RnhUU3NzQWg4NVFoOEU4QjR1RXhESlIxR21QWDJ4SFdZanlLeFpSNXhiOGhsVGYzRlVDbi1rVXhkcWNlV3hWQnctUEhvZTFLV2VDV0M5QlFpWVl0VFp4T0VTUk15T0RQSUdwNTJEZGFMUXlhT1VmWk9JejdrSjZrRlRmUnV3?oc=5",
-     "fuente": "https://www.elmonitoredomex.com/",
-     "resumen": "",
-     "fecha": "2026-12-30T17:09:05+01:00",
-     "fecha_txt": "30 dic"
-    },
-    {
      "titulo": "Europa pide a sus ciudadanos prepararse para emergencias: ¿por qué recomiendan reservas para 72 horas?",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUGg5XzNBY2duYlpCdW5EZkZXZThjaktNSnFMdmpteWM4eEh3ay1DUEYwWDdybGQ0NDVQNzVfNzAzUW1JM09hQk5YX0xqd3FTcllBVzB2WUMtYU8wbFExQjh6akwtLTU0NUoxWlZmWEdaQkxobW1rNFBwTVlrT0E1Tng5dXNwdU9MM1VZVk9ta1MtVm1TUklXMDhiMWdfRFAxTXRYUXJDV1JYOXdTSXJCc19pb2w1ak50STFoaFdTXzJkMnk1OG1zUDR6UTk4TXRjQk9Bcm1wNzZmNG8xN0dTY0RUdW4?oc=5",
-     "fuente": "Debate",
-     "resumen": "",
-     "fecha": "2026-12-30T06:30:17+01:00",
-     "fecha_txt": "30 dic"
+     "url": "https://www.msn.com/es-mx/noticias/otras/europa-pide-a-sus-ciudadanos-prepararse-para-emergencias-por-qu%C3%A9-recomiendan-reservas-para-72-horas/ar-AA2kA92m",
+     "fuente": "Debate on MSN",
+     "resumen": "Gobiernos de Europa han lanzado campañas para que sus ciudadanos se preparen ante posibles guerras, ciberataques y desastres naturales, recomendando contar con reservas de alimentos y agua suficientes ...",
+     "fecha": "2026-12-29T22:30:00+01:00",
+     "fecha_txt": "29 dic"
     },
     {
      "titulo": "Gobiernos de Europa piden a sus ciudadanos prepararse para posibles guerras, ciberataques y desastres naturales con reservas de alimentos y agua para sobrevivir hasta 72 horas",
@@ -74,6 +66,14 @@
      "resumen": "",
      "fecha": "2026-12-23T12:14:30+01:00",
      "fecha_txt": "23 dic"
+    },
+    {
+     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
+     "fuente": "El Sol de México",
+     "resumen": "",
+     "fecha": "2026-12-18T09:00:00+01:00",
+     "fecha_txt": "18 dic"
     }
    ]
   },
@@ -124,11 +124,11 @@
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
-     "url": "https://www.abc.es/sociedad/incendios-inundaciones-espana-entran-diez-peores-desastres-20261229010100-nt.html",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
      "fuente": "ABC",
-     "resumen": "De los enchufes supurando agua en Grazalema (Cádiz) a las llamas sin freno de Burgohondo (Ávila), España ha vivido un 2026 marcado por las lluvias y el fuego extremos con apenas meses de diferencia.",
-     "fecha": "2026-12-28T17:01:00+01:00",
-     "fecha_txt": "28 dic"
+     "resumen": "",
+     "fecha": "2026-12-29T01:01:00+01:00",
+     "fecha_txt": "29 dic"
     },
     {
      "titulo": "El calor récord y el abandono rural dejan 302.131 hectáreas quemadas en España en 2026",
@@ -194,6 +194,14 @@
      "fecha_txt": "7 dic"
     },
     {
+     "titulo": "Llega una dana a España el puente de diciembre: la Aemet avisa de un cambio en el tiempo con lluvias y nieblas densas en estas zonas del país",
+     "url": "https://www.abc.es/sociedad/llega-dana-espana-puente-diciembre-aemet-avisa-20261204054500-nt.html",
+     "fuente": "ABC",
+     "resumen": "El organismo meteorológico prevé «precipitaciones de tormenta que podrán ser intensas y abundantes» y nieve a partir de esta cota ...",
+     "fecha": "2026-12-04T00:42:00+01:00",
+     "fecha_txt": "4 dic"
+    },
+    {
      "titulo": "El puente de diciembre, marcado por una DANA: estas serán las zonas más afectadas en España",
      "url": "https://www.msn.com/es-es/noticias/otras/el-puente-de-diciembre-marcado-por-una-dana-estas-ser%C3%A1n-las-zonas-m%C3%A1s-afectadas-en-espa%C3%B1a/ar-AA2iKztF",
      "fuente": "MARCA on MSN",
@@ -225,14 +233,6 @@
      "fecha_txt": "31 dic"
     },
     {
-     "titulo": "¿Por qué decretaron emergencia en la red eléctrica de EE. UU.? Florida, Colorado y Pensilvania en la lista de nueve estados con órdenes federales, pero sin alertas de apagones",
-     "url": "https://www.clarin.com/estados-unidos/decretaron-emergencia-red-electrica-ee-uu-florida-colorado-pensilvania-lista-estados-ordenes-federales-alertas-apagones_0_Rf1zXsO65c.html",
-     "fuente": "Clarín",
-     "resumen": "Diez centrales de nueve estados están bajo órdenes de emergencia este 31 de diciembre. ¿Qué significa para los usuarios y por qué no equivale a una alerta de apagón?Puerto Rico también está dentro de ...",
-     "fecha": "2026-12-30T21:28:00+01:00",
-     "fecha_txt": "30 dic"
-    },
-    {
      "titulo": "España está en riesgo de suministro eléctrico incluso con Almaraz operativa: necesita el mercado de capacidad y mucho almacenamiento",
      "url": "https://elperiodicodelaenergia.com/el-sistema-electrico-espanol-esta-en-riesgo-de-suministro-incluso-con-almaraz-operativa-necesita-el-mercado-de-capacidad-y-mucho-almacenamiento/",
      "fuente": "El Periódico de la Energía",
@@ -241,20 +241,12 @@
      "fecha_txt": "29 dic"
     },
     {
-     "titulo": "Túnez: Riesgo de apagón en el verano de 2027; carrera contrarreloj para reforzar la red eléctrica.",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZHpMRFJLZ2YwNV9oQlJUcFM5YVFvMUplNkY3LWFSUUQ1VWxDOWFyNFI1VWVYemZlMXd6Y0NUbWxOT0tiZXhoeTRtQlpNYUFkUy1pczdJNmppV3ZZTkVMQlZ0Um1mRVF4ek1GUnNYdzlwVWt5Y0JBNXFUaFkzY0ZuNnc5MnAzX285UGRmeElJeHNiWWxkZTdEWVExUk1mcDloenBRbVBzLVZ2NUc4RTRNdzRCeExRTVFoZVBfcGgzaGJHVGlERVI3emhySmFhU0syekMyMXpXTTV2bGl0ZktxNHdaOXNtY1pCS2RJV0pFRmtDb3AzdTd1LUd2T2FtNTZhd1FMUg?oc=5",
-     "fuente": "Agenzia Nova",
-     "resumen": "",
-     "fecha": "2026-12-29T14:41:26+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
      "titulo": "Los operadores de red de EEUU y Reino Unido avisan: hay riesgo real de sufrir un apagón por el aumento del consumo eléctrico",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT25jbGFPdFpqMjVkRkpuMEt0MWs3SW5fbHZIbzd2SDFlU1hXNWVSeEpjSGJpYXQ2R3hVM1psYXpBTTNFbGJ6N2R5a3o2Z3pvR0NTa3lSQkVXZVUwRkVkbjZBcFpHa2wyRnF1SFlfODUtZHo3ejBGR2kxYTNpa0FUa2N3V0NMaTJ6OGFXd3MzLW9GVW1uZ2NibElxVjF5RnBVYUsxSnBXTjNwNjc1eWJCOU80SmJXNkI0RmY0ZW1fcUpQVDZ3bVJGMzNyZXFSTVBCV2xxNkdDV0xBdmhRUUo1YV9TY2hEZUFhNWpNeGRndHh1SGczUEhOTEFRMG1ZazVaOWfSAYcCQVVfeXFMUDJPUXhtWjdvRVZHbVdzUHVmSndGT3huRHY2MnE3SlRaOHpyZ2h6cUNSOFNIWXpzRm5kVTdHYzRmNVVoZlpFaFVIejgwTng2LW5iUl9IWkpkMVRPTHdNRnZ1VHF2NmlTS042bmUyRTUyek9VclE4NVRMOFFra0x6d0M4TXN3VG5tMzF1X2pMQU41Zk5ob21rVkJKTWNGNFdfcmw1WWZYNGpLZWpMeWwzNHNPVThPbUlrZklQTDg4aG9WaHFwNnR6enJheVpyS05IQ3R5YWJVa2hfa2VibFNWcjVKaUh2dHBkX0JKU2NITmR1ZnppOEhhTFdpQjczWXI2X3h1b3JvWDQ?oc=5",
+     "url": "https://www.elespanol.com/invertia/empresas/energia/20261228/operadores-red-eeuu-reino-unido-avisan-riesgo-real-sufrir-apagon-aumento-consumo-electrico/1003744506373_0.html",
      "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2026-12-28T05:00:00+01:00",
-     "fecha_txt": "28 dic"
+     "resumen": "PJM, el mayor operador de la red eléctrica estadounidense, lo ha advertido. El operador británico, NESO, alerta de que la demanda crecerá con fuerza. Más información: El colapso de las redes eléctrica ...",
+     "fecha": "2026-12-27T20:59:00+01:00",
+     "fecha_txt": "27 dic"
     },
     {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
@@ -271,6 +263,14 @@
      "resumen": "",
      "fecha": "2026-12-14T09:00:00+01:00",
      "fecha_txt": "14 dic"
+    },
+    {
+     "titulo": "Un apagón deja sin luz a varios puntos de Ourense y obliga a interrumpir el pleno de la Diputación",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlBVZmxaSWUwZ2QwZGM3X2x4aUFBU2pKU0Z3Z0pINGgtTE5CQkEwSExHRXlSV2hQTXM5ZGdydl9seW9BR1hkaENhYm1uVklOaVh6RkV3dFlLVzY0RHg0TUFybnJsVEJOdmZrV0gxdmtTMTlUc0FwMEFxbmdLMVdqeGlpRjktNlc1MjJweVZQaw?oc=5",
+     "fuente": "La Región",
+     "resumen": "",
+     "fecha": "2026-12-03T09:00:00+01:00",
+     "fecha_txt": "3 dic"
     }
    ]
   }
