@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2027-01-02T10:10:46+01:00",
+  "actualizado": "2027-01-02T13:10:53+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError"
+  "aviso": "provisiones/google/kit de emergencia 72 horas: HTTPError; provisiones/google/preparación civil 72 horas hogares: HTTPError; apagones/google/Red Eléctrica apagón riesgo: HTTPError"
  },
  "temas": [
   {
@@ -21,19 +21,11 @@
     },
     {
      "titulo": "La Unión de Consumidores de Palencia recomienda preparar un kit de emergencia para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUmZUcllydHRqT1I0VmlkSndxbG0ta090QXl2RjdmdWZHb0oxeDhUMFZpcUphVHJlTGxQMHk3amx2WHdvNURudzMybXhtT0daaF9BNVZsb3l6ZWhzMGhvTjMwMG1rY3VZdjdXd1ZXZ3Y0c0Nrdnhvd01zSlFBNVBVS0FyUFVGc3JjeklIMTRnZVdCOE5ZY29XQ1hmQ1ExZlhkenh3UXJCZXNkMDBBb2JVSGx2SThrNVI0RnptRGJqb1F3TWx5R2RVY25NWFhKM0ZXSFBGUHUxWTBhdXQta2FDWEVKUFdlVF9iM3fSAf4BQVVfeXFMUGd6VkNua0w2SHZycG9XY0pLaWtBZHo2VTZia3NqUGVqUUFwelJnVDNZMzFHQVAtLWdxbXdCaVJpeUtVT3p1aWhrZWYtTDByeXpZSkZUZjJOUkNIVk1OQUgwMndMNGNoYUVkb1N4a2ZfUWg0RjZrUmRnSlJBUTJuYWViampvZWxFVHdoQ05aSzllcWtkTFI2Y0FtSko3aUlqT3Jwelo4M1ltWjBjQ2s0NHRrNWVQUmNEQk1JODU5a3BaZEp4MEVQSWFRNUoyOHR1VGlsMUdMd0RlN3NsU1VoblNibkJmMEJERkIxdWJQTTM1QktLOWU0S3FTY3RoUGc?oc=5",
+     "url": "https://cadenaser.com/castillayleon/2026/12/29/la-union-de-consumidores-de-palencia-recomienda-preparar-un-kit-de-emergencia-para-72-horas-radio-palencia/",
      "fuente": "Cadena SER",
-     "resumen": "",
-     "fecha": "2026-12-29T14:35:16+01:00",
+     "resumen": "La organización aconseja disponer de agua, alimentos, medicamentos, una radio con pilas y dinero en efectivo para afrontar posibles apagones y otras situaciones excepcionales | Cadena SER ...",
+     "fecha": "2026-12-29T06:35:00+01:00",
      "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "Las reservas de sangre se mantienen estables en Canarias, pero hay que reforzar las de los grupos A-,0+ y 0-",
-     "url": "https://www.laprovincia.es/canarias/2026/12/29/reservas-sangre-mantienen-estables-canarias-137885515.html",
-     "fuente": "La Provincia - Diario de Las Palmas",
-     "resumen": "La Dirección General de Hemodonación y Hemoterapia valora de forma positiva la respuesta ciudadana a las campañas celebradas en diciembre ...",
-     "fecha": "2026-12-28T16:59:00+01:00",
-     "fecha_txt": "28 dic"
     },
     {
      "titulo": "Gobierno confirma 19 muertes por lluvias y alerta por dengue, zika y leptospirosis",
@@ -44,36 +36,12 @@
      "fecha_txt": "28 dic"
     },
     {
-     "titulo": "\"Todo lo que sea con pilas está agotado\": el kit de supervivencia, de obsesión marginal a ganar cada vez más protagonismo en el hogar",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUXRaNWEzSXhBekV5TkRRVnFCd3VqekczMV81N3lXcW5YMEZXRmRYbS1Pa29KeDVWdFA5NW5Fd0s5aGlkd0dYV1FZVDgwc0wwTHB0WXJhb2RwQzJZNnRQb3Z0WHZPaEpWSWZCb3pLcjZlOVV4Q3pkc3h3dGFyQ2FJXzdJM1RpQ0tYUGRkQ2Z0X3BiQnplYi1TWEdNX25zQW0wMEd6V293TnhIY3hIMUlIU2RGYnE0WXJTWkJPSnpXVWpLTXJfR0pQM1pROTdTM0JmZTY5ZGRiMlZtWE1qb3ZzeGlVZzdLc3RlU0p5UjZpWFY5VWZFbWxIN0stbWVtbVhDQkdDUkRrMHJtT21ROXg3LWEzY9IBkwJBVV95cUxNWVp2X09zRjBxZTdKSXdKYWxpS0huank2LVRMWkhEbDYzc3Q4X2VpRHhkSWhWRWtIYW5OMDJBOUdhQVFPa2ZrcEUwVHZBSF83UEFvMnNQc1ZGVzV3MkdSWXBZQjJhWlRFRXpTUUw0UWVSa2NUX2lKVlpHY1kyUVN1NTdNWXdPTS1od0xZYXVRak0zSnFiSEdwSWxMY1NKWHpQREhzTmRqSUk0YkJMbTNuY0tUQkl2UGpmMldVZWVBME9FYXNGaG43dkhTZTluN1YtZzgtZ2ZqM1JLYTlDQ1hyYkhzYUVHZ1dsTHNtdWRQcFVCX3NqMC1JSlNMUWs5SlA3STdtWC1Udm1VM09OV2hpaGZkSQ?oc=5",
-     "fuente": "LaSexta",
-     "resumen": "",
-     "fecha": "2026-12-27T13:20:11+01:00",
-     "fecha_txt": "27 dic"
-    },
-    {
      "titulo": "Alerta global por ciberataques: Doce países instan a almacenar efectivo y provisiones",
      "url": "https://www.negocios.com/tecnologia/alerta-global-ciberataques-doce-paises-instan-almacenar-efectivo-provisiones/20261224172339500334.html",
      "fuente": "Negocios TV",
      "resumen": "Doce países, entre ellos Polonia y Canadá, alertan sobre la amenaza inminente de ciberataques con IA que podrían afectar infraestructuras críticas y ...",
      "fecha": "2026-12-24T10:23:00+01:00",
      "fecha_txt": "24 dic"
-    },
-    {
-     "titulo": "Bruselas pide tener un kit para 72 horas en casa: así debe ser el botiquín perfecto ante una emergencia",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRkJidmxwRHU1dk95TjZiQnl4dExqMHRDZ3VqdXFuMWEyTnVVNy00c2liSWx0a09IZU1wWTNmSElQY2s5Sm9nSFp3SWZPMDY2SHFsSUdLN1QzSGR3eFZFRlZwcGJ4WkpZSmdnVGJ5YUl6WUJQXzBXRjhRUTdBcWQ3aDRrUHhVcV9lOWNWbHhzWVBpbEpNMG9EQlFqVzFfMmRiTFdhdFJtbTFhMGRfRk14dGdDLVdES3NvUnFFREMtN0owV252T2txRlplWkUtOFVoOExFdHRqY3pYZGU3Q2FuemRkc3pfdmM?oc=5",
-     "fuente": "ConSalud",
-     "resumen": "",
-     "fecha": "2026-12-23T12:14:30+01:00",
-     "fecha_txt": "23 dic"
-    },
-    {
-     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
-     "fuente": "El Sol de México",
-     "resumen": "",
-     "fecha": "2026-12-18T09:00:00+01:00",
-     "fecha_txt": "18 dic"
     }
    ]
   },
@@ -83,6 +51,46 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "Ordenan el desalojo preventivo de Lújar (Granada) y dos pedanías por el incendio forestal",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS0JReW9sNEc3c2FEY096LWtsU3VoYm5DdGtiSC1vUS1mTzgwXy1DOWNDZG9HMnktSGp3VElqRTExQkhNcDMyejF0WGtyYURnVjN2WWVkVkRsYVpUWGExaU1Ub20tanBzVC1IbjNYUlpWNlZtMnU4djlkWDliS0R4VE9EdndzWGpMSGVja1Z0LU1EUERFcmFQTHB4S3JGY3hObERWcFliODE3dzd1LUhKRkpVdGxyWE96MFdRRDhDUGN1X3BHd1VId3EzWk9iSjhGSHZyanhn0gHwAUFVX3lxTE9mMW1VVUNYeFZlYWtoUm1CcHdPMUQ3T2RxeDZlU3Y1RmZWeHNGeDNxVFlIZGwxUnR4b2YwbU9QZlZObHdhdVR4NnRQblJ2aVVaeEtES2xBUUZmb2Vsb1BUUklDWWo5a01pOGtsU1U5amdmLVR1N0hqeFRsQ0MzRWI0ellTQWhUUUtMaURCN01tLUlENGtXbGw5cVpueHlfeVRmR0lSRU9JcU51QjFLcjlqaFFkbm5FUTdnci1naFRYYklzWE15NFpuZFh2OFQycE42VWRPUld0NFlWR2dGczhTYkYtQ3ZwNmZza3c2TUlzRA?oc=5",
+     "fuente": "Infobae",
+     "resumen": "",
+     "fecha": "2027-01-02T11:32:00+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
+     "titulo": "El primer incendio del año en Andalucía obliga a desalojar tres núcleos de población en la costa de Granada",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRjk1UGxQd0ZoenlaQ29FRll6UHRnbHN2VmVQblBBSTlPTzdRd0l3SFk5U1ZDRC05N1VjbTU0MHh2elVRcnU0TWZDUFdDc290TmhEampOclNSaGZkWURRQ0U5X0lleU81S0F3TGJFNnNSVkUxNnE3cnJGbmVta2pxZ3B1d3NSYWplbTBWTHE2MjgtZkRVOEIwX0M5VEdMMUg1NDVtck02U3BBdXh5OGxIODVhSE1hNWhBSDJhQzNxMTdDTVRWUl8tUGcwdjZDbWNrSGdyeGZtbndpZExUNzJMMy1TN2JRcWw00gHuAUFVX3lxTE02dDBsWGJiM2t5djBSVF90Um9UN29tWVhKVzQwdElQQ0Z3MGxQSjF2X0VHZGgtZnl4cXh3dFhwSDM1MndySkdWMVZyWWtZTDZrVmkxcGIwdnVRVWdmREUtTVZ3YXoxOVBVRWFUT3ZIS1J0YmUxU2Y4ZkFrTzZuUUp1SGR5cy1EYVVkZWRnMl96N21aaGlBUGNPS193UERmMnhyX1ZBN0JiZmJ6R0REMWpBZWNRT2xlTVg3V1Vpd1FEakFvNmZUcm5fUVhja1JGb2VUWnN1WTVOREllOTE3bldXcnk1WUFNNFRlbkxQNlE?oc=5",
+     "fuente": "El Debate",
+     "resumen": "",
+     "fecha": "2027-01-02T11:31:11+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
+     "titulo": "El incendio forestal declarado en Vélez de Benaudalla obliga a desalojar dos localidades de Granada y a cortar una carretera",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVm01NXBoc2k3bE9sMDBYdEhfc3V2ZHVZWHVfWEVMdWhxbk16UUNhQ1VnWVNPcmIxbUp6SVMzeE1wblVaT2JpNmJuMXdRVDB5YUNfakZNaXRmc2ZfTW9jc050SVhZLVJNbUNmZ3lxR09jV0tLVUZ0WjdzWlBzT3RpOUJQTHJBT3JXaGVRY1A4RWhpZ1dPZEtjNnEwQVdHTndTRGt2ZHI0YTFLbmF0MHB1M1ZEUWtjX1UwT3dGejRnd1BLalRXN1JwVVROdmRhaTQ1UjExa053dzVNMjNjcW1RRDBiS21BODJhb0ZLYnNHWGg4TkxkQ1FXa09DYjRTb1kt0gGGAkFVX3lxTFBtNDl6czdUZ0JXRlFPQTBJN014Q3NTenlnYW1qb1FQNFFORUVjcHVvWTNjekRoRVVkajFJTkFPZEpJNDNQVjVyYU9zTkduaFR6QWdUcV9pbk5nbFpPSEM2ckx2OFVlNC1SWkpfa25fMFc1M3J3UE5fbm0tclpudXNyckxlblpFdXJuZ0lEa0JMRXpDSHlaY0NVQjJ6Q1MxMVItZUl3d1RsQm1pY1dZTUNVQ0xGTHRoVmc3ZFdnT2pqcUtacXk3MERucWRONmVTV3VkSDhjSVNiSmVUcmZkMEpGM0xGc2YyVnY3RlZmQ0g0YmlFd2FNNVZINXBhNmhMdEpYc1NnQ1E?oc=5",
+     "fuente": "El Español",
+     "resumen": "",
+     "fecha": "2027-01-02T10:25:57+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
+     "titulo": "La Junta ordena el desalojo de Lújar y Lagos, en Granada, por el incendio de Vélez de Benaudalla",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUkxSUjZJOUktNVdnRUpoYU80VktYbXpVNWhWS0FXQzloc1QwTXB4RzAxYlNNdTYzOXdtZl9hNmpGX2RPXzNxU0ZNTnBWbnJOR2Q3QmVDNUJ6clRJZ3F0ZGJNMGNKei05V0JFaGlwbm54TnZsZlViVDlvLWdTRVBnak94aGVkVnRHNEE1V0ZVOFFlTnlIZk5LNTVzQTR4cy1MdWpZYnUyM1pEWHI4RlhhQTZzQUlaSVFfZER2eFltUjNFeTVzcjdSN2ZXbGc4MFc3?oc=5",
+     "fuente": "El Pespunte",
+     "resumen": "",
+     "fecha": "2027-01-02T09:05:00+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
+     "titulo": "Activada la emergencia por un incendio forestal en Granada: desalojos en Lújar y Lagos y aviso ES-Alert",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa21SNGluUGJMQ1NKOVE1ZlRQSUFXYlQwRTlhN3RRNnVGZEdxenNTRW9aNGM2NjVnQUtXeXFPbmNHS3ZUOTdlOEt4V3FzamFhamJ3NVZXd1o0VDhMemxMSzNPcjc5ZTJaRmFBeElVWHhlLWVjSlhKV28zNHVvUUtNLVdWcnk5ZC1JS014SE1vVUZVZDRkcUFDTnlDb0VMVXFEQTJ5NDdsMHR5N1A1X0p1azRZWUYycjEwanJOc0RkSGxOT3gyc0FyckZyODZyNkw3ZG1XdUoxWE0yeEJ3TF9iNkdNVF9YT2M?oc=5",
+     "fuente": "lavozdelsur.es",
+     "resumen": "",
+     "fecha": "2027-01-02T08:49:06+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
      "titulo": "España: desalojo preventivo de Lújar por el incendio de Vélez de Benaudalla y alerta ES-Alert a los móviles",
      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdmpBeEdJUUdTRmxCdUdfNkxKbHhPb0paSllxOG1jc3VlUE5pQnkxOGhSbndPMEZkU3JBRlhOLVRvWE1kNjdQUmVMRjdNX1k5V1BNOVVkemp2X2p3VFFRc2R1TDhxQmlwbnlPaVRaaC14QVQ4ZXo2N0pMT2t6RVp0NDJUNGlGUlJQYjg5ZWFoOTJPdkVHOTktVDhUOXU4bTVMOXFzTDlxbEJiM0dHMldlcGg1dVZKZWl2R2hXdy15YTBKbEtnN2dHUE0zVjY3NFl0U3Jac0VKNVNveDg0RFE?oc=5",
      "fuente": "Prensa Mercosur",
@@ -91,60 +99,20 @@
      "fecha_txt": "2 ene"
     },
     {
-     "titulo": "Incendio en Vélez de Benaudalla (Granada): la Junta desaloja Lújar de forma preventiva y envía un ES-Alert a la población",
-     "url": "https://www.ecoticias.com/medio-ambiente/incendio-velez-de-benaudalla-granada-pedania-lagos-desalojada",
-     "fuente": "Ecoticias",
-     "resumen": "Qué dice el 112 a los vecinos, por qué se ha desalojado la pedanía de Lagos y qué no se sabe todavía del incendio de Vélez de Benaudalla (Granada).",
-     "fecha": "2027-01-01T23:40:00+01:00",
-     "fecha_txt": "1 ene"
+     "titulo": "Última hora del incendio de Granada: anuncian el desalojo de Los Tablones, en Motril, tras evacuar Lújar y Lagos",
+     "url": "https://www.elpespunte.es/andalucia/ultima-hora-del-incendio-de-granada-anuncian-el-desalojo-de-los-tablones-en-motril-tras-evacuar-lujar-y-lagos.html",
+     "fuente": "El Pespunte",
+     "resumen": "Última hora del incendio de Granada: anuncian el desalojo de Los Tablones, en Motril, tras evacuar Lújar y Lagos ...",
+     "fecha": "2027-01-02T04:05:00+01:00",
+     "fecha_txt": "2 ene"
     },
     {
-     "titulo": "Refuerzan los medios terrestres del incendio forestal de Vélez de Benaudalla (Granada)",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQy03Y0dOT0M0YkRhRS1IVElOYnlVdGM5ekZwbFU1cExSMURacGZoOVRiRlRxRm9JenpfNFR3b09vV1Ixa2dYb2FlNlY0amNCd0RFeXRIYUlBQlU0SWdOdlpVa29KUkFOY2lFc1NvUEMxeXVSWGQxdVFjT1RJU1dEUG1xZjg5bWlFb3RxWmpfT0JsRllfdUxoSVNtZzFvbkNrXzg3c2lfMHo0V3cwUzdLadIBtgFBVV95cUxPWm8zWHoxRFBtRjQzYklzNWVKdDE1SjdrZUFqWXBmbVhaZk12UEhnc2F5bV9PVzdraTlfcHNnN2pyTW5sVkpySUw3eFNNb05wWGhQdlNDX1hsU0JOSE5CTFRGUmlzdUNlQWpPTXZxTjZiTGc0SFhZZXE3WTVhb2JGZXg1X09idmRJTXRCeXhjLURIQVdtTUxfRlJGUk15TE4zWWdYVkItYTZJaU9vMHhBeG5TWG00Zw?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2027-01-01T23:18:25+01:00",
-     "fecha_txt": "1 ene"
-    },
-    {
-     "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla (Granada): es el primero del año en Andalucía",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVEFFd1I2WTNoaTZzVnJ4QUVyUUZRRDlRMnFPelY3bWlSdDU4N0JpY1ZUUk9Yd1E1RkZuT3Zzc3ZPOFpyZ1FCeEtyVUE2VVJJUFlPVkxSNk1oZjVMUDN2RDJ3ZFZFc3VITDU5Vm1ocDdqTzF5NkctcHFmZEx4V1ZQalRTUHY4RUc4RzlWb2hmSkUzSm5PN2dNYVd1SUlrMlJXdkhydXVoQ3ZIU3BqWDBZeEFfYUdIS0RNaVYyR2tnZWlpdmoxaGF6cW0yazI0Y3M4VTdhNEF1NFBUejRhbndUeGJqRWFfY1oxSVHSAe8BQVVfeXFMT1IzSG9uMUpjRTViMEllajE5ei0zQjU5QjFTLUJjeEdHNDJfUkhHNXhjd3I0TDZUT0ZNdmdpMUV2Z2NZOVY0LUt0QTNaYTYzeW1UZHlyc3NYR1pFbU5wT2VJeVVTb0JYQ1FGY1BNd3JnV3prMzBuS016Z3NPcnNhaHByRDRnNDdIMFU1SVBsV0Z6X2hwa21mRUdIWDVYZTEyTVBlVUE0U2d0VDlfQWZoQlFGazkteGJXYzBHZzk1b0NDTDRkR1U3OHliSW1iZkJ5YW51TlRmUFBVRUU4MGl1NUFPSTFoZ2tPdmd3R3VtbEE?oc=5",
-     "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2027-01-01T20:55:33+01:00",
-     "fecha_txt": "1 ene"
-    },
-    {
-     "titulo": "Desalojado el municipio de Lújar a través de Es-Alert por el incendio forestal en Vélez de Benaudalla, en Granada",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzJyVHhtNG5lT1Z0ekVDallGQnM0RjZfMmpaOXdoR1JSa3JNeTJJa0o1WXpaQ2JzRE82amZENXVYdmZRajNOaWx2ZzRiVDFTVzdOLXVVNHBnU3hzX2xWakV4MWhaeGVxXzRZbWhaV0dPSkl4bFd5SWZFY0FoRVFTazB1OFJFM3JQUjkzbTZacFoxQXdRMFB1MFlISUNwNW5WQzRKWk93WkV4QzYxa1dIamg4Zl9WbjAyMXJTeTdCeHhhalBxYlHSAcsBQVVfeXFMTWZ1VGVHS0YxZkhwbV8zdGhpQmFsTmlINzVDa0N2OHNHNlI2c2oxall2b2RKTV9JUFd0cE9ucUtMWXVZTG45LU5vNldHcHBPZlJ4NHB4bEpNbVNUT1ZQUFo0ZnhUWWNZeWphTnJETXhEZ2xWRHNnTExtNkdyTm9POTBDdi1sQVpRMjFVa2piZ1dYaDdRdjZFd051TElZVjZ4b2RlWEdLTnJsR0JWX1JXMEVLSVFqUXM0MFhOSGRXQVN3SV9CaktHZXJzMUE?oc=5",
-     "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2027-01-01T20:14:30+01:00",
-     "fecha_txt": "1 ene"
-    },
-    {
-     "titulo": "Tres personas heridas, dos con quemaduras, en un incendio de vivienda en Berja (Almería)",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR1dqT1RTcDZuXzZ3c1FRQUkyUEtQRlloWGxUMHlOVUFfb0FzQ1oxbGhuUFVsRHFfNDJuUjVOdTM1aTZmSFFDS0dQSmt5UmI1S2dKWmZWTl9yajNjR2hubEVpTHoyekk1NWFhMFFYTUMwSHAzbG5zV2MxbXNjWW5OamNpT2pqb1BEdVNvTEhRRVNSMEJzSy1nVDRPYXo1QkdfR0lQWXl6a2I1aFNiZXVibF9HVDU1OVlkUGdoNQ?oc=5",
-     "fuente": "El Confidencial",
-     "resumen": "",
-     "fecha": "2027-01-01T09:44:00+01:00",
-     "fecha_txt": "1 ene"
-    },
-    {
-     "titulo": "La huella de los incendios de 2026: un verano de llamas, 22 muertos y pueblos que aún intentan recuperarse",
-     "url": "https://www.vozpopuli.com/espana/la-huella-de-los-incendios-de-2026-un-verano-de-llamas-22-muertos-y-pueblos-que-aun-intentan-recuperarse.html",
-     "fuente": "Vozpópuli",
-     "resumen": "España despide el año con más de 285.000 hectáreas forestales afectadas por el fuego. Los grandes incendios de Huelva, Ávila, Guadalajara y Madrid dejaron viviendas destruidas, miles de evacuados y un ...",
-     "fecha": "2026-12-30T20:45:00+01:00",
-     "fecha_txt": "30 dic"
-    },
-    {
-     "titulo": "España cierra 2026 con 300.000 hectáreas quemadas y litigios",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHd0TTVheGJqUl90UGdndTNYbXA1TlJkQldNbWI5Vl95RmEtMUo0WDVSdVhXVFljUVd0RWVQb1p5N25XN1N2eHRvOFFMWGl1MnExZHlCNFM2YkRMVThBTDlrT2JSNnV4Rl9hZjJhNXY3akhqaEZHS0Q1cnI3cm5DRDFEMjR6UzY1SU5nYVg2aU43dEE?oc=5",
-     "fuente": "ECOticias.com",
-     "resumen": "",
-     "fecha": "2026-12-30T11:14:15+01:00",
-     "fecha_txt": "30 dic"
+     "titulo": "Sucesos.-Desalojan la pedanía de Lagos y Lújar tras enviar un ES-Alert por el incendio de Vélez de Benaudalla",
+     "url": "https://www.msn.com/es-es/noticias/other/sucesos-desalojan-la-pedan%C3%ADa-de-lagos-y-l%C3%BAjar-tras-enviar-un-es-alert-por-el-incendio-de-v%C3%A9lez-de-benaudalla/ar-AA2kNaC1",
+     "fuente": "Europa Press on MSN",
+     "resumen": "GRANADA, 2 (EUROPA PRESS) El viceconsejero primero de la Junta de Andalucía y consejero de Presidencia, Sanidad y Emergencias, Antonio Sanz, ha activado en la madrugada de este sábado, 2 de enero, la ...",
+     "fecha": "2027-01-02T03:13:00+01:00",
+     "fecha_txt": "2 ene"
     }
    ]
   },
@@ -249,12 +217,20 @@
      "fecha_txt": "31 dic"
     },
     {
+     "titulo": "España está en riesgo de suministro eléctrico incluso con Almaraz operativa: necesita el mercado de capacidad y mucho almacenamiento",
+     "url": "https://elperiodicodelaenergia.com/el-sistema-electrico-espanol-esta-en-riesgo-de-suministro-incluso-con-almaraz-operativa-necesita-el-mercado-de-capacidad-y-mucho-almacenamiento/",
+     "fuente": "El Periódico de la Energía",
+     "resumen": "Red Eléctrica ha publicado su informe nacional de suficiencia de recursos (NRAA 2026), el documento que mide si el sistema eléctrico peninsular tendrá potencia suficiente para atender la demanda en lo ...",
+     "fecha": "2026-12-29T23:49:00+01:00",
+     "fecha_txt": "29 dic"
+    },
+    {
      "titulo": "Los operadores de red de EEUU y Reino Unido avisan: hay riesgo real de sufrir un apagón por el aumento del consumo eléctrico",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOT25jbGFPdFpqMjVkRkpuMEt0MWs3SW5fbHZIbzd2SDFlU1hXNWVSeEpjSGJpYXQ2R3hVM1psYXpBTTNFbGJ6N2R5a3o2Z3pvR0NTa3lSQkVXZVUwRkVkbjZBcFpHa2wyRnF1SFlfODUtZHo3ejBGR2kxYTNpa0FUa2N3V0NMaTJ6OGFXd3MzLW9GVW1uZ2NibElxVjF5RnBVYUsxSnBXTjNwNjc1eWJCOU80SmJXNkI0RmY0ZW1fcUpQVDZ3bVJGMzNyZXFSTVBCV2xxNkdDV0xBdmhRUUo1YV9TY2hEZUFhNWpNeGRndHh1SGczUEhOTEFRMG1ZazVaOWfSAYcCQVVfeXFMUDJPUXhtWjdvRVZHbVdzUHVmSndGT3huRHY2MnE3SlRaOHpyZ2h6cUNSOFNIWXpzRm5kVTdHYzRmNVVoZlpFaFVIejgwTng2LW5iUl9IWkpkMVRPTHdNRnZ1VHF2NmlTS042bmUyRTUyek9VclE4NVRMOFFra0x6d0M4TXN3VG5tMzF1X2pMQU41Zk5ob21rVkJKTWNGNFdfcmw1WWZYNGpLZWpMeWwzNHNPVThPbUlrZklQTDg4aG9WaHFwNnR6enJheVpyS05IQ3R5YWJVa2hfa2VibFNWcjVKaUh2dHBkX0JKU2NITmR1ZnppOEhhTFdpQjczWXI2X3h1b3JvWDQ?oc=5",
+     "url": "https://www.elespanol.com/invertia/empresas/energia/20261228/operadores-red-eeuu-reino-unido-avisan-riesgo-real-sufrir-apagon-aumento-consumo-electrico/1003744506373_0.html",
      "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2026-12-28T05:00:00+01:00",
-     "fecha_txt": "28 dic"
+     "resumen": "PJM, el mayor operador de la red eléctrica estadounidense, lo ha advertido. El operador británico, NESO, alerta de que la demanda crecerá con fuerza. Más información: El colapso de las redes eléctrica ...",
+     "fecha": "2026-12-27T20:59:00+01:00",
+     "fecha_txt": "27 dic"
     },
     {
      "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
@@ -271,22 +247,6 @@
      "resumen": "",
      "fecha": "2026-12-14T09:00:00+01:00",
      "fecha_txt": "14 dic"
-    },
-    {
-     "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
-     "fuente": "Levante-EMV",
-     "resumen": "",
-     "fecha": "2026-12-09T09:00:00+01:00",
-     "fecha_txt": "9 dic"
-    },
-    {
-     "titulo": "La transición energética de Europa podría aumentar el riesgo de apagones",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeTBCdmtDb1FSaWxJUFV2T3pGSDNIZk9GQTE5ZWVubHRoRmc5WFpGVThLNktia1ZKbzRlajFNMVZhU2RfZVRlUE5QQWI0NkFXUHdyRzhIS1NaOVV2ajFFX0FmVGNrYnNNb3BxWUpCeXZHOG81N1YteEh2RVJqWXRESC1vR1E4WG4yajVBNy1iTkI4ck5YcVRnY1lDWmV5YjdkZzg00gGoAUFVX3lxTFBlWnFsVDNXYkxiZmVGTG5RbDBkWUZ1YlYwMTdfV1d3eEdWQzVKMkN1NWR4SzJLX2Q1Vkw4eUhUZHczYjgzSlNOUlFuTjNEWS1LTmxxdGVsYVV0N2ZhVFNlSGkwNWpkSG1uQkZGT1FBYXJFSjhDOUgtbktkaDNFTzhseGhaZ29OZjlwNEhmSWpqUGZMU1dqY244bUFxSzF2YnVpWnAzUmhqSA?oc=5",
-     "fuente": "NotiPress",
-     "resumen": "",
-     "fecha": "2026-12-07T22:15:00+01:00",
-     "fecha_txt": "7 dic"
     }
    ]
   }
