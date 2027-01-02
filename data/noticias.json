@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2027-01-02T01:10:51+01:00",
+  "actualizado": "2027-01-02T04:10:49+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError"
+  "aviso": ""
  },
  "temas": [
   {
@@ -68,12 +68,12 @@
      "fecha_txt": "18 dic"
     },
     {
-     "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
-     "fuente": "El Economista",
+     "titulo": "¿Por qué Canadá y otros países recomiendan tener un kit de emergencia y efectivo en diciembre?",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ0pEOHU3Unc0UFEwbFdtTDFidnBheGppbXlNeFl6VWdDcllpZTRtdWY1Zk1jSWxMSkFTVE5hYW5lelpTNmhvOUt2RUotSjYzV1JBSkt1eVpwN25lYzI2WTRqN3JkUWp5TG1rZEhaaVRQYjVaVHh4bkNhNExHN2xhc01HR3BFLXF1ZzFaZEt1azRvRnhGSHNacDdhVldyMlRTeFp4QWpZam5SWmh1Y2o4?oc=5",
+     "fuente": "Chic Magazine",
      "resumen": "",
-     "fecha": "2026-12-16T09:00:00+01:00",
-     "fecha_txt": "16 dic"
+     "fecha": "2026-12-17T09:00:00+01:00",
+     "fecha_txt": "17 dic"
     }
    ]
   },
@@ -99,14 +99,6 @@
      "fecha_txt": "1 ene"
     },
     {
-     "titulo": "Declarado un incendio forestal, primero del año en Andalucía, en un paraje de Vélez de Benaudalla",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbDJYVFQzRGhXd1J4MnpDNzliWEpxYkFGNl9XOG4zX2xXdVg3RE4wa3JlRlYzOW81OHVZRTZLcEJhSGpGdnAzU2p3ZUt0eDFUa1VGdW9ZUjR6cHZZY3A3bkZEbEJxSGRrQXdDS1FoM3Q0Q1dSdkdNbFRQN19zdnBRampxV1JwR1ZyaVZLNWJrZVJ3WnZ1aWZpX29ib2RwUzRMcW9kaWVXZG9aNTJ6R2FRS21PcjlOeTIzT0s3NQ?oc=5",
-     "fuente": "El Confidencial",
-     "resumen": "",
-     "fecha": "2027-01-01T20:16:00+01:00",
-     "fecha_txt": "1 ene"
-    },
-    {
      "titulo": "Bomberos del Infoca trabajan en un incendio forestal declarado en Vélez de Benaudalla, en Granada",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzJyVHhtNG5lT1Z0ekVDallGQnM0RjZfMmpaOXdoR1JSa3JNeTJJa0o1WXpaQ2JzRE82amZENXVYdmZRajNOaWx2ZzRiVDFTVzdOLXVVNHBnU3hzX2xWakV4MWhaeGVxXzRZbWhaV0dPSkl4bFd5SWZFY0FoRVFTazB1OFJFM3JQUjkzbTZacFoxQXdRMFB1MFlISUNwNW5WQzRKWk93WkV4QzYxa1dIamg4Zl9WbjAyMXJTeTdCeHhhalBxYlHSAcsBQVVfeXFMTWZ1VGVHS0YxZkhwbV8zdGhpQmFsTmlINzVDa0N2OHNHNlI2c2oxall2b2RKTV9JUFd0cE9ucUtMWXVZTG45LU5vNldHcHBPZlJ4NHB4bEpNbVNUT1ZQUFo0ZnhUWWNZeWphTnJETXhEZ2xWRHNnTExtNkdyTm9POTBDdi1sQVpRMjFVa2piZ1dYaDdRdjZFd051TElZVjZ4b2RlWEdLTnJsR0JWX1JXMEVLSVFqUXM0MFhOSGRXQVN3SV9CaktHZXJzMUE?oc=5",
      "fuente": "ABC",
@@ -115,11 +107,11 @@
      "fecha_txt": "1 ene"
     },
     {
-     "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla, en Granada",
-     "url": "https://www.abc.es/espana/andalucia/granada/declarado-incendio-forestal-paraje-velez-benaudalla-granada-20270101201430-nts.html",
-     "fuente": "ABC",
-     "resumen": "Varios grupos de bomberos tratan de controlar las llamas declaradas este viernes, una tarea para la que se ha movilizado además un helicóptero ...",
-     "fecha": "2027-01-01T12:14:00+01:00",
+     "titulo": "Muere un hombre en un incendio de vivienda en Peal de Becerro (Jaén)",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLThfUTFsZHlHdGMwZEhQTTFkTk00bTJOTDlzZm9nS2ZZeWZ3YlFtVE1XVl9TS0hfNWVWcXhHZC0zdmhDcWdGcUJBSnJMYkRBdEFuRWlpSlhEVGlmWUdBdm96ejVka3ppWjZONjBDLXFxa09FZVFFT1pULUJhRnFKbDduNFVVejF5Wkh3SVd0UzhTem9kWFhyaUs1NThOSmYza09rYUJlM0VHY21jTEd6NkZ6R1NOaTlOZHc?oc=5",
+     "fuente": "El Confidencial",
+     "resumen": "",
+     "fecha": "2027-01-01T09:38:00+01:00",
      "fecha_txt": "1 ene"
     },
     {
@@ -145,6 +137,14 @@
      "resumen": "",
      "fecha": "2026-12-30T10:00:00+01:00",
      "fecha_txt": "30 dic"
+    },
+    {
+     "titulo": "Los diez desastres climáticos más costosos de 2026: los incendios en España dejan pérdidas de 3.700 millones de euros",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQV3YxQm5KemdJOUR0U0FDQTlRSzlxRU9Ea1JYeTdWeEFXNzNhZTkxd0xGSXd1WE9WTnI4QlZ1N2thRjJSbnlVcE03TGc1cVl3SmFhM3ZOYjNtT0k1RV9iSDRPNnNwRGlFNDUwMFlKSm1iZVIwd0hmemRKR1NXNUxTQ0lrcDJyVl92SU8xZEZYZjNJamplTWNVQ3VPcjFPOFFwZy1WMWJvWlNDaGtJVk1mdG5fOUhkaEFQTUJDTVZBUW1IbFhhVWc4UDA3LTBSNE5Ia25qRTRqZ2hXZEk0ZG9ncjBwN01fUnVLR0FpVUdaVmkyNzdWRjVrTktzbEtFZW_SAYQCQVVfeXFMTy1vaEpKTDFEU0RKckF6d1FUbE5rcERvYWFSU0lIU3ZFTGFyMEY1bEpDbzhkWGpCMlRDTWZSemhhUnpjWm50WlFtT25FZE1aWkVuRGdIZUJLb3ZSWTRmRndmT3F2WERlWXNUa0VEVTB4ZHJyX1k3di1Sa01TMHc2aENfeEFvNTczR1E2RVlidjRrTURDdk9BNTJfSk5mZ0pUdk81TDA1N0NxTkR4VldJeHlOOUxVbmt0bXFuNHFQYmpFek9vVjNmNWhWZmg2ZTlUUUh2YTRDang3dTlJamJiSkd2TFdvcEIzOE5ZYUs0WHBLdjRxa3JZbTR6S2NpRmpIYUNTc1E?oc=5",
+     "fuente": "El Debate",
+     "resumen": "",
+     "fecha": "2026-12-29T11:23:19+01:00",
+     "fecha_txt": "29 dic"
     }
    ]
   },
