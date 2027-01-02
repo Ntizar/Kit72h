@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2027-01-02T16:10:45+01:00",
+  "actualizado": "2027-01-02T19:10:45+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "apagones/google/apagón España: HTTPError"
+  "aviso": "inundaciones/google/inundaciones España: HTTPError; inundaciones/google/dana inundación España: HTTPError; apagones/google/corte de luz España: HTTPError"
  },
  "temas": [
   {
@@ -83,6 +83,30 @@
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
     {
+     "titulo": "El incendio de Granada suma nuevos desalojados: 473 personas evacuadas y el viento mantiene el fuego sin control",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWFpzMEU2eXJyd2ZTRnNhMk1iUWQ2ODZiUUQ3WGtDR0l0MnA2bm9UYjB4ME51OTQ1WFRIbjFKNjlhMW8zdTFmRDlGMUt3M3JMUWZRS3MxR1lpSU5wV1cyR3JvWmVEaGVMd3JkVGZ4b2F3V0I3UHNNU2F1Vlg3RlF5dXdtb0FaOHFVNXNlMC1lbENfejJ3dGcyeGltTFdKbmhKRzJ0TWdKWEZIcXJMTXotdTFWcDNzUFdIcWFOclZxcWg4M3hVOGdnVllZRkxRaGxkRXM5SVJCOUxyaWxiSm15RmtzY2MwUVE?oc=5",
+     "fuente": "El Pespunte",
+     "resumen": "",
+     "fecha": "2027-01-02T18:51:54+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
+     "titulo": "Granada comienza el año con un incendio forestal que obliga a desalojar a casi 400 personas",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQkJQUTZqSmJ0cTBWWlNPMlF1SHgzRmlOME1Obk9XQlM4V3RENlF5MWZyZ3Z0SEtWc1RUSHN1a242TWpsWlVOeTlRVlM4aVg5YTQyQlVfMm50alFRRjU2MzQ5MUhHV1djQTBKTmZxdHgxMzBNNEQzbnZ2ODVtMnR0clBpNV9YdjZkRk54eXFqNkxUc0pfUjlVYXd0ZnZLUWdVSVBibmlQSll3Z2ZCS25NZ2p1LWpTSUR4Q3Y0b3VZdTJBT0RjN21nTkg1b3UtUXlTN3ctVNIB2gFBVV95cUxPNmpuN1llLWZueHdMc3dDNEdUTTV0bXoyQ3J0RHZNOGlRRE5XcEZGVE1Gd2ZScWZ2a2dxUDlPZ3hmcnhhSEdoRGItcl9zMENvTUhkdU1PdlpvZ09LaTJRNVFYaFJ0ZjMzUXQwZnNUamV6c25nRG9EYU95b18tM05zVGFobmEzbHZqOW5xRkk3T2hvUm0yVmI1VEhHT0EwbUJTUkhTTGstTUdJeGl4RGk0RGs5djNyWk5KeVJoaFN2MjJNcWduTE9fVTBtOHpUZTh2S2hsX1Jzelgwdw?oc=5",
+     "fuente": "MUNDIARIO",
+     "resumen": "",
+     "fecha": "2027-01-02T16:09:55+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
+     "titulo": "Un Año Nuevo de pesadilla en Granada: un voraz incendio forestal obliga a desalojar a casi 400 vecinos",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd1dCMzUyOTF0UTNZQ3ZQdjRNOENIak1XS2dYSTZPR185S0NDTmdCV0JqVnMyTm5BNDlwNGI0TGJ5aExsWW1kTTk5eFpFOS1mR08tbWJyRVdUVy0yLTBMMU1RaXdlN1lZMm5WQWUydEZ1TkZhckxzR29iS2MtcWF5ZU4xUVJsZ08xaUNRSC1xcVdpWlZuZU1SRThZS3RtSmZpU3VISmdWVk55cEZSU2FfOURCSlR1ZUdaWS1GMFZSb0c4amvSAcgBQVVfeXFMTzU4cEVoeGI1dmlLN1llcFItcGNKSDA1MmFFZmxWcFVkQVhlOC01aWxFNGdFTFlsSDYxWUl3S2U2cGsyU2Z0Y3Q5YnQ3ZWFJczJYNlNwcVo3Q3NMemVrbnlpLUN4SW9SYmh6XzNmOW9jYXI4bk5tT2RtS0FKbFplVFI3N2dlb0VNTlB2c0JiSVVGaTBtbHEycmhGaDJ6eUhpOVV0OV94bnROV1NNRkl2cTY1SVMtY084dGN0LUthcWxwZWFLNElDQXE?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2027-01-02T15:57:44+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
      "titulo": "Un incendio forestal avivado por el viento en Granada obliga a desalojar a casi 400 personas",
      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX21VNnZTRFVRUDg3TFVUS2ZBVmNUejd1TmlFdVZYM2g2a19lUndvUnNJRVlNSkl4MC1kbVVwZmREQ3V5SnQ2YzdZYTlHRkV2RTFDb3VNaFNsWnE3X1JGa1BVNEg5d0Y2V0lsQmhmTEJzN2Q2U1ZSdHdabGI5eGFJc2Z4UE1tSVZHc3RsTmJFcTk2Q2hxM1pjcXlid2c5ZlRqb2pDM3ZYNXpCMUdMQlFzLXdqS3BTU3FrUTZoNlN30gHDAUFVX3lxTFBONGZuZlVKR2ZUT1R5UWNCRk5xaGw2X05NYm8tT0RrVzc4QVFPb25CRXU3am1fU3V1dEZrZGNrZFRDVzBERUtSSWkxM1JTLTRiRHprNFJVZ3dGcDItVndqVEVQMUh3OXV3Zk1EcXF2RHFfQjV3c0FrblRJZ21XUmhfRHNrbjY2VHNhVkVWNDhScnBJSkJHckdaeFpTUUZyd0Z0OVhxNTR4dGZJYmxCaVhfOE5rWkdLSkduTXRRek9oR2NmRQ?oc=5",
      "fuente": "El Independiente",
@@ -96,6 +120,14 @@
      "fuente": "Radio Mitre",
      "resumen": "",
      "fecha": "2027-01-02T15:16:04+01:00",
+     "fecha_txt": "2 ene"
+    },
+    {
+     "titulo": "Casi 400 desalojados en Vélez de Benaudalla (Granada) debido a un incendio forestal",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSWdLMWtzbWo1SGMtMUk4Njk3MDM1RmNWdDRRd2FnYkFfZG9IMlZPLUxhMUhObEdhTk1Ua3g2T0FKQk5KNjdrNHo1MXhWd0FMc0t6RlFVUDZvRzgxUlJ0UjB1NWZHU1g4NVJJQTN2b2QyMlUtZzJiVnQ1Q21TX1g0R3ltU09Vdkd1TnlER0NPRG9ZNk84TkFKRnBNYmRPdG5nTnhkajcxMkktTFZGQkk0RzR4TWJCUG9ud1RBVUpxckRkdw?oc=5",
+     "fuente": "El Confidencial",
+     "resumen": "",
+     "fecha": "2027-01-02T15:14:00+01:00",
      "fecha_txt": "2 ene"
     },
     {
@@ -113,38 +145,6 @@
      "resumen": "",
      "fecha": "2027-01-02T14:34:43+01:00",
      "fecha_txt": "2 ene"
-    },
-    {
-     "titulo": "Un incendio en Granada obliga a desalojar unas 400 personas de un pueblo y dos pedanías",
-     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV1F2Mnh4aFE2YnpJVDQ0TzlYUC1laUY4WFp4NnFxWGFSYWxabWdxR3EyUDY2U0RJbUdTXzlqbmJjS2h0SktsQUc3bjg1R1NJQVNGclNsNkdHMEtfbjZwclVoR2tNV0ZyZE0wLW83Q3ZfX1dNMDd6RDhDdm53eXVITGtQNHM5dlE0SHBJNlZtY1p2d0dFdDdJOHpfeEo2Si1QM1o5YU5ZU1Fpd2U3dFBHTGh0cnNidUdrWGZpNjJoVXVIUzFyeFIzc3FkQdIB3wFBVV95cUxPNkJYd0U2WkhQUU5uUy1TRWsyQ3RMaWJiaWdFYndibWNNbWRlRU1WWTZfaEowOWpXenlDUEtxdmE3clVOYXFaRkJiWHNMYmZ6OTNKYXROb291czh1Z3czRkdON2xfdlNQbmhJZEZsMGVST3RXTGpSQW5VY1F2Yi1takEwaGlaeXVRZTNtejZvYV9oNnVTd0RDRGhvRVhVNy1kZFpIZThKdlRRMmpDb2diOEdzc0NjQ3hOSVFWQy1odWEtRFVzU1pMZWRHQVZtZWFvR0FjMVRaeXNOS3JSZTFj?oc=5",
-     "fuente": "EL PAÍS",
-     "resumen": "",
-     "fecha": "2027-01-02T13:43:34+01:00",
-     "fecha_txt": "2 ene"
-    },
-    {
-     "titulo": "Mapa de incendios forestales destacado: incendio en la Costa Granadina, España",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbW0zWEN6VDFkR1d6akxEUTJPTUg4SDlQQktTb3dZQzNqdl96djd0UklyalJua0tyOGlreGdVa25FZ1ZIYmFoZTZXeUVTYmU4QmpxMldJX2J6ZkIxX1ZXOVpadThPVGdXelB3VU1sRVVDR1BXb3ZGMnF2SF8wN2dFLU9UTXJPZy0yQ0tZ?oc=5",
-     "fuente": "IQAir",
-     "resumen": "",
-     "fecha": "2027-01-02T12:36:03+01:00",
-     "fecha_txt": "2 ene"
-    },
-    {
-     "titulo": "Ordenan el desalojo preventivo de Lújar (Granada) y dos pedanías por el incendio forestal",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS0JReW9sNEc3c2FEY096LWtsU3VoYm5DdGtiSC1vUS1mTzgwXy1DOWNDZG9HMnktSGp3VElqRTExQkhNcDMyejF0WGtyYURnVjN2WWVkVkRsYVpUWGExaU1Ub20tanBzVC1IbjNYUlpWNlZtMnU4djlkWDliS0R4VE9EdndzWGpMSGVja1Z0LU1EUERFcmFQTHB4S3JGY3hObERWcFliODE3dzd1LUhKRkpVdGxyWE96MFdRRDhDUGN1X3BHd1VId3EzWk9iSjhGSHZyanhn0gHwAUFVX3lxTE9mMW1VVUNYeFZlYWtoUm1CcHdPMUQ3T2RxeDZlU3Y1RmZWeHNGeDNxVFlIZGwxUnR4b2YwbU9QZlZObHdhdVR4NnRQblJ2aVVaeEtES2xBUUZmb2Vsb1BUUklDWWo5a01pOGtsU1U5amdmLVR1N0hqeFRsQ0MzRWI0ellTQWhUUUtMaURCN01tLUlENGtXbGw5cVpueHlfeVRmR0lSRU9JcU51QjFLcjlqaFFkbm5FUTdnci1naFRYYklzWE15NFpuZFh2OFQycE42VWRPUld0NFlWR2dGczhTYkYtQ3ZwNmZza3c2TUlzRA?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2027-01-02T11:32:00+01:00",
-     "fecha_txt": "2 ene"
-    },
-    {
-     "titulo": "El primer incendio del año en Andalucía obliga a desalojar tres núcleos de población en la costa de Granada",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRjk1UGxQd0ZoenlaQ29FRll6UHRnbHN2VmVQblBBSTlPTzdRd0l3SFk5U1ZDRC05N1VjbTU0MHh2elVRcnU0TWZDUFdDc290TmhEampOclNSaGZkWURRQ0U5X0lleU81S0F3TGJFNnNSVkUxNnE3cnJGbmVta2pxZ3B1d3NSYWplbTBWTHE2MjgtZkRVOEIwX0M5VEdMMUg1NDVtck02U3BBdXh5OGxIODVhSE1hNWhBSDJhQzNxMTdDTVRWUl8tUGcwdjZDbWNrSGdyeGZtbndpZExUNzJMMy1TN2JRcWw00gHuAUFVX3lxTE02dDBsWGJiM2t5djBSVF90Um9UN29tWVhKVzQwdElQQ0Z3MGxQSjF2X0VHZGgtZnl4cXh3dFhwSDM1MndySkdWMVZyWWtZTDZrVmkxcGIwdnVRVWdmREUtTVZ3YXoxOVBVRWFUT3ZIS1J0YmUxU2Y4ZkFrTzZuUUp1SGR5cy1EYVVkZWRnMl96N21aaGlBUGNPS193UERmMnhyX1ZBN0JiZmJ6R0REMWpBZWNRT2xlTVg3V1Vpd1FEakFvNmZUcm5fUVhja1JGb2VUWnN1WTVOREllOTE3bldXcnk1WUFNNFRlbkxQNlE?oc=5",
-     "fuente": "El Debate",
-     "resumen": "",
-     "fecha": "2027-01-02T11:31:11+01:00",
-     "fecha_txt": "2 ene"
     }
    ]
   },
@@ -155,35 +155,27 @@
    "items": [
     {
      "titulo": "Albacete, la provincia de España que más dinero recibirá para reparar los destrozos de las inundaciones: estos son los 18 pueblos beneficiados",
-     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPN0tIYTkwNUlPRWFlbVRlTW1IYl9XZ29Delhrd3JDXzExUGl2ejFfbFRZMEZTbnFOSkt1YXVpdExNU2l4YmFwUVdvNlFjZWJudndSYzhkWU04T3VHX29wM2QyNUJvdURVOGc5b3BGdk04eFVXUDh2QUVWamJkTHVBN3lVaXFlSWlzT0g1TW5OZnJRc0w5amlYdGxLdDJ4cWhFZ0twSWVyRElqX3ZsSkNYazhLamVBU1FSeXhqS0k0a3JFTkpsNE5vM1lIOGVOYmxNaG9TN01XUU04bUNrRkZWdnVqcHlyT0hLVzZMRm9xb09wWmdoaXFSV010RjVXRUZXVGlITVMyczFIeHpxaDZYbEUtcWtGekE?oc=5",
+     "url": "https://www.eldigitaldealbacete.com/2027/01/01/albacete-la-provincia-de-espana-que-mas-dinero-recibira-para-reparar-los-destrozos-de-las-inundaciones-estos-son-los-18-pueblos-beneficiados/",
      "fuente": "El Digital de Albacete",
-     "resumen": "",
-     "fecha": "2027-01-01T14:18:14+01:00",
+     "resumen": "Albacete encabeza el reparto de las ayudas extraordinarias aprobadas por el Gobierno de España para reparar los daños ocasionados por las inundaciones y ...",
+     "fecha": "2027-01-01T07:16:00+01:00",
      "fecha_txt": "1 ene"
     },
     {
      "titulo": "Los meteorólogos avisan: el mayor riesgo de inundación en España hacia 2100 no vendrá de las tormentas, sino del mar",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWlo3c2VxMm1MSXVDUTNmMGlVQ2o0MUdldmk0dFFVVDhsOHc4Yk9SRUt0Z2pvNC1WMVZjMkxrMU1KODloRlNQZVZ2ejNSQjhFbVRFZEJmeDEySWVOSFpOUk1ZaFV5WHk3TjdhVktvY05samhyRGZPQjFRaUtITko0alJaY0pQX3U3YnZOdjhKeGZ2ZTJGcFpvVUFGMUhfbjBoY3A1YlhDU2ExamwyNWcwRmF1WlB6U0RVamZjWGxOcV91b1h4amZCc1dKMzZYNWdkaFpLN9IB2gFBVV95cUxNVWRpS19uOWdlUzgtUjRFaVhGQWY4dGRiS3dSdHJ2UmtFOV9kTmxvMmlqb0JlNXFnWUl1bm1pdFU4czVVaGNFOTNxQkVQOC01eWdIUVpjN1dMdTVBeDdZbmFsd051R1hoYndhOFJfVjlpS1ItX1VqOTFEc2RKTmhqLWUyVENQUmxEWkNBak5uM3p0a3V5N1NVaTVGdTJRUTRjUFFSQ1hiQV9VSndQdU9qZmI3ZWRKQ1FmV1B1ckl2Vi0xeGdBZWU3YXhkSlY2NDJTOEFiT2NYMGFfUQ?oc=5",
+     "url": "https://www.elespanol.com/ciencia/20261231/meteorologos-avisan-mayor-riesgo-inundacion-espana-no-vendra-tormentas-mar/1003744507665_0.html",
      "fuente": "El Español",
-     "resumen": "",
-     "fecha": "2026-12-31T12:03:39+01:00",
+     "resumen": "Un estudio que analiza más de 1.600 kilómetros del litoral español advierte de que la elevación del nivel del Mediterráneo agravará las consecuencias de los temporales. Más información: Jorge Sáez, 10 ...",
+     "fecha": "2026-12-31T04:03:00+01:00",
      "fecha_txt": "31 dic"
     },
     {
      "titulo": "Los incendios e inundaciones de España están entre los diez peores desastres climáticos de 2026 por coste económico",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMlFlUzg4WjBLU3drNmw2NzN6RmdleE43WGdZT0FPVkwwZlZkUEo3M1lGZUxqcVlBWFZiVUg4S1FaNWFOQjNRU2tFazkwU1VFQU5aVUM2a3VicDZrQ1lYYWY0QnU2Um9TM202V2VWTlR6UFVrYnVaYWpaWE9mdDZndHdTU0xXQ1F3elRmZFY4ajJhRzRsNDgtemVoSjNLNFBSVTV0S2dpSWVVN1VwZlHSAbMBQVVfeXFMTjFnc1JHd21XbUx2R1ZSNmk3UUM4YmhpUV9XLXlENV9sMlY5R2ZWSTlyQU5VMzZOSnlXZ3EyeFlUUHpJV1JULTVFQzJLX1hwUXdwT3lFeDUzYnNndmFPcTR3WWZCMnNYd05KUlF1c3pQdmpUb0p5YXVxUG1tWk11TTZOemNRdm1xS0JabEVxczluNUwzS1FldjRzajk1LXd3MGFtbk1XY25XM0o3QUFBT1g0b1U?oc=5",
+     "url": "https://www.abc.es/sociedad/incendios-inundaciones-espana-entran-diez-peores-desastres-20261229010100-nt.html",
      "fuente": "ABC",
-     "resumen": "",
-     "fecha": "2026-12-29T01:01:00+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "2026, el año en el que España se enfrentó cara a cara con el cambio climático: cinco olas de calor, 22 muertos en incendios forestales y pueblos desalojados por inundaciones",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOS0VVSnhFUTdwRzY2SGZ6UGlYQVpXTHNVaC1QekR2SlB0STdEekJFRW14emtzMDNFTjV4RHQ3YVlCTlRnTG1OVExuY2MxOFBWV3hKemxDNlZzdEx6QzY5SG4tT3ZsRk82bDRvLXQzWG82Q3VNNy1VeWtmU1VVX2FTcVhPdUppbTNDWDd6VUNRVGVqODQ3ZHlBTXBfOGM2MnNiTkF4N2h6aFJWLUNMZ0VRdFV3OG9rMHBsT0xFVzhCdjgyWUtXQXNMSm83OW9kTm1EM3dxNnlIWDA3a0FqUDVoaDg5d1l3dVRBa2JIX253c2tGVDRNSld3c2xoR1o1UjJVLU5KQ0NHdlNWcGRWRW1EeVBBNUFSNXhJWGhscERBa1JYV19VR0l4c2U2T1NkY0h1SEJfZzlDUmPSAdMCQVVfeXFMUENWLS1KRTgtS1piY3F5YlNPNlp5d3o3UGt0ajc4dm1mOXc1S0VnUFBMVk5iOUE4Q2VQYWMxMnFOVWlRX1dyRkYxamJoOUlwMHRLeC1KaVFvaGd6a1p0SGRLMy1KRzN1R19tQ2lCa3VSYUZJQUJVdmtoamd4Q3RTX3FSRnRSQTBLSHBRZFdzQnNBVlpKRm42M29iZi1IZlFMWTJOc0N0dE4zODVKVGhuY3JWeEQ2dnA0VEVpbFYtVklGSHdMYkJYWkgzZFQ4d0s3X1pWQWxtZHYzaGNTZ014ZnF6QU9OeUdTZFZLOW1La2lnckhLS3RvMi1XM0Y1dHp2SUp3NzVYa2d0Nl8xTTdweEZSbnl5ZlVibGNRMHpjSVhWTGZSejJ0WVk1dU12MTlDQTM3Ti0xS2lUZE9hOWw5bVYtcGpDMXQzZ3ZzR2JKTWV3TUdr?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-27T17:29:00+01:00",
-     "fecha_txt": "27 dic"
+     "resumen": "De los enchufes supurando agua en Grazalema (Cádiz) a las llamas sin freno de Burgohondo (Ávila), España ha vivido un 2026 marcado por las lluvias y el fuego extremos con apenas meses de diferencia.",
+     "fecha": "2026-12-28T17:01:00+01:00",
+     "fecha_txt": "28 dic"
     },
     {
      "titulo": "Educar para la próxima Dana: el kit que enseña a los adolescentes valencianos a actuar ante emergencias",
@@ -202,20 +194,12 @@
      "fecha_txt": "23 dic"
     },
     {
-     "titulo": "España y Portugal blindan sus ríos frente a inundaciones y sequías con un modelo pionero",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUWczT1luM1dpLUxqR243d19NU1VULTV1cldaZUhCci0teTcwZU5TYjUzYWVXTHlRR1F2QXd2My1SdHV2N3dTc0w5U0JLVno4MmVrQWt4VDZUUkhoLVY0M01vQ05pX29GRGxwMExGeFVDeGtfWTZ2U24xQmt3VmdsZlF4SHgzS2wtOEtoN0pYSWoyOENtbDk4bENlMS1Kd2JqakNZM045Q0hNQm9oRnB4OXhiY2I?oc=5",
-     "fuente": "La Región",
-     "resumen": "",
-     "fecha": "2026-12-17T09:00:00+01:00",
-     "fecha_txt": "17 dic"
-    },
-    {
-     "titulo": "La DANA deja inundaciones y desvíos de vuelos en Málaga y amenaza al litoral valenciano",
-     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQam53QnZnemcxSmNGRXd2OWROZXBSb2RQdW96ckh2c1FxNFU5QzBfNDd3Nm1aR2R6RjJqMm5nby1aOThlYW5palEtM3dzTmRkS1hfZ09xT2g0MmdzVzhBTVM2Zk9LMkk3aXA5eEJlQjQ0WVZwamdRRno4eXhqOUdBTUx0cmgzRjRjUGpWWVVJUWM3ZWlZancyOGxLN3EzRlhCNEljM0VxMlF5OEN4ODVydGRlSHBwUkJSRWdtR19WYU81M2hHN3cxVlBtcmFRWWt1MHpOd2RFNjJZTE5mV1ZRckhMV0NTR0IwV2d4U1ZVVTNtbnZDdVHSAfYBQVVfeXFMT0NqU0dIX05xd2JNM3NWRnZubTZvd09kckFCTFpYaklLZE53Z0QwejdEZUVvWnJ6Vjd4MnF0SE9wVnpHMmR0Z0dIYW9HUHR2V2huSlFtV3VDR05XVzVzYUtPNzNTbS1VLVgwMDNoLVh0bXhaeTI5MmxUekJfdmFrUWwzcDR0V0dIalg5bDFPaTlFNEZNZFZLZ0NuR0NCZWVjQVlwb0RuQ09taWdFX1hGQnQyM2s1SDdhM05LLWdfdTFmX1pfWktHWUNONEplWWZpR3dnM3k5RWNoV0c1OUt2cGJydVFqZnVvdjJ4dFB2T1c0cEVYTkp3?oc=5",
-     "fuente": "Antena 3 Noticias",
-     "resumen": "",
-     "fecha": "2026-12-07T09:00:00+01:00",
-     "fecha_txt": "7 dic"
+     "titulo": "Calor extremo, sequía e inundaciones: el verano de 2026 podría costar a España más de 38.500 millones de euros hasta 2030",
+     "url": "https://www.ecoticias.com/cambio-climatico/calor-extremo-sequia-inundaciones-verano-2026-podria-costar",
+     "fuente": "ECOticias.com",
+     "resumen": "Calor extremo, sequía e inundaciones: un estudio estima pérdidas de 16.150 millones en España en 2026 y de más de 38.500 millones hasta 2030. Calor extremo, sequía e inundaciones provocan pérdidas ...",
+     "fecha": "2026-12-04T01:06:00+01:00",
+     "fecha_txt": "4 dic"
     }
    ]
   },
@@ -224,6 +208,22 @@
    "titulo": "Apagones y red eléctrica",
    "claim": "Cortes de luz, tensión en la red y lo que dice Red Eléctrica.",
    "items": [
+    {
+     "titulo": "En 1994, un apagón de 16 horas dejó a un pueblo de España sin festejos de Año Nuevo: desde entonces, celebra la llegada del nuevo año en agosto",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOdmxPR1Qtc004ZzRQT0VZbjRxbndPVXJPZW9wSnFENW4wVV9ZVWhKVU1vVE00MkZ2UG5ncUtCVWtXMVU1c3I0aDBaRE1Fcm5vSFlYclBtTjl5U2VRSzRPYVdfQ0ttemdKSDNnS3MwVFMzVGVXRUtsUHNoQTI2RUFUUWZQWTY2ZFZvLUV6THk4Q0tiOFFFRjRPRVRGem12bjF3VEF3Y0pFN2pEeDJfRXlkTUNqYVFCNWlWcmZoSXJ4Y3NYLUdqMHlXM0ZfNFcyRWY5UkhwMlA4OVBBZzNrRmdFbENrTlF5VDZwUTJnV0Fya0pON3lCcDlndE5idWRSY2d4Y0tzSEFaQm9pN21NVGJnOHkxZw?oc=5",
+     "fuente": "Canal26",
+     "resumen": "",
+     "fecha": "2026-12-31T18:31:00+01:00",
+     "fecha_txt": "31 dic"
+    },
+    {
+     "titulo": "En 1994, un apagón dejó a Bérchules (Granada) sin campanadas en Nochevieja: 32 años después, el pueblo sigue tomando las uvas en agosto ante miles de visitantes",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNb2hsSUtWWm9idm1LcVNsdkFkc1libUJSS0ozU1N3MjFVTG1DWkV5WjJDbTgxNWNjM3hxOVI3VElmYUZ6VGhkNkJET0NvMXd5MmgyRUl5MjJsR1JCS2VKUmpnbTkxNEUtMGZnc25sam1IWUo2eEl4QlA4Y1NoaVYzcEcxeVYxbE5YeFB5U0diSmp0UGhJRXM0ZHVnM3J4SmVBbjM5OHhaQ1RNalF6VzVKa3lwQ1dOUVhFdl9sSVlXRmlUYVBtQ3VJNkswZWFYRXMtNi1pV1lPS1dtM2pqYldjbmFCUENQSzFmcU1GdEtFeFRRaUpqS0NpejV5TUpQMnFzUlpXMkFUQzVHSUJpTFdpcTlicnTSAaICQVVfeXFMTkFTWUNfYnIyVFRrLUgycjlkaTlqMlZZMExsWmNLS3RNY3BPYm9MTk9GbTBsVTVaM1d2amk4SS1Ic1htZHFNaDdXRXYwU1ZMbEpkWWEwUnZZanNCcTF5SW1qSll5SHQwaUJQSEdrQjEtZGc0ZngxWUgtN1RJSUM2THBlWHJtclRoek5iUVBhcXNLZ3hndWZZZDlxazhCNzRyY28xcGJ4SV9uOFdwQnlZQkhGb0M3c0hqTkhLS3hoUVpsWW9vLVRqeDlyX2YzUjNBUVBqbUtpZ1paM3FmZlhQMGJsNWZLSFljOFB6MUc4QUhlSzRXM1VoRllRcFBXbWdSVzk5N2M4T3ExRE9nTmZ4RVctT2RhcVQwdDRjMVU5dmtSMWc?oc=5",
+     "fuente": "Mundo Deportivo",
+     "resumen": "",
+     "fecha": "2026-12-31T12:35:44+01:00",
+     "fecha_txt": "31 dic"
+    },
     {
      "titulo": "El rural no tendrá baterías para mantener la cobertura móvil en un apagón, así que la CNMC propone tirar del satélite",
      "url": "https://bandaancha.eu/articulos/rural-no-tendra-baterias-mantener-12049",
@@ -241,6 +241,22 @@
      "fecha_txt": "28 dic"
     },
     {
+     "titulo": "Los españoles han pagado un sobrecoste de 2.200 millones por el apagón",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEh0cUJiemNlYjV0ZWkwaU4xYUVnYzZ4blp4bDdPR0RuY0hrR3BlcWpOaDRUeEZLWjNNQlRNM3JCN3YtYi1ha2hBLWFEX1Y5c0gteEV4M25Ma1R6WDJGTnQzY1pRSVdEMkhMTEUxZklnZVJiSFFDOFhjaTJZd0ZBVXFtejd6WFNaM2JILWhIZnNCQzRyLVFnTzVTa9IBoAFBVV95cUxOZUpZN2hkOUQ3WHpQSF9fZGJCUWM0UzRUREZqTW5ZajZEMnJLQ3FkbGJVamgwZEx0ODJUT0VSRXZxeW5kVFdBT1BTUEdGNFRKZmtuV1UyTUNJN3hGVkwtdEZMVEpoYzZZZGJiWXBTeVcxWi1WdG1yNEhIcEFWN2U5V0l1Mkx5OVBia250RjBtaHVuVGl1UEg0MVFicHVlU01O?oc=5",
+     "fuente": "The Objective",
+     "resumen": "",
+     "fecha": "2026-12-16T09:00:00+01:00",
+     "fecha_txt": "16 dic"
+    },
+    {
+     "titulo": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ...",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
+     "fuente": "OkDiario",
+     "resumen": "",
+     "fecha": "2026-12-14T09:00:00+01:00",
+     "fecha_txt": "14 dic"
+    },
+    {
      "titulo": "La transición energética podría aumentar el riesgo de apagones en Europa, según un estudio",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeU1MRmFZdEx0S3B4NVFYUjJoZEkwdWEweFNYOU1nU0RsOTFPVHViQnZBMnpGWUVaY0RzdEdSb2tmby1fRU1nSDQzMzRWZnlhRTFsY19VekxLSm52anBTTi1LbHpwUkRXVl9zWkYyN3dMSXNNSW1tbzFWMF80TXRkX25MbDRYSkZVcDF2TzRRamlwdGNxR19PNDlqV251dUlRT0kxY3VCOEQ2NTZOSF9mZWU3NNIBuAFBVV95cUxNUEtwVTVEdkphUEFKMERyT3l5RkNWNVJPN1k0QWtsUVJ1dXB6Qmg3T08zYVJ4Z2lUdnBuSWozX0hrc1JuWkh0VHpJTWNUNVNlOU5JQjN6UkdvMVM3cmpkOElLYTYzVTYxM1JmNHJfWDFTc2hxUVZXWVNCUzR1SjhnbVBlUnhMME54WEtuUTFGVHVDT3puSGhZOVZ5TERjY0VWVTBrWlNJU1N6dVhuMlkycldSRUNGaUVx?oc=5",
      "fuente": "Levante-EMV",
@@ -255,14 +271,6 @@
      "resumen": "",
      "fecha": "2026-12-07T22:15:00+01:00",
      "fecha_txt": "7 dic"
-    },
-    {
-     "titulo": "La transición energética limpia de Europa podría aumentar los riesgos de apagones pero es posible mitigarlos",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTDFfQXJZZWFJLVNmUnJlTGF4OFpSVmlQRFZaLWYxcExuNV9QWndRWUtjRlZwbWR2a0UxV1NTNUdBdk4wYndtZEdyaVZvNmhsYVljamtkLWVPRGJUMWExakhGMkVPU281MS1wQnJpQkRoSnhKb1VfN0pFSUdvNXowbkxhZVd6N0N6UFdSdmtFM2NuTmZOYlAwU0EwWnBWcktmSU42Y3pvbkpMMWEteklFaWtRNXNoYU5MY1lqVFRmcTkxRTBFUXAwNGlza3Ftd0hqU1AyaVpJUTRrY1JCSDF1Qnd6ZTUwdWVTU25QazNzMGVydDTSAY4CQVVfeXFMT1NFOERpT0NFbm5PY2JmeE1MZDJIYzM3NGlaZlJ4bHR6YWNxQmFxLWg0eDRBWG5Ld0NGNDdGREt6Y1BMTnFLWTJDMXB2OEc4ejF0NEZZOF9WZnItRDNLLTlMTE5icEQwU1Q5R0o3RU51VWs5bUJsdHgyVUlXNTBzRkNjSnZoV3ktQ1NvdmRRSDJHY1hFTUtyYzRCMUhDdGFPLXdwYUR0eU9sYlRfWWtDbFZLZ0JyUFV5R0xVSXVTMy1DRGs5NUtsZlo1NTRUeURwVzh3VFM3S0NUT1J0ZFZWSDlrMDkyOXRSWDB6c0xZcHQ0aXI4bDlNRVU4eDhibXhvU1dGV001d19HWmlCVEdB?oc=5",
-     "fuente": "Infobae",
-     "resumen": "",
-     "fecha": "2026-12-04T09:00:00+01:00",
-     "fecha_txt": "4 dic"
     }
    ]
   }
