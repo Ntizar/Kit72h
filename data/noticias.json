@@ -1,9 +1,9 @@
 {
  "meta": {
-  "actualizado": "2027-01-01T22:10:50+01:00",
+  "actualizado": "2027-01-02T01:10:51+01:00",
   "fuente": "Bing News + Google News RSS (edición España)",
   "ventana_dias": 30,
-  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError; provisiones/google/preparación civil 72 horas hogares: HTTPError; incendios/google/incendio activo evacuados: HTTPError"
+  "aviso": "provisiones/google/provisiones emergencia gobierno: HTTPError"
  },
  "temas": [
   {
@@ -17,14 +17,6 @@
      "fuente": "Debate on MSN",
      "resumen": "Gobiernos de Europa han lanzado campañas para que sus ciudadanos se preparen ante posibles guerras, ciberataques y desastres naturales, recomendando contar con reservas de alimentos y agua suficientes ...",
      "fecha": "2026-12-29T22:30:00+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "Gobiernos de Europa piden a sus ciudadanos prepararse para posibles guerras, ciberataques y desastres naturales con reservas de alimentos y agua para sobrevivir hasta 72 horas",
-     "url": "https://www.elimparcial.com/mundo/2026/12/29/gobiernos-de-europa-piden-a-sus-ciudadanos-prepararse-para-posibles-guerras-ciberataques-y-desastres-naturales-con-reservas-de-alimentos-y-agua-para-sobrevivir-hasta72-horas/",
-     "fuente": "EL IMPARCIAL",
-     "resumen": "Reino Unido, Polonia y Estonia refuerzan sus planes de defensa civil ante distintas amenazas, mientras una encuesta revela que menos del 10% de los ciudadanos se siente preparado para una emergencia ...",
-     "fecha": "2026-12-29T17:00:00+01:00",
      "fecha_txt": "29 dic"
     },
     {
@@ -68,6 +60,14 @@
      "fecha_txt": "23 dic"
     },
     {
+     "titulo": "Protección Civil de Tijuana recomienda preparar una mochila de emergencia para 72 horas",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMzJrOTVkbG9OSTlYVWlMRm9oalpTYTJuMWlWUVRzLWg1SUxfRVJubmJaOVZGWl85enc4SHZGMWJnWjFyblFhMHdtQzQ2VzJFcGptZko1NzNKYW1pTzhieEgxY0MtV3RiaWFFajg2bndCWnFMSFR4THRPd21FZnI3TUJuQmdIQW5pZFdBV2Z4TE83dFgyRXpyYVFjLXd2M1RtSXBKaTRROXlCazVQdzVkSUFicnRQaGdpOW9DeXkyUHk2R1RFekdFR2RCVWpvaGZzUFE?oc=5",
+     "fuente": "El Sol de México",
+     "resumen": "",
+     "fecha": "2026-12-18T09:00:00+01:00",
+     "fecha_txt": "18 dic"
+    },
+    {
      "titulo": "El kit de emergencia para 72 horas: qué guardar en casa si fallan la luz o el agua",
      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZzN4RndhbnYzekoyMTdzV2ZGbmJnU0VQWDNXeURtNG9DdlV6RWFZNmxTRkVQYVNmN0lwTkk5cnYyd2lDa2ZhMEJzMFV5R3gzZUVSN0hYbVNzNGp4TWtvUHRwdW1DaHNtaEJkamVfb0dLZXNfelJtNHMxTHJFU2lTUFVXMldLYTJiU3FMeEN3UTVJTXd5czJXV2l0bFRVMHU4bU5FQkNULW9uaE1uNXRxUElmbjdUY2l6NGJvMjA5QnlfTzlsMk03Y0lySzVoSC1UNWtPd2toR012YnhBWUFOZ2R5b9IBzgFBVV95cUxNd2ViQmlNc0pZdU9TNlJ6eFMyOE1kTnpfN1RPbHl5eXljRWNKcGZ6d3dMb0xOMXBCYTVzSTJOUU1jbHptU0dybTFrZ1lBek14Vm5SUE1nd0lDOEg3RkZrY3Q5djVRMkxBWFBIaWFQd2k0eUdwclRVOERiMWFHMU9ma01PQ0JFblhvZ20xb28zRXI5NUZsM1hhSHZ5NFNWRkdhbG51MWwwTUw1SkhsQ2RIQ21ySDlGcU8xR2t4LUpIdHJHUFBPRHlod2cxTi1HZw?oc=5",
      "fuente": "El Economista",
@@ -82,6 +82,14 @@
    "titulo": "Incendios",
    "claim": "Fuegos activos, evacuaciones y superficie quemada en España.",
    "items": [
+    {
+     "titulo": "Refuerzan los medios terrestres del incendio forestal de Vélez de Benaudalla (Granada)",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQy03Y0dOT0M0YkRhRS1IVElOYnlVdGM5ekZwbFU1cExSMURacGZoOVRiRlRxRm9JenpfNFR3b09vV1Ixa2dYb2FlNlY0amNCd0RFeXRIYUlBQlU0SWdOdlpVa29KUkFOY2lFc1NvUEMxeXVSWGQxdVFjT1RJU1dEUG1xZjg5bWlFb3RxWmpfT0JsRllfdUxoSVNtZzFvbkNrXzg3c2lfMHo0V3cwUzdLadIBtgFBVV95cUxPWm8zWHoxRFBtRjQzYklzNWVKdDE1SjdrZUFqWXBmbVhaZk12UEhnc2F5bV9PVzdraTlfcHNnN2pyTW5sVkpySUw3eFNNb05wWGhQdlNDX1hsU0JOSE5CTFRGUmlzdUNlQWpPTXZxTjZiTGc0SFhZZXE3WTVhb2JGZXg1X09idmRJTXRCeXhjLURIQVdtTUxfRlJGUk15TE4zWWdYVkItYTZJaU9vMHhBeG5TWG00Zw?oc=5",
+     "fuente": "ABC",
+     "resumen": "",
+     "fecha": "2027-01-01T23:18:25+01:00",
+     "fecha_txt": "1 ene"
+    },
     {
      "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla (Granada): es el primero del año en Andalucía",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVEFFd1I2WTNoaTZzVnJ4QUVyUUZRRDlRMnFPelY3bWlSdDU4N0JpY1ZUUk9Yd1E1RkZuT3Zzc3ZPOFpyZ1FCeEtyVUE2VVJJUFlPVkxSNk1oZjVMUDN2RDJ3ZFZFc3VITDU5Vm1ocDdqTzF5NkctcHFmZEx4V1ZQalRTUHY4RUc4RzlWb2hmSkUzSm5PN2dNYVd1SUlrMlJXdkhydXVoQ3ZIU3BqWDBZeEFfYUdIS0RNaVYyR2tnZWlpdmoxaGF6cW0yazI0Y3M4VTdhNEF1NFBUejRhbndUeGJqRWFfY1oxSVHSAe8BQVVfeXFMT1IzSG9uMUpjRTViMEllajE5ei0zQjU5QjFTLUJjeEdHNDJfUkhHNXhjd3I0TDZUT0ZNdmdpMUV2Z2NZOVY0LUt0QTNaYTYzeW1UZHlyc3NYR1pFbU5wT2VJeVVTb0JYQ1FGY1BNd3JnV3prMzBuS016Z3NPcnNhaHByRDRnNDdIMFU1SVBsV0Z6X2hwa21mRUdIWDVYZTEyTVBlVUE0U2d0VDlfQWZoQlFGazkteGJXYzBHZzk1b0NDTDRkR1U3OHliSW1iZkJ5YW51TlRmUFBVRUU4MGl1NUFPSTFoZ2tPdmd3R3VtbEE?oc=5",
@@ -99,11 +107,19 @@
      "fecha_txt": "1 ene"
     },
     {
-     "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla, en Granada",
+     "titulo": "Bomberos del Infoca trabajan en un incendio forestal declarado en Vélez de Benaudalla, en Granada",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzJyVHhtNG5lT1Z0ekVDallGQnM0RjZfMmpaOXdoR1JSa3JNeTJJa0o1WXpaQ2JzRE82amZENXVYdmZRajNOaWx2ZzRiVDFTVzdOLXVVNHBnU3hzX2xWakV4MWhaeGVxXzRZbWhaV0dPSkl4bFd5SWZFY0FoRVFTazB1OFJFM3JQUjkzbTZacFoxQXdRMFB1MFlISUNwNW5WQzRKWk93WkV4QzYxa1dIamg4Zl9WbjAyMXJTeTdCeHhhalBxYlHSAcsBQVVfeXFMTWZ1VGVHS0YxZkhwbV8zdGhpQmFsTmlINzVDa0N2OHNHNlI2c2oxall2b2RKTV9JUFd0cE9ucUtMWXVZTG45LU5vNldHcHBPZlJ4NHB4bEpNbVNUT1ZQUFo0ZnhUWWNZeWphTnJETXhEZ2xWRHNnTExtNkdyTm9POTBDdi1sQVpRMjFVa2piZ1dYaDdRdjZFd051TElZVjZ4b2RlWEdLTnJsR0JWX1JXMEVLSVFqUXM0MFhOSGRXQVN3SV9CaktHZXJzMUE?oc=5",
      "fuente": "ABC",
      "resumen": "",
      "fecha": "2027-01-01T20:14:30+01:00",
+     "fecha_txt": "1 ene"
+    },
+    {
+     "titulo": "Declarado un incendio forestal en un paraje de Vélez de Benaudalla, en Granada",
+     "url": "https://www.abc.es/espana/andalucia/granada/declarado-incendio-forestal-paraje-velez-benaudalla-granada-20270101201430-nts.html",
+     "fuente": "ABC",
+     "resumen": "Varios grupos de bomberos tratan de controlar las llamas declaradas este viernes, una tarea para la que se ha movilizado además un helicóptero ...",
+     "fecha": "2027-01-01T12:14:00+01:00",
      "fecha_txt": "1 ene"
     },
     {
@@ -129,22 +145,6 @@
      "resumen": "",
      "fecha": "2026-12-30T10:00:00+01:00",
      "fecha_txt": "30 dic"
-    },
-    {
-     "titulo": "El tren de borrascas y los incendios sitúan a España en la lista de los 10 desastres climáticos más costosos de 2026",
-     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWk5kR3dyZ2pYaDVkaUpkT2hlUWxqaGIwVFVORk9MMU1TbENqcXYybnY2cTN0ektrSTdsS2tpZTVWdWtJOEg0bHhvNEZ1bzdvMVpiWm9KRk0yclFMcC0tR1I0Y2x5MEdZdDhJTG5uSm5qa2RGcTcxaUQzbmh5ckJpWG1VYmg4bnBHaWZVd1ppTkNSZ1U5MHRZVzktSTE4ZE9tRVNnZ1NrdUc1X1VvWnYtS3pNUzhCN01wUVAtaVA2dkhyXzhhbF9UVHZvZ01CeEVaaEFrQUJ5TjN2V2pob2RmUFQ4dGpFY2NRT3RERtIBgAJBVV95cUxQU2tHMzlyand4elVJbTdpZDZMWmJkd3JadnM3NHBtTUkzbERwN2xVNUVUd0NZUGV2TGFjLUI4cm81ekRLeFJseWc5UXVEZWdlNUE4ZFI3X216Z2xBNFR4Z2hNS2lIYWdubDNtZ2RmX3J5aHMzMVZtWnRSOWEwc1FmdXNtWHZ6UzhKMG9jY0FWS2JmemM0TGZaaEltM1ozYUY0UndqajFxZENmaDI5YllhWmVGS0R0S2lXTklqMW5RbUs1Q3RDakRINU9YQk8xM1pFMkUwYndkVHJvc2hQQU9KMmJRREI4eHZzT3cyTjhfWGc2WENYOUttczNZeDR3ZDFV?oc=5",
-     "fuente": "La Razón",
-     "resumen": "",
-     "fecha": "2026-12-29T09:39:17+01:00",
-     "fecha_txt": "29 dic"
-    },
-    {
-     "titulo": "El cambio climático se impone a El Niño en 2026 y empieza a desbordar los límites de la adaptación",
-     "url": "https://www.msn.com/es-es/noticias/otras/el-cambio-clim%C3%A1tico-se-impone-a-el-ni%C3%B1o-en-2026-y-empieza-a-desbordar-los-l%C3%ADmites-de-la-adaptaci%C3%B3n/ar-AA2kvTza",
-     "fuente": "Europa Press on MSN",
-     "resumen": "El calentamiento global multiplica por 20 la probabilidad de condiciones favorables a incendios en el centro de España MADRID, 29 (EUROPA PRESS) El cambio climático, impulsado principalmente por la qu ...",
-     "fecha": "2026-12-29T02:50:00+01:00",
-     "fecha_txt": "29 dic"
     }
    ]
   },
