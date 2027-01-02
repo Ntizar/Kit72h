@@ -3,11 +3,11 @@
   "fuente": "AEMET — Meteoalerta (avisos oficiales por zona)",
   "url": "https://www.aemet.es/es/eltiempo/prediccion/avisos",
   "elaborado": "20270101225001",
-  "actualizado": "2027-01-02T04:11:03+01:00",
+  "actualizado": "2027-01-02T07:10:59+01:00",
   "caducidad": "Los avisos se refrescan cada hora; AEMET los valida hasta 72 h.",
   "licencia": "© AEMET. Reproducción autorizada citando a AEMET como autora.",
   "ficheros": [
-   "r_D+0_20270101225001_penbal_20270102CET_1798858800.geojson"
+   "r_D+0_20270101225001_penbal_20270102CET_1798869600.geojson"
   ]
  },
  "resumen": {
